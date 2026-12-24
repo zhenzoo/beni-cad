@@ -8,9 +8,9 @@
 
 **简体中文** · [English](README.en.md#films)
 
-https://github.com/user-attachments/assets/436d1614-7922-4293-9652-60b4db1af0ae
+[![Beni 整机拆解](sources/frames/beni_video1_teardown.jpg)](deliveries/modules/watch/teardown/README.md)
 
-**整机拆解 · Tear Down** · 02:09.5 · [1080p 原片文件](deliveries/modules/beni_video1_teardown.mp4) · [离线 3D 装配与 12 个章节](web/index.html)
+**[▶ 整机拆解 · Tear Down](deliveries/modules/watch/teardown/README.md)** · 02:09.5 · [离线 3D 装配与 12 个章节](web/index.html)
 
 在本地打开 `web/index.html`，可逐层拆开整机、按章节观看。
 
@@ -18,79 +18,22 @@ https://github.com/user-attachments/assets/436d1614-7922-4293-9652-60b4db1af0ae
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<strong>01 轮腿传动</strong><br>同步带、减速器与弹簧
-
-https://github.com/user-attachments/assets/1980cb89-b524-43e9-959e-95775ec496a8
-
-<a href="deliveries/modules/01-transmission.mp4">原片文件</a>
-</td>
-<td width="50%" valign="top">
-<strong>02 轮腿</strong><br>轮毂电机与跨膝走线
-
-https://github.com/user-attachments/assets/c856b66b-9a29-41b3-b7a3-a28cb8960308
-
-<a href="deliveries/modules/02-leg.mp4">原片文件</a>
-</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/01-transmission/README.md"><img src="sources/frames/01-transmission.jpg" alt="01 轮腿传动" width="100%"></a><br><strong><a href="deliveries/modules/watch/01-transmission/README.md">01 轮腿传动</a></strong><br>同步带、减速器与弹簧</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/02-leg/README.md"><img src="sources/frames/02-leg.jpg" alt="02 轮腿" width="100%"></a><br><strong><a href="deliveries/modules/watch/02-leg/README.md">02 轮腿</a> · <a href="deliveries/modules/watch/02-flex/README.md">跨膝柔板</a></strong><br>轮毂电机与跨膝走线</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<strong>03 电池模组</strong><br>四串电芯与保护板
-
-https://github.com/user-attachments/assets/47a1a03f-b323-43e6-8561-59af0554a107
-
-<a href="deliveries/modules/03-battery.mp4">原片文件</a>
-</td>
-<td width="50%" valign="top">
-<strong>04 机身与底盘</strong><br>双目、配电板与卡扣
-
-https://github.com/user-attachments/assets/e48a54a8-866a-49cb-9afc-9c5243338bbd
-
-<a href="deliveries/modules/04-body.mp4">原片文件</a>
-</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/03-battery/README.md"><img src="sources/frames/03-battery.jpg" alt="03 电池模组" width="100%"></a><br><strong><a href="deliveries/modules/watch/03-battery/README.md">03 电池模组</a></strong><br>四串电芯与保护板</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/04-body/README.md"><img src="sources/frames/04-body.jpg" alt="04 机身与底盘" width="100%"></a><br><strong><a href="deliveries/modules/watch/04-body/README.md">04 机身与底盘</a></strong><br>双目、配电板与卡扣</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<strong>05 头部板卡堆叠</strong><br>主摄、影像与视觉计算
-
-https://github.com/user-attachments/assets/d1d61a39-0790-434d-96f0-d7574ce51bbd
-
-<a href="deliveries/modules/05-boards.mp4">原片文件</a>
-</td>
-<td width="50%" valign="top">
-<strong>06 主摄与云台</strong><br>镜组、三麦与偏航电机
-
-https://github.com/user-attachments/assets/356342c8-ddd2-4a92-b0ce-3e380bf29062
-
-<a href="deliveries/modules/06-head.mp4">原片文件</a>
-</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/05-boards/README.md"><img src="sources/frames/05-boards.jpg" alt="05 头部板卡堆叠" width="100%"></a><br><strong><a href="deliveries/modules/watch/05-boards/README.md">05 头部板卡堆叠</a></strong><br>主摄、影像与视觉计算</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/06-head/README.md"><img src="sources/frames/06-head.jpg" alt="06 主摄与云台" width="100%"></a><br><strong><a href="deliveries/modules/watch/06-head/README.md">06 主摄与云台</a></strong><br>镜组、三麦与偏航电机</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<strong>07 越野运动</strong><br>换轮、跃上路沿与复位
-
-https://github.com/user-attachments/assets/555f2da8-d61d-4e8d-89bc-0e37c5723f06
-
-<a href="deliveries/modules/07-motion.mp4">原片文件</a>
-</td>
-<td width="50%" valign="top">
-<strong>08 整机装配</strong><br>爆炸图、剖视与复装
-
-https://github.com/user-attachments/assets/e2f5312b-8aa3-4bb3-9e41-8a22d9ac5c3c
-
-<a href="deliveries/modules/08-assembly.mp4">原片文件</a>
-</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/07-motion/README.md"><img src="sources/frames/07-motion.jpg" alt="07 越野运动" width="100%"></a><br><strong><a href="deliveries/modules/watch/07-motion/README.md">07 越野运动</a></strong><br>换轮、跃上路沿与复位</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/08-assembly/README.md"><img src="sources/frames/08-assembly.jpg" alt="08 整机装配" width="100%"></a><br><strong><a href="deliveries/modules/watch/08-assembly/README.md">08 整机装配</a></strong><br>爆炸图、剖视与复装</td>
 </tr>
 </table>
-
-<details>
-<summary>02 跨膝柔板 · 看排线如何随关节收放</summary>
-
-https://github.com/user-attachments/assets/98df0ca4-6985-43b3-b017-be6912c3ccb5
-
-[原片文件](deliveries/modules/02-flex.mp4)
-
-</details>
 
 ## 产品规格
 
@@ -362,7 +305,7 @@ python scripts/check_beni_spec.py --selftest
 
 ## 工程影片与设计复盘
 
-| 原片文件 | 工程记录 | Demo |
+| 影片 | 工程记录 | Demo |
 | --- | --- | --- |
 | [A00 逆向工程全记录](deliveries/modules/A00-engineering-reconstruction.mp4) | [12 章目录](docs/ARCH-010-beni-engineering-map.html#film)<br>[复盘](docs/RESEARCH-010-beni-engineering-loops.md) | <img src="sources/demos/reconstruction.gif" alt="从整机到带轮" width="384"> |
 | [A12 电池仓与主摄](deliveries/modules/A12-inside-the-bay.mp4) | [实机对照](docs/RESEARCH-030-beni-evidence.html#reel12)<br>[图纸](docs/RESEARCH-030-beni-evidence.html#handoff) | <img src="sources/demos/bay.gif" alt="电池解锁与抽出" width="384"> |

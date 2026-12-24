@@ -8,9 +8,9 @@
 
 [简体中文](README.md#films) · **English**
 
-https://github.com/user-attachments/assets/436d1614-7922-4293-9652-60b4db1af0ae
+[![Beni teardown](sources/frames/beni_video1_teardown.jpg)](deliveries/modules/watch/teardown/README.md)
 
-**Full teardown** · 02:09.5 · [1080p source file](deliveries/modules/beni_video1_teardown.mp4) · [Offline 3D assembly and 12 chapters](web/index.html)
+**[▶ Full teardown](deliveries/modules/watch/teardown/README.md)** · 02:09.5 · [Offline 3D assembly and 12 chapters](web/index.html)
 
 Open `web/index.html` locally to explore the assembly and step through the film.
 
@@ -18,79 +18,22 @@ Open `web/index.html` locally to explore the assembly and step through the film.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<strong>01 Drivetrain</strong><br>Belt, reducer and spring
-
-https://github.com/user-attachments/assets/1980cb89-b524-43e9-959e-95775ec496a8
-
-<a href="deliveries/modules/01-transmission.mp4">Source file</a>
-</td>
-<td width="50%" valign="top">
-<strong>02 Legs</strong><br>Hub motor and knee wiring
-
-https://github.com/user-attachments/assets/c856b66b-9a29-41b3-b7a3-a28cb8960308
-
-<a href="deliveries/modules/02-leg.mp4">Source file</a>
-</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/01-transmission/README.md"><img src="sources/frames/01-transmission.jpg" alt="01 Drivetrain" width="100%"></a><br><strong><a href="deliveries/modules/watch/01-transmission/README.md">01 Drivetrain</a></strong><br>Belt, reducer and spring</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/02-leg/README.md"><img src="sources/frames/02-leg.jpg" alt="02 Legs" width="100%"></a><br><strong><a href="deliveries/modules/watch/02-leg/README.md">02 Legs</a> · <a href="deliveries/modules/watch/02-flex/README.md">Flex</a></strong><br>Hub motor and knee wiring</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<strong>03 Battery pack</strong><br>Four cells and a protection board
-
-https://github.com/user-attachments/assets/47a1a03f-b323-43e6-8561-59af0554a107
-
-<a href="deliveries/modules/03-battery.mp4">Source file</a>
-</td>
-<td width="50%" valign="top">
-<strong>04 Chassis</strong><br>Stereo pair, power board and latches
-
-https://github.com/user-attachments/assets/e48a54a8-866a-49cb-9afc-9c5243338bbd
-
-<a href="deliveries/modules/04-body.mp4">Source file</a>
-</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/03-battery/README.md"><img src="sources/frames/03-battery.jpg" alt="03 Battery pack" width="100%"></a><br><strong><a href="deliveries/modules/watch/03-battery/README.md">03 Battery pack</a></strong><br>Four cells and a protection board</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/04-body/README.md"><img src="sources/frames/04-body.jpg" alt="04 Chassis" width="100%"></a><br><strong><a href="deliveries/modules/watch/04-body/README.md">04 Chassis</a></strong><br>Stereo pair, power board and latches</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<strong>05 Board stack</strong><br>Sensor, imaging and vision boards
-
-https://github.com/user-attachments/assets/d1d61a39-0790-434d-96f0-d7574ce51bbd
-
-<a href="deliveries/modules/05-boards.mp4">Source file</a>
-</td>
-<td width="50%" valign="top">
-<strong>06 Camera head</strong><br>Lens stack, mics and yaw motor
-
-https://github.com/user-attachments/assets/356342c8-ddd2-4a92-b0ce-3e380bf29062
-
-<a href="deliveries/modules/06-head.mp4">Source file</a>
-</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/05-boards/README.md"><img src="sources/frames/05-boards.jpg" alt="05 Board stack" width="100%"></a><br><strong><a href="deliveries/modules/watch/05-boards/README.md">05 Board stack</a></strong><br>Sensor, imaging and vision boards</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/06-head/README.md"><img src="sources/frames/06-head.jpg" alt="06 Camera head" width="100%"></a><br><strong><a href="deliveries/modules/watch/06-head/README.md">06 Camera head</a></strong><br>Lens stack, mics and yaw motor</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<strong>07 Off-road motion</strong><br>Wheel swap, curb jump and recovery
-
-https://github.com/user-attachments/assets/555f2da8-d61d-4e8d-89bc-0e37c5723f06
-
-<a href="deliveries/modules/07-motion.mp4">Source file</a>
-</td>
-<td width="50%" valign="top">
-<strong>08 Assembly</strong><br>Exploded view, section and refit
-
-https://github.com/user-attachments/assets/e2f5312b-8aa3-4bb3-9e41-8a22d9ac5c3c
-
-<a href="deliveries/modules/08-assembly.mp4">Source file</a>
-</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/07-motion/README.md"><img src="sources/frames/07-motion.jpg" alt="07 Off-road motion" width="100%"></a><br><strong><a href="deliveries/modules/watch/07-motion/README.md">07 Off-road motion</a></strong><br>Wheel swap, curb jump and recovery</td>
+<td width="50%" valign="top"><a href="deliveries/modules/watch/08-assembly/README.md"><img src="sources/frames/08-assembly.jpg" alt="08 Assembly" width="100%"></a><br><strong><a href="deliveries/modules/watch/08-assembly/README.md">08 Assembly</a></strong><br>Exploded view, section and refit</td>
 </tr>
 </table>
-
-<details>
-<summary>02 Knee flex · Cable travel through the joint</summary>
-
-https://github.com/user-attachments/assets/98df0ca4-6985-43b3-b017-be6912c3ccb5
-
-[Source file](deliveries/modules/02-flex.mp4)
-
-</details>
 
 ## Product specifications
 
@@ -362,7 +305,7 @@ Set `FREECAD_BIN` to FreeCAD’s `bin` directory. The [exporter](scripts/export_
 
 ## Engineering films and design notes
 
-| Source file | Design notes | Demo |
+| Film | Design notes | Demo |
 | --- | --- | --- |
 | [A00 Full film](deliveries/modules/A00-engineering-reconstruction.mp4) | [12 chapters](docs/ARCH-010-beni-engineering-map.html#film)<br>[Review](docs/RESEARCH-010-beni-engineering-loops.md) | <img src="sources/demos/reconstruction.gif" alt="From robot to pulleys" width="384"> |
 | [A12 Battery bay and camera](deliveries/modules/A12-inside-the-bay.mp4) | [Photos](docs/RESEARCH-030-beni-evidence.html#reel12)<br>[Drawings](docs/RESEARCH-030-beni-evidence.html#handoff) | <img src="sources/demos/bay.gif" alt="Battery release" width="384"> |
