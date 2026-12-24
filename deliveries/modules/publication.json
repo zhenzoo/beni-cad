@@ -1,6 +1,6 @@
 {
   "document_title": "Beni 多地形跟拍轮式机器人｜九支模组视频与完整拆解",
-  "revision": 93,
+  "revision": 95,
   "posts": [
     {
       "id": "01-transmission",
@@ -230,7 +230,8 @@
           "- 供电｜背部电池、配电板、轮腿线束",
           "- 传动｜髋部同步带、膝部连杆、轮毂电机",
           "- 动作｜冲刺起跳、换轮越野、倒地复位",
-          "- 整机拆装｜零件平铺、逐件装回"
+          "- 整机拆装｜零件平铺、逐件装回",
+          "- 开源仓库｜FreeCAD 模型、Blender 工程与拆解视频 https://github.com/zhenzoo/beni-cad"
         ]
       },
       "en": {
@@ -244,7 +245,8 @@
           "- Power | Rear battery, power distribution board and leg wiring",
           "- Drivetrain | Hip timing belts, knee linkages and hub motors",
           "- Movement | Sprints, jumps, off-road wheel swaps and recovery after a fall",
-          "- Full teardown | Parts laid out and reassembled"
+          "- Full teardown | Parts laid out and reassembled",
+          "- Open-source repository | FreeCAD models, Blender scenes and teardown videos https://github.com/zhenzoo/beni-cad"
         ]
       }
     }
