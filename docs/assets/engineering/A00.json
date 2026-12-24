@@ -1,0 +1,658 @@
+{
+  "code": "A00",
+  "name": "A00-engineering-reconstruction.mp4",
+  "bytes": 1899353689,
+  "sha256": "57f124b167626372be9db2fb9195b5e1f6584e876a5bf3a27945cf5e3cb861d2",
+  "fps": 24,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "seconds": 2796.5,
+  "chapters": [
+    {
+      "title": "Beni · 多地形跟拍轮式机器人",
+      "code": "A00",
+      "source": "A00-design-timeline.mp4",
+      "sha256": "a73dcb5c05c2dfbd3bd241cd19a540e2a0425c60e538652d06ccffe86038fc5d",
+      "take": "cf8e73a3743efbc1809fd11b9d3a1fb92a56ea9c3bcf7ea2c68a03a102fb8f67",
+      "audio": "86b27a4accdea4cddce74564971c08fe02ac8a39d57bcb70446f78d97c6f9175",
+      "start": 0,
+      "stop": 132,
+      "start_s": 0,
+      "first": 0,
+      "end": 132,
+      "frames": 132
+    },
+    {
+      "title": "A01 · 八个模组与二十三个纠偏回路",
+      "code": "A01",
+      "source": "A01-engineering-loops.mp4",
+      "sha256": "d3f945be8835a49ae4a09783ca6c7c85791b06f6d17182d3a1b2b115871eda4f",
+      "take": "fcb9657ace8fa742a2a781aa9433c6d078f8db7820110f13351cded97be22abe",
+      "audio": "050ae153be9a219370f7407c721d8e374a8106438ff0b2ffb660678fd1c2544e",
+      "start": 132,
+      "stop": 5484,
+      "start_s": 5.5,
+      "first": 132,
+      "end": 5484,
+      "frames": 5352
+    },
+    {
+      "title": "A02 · 从实拍到大腿轮廓",
+      "code": "A02",
+      "source": "A02-thigh-profile.mp4",
+      "sha256": "9758db19605b1cb0dd9e3a95c96fec74103ff2a12e46485fd9a31fd0b9fc52c3",
+      "take": "949cba7a70703aec0f1fe32c4a8816c24ff82d963fceecc777f5d452f1f75a75",
+      "audio": "886f4d6bba0f4eb91b8a37456320146d3500ec65aa7b1de33d9b48fc659c0b48",
+      "start": 5484,
+      "stop": 9636,
+      "start_s": 228.5,
+      "first": 132,
+      "end": 4284,
+      "frames": 4152
+    },
+    {
+      "title": "A03 · 传动、弹簧与支承",
+      "code": "A03",
+      "source": "A03-drive-and-support.mp4",
+      "sha256": "4195a485aa6f9cda48c6ff3aaa4268df65f8c0c36010ae1794ec9b82ae65f2aa",
+      "take": "84c80f4e372bfd6ed189780e3adb8faf0981da98a697025464b5336c80efcffa",
+      "audio": "c545a3f8b58d35374175f0cfcd4263cf7d4816550155597794f7d9e8c206c0c4",
+      "start": 9636,
+      "stop": 15012,
+      "start_s": 401.5,
+      "first": 132,
+      "end": 5508,
+      "frames": 5376
+    },
+    {
+      "title": "A04 · 快拆轮与柔性排线",
+      "code": "A04",
+      "source": "A04-wheel-and-flex.mp4",
+      "sha256": "05dfafa69b9d73d7437135fa0c0dc09655f9e78db995f93e0b25a0f02555f59f",
+      "take": "2d81e79567bac25a3896648e99bec2f59b4a6f1a511e69ad754c0556ea93bdf8",
+      "audio": "861c83b30c492be2fbd624f83218609d261afd3b6b00ae3f92c89bc4eb50089c",
+      "start": 15012,
+      "stop": 19956,
+      "start_s": 625.5,
+      "first": 132,
+      "end": 5076,
+      "frames": 4944
+    },
+    {
+      "title": "A05 · 电池与配电",
+      "code": "A05",
+      "source": "A05-battery-pack.mp4",
+      "sha256": "62c312ccc1585f451e4f6819df9a371567e9812316a0305563cafc22fd5171f5",
+      "take": "a2cf839a1d8173771cd079aad3211e1d27ae6bf674e43b96061e735589660bf4",
+      "audio": "bab3f40ba28c7194f6c58928f1b32ab953f55ebc8a2668bf8be646578589cf83",
+      "start": 19956,
+      "stop": 25812,
+      "start_s": 831.5,
+      "first": 132,
+      "end": 5988,
+      "frames": 5856
+    },
+    {
+      "title": "A06 · 机身与装配",
+      "code": "A06",
+      "source": "A06-body-fit.mp4",
+      "sha256": "dca03146aafb0071aae3ae3fe01aee720f2bd64b48072cc6bb897cf74754cf74",
+      "take": "dc9275fb8486a5ee52101607fbe0c46f7bc3d7259b14b7fc218a76661d727fba",
+      "audio": "5fcfa0ae223214f35f4caf4a0fc5ee22ce45f591c5fdd46997a9b82bb687a4c8",
+      "start": 25812,
+      "stop": 31116,
+      "start_s": 1075.5,
+      "first": 132,
+      "end": 5436,
+      "frames": 5304
+    },
+    {
+      "title": "A07 · 双板堆叠与时序",
+      "code": "A07",
+      "source": "A07-board-stack.mp4",
+      "sha256": "886ddc3a7f326a456bc268a487c2dfe46ce5c34458fc4d34e3e1cd45aa85ea4c",
+      "take": "d4cdb0ef6b6d6b5e6357de02a2b906c7abdc1263308638182d8d84789d8c242b",
+      "audio": "9743f9541cbe511483bf4b4ab5e8c8b752339072fd9ec2f598e3324280d5f37e",
+      "start": 31116,
+      "stop": 37836,
+      "start_s": 1296.5,
+      "first": 132,
+      "end": 6852,
+      "frames": 6720
+    },
+    {
+      "title": "A08 · 云台、光路与声孔",
+      "code": "A08",
+      "source": "A08-light-and-sound.mp4",
+      "sha256": "87f3180ec13fe59f200f71c95df53095664b4b788bd87ca42b3c4d6d3e5b2c7d",
+      "take": "aae3ec05145a8644662e8834b7876fee5ba8d4d6f630883fa69cb0b7c95c616b",
+      "audio": "dcf0a3b1e44103a2dca2a193cbd902c96a886e5552310cce21688de665534f16",
+      "start": 37836,
+      "stop": 46980,
+      "start_s": 1576.5,
+      "first": 132,
+      "end": 9276,
+      "frames": 9144
+    },
+    {
+      "title": "A09 · 起跳与供电边界",
+      "code": "A09",
+      "source": "A09-jump-envelope.mp4",
+      "sha256": "cc12ead28f9b6e077689834df8863f34b4b1d12c933fead48837d26582416c16",
+      "take": "57ff38364044296c40d6e6f8915454d7b7be427df5f405f125c9092a94ac70a1",
+      "audio": "caccc4203d47242516539479baf3f3feb8efd12db5f70c99db591187636e73be",
+      "start": 46980,
+      "stop": 54420,
+      "start_s": 1957.5,
+      "first": 132,
+      "end": 7572,
+      "frames": 7440
+    },
+    {
+      "title": "A10 · 越野、碰撞与整机复验",
+      "code": "A10",
+      "source": "A10-ground-contact.mp4",
+      "sha256": "85cce0f197a10e379a5dafd08658704fe95448356057ba98f7284e28a6e91881",
+      "take": "c5e98c4e6d126fab16961337f3f049d98972116903f2d977aee88692cec60de8",
+      "audio": "95692f477caa09f9f6a0dea29437126cb114e83e4fcd5b13a15e003e2b8bd831",
+      "start": 54420,
+      "stop": 62820,
+      "start_s": 2267.5,
+      "first": 132,
+      "end": 8532,
+      "frames": 8400
+    },
+    {
+      "title": "复盘 · 从第一次否决到交付",
+      "code": "A00",
+      "source": "A00-design-timeline.mp4",
+      "sha256": "a73dcb5c05c2dfbd3bd241cd19a540e2a0425c60e538652d06ccffe86038fc5d",
+      "take": "cf8e73a3743efbc1809fd11b9d3a1fb92a56ea9c3bcf7ea2c68a03a102fb8f67",
+      "audio": "86b27a4accdea4cddce74564971c08fe02ac8a39d57bcb70446f78d97c6f9175",
+      "start": 62820,
+      "stop": 67116,
+      "start_s": 2617.5,
+      "first": 132,
+      "end": 4428,
+      "frames": 4296
+    }
+  ],
+  "picture": {
+    "decoded": 67116,
+    "logo_min": 133,
+    "scene_peak_min": 77,
+    "change_p50_p95_p99_peak": [
+      0.8717,
+      3.9896,
+      6.0945,
+      12.2103
+    ],
+    "busiest_frame": 29493,
+    "isolated_max": 6.6692,
+    "isolated_frame": 4077
+  },
+  "motion": {
+    "camera": {
+      "az": [
+        3.324379,
+        0.141607
+      ],
+      "el": [
+        1.674017,
+        0.058057
+      ],
+      "log_span": [
+        0.06061785,
+        0.00764805
+      ],
+      "cx": [
+        0.002369,
+        0.00021
+      ],
+      "cy": [
+        0.000592,
+        0.000052
+      ]
+    },
+    "content": [
+      {
+        "code": "A00",
+        "scenes": 1,
+        "frames": 132
+      },
+      {
+        "code": "A01",
+        "scenes": 5,
+        "frames": 5352
+      },
+      {
+        "code": "A02",
+        "scenes": 15,
+        "frames": 4152
+      },
+      {
+        "code": "A03",
+        "scenes": 17,
+        "frames": 5376
+      },
+      {
+        "code": "A04",
+        "scenes": 15,
+        "frames": 4944
+      },
+      {
+        "code": "A05",
+        "scenes": 18,
+        "frames": 5856
+      },
+      {
+        "code": "A06",
+        "scenes": 17,
+        "frames": 5304
+      },
+      {
+        "code": "A07",
+        "scenes": 21,
+        "frames": 6720
+      },
+      {
+        "code": "A08",
+        "scenes": 29,
+        "frames": 9144
+      },
+      {
+        "code": "A09",
+        "scenes": 23,
+        "frames": 7440
+      },
+      {
+        "code": "A10",
+        "scenes": 27,
+        "frames": 8400
+      },
+      {
+        "code": "A00",
+        "scenes": 14,
+        "frames": 4296
+      }
+    ],
+    "projection_deltas": [
+      0,
+      0.00015392,
+      0,
+      0,
+      0.00204739,
+      0.00191316,
+      0.0023819,
+      0.00182445,
+      0.001252,
+      0.00059988,
+      0.00099315
+    ]
+  },
+  "sound": {
+    "rate": 48000,
+    "samples": 134232000,
+    "padding_samples": 0,
+    "peak_db": -8.6,
+    "rms_db": -25.04,
+    "snr_db": 54.02,
+    "min_interior_rms": 0.004068543203175068,
+    "crossfade_samples": 40000,
+    "max_rounding_lsb": 0.5,
+    "mic_correlation": [
+      [
+        1852.5,
+        0.999998
+      ],
+      [
+        1865.5,
+        0.999996
+      ],
+      [
+        1878.5,
+        0.999997
+      ],
+      [
+        1878.5,
+        0.999999
+      ]
+    ]
+  },
+  "comparison": {
+    "originals": {
+      "A00": {
+        "frames": 4428,
+        "peak": 8.1995,
+        "sha256": "a73dcb5c05c2dfbd3bd241cd19a540e2a0425c60e538652d06ccffe86038fc5d"
+      },
+      "A01": {
+        "frames": 5628,
+        "peak": 11.3697,
+        "sha256": "d3f945be8835a49ae4a09783ca6c7c85791b06f6d17182d3a1b2b115871eda4f"
+      },
+      "A02": {
+        "frames": 4428,
+        "peak": 3.8345,
+        "sha256": "9758db19605b1cb0dd9e3a95c96fec74103ff2a12e46485fd9a31fd0b9fc52c3"
+      },
+      "A03": {
+        "frames": 5652,
+        "peak": 6.0278,
+        "sha256": "4195a485aa6f9cda48c6ff3aaa4268df65f8c0c36010ae1794ec9b82ae65f2aa"
+      },
+      "A04": {
+        "frames": 5220,
+        "peak": 7.7433,
+        "sha256": "05dfafa69b9d73d7437135fa0c0dc09655f9e78db995f93e0b25a0f02555f59f"
+      },
+      "A05": {
+        "frames": 6132,
+        "peak": 6.6177,
+        "sha256": "62c312ccc1585f451e4f6819df9a371567e9812316a0305563cafc22fd5171f5"
+      },
+      "A06": {
+        "frames": 5580,
+        "peak": 12.2103,
+        "sha256": "dca03146aafb0071aae3ae3fe01aee720f2bd64b48072cc6bb897cf74754cf74"
+      },
+      "A07": {
+        "frames": 6996,
+        "peak": 10.5501,
+        "sha256": "886ddc3a7f326a456bc268a487c2dfe46ce5c34458fc4d34e3e1cd45aa85ea4c"
+      },
+      "A08": {
+        "frames": 9420,
+        "peak": 6.3399,
+        "sha256": "87f3180ec13fe59f200f71c95df53095664b4b788bd87ca42b3c4d6d3e5b2c7d"
+      },
+      "A09": {
+        "frames": 7716,
+        "peak": 11.0018,
+        "sha256": "cc12ead28f9b6e077689834df8863f34b4b1d12c933fead48837d26582416c16"
+      },
+      "A10": {
+        "frames": 8676,
+        "peak": 9.7612,
+        "sha256": "85cce0f197a10e379a5dafd08658704fe95448356057ba98f7284e28a6e91881"
+      }
+    },
+    "source_frames": 69876,
+    "matched_packets": 67116,
+    "matched_thumbnails": 67116,
+    "seam_differences": [
+      0.18077,
+      0.17878,
+      0.17734,
+      0.19903,
+      0.21547,
+      0.27708,
+      0.3477,
+      0.20204,
+      0.4954,
+      0.23931,
+      0.53052
+    ]
+  },
+  "negative": {
+    "chapter-time": 31116,
+    "chapter-count": 0,
+    "chapter-title": 132,
+    "access-unit": 31116,
+    "decode": 31116,
+    "rhythm": 31116,
+    "projection": 31116,
+    "labels": 31116,
+    "camera": 0,
+    "listen": 13512000
+  },
+  "checks": {
+    "inspect_sections": "3ad48fb24d50dcd2e6e77a0418e121b8a405d167f8495a73712df9a3f0008a2f",
+    "assemble_program": "96547aa941ee3e3c1bf4c2767648cba9b6b5aee7b035e2180a80cfcbab134602",
+    "review_program": "11e30ad2d8ff98146a628ba6e5dc41ca8dfc9dc33d22a59dd97e14841f122664",
+    "review": "5b8a971d4f484eb469ab53dc74278f9615c664b991dad4d86774a4557345b3e6",
+    "a00": "c2780292016e98f64d2581df925610042e803fc1ef0419d0ef0257f84fc93aa0",
+    "archive_clock": "4de143618e26ed4a130eb8fb8ebac85c7a183e787a47430db61e3d07e89e8b0d",
+    "design_time": "1534f66e8c7e3642afb849d397971f7d6bdc38a0c5cf2879674c084bce922aca"
+  },
+  "content": {
+    "catalog": "600a32a8d783f081174a9aa6fd642c5120cdbbbca37a2fa1129effdd2b6c17ea",
+    "events": {
+      "begin": "2026-12-12 10:34",
+      "block": "2026-12-12 11:21",
+      "source": "2026-12-12 11:37",
+      "drive": "2026-12-12 12:28",
+      "limit": "2026-12-12 13:08",
+      "probe": "2026-12-12 13:10",
+      "pivot": "2026-12-12 13:49",
+      "shell": "2026-12-12 14:22",
+      "trim": "2026-12-12 14:27",
+      "fit": "2026-12-12 14:36",
+      "copper": "2026-12-12 15:42",
+      "board": "2026-12-12 15:51",
+      "lens": "2026-12-13 02:13",
+      "mic": "2026-12-13 02:44",
+      "pose": "2026-12-13 03:51",
+      "off": "2026-12-13 15:02",
+      "back": "2026-12-13 15:30",
+      "case": "2026-12-13 18:53",
+      "paint": "2026-12-13 19:40",
+      "floor": "2026-12-14 03:57",
+      "seam": "2026-12-14 05:09",
+      "finish": "2026-12-14 05:48",
+      "audit": "2026-12-14 06:02",
+      "caption": "2026-12-14 20:11"
+    },
+    "elapsed_minutes": 2594,
+    "geometry": {
+      "files": 130,
+      "families": 52,
+      "updates": 76,
+      "copies": [
+        "flex02",
+        "voice03"
+      ],
+      "per_family": {
+        "drive": 12,
+        "leg": 5,
+        "wheel": 3,
+        "hub": 3,
+        "power": 2,
+        "loom": 1,
+        "feed": 1,
+        "flex": 1,
+        "pack": 7,
+        "body": 5,
+        "pair": 1,
+        "trunk": 2,
+        "sight": 2,
+        "link": 1,
+        "cord": 5,
+        "carrier": 4,
+        "die": 2,
+        "planet": 1,
+        "coil": 1,
+        "tails": 1,
+        "socket": 1,
+        "escL": 2,
+        "escR": 1,
+        "seat": 1,
+        "bridge": 3,
+        "nest": 3,
+        "cap": 3,
+        "visor": 3,
+        "swind": 1,
+        "swivel": 2,
+        "roof": 4,
+        "lens": 5,
+        "yawpcb": 3,
+        "hall": 2,
+        "yw": 3,
+        "clock": 1,
+        "pigtail": 1,
+        "ears": 5,
+        "voice": 3,
+        "recess": 1,
+        "pocket": 1,
+        "brace": 3,
+        "second": 3,
+        "cool": 1,
+        "anchor": 1,
+        "clear": 2,
+        "taps": 1,
+        "fixture": 3,
+        "gel": 1,
+        "term": 1,
+        "feedstand": 2,
+        "iris": 1
+      },
+      "baseline": [
+        "drive01",
+        "leg01",
+        "wheel02",
+        "hub01",
+        "power01",
+        "loom01",
+        "feed01",
+        "flex01",
+        "pack01",
+        "body06",
+        "pair01",
+        "trunk01",
+        "sight02",
+        "link01",
+        "cord01",
+        "carrier01",
+        "die04",
+        "planet01",
+        "coil01",
+        "tails01",
+        "socket01",
+        "esc02L",
+        "esc02R",
+        "seat01",
+        "bridge01",
+        "nest01",
+        "cap01",
+        "visor01",
+        "swind01",
+        "swivel01",
+        "roof01",
+        "lens01",
+        "yawpcb01",
+        "hall01",
+        "yw01",
+        "clock01",
+        "pigtail01",
+        "ears01",
+        "voice01",
+        "recess01",
+        "pocket01",
+        "brace01",
+        "second01",
+        "cool01",
+        "anchor01",
+        "clear01",
+        "taps01",
+        "fixture01",
+        "gel01",
+        "term01",
+        "feedstand01",
+        "iris01"
+      ],
+      "edits": [
+        "drive02",
+        "drive03",
+        "drive05",
+        "drive04",
+        "drive06",
+        "drive07",
+        "drive08",
+        "drive09",
+        "drive10",
+        "drive11",
+        "leg02",
+        "drive12",
+        "leg03",
+        "leg04",
+        "leg05",
+        "wheel03",
+        "wheel04",
+        "hub02",
+        "hub03",
+        "power02",
+        "pack02",
+        "pack03",
+        "pack04",
+        "pack06",
+        "pack08",
+        "pack09",
+        "body08",
+        "body09",
+        "body10",
+        "body11",
+        "cord02",
+        "cord03",
+        "cord04",
+        "sight03",
+        "cord05",
+        "trunk02",
+        "carrier02",
+        "die05",
+        "carrier03",
+        "carrier05",
+        "esc03L",
+        "bridge02",
+        "nest02",
+        "roof02",
+        "roof03",
+        "lens02",
+        "cap02",
+        "yawpcb02",
+        "swivel02",
+        "yw02",
+        "yawpcb03",
+        "yw03",
+        "hall02",
+        "lens03",
+        "lens04",
+        "lens05",
+        "voice02",
+        "ears02",
+        "ears03",
+        "voice04",
+        "cap03",
+        "bridge03",
+        "nest03",
+        "visor02",
+        "ears04",
+        "visor03",
+        "ears05",
+        "roof04",
+        "brace02",
+        "brace03",
+        "second02",
+        "second03",
+        "clear02",
+        "fixture02",
+        "fixture03",
+        "feedstand02"
+      ]
+    },
+    "episodes": {
+      "A01.json": "fdf0f842093fa8e92c7ade0b219519d890dab9717710184b33a3cee0b5a8f4b2",
+      "A02.json": "fcd73a36e5c960ece49861135246f97e2a68c1844f573e0841759cd4f589ccf6",
+      "A03.json": "75283dce933a951f8092ac7c7e8e1a33468fc3292898b887f4440654399e073b",
+      "A08.json": "dc4a598d2e6b085d845a3e32f1bdf757766d3d83612df124c738445fc06108f8",
+      "A09.json": "5cf4038f15e01324bc74afbb17a5d23a3a8d6e944fe0626142e579e0e9491d91"
+    },
+    "loops": 23,
+    "ipopt": [
+      229,
+      359
+    ],
+    "scope": "Assembly snapshots in numbered component folders. Each first saved shape set is a baseline. Count later unique multiset digests of linked BREP and mesh bytes within each family. Exclude presentation, unrecorded attempts and top-level merges. Elapsed wall time includes interruptions."
+  }
+}

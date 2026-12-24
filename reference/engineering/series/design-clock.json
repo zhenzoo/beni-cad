@@ -1,0 +1,1450 @@
+{
+ "events": {
+  "begin": [
+   "2026-12-12 10:34",
+   "RESEARCH-010-beni-engineering-loops.md",
+   "10:34 | Astra",
+   "f154866884afccac7f0555fce23871aaccaa41a62452929fa7a2f1d3700657bf"
+  ],
+  "block": [
+   "2026-12-12 11:21",
+   "RESEARCH-010-beni-engineering-loops.md",
+   "11:21 |",
+   "3c696c4da68dc8ceae5be230792d32dc77289bba40598b512ced120c0d4ed5cd"
+  ],
+  "source": [
+   "2026-12-12 11:37",
+   "RESEARCH-010-beni-engineering-loops.md",
+   "11:37 |",
+   "5f2d036ee1cede6bd369d9b692c296ed48057310609e65f5e5dda22715c4372c"
+  ],
+  "drive": [
+   "2026-12-12 12:28",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "drive01",
+   "35b96be6a431a1948b714d6b3b8f0d4a54aee35393d48658e04f9e4ac3e058ee"
+  ],
+  "limit": [
+   "2026-12-12 13:08",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "3.95 mm",
+   "d63cf7c3979ddfeccc87e7d75b41413dbfa198dd2a9cc675117fe12a8d91e7f5"
+  ],
+  "probe": [
+   "2026-12-12 13:10",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "1963",
+   "0f5772bfe5172a10e8e8664a992129d9a3e31e5ccd6071865d810a53f394299b"
+  ],
+  "pivot": [
+   "2026-12-12 13:49",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "8%",
+   "24902594b99df45e953eed63f5e7810527445e30bd112f74eaf9903812cf9779"
+  ],
+  "shell": [
+   "2026-12-12 14:22",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "leg04",
+   "13bfcf6e7cd1acdad5f58c77f608ba9d95c02901780c23c82fa95785ecc0bb11"
+  ],
+  "trim": [
+   "2026-12-12 14:27",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "leg05",
+   "e5e48cddad81fe95ad326440fa992dd716674002cb1d3b5f200d6198472fb7ee"
+  ],
+  "fit": [
+   "2026-12-12 14:36",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "40.46 mm",
+   "46416ab316dbd18bcfae0187b92a4e3c190785d99a991148d2c5794de04ea811"
+  ],
+  "copper": [
+   "2026-12-12 15:42",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "L1",
+   "c7ce872c1dd4f8209c66b43a339702e2cbda38b6f23cfc036eb05e2073e3ffa1"
+  ],
+  "board": [
+   "2026-12-12 15:51",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "437",
+   "3f87c8e1837484bed8e84bcc8db994883b3da9a6fe167b9fea4abd3e3cfbcfd8"
+  ],
+  "lens": [
+   "2026-12-13 02:13",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "lens05",
+   "05b32fcb0776be2918efe312a8769f1b6821c4e0b63dc533c6a3e8708253bb72"
+  ],
+  "mic": [
+   "2026-12-13 02:44",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "520",
+   "38895ba681c779a1690183a3d5987ddb336cdd959f4dd8d37be003a01c0203ae"
+  ],
+  "pose": [
+   "2026-12-13 03:51",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "4545",
+   "8a736cc44491b2450185358c6ba6ead6fcffa5fa35333c39abc16db16d69e57b"
+  ],
+  "off": [
+   "2026-12-13 15:02",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "末次运行至 15:02",
+   "c62c84bce326614a768c6e76985b46cf00a8d4896e6a6515da37b6a4a20cc248"
+  ],
+  "back": [
+   "2026-12-13 15:30",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "348 帧",
+   "c62c84bce326614a768c6e76985b46cf00a8d4896e6a6515da37b6a4a20cc248"
+  ],
+  "case": [
+   "2026-12-13 18:53",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "337 帧",
+   "d6b7cc058c769460306a5c2d902ebb4ae338a32fb58ae1f6e8fa3a3baa467ede"
+  ],
+  "paint": [
+   "2026-12-13 19:40",
+   "PLAN-005-beni-modular-cad-physics-loop-and-ref-videos.md",
+   "18 帧透视",
+   "6eacf4e63b32e286fd3ff454972d098dcf5ac163c6a7a086af04f1de839b914d"
+  ],
+  "floor": [
+   "2026-12-14 03:57",
+   "PLAN-006-beni-film-continuity.md",
+   "482",
+   "a28be17d1201e64e6f164eaee3b612b647ee24ea34e4fff455bb291ad4d3d592"
+  ],
+  "seam": [
+   "2026-12-14 05:09",
+   "PLAN-006-beni-film-continuity.md",
+   "21.24",
+   "ea0ebf9570602a41d6233547ebd05b338a8647dca27df782059c5701f83adf9c"
+  ],
+  "finish": [
+   "2026-12-14 05:48",
+   "PLAN-006-beni-film-continuity.md",
+   "3,108 帧",
+   "6de9ed6b941a7392bc7d9bafe9082311d3959cce5611f1cbf2df27bb6b6edca9"
+  ],
+  "audit": [
+   "2026-12-14 06:02",
+   "PLAN-006-beni-film-continuity.md",
+   "11,566",
+   "2321909558955eceb51ec6804cb1bc647ef1b26bd02bd66af80694a64132e36b"
+  ],
+  "caption": [
+   "2026-12-14 20:11",
+   "PLAN-006-beni-film-continuity.md",
+   "十支原片",
+   "9ac59930c8a21501e19315157ee4ddb0ebda4104a5796b0180de9462642931a1"
+  ]
+ },
+ "versions": [
+  {
+   "run": "drive01",
+   "family": "drive",
+   "revision": 1,
+   "saved": "2026-12-12 12:25:42",
+   "source": "909d836f637e034fbdfd8b86593f6b13ccd1a7f157205276489ab2fd0a8ce798",
+   "breps": 22,
+   "meshes": 0,
+   "shape": "5f5d02adbca9f4d87f27db39fa602be64518a52b87d6eb63b95ea5f2a1971a4b"
+  },
+  {
+   "run": "drive02",
+   "family": "drive",
+   "revision": 2,
+   "saved": "2026-12-12 12:33:14",
+   "source": "c59c24080aba72ed8c4e5af510406d5fb96792246d2b4cc5182e76afaea207d2",
+   "breps": 37,
+   "meshes": 0,
+   "shape": "f4b1d888f1eebc72d7f4fca3b2e05ba2ea74cba018d324383cfbe2a83de3ac4e"
+  },
+  {
+   "run": "drive03",
+   "family": "drive",
+   "revision": 3,
+   "saved": "2026-12-12 12:35:52",
+   "source": "9809834ec8875cbcc88f42513cf9c00e6ccb404342e1e3e1a4878be23d9da7f2",
+   "breps": 54,
+   "meshes": 0,
+   "shape": "ad825577ebf5af54dfda6013e0ec4e8453917053165a3693cb57d593de93297e"
+  },
+  {
+   "run": "drive05",
+   "family": "drive",
+   "revision": 5,
+   "saved": "2026-12-12 12:42:16",
+   "source": "389ba68d9e46a9cc5a09fca37d0385cca7224fe71af0a45720474cddf65828a6",
+   "breps": 54,
+   "meshes": 0,
+   "shape": "26e75e7290aa94bb38a1f6fc74cc3da579b257556f2cb1f6fc93ccc7ae1f5fa9"
+  },
+  {
+   "run": "drive04",
+   "family": "drive",
+   "revision": 4,
+   "saved": "2026-12-12 12:43:38",
+   "source": "7d456b47135d57f7f63bbf0328cd4de8ef86395b5363a5afb19a0aad7b711ae8",
+   "breps": 37,
+   "meshes": 0,
+   "shape": "7e642dea573506589c6cf9c63ebd67f1c551b51437e2f2a8eb9c2d9006e847e6"
+  },
+  {
+   "run": "drive06",
+   "family": "drive",
+   "revision": 6,
+   "saved": "2026-12-12 12:47:30",
+   "source": "30c1b85e07ae785ea7568d2a9d95bd484a33e9b5d432293df462aa53f0135861",
+   "breps": 107,
+   "meshes": 0,
+   "shape": "a7e2283e3dd74e744bf2e3afa7eb3b02e8ffcc94a35986cf689e829e8530db12"
+  },
+  {
+   "run": "drive07",
+   "family": "drive",
+   "revision": 7,
+   "saved": "2026-12-12 12:51:40",
+   "source": "178a3f9a85e3ec3b67f626eddaed00581893398ae1e62e4707a9a6854fa16990",
+   "breps": 74,
+   "meshes": 0,
+   "shape": "b460f09501a8c8b7a9ebc718500bc842dddd02bae6b4ef476e0180bfd01068b5"
+  },
+  {
+   "run": "drive08",
+   "family": "drive",
+   "revision": 8,
+   "saved": "2026-12-12 12:55:56",
+   "source": "b5a1b609a39b854db0f08ec91848d66483cd3a76e7ed2e3db4f872e4bd5bb3a7",
+   "breps": 149,
+   "meshes": 0,
+   "shape": "ae4d38902d9df68e7f684c29e25c6821bec8b4f49f0d5c61d29c28130cd09651"
+  },
+  {
+   "run": "drive09",
+   "family": "drive",
+   "revision": 9,
+   "saved": "2026-12-12 13:00:54",
+   "source": "150935e2c9b5667435bb95ddeefcfff9b3dfaaa2340ce8fc13868a92de3177b4",
+   "breps": 151,
+   "meshes": 0,
+   "shape": "9ca9f9ca5582d147d4b5f39625c12f0b69cec8ef32449929249b1ea429bdba1e"
+  },
+  {
+   "run": "drive10",
+   "family": "drive",
+   "revision": 10,
+   "saved": "2026-12-12 13:51:44",
+   "source": "ec5e193ed90bdaa48888970da799d449d691f679f39d378773ccdffcca03ec4f",
+   "breps": 165,
+   "meshes": 0,
+   "shape": "cef7bddfb5cdb60763ef9b47bdb80a71c2d4bd137b0b1b9690a573147b220dd4"
+  },
+  {
+   "run": "drive11",
+   "family": "drive",
+   "revision": 11,
+   "saved": "2026-12-12 13:56:40",
+   "source": "be28adcab6e8f2022b495b1445b45002058f64a5d6c5a8d4a576ebeec02bc58b",
+   "breps": 167,
+   "meshes": 0,
+   "shape": "b18b3ac66ac79b4ff9a4370563508c2a56b7d6eb8ef3cdda48ba183f0f5b91cf"
+  },
+  {
+   "run": "leg01",
+   "family": "leg",
+   "revision": 1,
+   "saved": "2026-12-12 14:03:46",
+   "source": "be3ee3d7c600c8ad0b05ee07d37d197effba8ca91671df204052bb3aa3fc2d44",
+   "breps": 179,
+   "meshes": 0,
+   "shape": "92e0cae7976d198abff50f363674084f69b53e35ab958c3e6247480dc407c85c"
+  },
+  {
+   "run": "leg02",
+   "family": "leg",
+   "revision": 2,
+   "saved": "2026-12-12 14:06:18",
+   "source": "fb77f217972af881e91cce56e9c7192cb5e974b8c36b82ff84a45ddee3ed76b1",
+   "breps": 179,
+   "meshes": 0,
+   "shape": "797af5ce11b49c9e8172d94e3dcee051d8c8532108bc8d775bbffa0dfa633b88"
+  },
+  {
+   "run": "drive12",
+   "family": "drive",
+   "revision": 12,
+   "saved": "2026-12-12 14:11:52",
+   "source": "93a037ee52662c646f442134216e1465963c5af4c6b4332690911dd9eb26b116",
+   "breps": 167,
+   "meshes": 0,
+   "shape": "f595776f0a73553d0b34de671e30254932bab2e49532483503f664a4340acee5"
+  },
+  {
+   "run": "leg03",
+   "family": "leg",
+   "revision": 3,
+   "saved": "2026-12-12 14:12:46",
+   "source": "a523c6eed7b8233629da4b7d872882ed4e2482f811fef8079515a0c8d969e7ab",
+   "breps": 191,
+   "meshes": 0,
+   "shape": "be5b91f0b4c6b997218006c9a7c883fecc1e3445f94df7df3771aac914b6d2c3"
+  },
+  {
+   "run": "leg04",
+   "family": "leg",
+   "revision": 4,
+   "saved": "2026-12-12 14:19:06",
+   "source": "2a5ae48590585c1c446cc11c423d542e38657615d20dd386c971115fb51dcc0f",
+   "breps": 191,
+   "meshes": 0,
+   "shape": "929bd73ec7703f4b8aa2097972cb950b11131bea58e65ca9cbe0c4f1dad7e933"
+  },
+  {
+   "run": "leg05",
+   "family": "leg",
+   "revision": 5,
+   "saved": "2026-12-12 14:24:36",
+   "source": "3899c7dcd861cdb9c91bbcad9adf20131a5600cf4fca4d9b9baa06216d4f02c5",
+   "breps": 191,
+   "meshes": 0,
+   "shape": "2d749743e4a82226a1a8fff3f2e14d7e1a359722168e46835d5272030674719f"
+  },
+  {
+   "run": "wheel02",
+   "family": "wheel",
+   "revision": 2,
+   "saved": "2026-12-12 14:55:24",
+   "source": "4ec07d6f5bd47669f5058878fcf60e8ed1e803973772a02d2fdf7f821e361b27",
+   "breps": 211,
+   "meshes": 0,
+   "shape": "3866b611cfb04f22d9e104df2b7efbb62e17d75d774181ba40e8a04ec5798c21"
+  },
+  {
+   "run": "wheel03",
+   "family": "wheel",
+   "revision": 3,
+   "saved": "2026-12-12 14:59:02",
+   "source": "13d1faef78c8aca6ba5aadb722662787b5d396a20a573867e3ce90f4b93ff622",
+   "breps": 211,
+   "meshes": 0,
+   "shape": "9f28444c9f9ff085d648366f3d0b6fdf13c58788eeada4a9e627eb3daad94847"
+  },
+  {
+   "run": "wheel04",
+   "family": "wheel",
+   "revision": 4,
+   "saved": "2026-12-12 15:02:52",
+   "source": "3a5adaa19321105d757bd79febdd58d176e85f8960de1f1c79fcc2ba1818bed1",
+   "breps": 211,
+   "meshes": 0,
+   "shape": "09ae4e04b64cef67cdbd9ed430885473d03f50f01f3a8e1df0ac4faa6fb0e762"
+  },
+  {
+   "run": "hub01",
+   "family": "hub",
+   "revision": 1,
+   "saved": "2026-12-12 15:14:50",
+   "source": "aea82f088fc7e312c9397bb0409cf18ae009e8d8f93ecbe147c19047a04ddb84",
+   "breps": 238,
+   "meshes": 0,
+   "shape": "74b14b41895fd17262942fac69ab1b734eb209283967d2ee08c652aafb6d51ec"
+  },
+  {
+   "run": "hub02",
+   "family": "hub",
+   "revision": 2,
+   "saved": "2026-12-12 15:17:06",
+   "source": "85e32044e35be2c74bf34987564550d7b02a270644717d742e4c70b0853d908d",
+   "breps": 238,
+   "meshes": 0,
+   "shape": "91af3484cd4537f6b68e41ca93abf4d939e53f05196adfc7680160cdc95ae00d"
+  },
+  {
+   "run": "hub03",
+   "family": "hub",
+   "revision": 3,
+   "saved": "2026-12-12 15:22:00",
+   "source": "5088b6ee9e8c302a1ea55e2cefe50417e87957092c45b42eb34e27329a92129c",
+   "breps": 238,
+   "meshes": 0,
+   "shape": "01fd2bcea5613f10cd8b1f58f68f642ad409d508bbe2b1a97e71d03c01bb3c12"
+  },
+  {
+   "run": "power01",
+   "family": "power",
+   "revision": 1,
+   "saved": "2026-12-12 15:38:58",
+   "source": "dd94a2d34c8244ba4e36393f3fafe90a8dd184aa613ef3e4122f0781311321e2",
+   "breps": 386,
+   "meshes": 0,
+   "shape": "5469c0ec4101931e5390c3ad5632e4901a188d8385b86fc8c908487ac5338392"
+  },
+  {
+   "run": "power02",
+   "family": "power",
+   "revision": 2,
+   "saved": "2026-12-12 15:43:30",
+   "source": "d27fecfb5cc1a446dca900af9694ecf39a3c756a1b1c15cb8c88c1e97b5ae072",
+   "breps": 389,
+   "meshes": 0,
+   "shape": "9b676ea91a9897fc17b71c2eb8eb18fdf2984701d17c20c152642cdbe80002a0"
+  },
+  {
+   "run": "loom01",
+   "family": "loom",
+   "revision": 1,
+   "saved": "2026-12-12 16:05:18",
+   "source": "7dde67640fe2cac2fa0413c4a8b75999dc5193f969be4c3ec4e401126a71ad70",
+   "breps": 426,
+   "meshes": 0,
+   "shape": "75e5f066f62dd41b8929b2ec609dd1031536952558e8717130c217646262f2e4"
+  },
+  {
+   "run": "feed01",
+   "family": "feed",
+   "revision": 1,
+   "saved": "2026-12-12 16:20:14",
+   "source": "826d0c62c819ac276483ce180c97224f79fc7a0ec9c0024b81b21a77538cce40",
+   "breps": 457,
+   "meshes": 0,
+   "shape": "241cabac9019c39700f0485320baf787cbbd520766a5d2230e94d5fd463efcb0"
+  },
+  {
+   "run": "flex01",
+   "family": "flex",
+   "revision": 1,
+   "saved": "2026-12-12 16:40:48",
+   "source": "2d54ee2e8c369902eec3758cda0603bb69bde27b7375e518ce253b98487cac78",
+   "breps": 483,
+   "meshes": 0,
+   "shape": "0e1f6645f9463ccc32bd0889b2def6b6d00c6495f4db1992acd5af4d7c453e1a"
+  },
+  {
+   "run": "flex02",
+   "family": "flex",
+   "revision": 2,
+   "saved": "2026-12-12 16:48:52",
+   "source": "db18949559f3cfc907642c51b9d4683d5f8c26edf51592ec7083a4bca95a3bc6",
+   "breps": 483,
+   "meshes": 0,
+   "shape": "0e1f6645f9463ccc32bd0889b2def6b6d00c6495f4db1992acd5af4d7c453e1a"
+  },
+  {
+   "run": "pack01",
+   "family": "pack",
+   "revision": 1,
+   "saved": "2026-12-12 17:13:18",
+   "source": "bc1c79d788559174df13d3d07dc224151e144bb3b01e288294205c2e930ea0f7",
+   "breps": 21,
+   "meshes": 0,
+   "shape": "f37de3f738825c15faa764859d01d7ff4decf2d313df51c41ba8c1f7c3e10ffb"
+  },
+  {
+   "run": "pack02",
+   "family": "pack",
+   "revision": 2,
+   "saved": "2026-12-12 17:20:16",
+   "source": "663dd75443d93b689e1b240ca097153bf57dde15a482366136f7f12bbeb54104",
+   "breps": 21,
+   "meshes": 0,
+   "shape": "7f3392ba9dc8310298a299011a9378a413454f642de710e2cff2e3795a382f4f"
+  },
+  {
+   "run": "pack03",
+   "family": "pack",
+   "revision": 3,
+   "saved": "2026-12-12 17:43:12",
+   "source": "c8c321def8ebd01a31c13966e311bc80e2decdd3c8e2d3634b2b7ba563c7ece9",
+   "breps": 115,
+   "meshes": 0,
+   "shape": "1a57161b1338b6bd4884a3cd5887bbe09823c4773d5dd301175f43fa15ac917e"
+  },
+  {
+   "run": "pack04",
+   "family": "pack",
+   "revision": 4,
+   "saved": "2026-12-12 17:49:52",
+   "source": "81b6b6912f7bc4b33d72b02d0a23a904c08fb521b826cfcac15b383414021127",
+   "breps": 138,
+   "meshes": 0,
+   "shape": "5a9bdda005f2bf38b36e9206d19a0f771e9a6a782d14bbb6095af5aa569063b4"
+  },
+  {
+   "run": "pack06",
+   "family": "pack",
+   "revision": 6,
+   "saved": "2026-12-12 17:55:34",
+   "source": "87b6aebd4d5e9a8fb5ab4922193af1bcc6ffb7eb352113bee24d1f133a7208f0",
+   "breps": 208,
+   "meshes": 0,
+   "shape": "d5da93cda6a1839d2e863444557fec5936472c696dcf85ef39ee4ece8327d8c8"
+  },
+  {
+   "run": "pack08",
+   "family": "pack",
+   "revision": 8,
+   "saved": "2026-12-12 18:06:24",
+   "source": "d767aea9675d3bcad4764181c9f1e835939fd5511b4ebae9753b5ea86455e8a4",
+   "breps": 208,
+   "meshes": 0,
+   "shape": "2b21b27eaef43f6ef308acdb1891bdcccfb15e1bc3640aef8be85d2832c04570"
+  },
+  {
+   "run": "pack09",
+   "family": "pack",
+   "revision": 9,
+   "saved": "2026-12-12 18:11:34",
+   "source": "13b069fdf6f8e11f33f4e88669272e08d481cafb95a78fb9eb73bcf52dc04414",
+   "breps": 208,
+   "meshes": 0,
+   "shape": "c5f33fde907f249dca41d9a91f50b665734f460a6256ad15f088e6090b478aff"
+  },
+  {
+   "run": "body06",
+   "family": "body",
+   "revision": 6,
+   "saved": "2026-12-12 19:11:36",
+   "source": "666cc8b79aac1be01e0e06271fa8abccb037e835066e5bfdf4ed3ea4ebe91dc8",
+   "breps": 59,
+   "meshes": 0,
+   "shape": "d0c15d0ba3241f8640525162e54573be8bccd75589c61a288716a8613af23db8"
+  },
+  {
+   "run": "body08",
+   "family": "body",
+   "revision": 8,
+   "saved": "2026-12-12 19:24:30",
+   "source": "037ef9ded0838cbf46f2d18d71fffe61561a01b37bb02fd70162f92350f08fba",
+   "breps": 79,
+   "meshes": 0,
+   "shape": "14180b03fb7370685807b7049f13df068e999e4c991b654c3b4bafe4146d9bf5"
+  },
+  {
+   "run": "body09",
+   "family": "body",
+   "revision": 9,
+   "saved": "2026-12-12 19:46:00",
+   "source": "c37da873c415d9299fddf69392f24cffaa944a8c5057512a46c864386b3b901a",
+   "breps": 108,
+   "meshes": 0,
+   "shape": "6b528b8aaa86116428310355c5af39b5bee6833e8bd9a378e5e091fe4e74f003"
+  },
+  {
+   "run": "body10",
+   "family": "body",
+   "revision": 10,
+   "saved": "2026-12-12 19:48:18",
+   "source": "21648c226f6899a63ba09d6824311663e95b0c89ef110fc182c335db38406848",
+   "breps": 111,
+   "meshes": 0,
+   "shape": "6dafb24036ac296f789e0fd7019e85293a8ce71b1fb62931d1dd308a464215de"
+  },
+  {
+   "run": "pair01",
+   "family": "pair",
+   "revision": 1,
+   "saved": "2026-12-12 19:56:50",
+   "source": "8ca3427d31e88f05b5ec5823b778a9d2a30af3d7166bf27306f183b72e53bd5b",
+   "breps": 743,
+   "meshes": 0,
+   "shape": "0d34d83bb937d0df1a9d041b4125cfe06fa191d880c36bd0426e98d9def9ae18"
+  },
+  {
+   "run": "body11",
+   "family": "body",
+   "revision": 11,
+   "saved": "2026-12-12 19:57:54",
+   "source": "8d0d3a0d76c1016983db79afbde0633d2ea9af521e6a9defc322faf6d5c87cb2",
+   "breps": 199,
+   "meshes": 0,
+   "shape": "85bdc3fd2498614a23634b87ae1509a651d493138d9347063b3e26a92e03aabc"
+  },
+  {
+   "run": "trunk01",
+   "family": "trunk",
+   "revision": 1,
+   "saved": "2026-12-12 20:07:44",
+   "source": "6b6da41c4e919a814183654eea68f2375384cbd1438ed0799e7992a9019bf5cf",
+   "breps": 1181,
+   "meshes": 0,
+   "shape": "1cd26d8319162355852677bf1a4f4951a0558c08358721f8a8ba44afb0eeca5a"
+  },
+  {
+   "run": "sight02",
+   "family": "sight",
+   "revision": 2,
+   "saved": "2026-12-12 20:13:38",
+   "source": "69bc26a45decfbb817a8af09944af26c67e833c3712d38ee2017380ee0801f9a",
+   "breps": 46,
+   "meshes": 0,
+   "shape": "c8072c10d7b5fca138c7805aa6cfb163cd82eca0c4c13d7064c03eed9d6dfb09"
+  },
+  {
+   "run": "link01",
+   "family": "link",
+   "revision": 1,
+   "saved": "2026-12-12 20:16:32",
+   "source": "915809f5b3b0ad5980402dd26c6d8ee8d146e9a0addc1d6459d00e8d9fad8a33",
+   "breps": 25,
+   "meshes": 0,
+   "shape": "0ca7be49002f1cf2f6f865b4df40c4e5ea66889989a6090d0bc5878a2b336b5f"
+  },
+  {
+   "run": "cord01",
+   "family": "cord",
+   "revision": 1,
+   "saved": "2026-12-12 20:22:26",
+   "source": "7f288f3f7140da838e27082ae458d5a22f1934ede4988ee549ddaa14481e2fb7",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "6132a3d46bff08dd326808e4914da2bb01bf986efc9c652f181bcaa05c6e3dbf"
+  },
+  {
+   "run": "cord02",
+   "family": "cord",
+   "revision": 2,
+   "saved": "2026-12-12 20:25:22",
+   "source": "7dc9d9b39bf6e5b1bd5ad207b9bc977e84f7f988514e8075bba96b03ea512237",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "3e50d8f2a3a5fd27ac5ea9f2e839c15b66726c3b260fa94e9c66126cc00308a9"
+  },
+  {
+   "run": "cord03",
+   "family": "cord",
+   "revision": 3,
+   "saved": "2026-12-12 20:27:48",
+   "source": "af787cb50a3b682efd5258207dde3b5c0eee02fdb73915d956826d0487401617",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "8625fc3a58a2980dafb709a38ec54d66bc980647efb016e6cc30cfdd79ba5b47"
+  },
+  {
+   "run": "cord04",
+   "family": "cord",
+   "revision": 4,
+   "saved": "2026-12-12 20:29:40",
+   "source": "54e793832254ef15cfc2c5ddfc88faac0869bb18b13b3822fb17450487a9b5b2",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "ea286614b035ed7ae4b18aa241ad2980aa1e2adeca88ba33d337c841b1960d75"
+  },
+  {
+   "run": "sight03",
+   "family": "sight",
+   "revision": 3,
+   "saved": "2026-12-12 20:30:48",
+   "source": "0f1e01bd856f9ee10814cd03eca7bd22721c44d761f7b42467cba87c229edfaf",
+   "breps": 46,
+   "meshes": 0,
+   "shape": "05b9ed4218bbd81274663b74c4cc6222ff9b73cbf6178c23dcb723830d23fa4e"
+  },
+  {
+   "run": "cord05",
+   "family": "cord",
+   "revision": 5,
+   "saved": "2026-12-12 20:32:56",
+   "source": "943b7c81375452e5512650d31595943d5bcb9951fe906afb7b34db34ea89d35d",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "a0c8eccdf0c097cdbb30662e316028c95efefd52b4ba0e52ee8702b498d16288"
+  },
+  {
+   "run": "trunk02",
+   "family": "trunk",
+   "revision": 2,
+   "saved": "2026-12-12 20:36:48",
+   "source": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+   "breps": 1282,
+   "meshes": 0,
+   "shape": "908b6fb3f196d2aeb3f7f25247fdf06d4d850c114a1e0fd7796937c7a8b7f924"
+  },
+  {
+   "run": "carrier01",
+   "family": "carrier",
+   "revision": 1,
+   "saved": "2026-12-12 22:01:14",
+   "source": "5879bea7995235b5c1e96ceb61465c7c4b3e8f24dd0e5c634dd35fcadc4777ef",
+   "breps": 53,
+   "meshes": 0,
+   "shape": "084e3e7841d51a0afe2f81e77adfefcc046d77824c5833e6a121ec61413dde17"
+  },
+  {
+   "run": "carrier02",
+   "family": "carrier",
+   "revision": 2,
+   "saved": "2026-12-12 22:02:50",
+   "source": "52811ce1c47e6923386e6ab254cea542a5c3718976f16bf75f9f7b269b60d2a9",
+   "breps": 20,
+   "meshes": 0,
+   "shape": "d33a7af008fa6fdadb06ff5391053652d7d320ca18ad244ecd03232c885609ad"
+  },
+  {
+   "run": "die04",
+   "family": "die",
+   "revision": 4,
+   "saved": "2026-12-12 22:05:16",
+   "source": "a5c9cb4475b8c81e4dbc6555c1a9de081a113314da7684ae7f2c113046fca860",
+   "breps": 115,
+   "meshes": 72,
+   "shape": "557445c54f804fe9850893f33fce88890dcf6865fa7e2d0d707b5e59914efc55"
+  },
+  {
+   "run": "die05",
+   "family": "die",
+   "revision": 5,
+   "saved": "2026-12-12 22:06:38",
+   "source": "1e76b5cd09e6bcd80beadc531320022e605aa012c5155b6b78cc8ac05e848822",
+   "breps": 118,
+   "meshes": 75,
+   "shape": "d817482a6aa3440e11e2bdc55caa00ed0c70b113082f97aab1898ac34102b1fb"
+  },
+  {
+   "run": "carrier03",
+   "family": "carrier",
+   "revision": 3,
+   "saved": "2026-12-12 22:06:52",
+   "source": "c1c4864fe59375e19d7c6086fa49cca463921147f274c99785d85e3f37b743b8",
+   "breps": 20,
+   "meshes": 0,
+   "shape": "e95adbeb36405d4ef0d0ad76b15e714c5ea0cd2cf5335c7feb5429087c099db0"
+  },
+  {
+   "run": "carrier05",
+   "family": "carrier",
+   "revision": 5,
+   "saved": "2026-12-12 22:11:28",
+   "source": "5ffad4c71602999fa7823335dc16af545be5fe62fc8aca94f7e6202a24a4476b",
+   "breps": 49,
+   "meshes": 24,
+   "shape": "8a7b45a42999a2ba0c2b7d0381b637e32e5bfc834ee3548edf4d139369faa200"
+  },
+  {
+   "run": "planet01",
+   "family": "planet",
+   "revision": 1,
+   "saved": "2026-12-12 22:23:48",
+   "source": "c3295cf7050661c631545e49d9075a244d770728174d6d5d0b18d016b866df9d",
+   "breps": 46,
+   "meshes": 0,
+   "shape": "0b6da662cc172040b0e28473cf94d8bb4b9345166539b6a8bfc4350834dda467"
+  },
+  {
+   "run": "coil01",
+   "family": "coil",
+   "revision": 1,
+   "saved": "2026-12-12 22:29:36",
+   "source": "05b3fd661e120c83566f8493995f013331ca9e34da71458b53d68ce505b2cea4",
+   "breps": 6,
+   "meshes": 0,
+   "shape": "017d56912d49a3e5b16b1e2a55a2ab50b231bdfa617c3667234a5d2f89ad13d4"
+  },
+  {
+   "run": "tails01",
+   "family": "tails",
+   "revision": 1,
+   "saved": "2026-12-12 22:41:26",
+   "source": "c9de282b32f52c0fda34b4aa88ce93782f16fc1fd35ccecaabf9a987e1f40471",
+   "breps": 32,
+   "meshes": 0,
+   "shape": "284839adb1f3cf803f981ace34be95c00074e0e5fd432261e3c2484e874ed875"
+  },
+  {
+   "run": "socket01",
+   "family": "socket",
+   "revision": 1,
+   "saved": "2026-12-12 22:57:34",
+   "source": "5ad59197b36194348c5ad822f922cbb5582dc0d13bb376e574a1a7cc5dca3270",
+   "breps": 33,
+   "meshes": 0,
+   "shape": "45bacc19960eca6d4afa3a1eaa6f4f23006e26a414f2ebb6622f08bcfb8c61b0"
+  },
+  {
+   "run": "esc02L",
+   "family": "escL",
+   "revision": 2,
+   "saved": "2026-12-12 23:05:32",
+   "source": "cca32108b18e042b4ab0acda50bbbf0701ee2879bac9cdda27540f79c1af3aa3",
+   "breps": 184,
+   "meshes": 0,
+   "shape": "a8ba551d679020453b2aa6a3a4653cdaf83a7e71d2fff231bceeabb13ba2a153"
+  },
+  {
+   "run": "esc03L",
+   "family": "escL",
+   "revision": 3,
+   "saved": "2026-12-12 23:08:46",
+   "source": "3b4fbd54d9956611ce1f869a782bdc4c8b5b14f03e3eb832429aace6c3f8a5a7",
+   "breps": 184,
+   "meshes": 0,
+   "shape": "b74ca46a11924b51c5f840eb6bcde1b66f46338e4b0173da018387406c5b50d2"
+  },
+  {
+   "run": "esc02R",
+   "family": "escR",
+   "revision": 2,
+   "saved": "2026-12-12 23:14:50",
+   "source": "5500ce497d4c6d53e68e41fe577ebdb936943d4f42f0db1da64aac480630fe59",
+   "breps": 184,
+   "meshes": 0,
+   "shape": "9fef38792a8cb72b3f58c914de187041cb8d82dc3011bae53366b509ace96c10"
+  },
+  {
+   "run": "seat01",
+   "family": "seat",
+   "revision": 1,
+   "saved": "2026-12-12 23:47:40",
+   "source": "d34c654aff1e802c396ca70e05705082e4e0532f84a6be88b68e951aabf4b0ef",
+   "breps": 8,
+   "meshes": 0,
+   "shape": "1a645a21061e9386a6f9421e086204014f40d8b084a553fcd0d4e79c7e9ad4e3"
+  },
+  {
+   "run": "bridge01",
+   "family": "bridge",
+   "revision": 1,
+   "saved": "2026-12-12 23:49:54",
+   "source": "8d26e5e4c61b2d4ac1e61b7f4a1ba3fa8db5b8c938334e24e0d1aecdc10d5a15",
+   "breps": 3,
+   "meshes": 24,
+   "shape": "53c8d51c29e68e0338e7eece521d597539e65e2de091a36f18761e8d6a8e30ac"
+  },
+  {
+   "run": "nest01",
+   "family": "nest",
+   "revision": 1,
+   "saved": "2026-12-12 23:50:24",
+   "source": "411b73994ac5e9bc8326c8e44e4e15524aca2462c78a383d833611e0a95bff23",
+   "breps": 282,
+   "meshes": 171,
+   "shape": "4cb7a9eab6b3f92ab9cb912da7da34cc296621409849ef0ea3b752a6c5ff7014"
+  },
+  {
+   "run": "bridge02",
+   "family": "bridge",
+   "revision": 2,
+   "saved": "2026-12-12 23:53:34",
+   "source": "653e4fdc9c8da02d457523a71de7aba12fe8e0e660f7bae1a02348ea52044b74",
+   "breps": 3,
+   "meshes": 24,
+   "shape": "e83112e0eadf80b36a442440cf9da54c0048703e95493d6b9514a126e66a88a4"
+  },
+  {
+   "run": "nest02",
+   "family": "nest",
+   "revision": 2,
+   "saved": "2026-12-12 23:54:06",
+   "source": "26e44d05f24f8612e688e755e0b1466bca6217e47415f75b139478287daa2a7c",
+   "breps": 282,
+   "meshes": 171,
+   "shape": "36d42f92d066e92b921428ed505cbd95595d85cd04b3df554f6211fb37ff2138"
+  },
+  {
+   "run": "cap01",
+   "family": "cap",
+   "revision": 1,
+   "saved": "2026-12-12 23:56:46",
+   "source": "6f1bf01b4d2806c457e927d6414d502447155500d77ef049c7bba26d56efc883",
+   "breps": 36,
+   "meshes": 0,
+   "shape": "6d8aa95dacf64be5b02a03fdd71d429e1f0762ecb61a08c88bbd56d9238a318f"
+  },
+  {
+   "run": "visor01",
+   "family": "visor",
+   "revision": 1,
+   "saved": "2026-12-12 23:58:48",
+   "source": "0ec0200b1f86dcd290db0fa4ba5aac924af6a6e82305a01b55c2c91a96697e08",
+   "breps": 21,
+   "meshes": 0,
+   "shape": "a4df6fd575c46cb495b4fe3dcc427ea3f779c4187aac0d1d40955f1b0c794a63"
+  },
+  {
+   "run": "swind01",
+   "family": "swind",
+   "revision": 1,
+   "saved": "2026-12-13 00:05:18",
+   "source": "4da22719490c3ef2957b9f31658ef2eea83252b15999b9ecd314522bbc37ea55",
+   "breps": 12,
+   "meshes": 0,
+   "shape": "5edda0c110711b6dc0418932caa6335dabb163dbe9534c994f886283d3c67290"
+  },
+  {
+   "run": "swivel01",
+   "family": "swivel",
+   "revision": 1,
+   "saved": "2026-12-13 00:06:06",
+   "source": "925ff45e45ae74e2b52bb65f929bfb4f6a0ddb80a387b7634f09e595561a7c0a",
+   "breps": 29,
+   "meshes": 0,
+   "shape": "f6631edfc8561b23e09eb3cb14e4fb169423115e932da0fb8b3860eb12df3d17"
+  },
+  {
+   "run": "roof01",
+   "family": "roof",
+   "revision": 1,
+   "saved": "2026-12-13 00:10:20",
+   "source": "8e0ea17fcefc1229185a8b895ee14019897bc0cdeafeb80f5c0e82e2c88424c1",
+   "breps": 25,
+   "meshes": 0,
+   "shape": "a43d23f7d16b6be13234606c5631636f977219e8622d3bbbeb9fdf2472daa871"
+  },
+  {
+   "run": "roof02",
+   "family": "roof",
+   "revision": 2,
+   "saved": "2026-12-13 00:11:24",
+   "source": "1107aa0b5fa7a21c1f2c61fc004b7fd80025789c5c2dcaaec881924efc81aefb",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "ea6556f5178f3a0f333af8a313abaec7eade7681fb115e78f2c852965490685b"
+  },
+  {
+   "run": "roof03",
+   "family": "roof",
+   "revision": 3,
+   "saved": "2026-12-13 00:12:44",
+   "source": "4a4ff36d6789c7e5bbc57680e50a1c05a866eaa21fc2a1ff35b2551d5407ae54",
+   "breps": 35,
+   "meshes": 0,
+   "shape": "a55861746e4d5a3f06e065e9d4bdd7ebdfd9665538fc4365a9665e333de4fa56"
+  },
+  {
+   "run": "lens01",
+   "family": "lens",
+   "revision": 1,
+   "saved": "2026-12-13 00:22:44",
+   "source": "17f9492b2eee52a703ad313a4ac6e24cb5520e029e80c1cd0f42366fea6a123d",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "e55c97dece7215118f234319b5675e6d585f6ba612dd866eb4153a257cdd61be"
+  },
+  {
+   "run": "lens02",
+   "family": "lens",
+   "revision": 2,
+   "saved": "2026-12-13 00:23:34",
+   "source": "03436c18b61dd092da107434ae74af5d6b1c2ff4773ff1f38381ab4bb760c608",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "4292d347be37b00b822e1590feb41933c3e27556c55facc86c16b16ecc62bc7f"
+  },
+  {
+   "run": "cap02",
+   "family": "cap",
+   "revision": 2,
+   "saved": "2026-12-13 00:37:44",
+   "source": "c8079173226aa16718a03e87e0b224c143f610990153b682f7206fc99816fb6a",
+   "breps": 36,
+   "meshes": 0,
+   "shape": "5e4ebcfa2f390057352986950ffd8fa479354d77872170c268bb7d8209e7fe04"
+  },
+  {
+   "run": "yawpcb01",
+   "family": "yawpcb",
+   "revision": 1,
+   "saved": "2026-12-13 00:57:34",
+   "source": "a5d7ed2ac7ce8a862e0ebd1494c79a22a6f7aed0f6b1c2f1d1e428cd3b6b27db",
+   "breps": 8,
+   "meshes": 24,
+   "shape": "c9b3a521821202988a44516f9938626c71e593393eeb98ceb78ec6ca1be0fdd7"
+  },
+  {
+   "run": "yawpcb02",
+   "family": "yawpcb",
+   "revision": 2,
+   "saved": "2026-12-13 01:00:10",
+   "source": "7b27f5fe906e14e732511133c5fd39ce5b61caaa1d22d0d8510f00c2d42162e4",
+   "breps": 8,
+   "meshes": 24,
+   "shape": "e962b5b16b5a125f445f1b0dac757081b5a1d25e38a6f3351833a436f76afda8"
+  },
+  {
+   "run": "hall01",
+   "family": "hall",
+   "revision": 1,
+   "saved": "2026-12-13 01:03:48",
+   "source": "cfe50215fc6990fd007947b89671b3e4f0ad117877697fab5daf5c7f87b99e23",
+   "breps": 7,
+   "meshes": 18,
+   "shape": "ee2422275dd11bd7758ae06a35b1b77d7714403603508f1c48fc81536f8bacfc"
+  },
+  {
+   "run": "swivel02",
+   "family": "swivel",
+   "revision": 2,
+   "saved": "2026-12-13 01:05:42",
+   "source": "9cbb5ac9ea4a9ddc281380f66736f8f347b0f9092d488df11a07a369fd26ecd4",
+   "breps": 29,
+   "meshes": 0,
+   "shape": "2bc9e8b864e423977df8f66dd5c00a5047d07c320c21dbe99b7b0e177b5ccd91"
+  },
+  {
+   "run": "yw01",
+   "family": "yw",
+   "revision": 1,
+   "saved": "2026-12-13 01:07:14",
+   "source": "5b8fe9bd9d0d64d9d0857af258743c233f5669abd429fbd0c42066897340045c",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "e481bf3748f55ce51a4d584c8f71b369a739271d483fd35b8e0ab16103eeb69f"
+  },
+  {
+   "run": "yw02",
+   "family": "yw",
+   "revision": 2,
+   "saved": "2026-12-13 01:08:48",
+   "source": "810b47ea3a0b39785e5b0305da5500683ca80efa42e4a05cf9fdf8a334a6da52",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "ae2fe2ae45fe3f9253a1ce2412b7d4a1b91140bbac8036ae3ee860ab97ee208f"
+  },
+  {
+   "run": "yawpcb03",
+   "family": "yawpcb",
+   "revision": 3,
+   "saved": "2026-12-13 01:10:12",
+   "source": "92a15823d72e2ce8ed41e8ce3f4d3b27bd8b398752e872e34f88e919a420b64d",
+   "breps": 8,
+   "meshes": 24,
+   "shape": "0fc028f4f27c5e7202903063677c2d4d707e067ae5b65121884985490c6f42f2"
+  },
+  {
+   "run": "yw03",
+   "family": "yw",
+   "revision": 3,
+   "saved": "2026-12-13 01:14:10",
+   "source": "511bf5c99bf32d3f27b3fb704b3ee929a84d4166235d316ca7c5f59528a835ef",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "9aae7303570e0cacb2410fe3d8bb001dbda226a14b76ead81504f3c77a1357f8"
+  },
+  {
+   "run": "hall02",
+   "family": "hall",
+   "revision": 2,
+   "saved": "2026-12-13 01:17:34",
+   "source": "701dda90f81165495550a7b0ce675c802d57ab560bf466437a57949705fa0d0e",
+   "breps": 7,
+   "meshes": 18,
+   "shape": "0949825ddd7732f3a292933f9af1d7be10e69e0fe54afae9fc1300b1c370beee"
+  },
+  {
+   "run": "clock01",
+   "family": "clock",
+   "revision": 1,
+   "saved": "2026-12-13 01:23:08",
+   "source": "02c62ce3c679141e1bf5ef9ae6ff0cc99e30de48e4be28a022b7326a70031573",
+   "breps": 2,
+   "meshes": 12,
+   "shape": "0a0206994d5232817fed735dd143ea13c70f00b9831d9ec825e272697cb48609"
+  },
+  {
+   "run": "pigtail01",
+   "family": "pigtail",
+   "revision": 1,
+   "saved": "2026-12-13 01:24:50",
+   "source": "80f6dd17bb48cc0dcb40534c61c318250a941ced32b7309f8ec885ccfe17052e",
+   "breps": 0,
+   "meshes": 12,
+   "shape": "291f1e77555fe517355319b0010839a22b7ca5a28a6f97e8d8b8afbe0755327d"
+  },
+  {
+   "run": "lens03",
+   "family": "lens",
+   "revision": 3,
+   "saved": "2026-12-13 01:52:26",
+   "source": "fbe8330effd3552f6a6038d3a73eddf5730bc1ed24005dc0e9bccaec3f14e7da",
+   "breps": 30,
+   "meshes": 0,
+   "shape": "912468d183cf75047ad632d112c4513892c36aebf0cf6963ab440552a30a73cb"
+  },
+  {
+   "run": "lens04",
+   "family": "lens",
+   "revision": 4,
+   "saved": "2026-12-13 02:00:00",
+   "source": "ebb67ff73c3b4ac0d886319a47805c29474553fc87c050e47cca30aae1503f4a",
+   "breps": 31,
+   "meshes": 0,
+   "shape": "8081c3bed879ec37e75d4c6e30cd21ee7f59e6ecd6918ecf4f7c4c5495d2e21b"
+  },
+  {
+   "run": "lens05",
+   "family": "lens",
+   "revision": 5,
+   "saved": "2026-12-13 02:03:46",
+   "source": "34883372a643d3a4f36f514b2d6ee1fc982e59389da878ee9cacdf628506b6f1",
+   "breps": 31,
+   "meshes": 0,
+   "shape": "787e772f0ee1056e03f7817b1f7d677c096cd6c4a05cae5f17de9a67fd1d9a0e"
+  },
+  {
+   "run": "ears01",
+   "family": "ears",
+   "revision": 1,
+   "saved": "2026-12-13 02:18:46",
+   "source": "ef22822f212722d4437230f2342d736f53bee1ad0aa3d9e8b2b70ad5890faf0a",
+   "breps": 24,
+   "meshes": 0,
+   "shape": "e7b81bbb5f417281aaba7e69cfeaa2774f62d79eddc196627026bfb3883b0987"
+  },
+  {
+   "run": "voice01",
+   "family": "voice",
+   "revision": 1,
+   "saved": "2026-12-13 02:21:12",
+   "source": "9d24ead1356435c629ba7fba47bdeeaf78ea258a302316337d27c44203f01e7a",
+   "breps": 29,
+   "meshes": 0,
+   "shape": "16d623c3ccf07aaa42679e7d169d0efc20358c5c4932aebb3a26ac630ab46f51"
+  },
+  {
+   "run": "voice02",
+   "family": "voice",
+   "revision": 2,
+   "saved": "2026-12-13 02:23:06",
+   "source": "2eb3d12d77a5ee9cc361a6183ad3956c92e3d18793e283a15df177fc806d862f",
+   "breps": 31,
+   "meshes": 0,
+   "shape": "1c6ace7e0252beb9e3ecbe9d667b55b61105a81792ab104026609be9c45d4c5d"
+  },
+  {
+   "run": "voice03",
+   "family": "voice",
+   "revision": 3,
+   "saved": "2026-12-13 02:26:04",
+   "source": "e3cc36dfcee93dd6e20313fb74e9c3474c04c5d2302e516b9f608f9dd0be1061",
+   "breps": 31,
+   "meshes": 0,
+   "shape": "1c6ace7e0252beb9e3ecbe9d667b55b61105a81792ab104026609be9c45d4c5d"
+  },
+  {
+   "run": "ears02",
+   "family": "ears",
+   "revision": 2,
+   "saved": "2026-12-13 02:26:48",
+   "source": "71eeb7d08684a7e74a3b26eeef13d57ff31df0a7479b32b059b4053b0e8f28f7",
+   "breps": 27,
+   "meshes": 0,
+   "shape": "dae39547077ad7cc905bc1bd544d287a5968a23593a0a513e5a95f2418babccb"
+  },
+  {
+   "run": "ears03",
+   "family": "ears",
+   "revision": 3,
+   "saved": "2026-12-13 02:30:40",
+   "source": "4163db5bfe8489547a1f77871b2aaa332651721f49fb402af481b2142d0276c4",
+   "breps": 36,
+   "meshes": 0,
+   "shape": "f47d21987bba1c0c1f011437bd2aaef68e13aee85eb07f0ca531c893ba05d186"
+  },
+  {
+   "run": "voice04",
+   "family": "voice",
+   "revision": 4,
+   "saved": "2026-12-13 02:37:30",
+   "source": "b9a6d6f4bce089a21f6720ddf6cbf0f7291270552692f3102ef160bdf89271a6",
+   "breps": 31,
+   "meshes": 0,
+   "shape": "7a1f43f9b04f0b86e7905fcbe87cde305be0737b8fc7537a771d8daf127ae27a"
+  },
+  {
+   "run": "cap03",
+   "family": "cap",
+   "revision": 3,
+   "saved": "2026-12-13 03:48:46",
+   "source": "e5bd36b877411244e98d30e52421a1ab00e0fcd09420826528125a0cb2fc84a0",
+   "breps": 36,
+   "meshes": 0,
+   "shape": "90b7894949c23db374c2ec6811bd3437b57f8871ec3924bcc6ab74811c3dec80"
+  },
+  {
+   "run": "bridge03",
+   "family": "bridge",
+   "revision": 3,
+   "saved": "2026-12-13 03:48:50",
+   "source": "034c57910970fc50cd061bc88063eee2d68dfe2cb4ae49eb8c3f2c81da191aff",
+   "breps": 3,
+   "meshes": 24,
+   "shape": "1987aebb7069740ef67c185478134f955bed71dc101d2878415bea0bc02d8b6b"
+  },
+  {
+   "run": "nest03",
+   "family": "nest",
+   "revision": 3,
+   "saved": "2026-12-13 03:49:36",
+   "source": "1a88703912608d503915e1eac66c3763f252edff6db3611164619be609b011f4",
+   "breps": 282,
+   "meshes": 171,
+   "shape": "1ebacd00085f38c8252bd9d04aeec4d6d90eaf78ac3295e12ccfd9d8766b52b1"
+  },
+  {
+   "run": "visor02",
+   "family": "visor",
+   "revision": 2,
+   "saved": "2026-12-13 03:49:54",
+   "source": "19829c081016715684e484298e7beb0554faada971d2c97393e6ea9eb5c3c245",
+   "breps": 21,
+   "meshes": 0,
+   "shape": "8ca0873d93719490ac2d35cecc5dd4a58a2736d9a422c4d0aee5e1c79bc3b6f0"
+  },
+  {
+   "run": "recess01",
+   "family": "recess",
+   "revision": 1,
+   "saved": "2026-12-13 03:53:34",
+   "source": "9f16f5ab441a785e7afaa0c55dbbe6956564fac4910db70d4d1fd9f03b19549d",
+   "breps": 2,
+   "meshes": 0,
+   "shape": "4d5ce526389c5cdf70beadf0e07cc905245b8a5a6abd02da9fe72e548c7e082a"
+  },
+  {
+   "run": "ears04",
+   "family": "ears",
+   "revision": 4,
+   "saved": "2026-12-13 03:55:54",
+   "source": "a43fc3c21f9c9a77910c16ea0fb9a60e68bc0c38206a54c676d806107968b9aa",
+   "breps": 33,
+   "meshes": 0,
+   "shape": "36ea21bc2ae26e759ee61080b4da44a82b88b929cbe62887a872c56ad0c9d916"
+  },
+  {
+   "run": "visor03",
+   "family": "visor",
+   "revision": 3,
+   "saved": "2026-12-13 03:56:34",
+   "source": "ca638c31cb422b28a5c148b43dfde3214d5b0de8cccf3b490df3aac581eeb878",
+   "breps": 21,
+   "meshes": 0,
+   "shape": "08911a0c31307dd603a67b9bbea7506456ab2257fa8544ea75870a7ecafc5a23"
+  },
+  {
+   "run": "ears05",
+   "family": "ears",
+   "revision": 5,
+   "saved": "2026-12-13 03:58:04",
+   "source": "fcbddb0eebcf56fcd6340ca44b4ae74a0300fc83fabcf1370f90dd79c920eea9",
+   "breps": 36,
+   "meshes": 0,
+   "shape": "40245d2ca0965e9b778b396ac324c81a708b23386e93f3ca44ed43d33aa78af4"
+  },
+  {
+   "run": "pocket01",
+   "family": "pocket",
+   "revision": 1,
+   "saved": "2026-12-13 03:59:40",
+   "source": "a1a551f9ac953ac53ab0bcaf8fa45101d10f8525fe2d6faef8072d4376280955",
+   "breps": 6,
+   "meshes": 0,
+   "shape": "92710e6c123cf2df46bd77d661a78b14dbb8275b8c856c1c51a3679b3b6cc011"
+  },
+  {
+   "run": "roof04",
+   "family": "roof",
+   "revision": 4,
+   "saved": "2026-12-13 04:04:02",
+   "source": "58512783e121b0d24580bc6b79d9d1ddd797c78cffd2095d673f3971d78bd1c0",
+   "breps": 35,
+   "meshes": 0,
+   "shape": "08a7e25549500866e04ec18f432b599b2c45cd15e2978dbeef51ba69b8dc3f98"
+  },
+  {
+   "run": "brace01",
+   "family": "brace",
+   "revision": 1,
+   "saved": "2026-12-13 04:33:32",
+   "source": "75d11fb675f5f7c597e86998d3608175dd9e760da034a75e8c08703d1b481ed0",
+   "breps": 4,
+   "meshes": 0,
+   "shape": "c489ee61648026bae0daeb72fcfc72056e9a1a9e09ffe0b46167a2719e7c095a"
+  },
+  {
+   "run": "brace02",
+   "family": "brace",
+   "revision": 2,
+   "saved": "2026-12-13 04:36:58",
+   "source": "8e30cba95e58698eca67edf16b6d0ddcc2f2f93cd0d2df09fafc997659290420",
+   "breps": 8,
+   "meshes": 0,
+   "shape": "7d58201e2f78cadea4dbeb87c685b8f49d14655188e627fd903928d010b0b4ae"
+  },
+  {
+   "run": "brace03",
+   "family": "brace",
+   "revision": 3,
+   "saved": "2026-12-13 04:38:50",
+   "source": "445cad7c614e6e68ce3fbe16a03347152509f579f411d80724fdeeeabb2e0dfa",
+   "breps": 8,
+   "meshes": 0,
+   "shape": "3903b9d27e6cfb8466993010caa4756d75f7504a2adf48f9336e401b25b60feb"
+  },
+  {
+   "run": "second01",
+   "family": "second",
+   "revision": 1,
+   "saved": "2026-12-13 05:35:24",
+   "source": "0ee415d968ba486b331e4c6694c9c6d2a23924c93bd20a3f9fdbba815ecfcb45",
+   "breps": 47,
+   "meshes": 70,
+   "shape": "a94631fbe5f3a55a2b7a750c642e73f4445acd41b164cd46d1dc15b36fb54335"
+  },
+  {
+   "run": "second02",
+   "family": "second",
+   "revision": 2,
+   "saved": "2026-12-13 05:38:18",
+   "source": "fa7938d5c06de095d7c2307f318123e26fce92e8d1661cb51bc10491433b45db",
+   "breps": 22,
+   "meshes": 14,
+   "shape": "b126f25870fe26c398016f2192b77d618797cf0eea3c6d913a8b28880a388519"
+  },
+  {
+   "run": "cool01",
+   "family": "cool",
+   "revision": 1,
+   "saved": "2026-12-13 05:42:50",
+   "source": "2a852010ad9fe3564f89db78fa77223b0603d41cb16b00a7e6ed441e4647da21",
+   "breps": 15,
+   "meshes": 10,
+   "shape": "8890709cfa90d41784b2eac2fb333bc34cc3beadd2f6b5496dada53ad7639216"
+  },
+  {
+   "run": "second03",
+   "family": "second",
+   "revision": 3,
+   "saved": "2026-12-13 05:49:02",
+   "source": "aa569c6e13b3f134f342dbd564334a33bebe2f94cbc9389e1964a32ea16d95a5",
+   "breps": 70,
+   "meshes": 70,
+   "shape": "44ae31abad5fc4a844a6a02689ecbcd0db263febffbc2a82c1e0c92b719dd542"
+  },
+  {
+   "run": "anchor01",
+   "family": "anchor",
+   "revision": 1,
+   "saved": "2026-12-13 05:52:12",
+   "source": "3cd1623a5295524b946004e5abbe9b0aa96921f454ea07444f7f7b74f89d59a0",
+   "breps": 5,
+   "meshes": 0,
+   "shape": "158cb867e0e506c804bfec5abdd4bd827cbf1854e5b414864f7581ddd673e743"
+  },
+  {
+   "run": "clear01",
+   "family": "clear",
+   "revision": 1,
+   "saved": "2026-12-13 06:15:00",
+   "source": "e8b40d9af4f42d91f2577233d4ac30a510115a50df3ccd27b6068e6f8f2e59da",
+   "breps": 8,
+   "meshes": 0,
+   "shape": "126a42c969538069e0c367a7bdd76fade9fbd741cc39ad006f69cebbfb8ea868"
+  },
+  {
+   "run": "clear02",
+   "family": "clear",
+   "revision": 2,
+   "saved": "2026-12-13 06:16:32",
+   "source": "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50",
+   "breps": 8,
+   "meshes": 0,
+   "shape": "5a11185da9dbf19b86218231623020b07660e8793562dc592212ed645b5838f7"
+  },
+  {
+   "run": "taps01",
+   "family": "taps",
+   "revision": 1,
+   "saved": "2026-12-13 06:47:34",
+   "source": "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+   "breps": 28,
+   "meshes": 0,
+   "shape": "0c8c044bd5639f0ce6995e1ccf4d1db7c4939efb7ad31a6d618bbce4de188fbd"
+  },
+  {
+   "run": "fixture01",
+   "family": "fixture",
+   "revision": 1,
+   "saved": "2026-12-13 06:49:58",
+   "source": "2978cf4c178a1c13556db3e140e382828778cf02ef953b338cee4ca8231ac841",
+   "breps": 16,
+   "meshes": 0,
+   "shape": "06c835c2987ab50a714daa84b00b90526b9008b855619035b5063bfd20fe7b41"
+  },
+  {
+   "run": "gel01",
+   "family": "gel",
+   "revision": 1,
+   "saved": "2026-12-13 06:50:54",
+   "source": "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f",
+   "breps": 1,
+   "meshes": 0,
+   "shape": "25f82e30c77cae6ce93573142c9fa8f97679868a2f830374dbd5b9ef3b508567"
+  },
+  {
+   "run": "term01",
+   "family": "term",
+   "revision": 1,
+   "saved": "2026-12-13 06:57:56",
+   "source": "69ab615a9477f629636d1e1b579a10762aa357ca388703386f88bf5ba3c077a9",
+   "breps": 18,
+   "meshes": 0,
+   "shape": "aae0c4462e7f8ab3fdebc0e4e9c62fe2ca1aab032149aef61d15f810b1bf70f2"
+  },
+  {
+   "run": "feedstand01",
+   "family": "feedstand",
+   "revision": 1,
+   "saved": "2026-12-13 07:03:38",
+   "source": "a5f290a44945ffb3ef289ca88cb9a663730e7dd8d86c36b095abaa98cef1d71f",
+   "breps": 16,
+   "meshes": 0,
+   "shape": "5ad42cf282c200de797aa45aac10ea3a25ae6df8841440396a006efdb6ab1dc4"
+  },
+  {
+   "run": "fixture02",
+   "family": "fixture",
+   "revision": 2,
+   "saved": "2026-12-13 07:08:30",
+   "source": "1d3b939112e0b10c56755e4d5260fa5e918fe3ef6d66e526f19bfbbb9e15f849",
+   "breps": 16,
+   "meshes": 0,
+   "shape": "1767b827050d98a30937888c92bb6615d36714cdf0c3b893356adac9b8b43838"
+  },
+  {
+   "run": "iris01",
+   "family": "iris",
+   "revision": 1,
+   "saved": "2026-12-13 07:37:26",
+   "source": "e02b2f089e1731971245f509983acc8e01177f0b48a90b4618124d3166a807d4",
+   "breps": 1,
+   "meshes": 0,
+   "shape": "0d2dd70da3d1e0b29711f2b754e4070c7f0e0b7de754cce0334f75327de48000"
+  },
+  {
+   "run": "fixture03",
+   "family": "fixture",
+   "revision": 3,
+   "saved": "2026-12-13 07:41:20",
+   "source": "5259893cb9c6c22b95298ea2c23cc5aceb1f601baf394864eeced7acf0e3c859",
+   "breps": 16,
+   "meshes": 0,
+   "shape": "3be767d424b2a7676d54d43fac860ce5864626df2c83dba4a75fab3ad64021ca"
+  },
+  {
+   "run": "feedstand02",
+   "family": "feedstand",
+   "revision": 2,
+   "saved": "2026-12-13 07:41:34",
+   "source": "86960b8ea87e724af838bb8bfe6cb0cc01bd3ed5e984794db44ea4b16d2d8750",
+   "breps": 16,
+   "meshes": 0,
+   "shape": "253050923d30392185020a421e640edb5f1e26122bee2442842fde5396163e0f"
+  }
+ ]
+}

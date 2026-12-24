@@ -1,0 +1,27 @@
+Beni / SenseC - USB-C input inrush
+.control
+set noaskquit
+set nomoremode
+source slew-100.cir
+run
+let rise_100us_mA = -1000*i(vin)
+let ms=time*1e3
+meas tran peak_100us_mA max rise_100us_mA
+source slew-1000.cir
+run
+let rise_1000us_mA = -1000*i(vin)
+let ms=time*1e3
+meas tran peak_1000us_mA max rise_1000us_mA
+echo
+echo Beni / SenseC    -    0 to 5 V     /    0.25 Ohm     /    2.2 uF
+echo Rise time = 100 us    Peak current (mA) = $&tran1.peak_100us_ma
+echo Rise time = 1 ms      Peak current (mA) = $&tran2.peak_1000us_ma
+set xbrushwidth=3
+set xfont="Arial-16"
+set color0=black
+set color1=white
+set color2=cyan
+set color3=orange
+plot tran2.rise_1000us_mA vs tran2.ms tran1.rise_100us_mA vs tran1.ms xlimit 0 1.1 xdelta 0.1 xlabel 'Time (ms)' ylabel 'Current (mA)' title 'Beni  SenseC    5 V  -  Input current'
+.endc
+.end

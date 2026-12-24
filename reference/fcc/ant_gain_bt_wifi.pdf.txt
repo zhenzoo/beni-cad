@@ -1,0 +1,91 @@
+--- PAGE 1 ---
+WiFi Antenna Speciϐication 
+1. Antenna Information 
+Item 
+Description 
+Antenna Model No. 
+WA-F-LB-02-403 
+Manufacturer 
+INPAQ TECHNOLOGY(SUZHOU) CO., LTD. 
+Manufacturer Address 
+No.5 Chunqiu Road, Panyang Industrial Park, Huangdai Town, 
+Xiangcheng District, Suzhou City 
+ 
+2. Electrical Speciϐications 
+No. 
+Item 
+Speciϐication 
+Remark 
+1 
+Frequency Range 
+2.400 ~ 2.500 GHz / 5.150 ~ 5.850 GHz
+ 
+2 
+Peak Gain 
+2.4G: 2.5dBi ; 5G: 3.4dBi 
+ 
+3 
+VSWR 
+< 2.0 : 1 
+Max 
+4 
+Return Loss 
+<-10 dB 
+ 
+5 
+Impedance 
+50 Ohm 
+ 
+6 
+Polarization 
+Linear 
+ 
+7 
+Radiation 
+Omni-directional 
+ 
+8 
+Efϐiciency 
+2.4G: 62% ; 5G: 58% 
+ 
+9 
+Max Input Power 
+2W 
+ 
+10 
+Operating Temp. 
+-40 C ~ +85 ℃ 
+ 
+3. Mechanical Speciϐications 
+No. 
+Item 
+Speciϐication 
+1 
+Dimensions (L x W x H) 
+30.1x10.1x0.13mm 
+2 
+Connector 
+IPEX 
+
+--- PAGE 2 ---
+3 
+Cable 
+RF1.13 ; Length 65 mm 
+4 
+Substrate 
+FPC 
+5 
+Color 
+Black 
+4. Dimension & Outline Drawing 
+ 
+5. Performance Charts 
+5.1 Return Loss  
+ 
+
+--- PAGE 3 ---
+5.2 Radiation Pattern 
+2.4GHz 
+ 
+5GHz 
+ 

@@ -1,0 +1,407 @@
+{
+  "omit": {
+    "erc": {
+      "pin_not_connected": 2
+    },
+    "drc": {
+      "net_conflict": 2
+    },
+    "causes": [
+      {
+        "kind": "pin_not_connected",
+        "message": "Pin not connected",
+        "items": [
+          "Symbol J1 Pin 9 [F9, Passive, Line]"
+        ]
+      },
+      {
+        "kind": "pin_not_connected",
+        "message": "Pin not connected",
+        "items": [
+          "Symbol TP1 Pin 9 [T9, Passive, Line]"
+        ]
+      },
+      {
+        "kind": "net_conflict",
+        "message": "Pad net (/M09) doesn't match net given by schematic (unconnected-(J1-F9-Pad9))",
+        "items": [
+          "Pad 9 [/M09] of J1 on F.Cu"
+        ]
+      },
+      {
+        "kind": "net_conflict",
+        "message": "Pad net (/M09) doesn't match net given by schematic (unconnected-(TP1-T9-Pad9))",
+        "items": [
+          "PTH pad 9 [/M09] of TP1"
+        ]
+      }
+    ],
+    "version": "10.0.9",
+    "inputs": {
+      "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+      "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+      "BeniPrototype.kicad_sym": "39370284d36c41061e39bc1e06c7ffa87c6f2ea6e2e502662db39b1a26bfc81f",
+      "Map18.kicad_sch": "d4d8e0764b474e8ede342ec20e902156b65dfe850cd91ca3a088193b92e9160e",
+      "Map18.kicad_pcb": "5333ca84aeb2bdd3f0722dba21621dde4cd4ca61e4c4e81109c2a80b62717433",
+      "Map18.kicad_pro": "d6c14819d0fbb2101ec4f48475bccb67142b792794dffa322502f479076d1ea3",
+      "BeniPrototype.pretty/FH12_18.kicad_mod": "b5ca4035e4dd940b8570e75b17baa1e89a289c831630231be626511a26ce21ce",
+      "BeniPrototype.pretty/Probe_18.kicad_mod": "470e5f012b3cecf9e92ac84d135e5cf01ce8f24656978b2b80ea4289409096a8",
+      "models/FH12.step": "af0ce669553186be445c08bf0cb8e2165a5b7e80fe699ca37d8d7542f50462df"
+    },
+    "board": "5c6dc1f07c37d5258416f716226f00442507532def35c642823f68e26aab5b52",
+    "runtime_failures": [
+      {
+        "attempt": 1,
+        "crashes": [
+          [
+            "spice.log.json",
+            3221226505
+          ]
+        ],
+        "sources": {
+          "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+          "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+          "BeniPrototype.kicad_sym": "39370284d36c41061e39bc1e06c7ffa87c6f2ea6e2e502662db39b1a26bfc81f",
+          "Map18.kicad_sch": "d4d8e0764b474e8ede342ec20e902156b65dfe850cd91ca3a088193b92e9160e",
+          "Map18.kicad_pcb": "5333ca84aeb2bdd3f0722dba21621dde4cd4ca61e4c4e81109c2a80b62717433",
+          "Map18.kicad_pro": "d6c14819d0fbb2101ec4f48475bccb67142b792794dffa322502f479076d1ea3",
+          "BeniPrototype.pretty/FH12_18.kicad_mod": "b5ca4035e4dd940b8570e75b17baa1e89a289c831630231be626511a26ce21ce",
+          "BeniPrototype.pretty/Probe_18.kicad_mod": "470e5f012b3cecf9e92ac84d135e5cf01ce8f24656978b2b80ea4289409096a8",
+          "models/FH12.step": "af0ce669553186be445c08bf0cb8e2165a5b7e80fe699ca37d8d7542f50462df"
+        }
+      }
+    ]
+  },
+  "open": {
+    "erc": {},
+    "drc": {
+      "unconnected_items": 1
+    },
+    "causes": [
+      {
+        "kind": "unconnected_items",
+        "message": "Missing connection between items",
+        "items": [
+          "PTH pad 9 [/M09] of TP1",
+          "Pad 9 [/M09] of J1 on F.Cu"
+        ]
+      }
+    ],
+    "version": "10.0.9",
+    "inputs": {
+      "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+      "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+      "BeniPrototype.kicad_sym": "39370284d36c41061e39bc1e06c7ffa87c6f2ea6e2e502662db39b1a26bfc81f",
+      "Map18.kicad_sch": "6bffc751d754d8b7f2ac70e380174bf3dceb719ccaedf87c7f3f701efd6467fe",
+      "Map18.kicad_pcb": "000e2183fc8f9f9f0139287330af74e92c2b1e10574c261f4cf2cec49121c761",
+      "Map18.kicad_pro": "d6c14819d0fbb2101ec4f48475bccb67142b792794dffa322502f479076d1ea3",
+      "BeniPrototype.pretty/FH12_18.kicad_mod": "b5ca4035e4dd940b8570e75b17baa1e89a289c831630231be626511a26ce21ce",
+      "BeniPrototype.pretty/Probe_18.kicad_mod": "470e5f012b3cecf9e92ac84d135e5cf01ce8f24656978b2b80ea4289409096a8",
+      "models/FH12.step": "af0ce669553186be445c08bf0cb8e2165a5b7e80fe699ca37d8d7542f50462df"
+    },
+    "board": "64b7f571b76a3ba398a8717f4d1906bfb88788e0efdc2a57f8732fbec67c28ca",
+    "runtime_failures": []
+  },
+  "edge": {
+    "erc": {},
+    "drc": {},
+    "causes": [],
+    "version": "10.0.9",
+    "inputs": {
+      "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+      "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+      "BeniPrototype.kicad_sym": "39370284d36c41061e39bc1e06c7ffa87c6f2ea6e2e502662db39b1a26bfc81f",
+      "Map18.kicad_sch": "6bffc751d754d8b7f2ac70e380174bf3dceb719ccaedf87c7f3f701efd6467fe",
+      "Map18.kicad_pcb": "afb0f7b096c4da1e875e462229b4c99fb590a12fbad844eaaa4b14cc26ee1b49",
+      "Map18.kicad_pro": "d6c14819d0fbb2101ec4f48475bccb67142b792794dffa322502f479076d1ea3",
+      "BeniPrototype.pretty/FH12_18.kicad_mod": "b5ca4035e4dd940b8570e75b17baa1e89a289c831630231be626511a26ce21ce",
+      "BeniPrototype.pretty/Probe_18.kicad_mod": "470e5f012b3cecf9e92ac84d135e5cf01ce8f24656978b2b80ea4289409096a8",
+      "models/FH12.step": "af0ce669553186be445c08bf0cb8e2165a5b7e80fe699ca37d8d7542f50462df"
+    },
+    "board": "e7ad6b537851a77850278bd514779bdad0816a3a7733448eca079a0333caa9e2",
+    "reason": "mounting hole breaks outline",
+    "runtime_failures": []
+  },
+  "reverse": {
+    "erc": {},
+    "drc": {},
+    "causes": [],
+    "version": "10.0.9",
+    "inputs": {
+      "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+      "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+      "BeniPrototype.kicad_sym": "39370284d36c41061e39bc1e06c7ffa87c6f2ea6e2e502662db39b1a26bfc81f",
+      "Map18.kicad_sch": "43b2ea03a22ce4eaf85bf5b2d3d346f2e539550a5cff5b6648a52a204d27d9c5",
+      "Map18.kicad_pcb": "df13acef6bf80f71c1addd366d3f70a5dd97a059e8a7faa46615a587e270cbdd",
+      "Map18.kicad_pro": "d6c14819d0fbb2101ec4f48475bccb67142b792794dffa322502f479076d1ea3",
+      "BeniPrototype.pretty/FH12_18.kicad_mod": "b5ca4035e4dd940b8570e75b17baa1e89a289c831630231be626511a26ce21ce",
+      "BeniPrototype.pretty/Probe_18.kicad_mod": "d10e6084c061b53637bdd2e1b99c8b0098707969d61973b6984208e4ec6649fb",
+      "models/FH12.step": "af0ce669553186be445c08bf0cb8e2165a5b7e80fe699ca37d8d7542f50462df"
+    },
+    "board": "6a3718dfdbbcd867d49d0f6326909b7e853aa1bce414720c6474c24fe159ccb3",
+    "reason": "mapping polarity 1",
+    "runtime_failures": []
+  },
+  "short": {
+    "erc": {},
+    "drc": {
+      "tracks_crossing": 2,
+      "shorting_items": 1,
+      "solder_mask_bridge": 1
+    },
+    "causes": [
+      {
+        "kind": "tracks_crossing",
+        "message": "Tracks crossing",
+        "items": [
+          "Track [/CC2] on F.Cu, length 5.5000 mm",
+          "Track [/CC1] on F.Cu, length 3.0000 mm"
+        ]
+      },
+      {
+        "kind": "shorting_items",
+        "message": "Items shorting two nets (nets /CC1 and /CC2)",
+        "items": [
+          "Track [/CC1] on F.Cu, length 3.0000 mm",
+          "Pad 1 [/CC2] of R2 on F.Cu"
+        ]
+      },
+      {
+        "kind": "tracks_crossing",
+        "message": "Tracks crossing",
+        "items": [
+          "Track [/CC2] on F.Cu, length 4.0000 mm",
+          "Track [/CC1] on F.Cu, length 3.0000 mm"
+        ]
+      },
+      {
+        "kind": "solder_mask_bridge",
+        "message": "Front solder mask aperture bridges items with different nets",
+        "items": [
+          "Track [/CC1] on F.Cu, length 3.0000 mm",
+          "Pad 1 [/CC2] of R2 on F.Cu"
+        ]
+      }
+    ],
+    "version": "10.0.9",
+    "inputs": {
+      "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+      "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+      "BeniPrototype.kicad_sym": "a1ea3128b01f8cd0a73d165d8df3317f495a224999c14b6202faf11ac84fe3f8",
+      "SenseC.kicad_sch": "d73d46deee0bd178ee9f10e5d3c5a59be767f11541f38a81b4be7d690e2e78ba",
+      "SenseC.kicad_pcb": "dded00ffc017c5206da03f832900751c738b2ba952f8b1df30556584df32ac1c",
+      "SenseC.kicad_pro": "d53e0866607181afbc1d18aa7fe9e732f3d175626d4996cf6acaa6792f0c22f9",
+      "BeniPrototype.pretty/C_0805.kicad_mod": "fd1c9efcdc5cf670d7e073f6ff8e25f820a09c7c799de38e0635508d500420b7",
+      "BeniPrototype.pretty/R_0805.kicad_mod": "90a656523bf50abaac95876efc31d6e782fa74230581b44b8325c524af123cd0",
+      "BeniPrototype.pretty/R_0805_R.kicad_mod": "5090869e7de28715b4d84e4a81fd92d4015af3438103dc454d3a678fafb344da",
+      "BeniPrototype.pretty/R_1206.kicad_mod": "c353a252dcdf48dbe079fca065bb8b8b72ba175cd344218bb525883ca07d2f8b",
+      "BeniPrototype.pretty/SOD523_DYA.kicad_mod": "48547be29d5f2770262eeed032088712122a00431644f847d5390b1880ac07c6",
+      "BeniPrototype.pretty/SOD523_DYA_R.kicad_mod": "dfd6918bd1271d4804a2add06716dda95bc5a96756d8a0c599c99e42cf41efee",
+      "BeniPrototype.pretty/TP_100.kicad_mod": "e2a7f095caca21ec40476bc7ed91cbfc92ea824224d85cfa2bf06af963a6cbd8",
+      "BeniPrototype.pretty/USB4105.kicad_mod": "7501e1a23b9df4f9d5df2df4235c4be9a0cb78d3f465ba5b9ae1bc02297462c1",
+      "models/C_0805.step": "c96a10a908be19974f045fc96bdffa9ffd284e41e783b4da00ca5e529d9f1784",
+      "models/GCT.step": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+      "models/R_0805.step": "607b9c2bb05813ce86aacb0a6bed3586611c3f76885ced56cf5c8ef5dd57af62",
+      "models/R_1206.step": "97ddf7432b9f83f475c35ed64a066233803225640b4571782a1deae596c71421",
+      "models/SOD523_DYA.step": "e2c29a5a5ffd6abf900114d8652930e11f5cb2f22c5cf7ad9d43f20e7a221c94"
+    },
+    "board": "2faae3a5bcb9a830d4e47de411578e4c2c001998195c67410ac7bba12f968267",
+    "runtime_failures": []
+  },
+  "legacy": {
+    "erc": {},
+    "drc": {
+      "hole_clearance": 8
+    },
+    "causes": [
+      {
+        "kind": "hole_clearance",
+        "message": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2482 mm)",
+        "items": [
+          "Pad A9 [/VBUS] of J1 on F.Cu",
+          "NPTH pad of J1"
+        ]
+      },
+      {
+        "kind": "hole_clearance",
+        "message": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1885 mm)",
+        "items": [
+          "Pad A12 [/GND] of J1 on F.Cu",
+          "NPTH pad of J1"
+        ]
+      },
+      {
+        "kind": "hole_clearance",
+        "message": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1885 mm)",
+        "items": [
+          "Pad B1 [/GND] of J1 on F.Cu",
+          "NPTH pad of J1"
+        ]
+      },
+      {
+        "kind": "hole_clearance",
+        "message": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1885 mm)",
+        "items": [
+          "Pad A1 [/GND] of J1 on F.Cu",
+          "NPTH pad of J1"
+        ]
+      },
+      {
+        "kind": "hole_clearance",
+        "message": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1885 mm)",
+        "items": [
+          "Pad B12 [/GND] of J1 on F.Cu",
+          "NPTH pad of J1"
+        ]
+      },
+      {
+        "kind": "hole_clearance",
+        "message": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2482 mm)",
+        "items": [
+          "Pad A4 [/VBUS] of J1 on F.Cu",
+          "NPTH pad of J1"
+        ]
+      },
+      {
+        "kind": "hole_clearance",
+        "message": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2482 mm)",
+        "items": [
+          "Pad B9 [/VBUS] of J1 on F.Cu",
+          "NPTH pad of J1"
+        ]
+      },
+      {
+        "kind": "hole_clearance",
+        "message": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2482 mm)",
+        "items": [
+          "Pad B4 [/VBUS] of J1 on F.Cu",
+          "NPTH pad of J1"
+        ]
+      }
+    ],
+    "version": "10.0.9",
+    "inputs": {
+      "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+      "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+      "BeniPrototype.kicad_sym": "a1ea3128b01f8cd0a73d165d8df3317f495a224999c14b6202faf11ac84fe3f8",
+      "SenseC.kicad_sch": "d73d46deee0bd178ee9f10e5d3c5a59be767f11541f38a81b4be7d690e2e78ba",
+      "SenseC.kicad_pcb": "7dd0d3f8abe0251fc270588cd58122ed0eceda3703140b8a1c62dfc48f50aab7",
+      "SenseC.kicad_pro": "d53e0866607181afbc1d18aa7fe9e732f3d175626d4996cf6acaa6792f0c22f9",
+      "BeniPrototype.pretty/C_0805.kicad_mod": "fd1c9efcdc5cf670d7e073f6ff8e25f820a09c7c799de38e0635508d500420b7",
+      "BeniPrototype.pretty/R_0805.kicad_mod": "90a656523bf50abaac95876efc31d6e782fa74230581b44b8325c524af123cd0",
+      "BeniPrototype.pretty/R_0805_R.kicad_mod": "5090869e7de28715b4d84e4a81fd92d4015af3438103dc454d3a678fafb344da",
+      "BeniPrototype.pretty/R_1206.kicad_mod": "c353a252dcdf48dbe079fca065bb8b8b72ba175cd344218bb525883ca07d2f8b",
+      "BeniPrototype.pretty/SOD523_DYA.kicad_mod": "48547be29d5f2770262eeed032088712122a00431644f847d5390b1880ac07c6",
+      "BeniPrototype.pretty/SOD523_DYA_R.kicad_mod": "dfd6918bd1271d4804a2add06716dda95bc5a96756d8a0c599c99e42cf41efee",
+      "BeniPrototype.pretty/TP_100.kicad_mod": "e2a7f095caca21ec40476bc7ed91cbfc92ea824224d85cfa2bf06af963a6cbd8",
+      "BeniPrototype.pretty/USB4105.kicad_mod": "563229a651c8daf8aad52e332a77e99ad92f8345a03d7912b136dc4ecb1635ef",
+      "models/C_0805.step": "c96a10a908be19974f045fc96bdffa9ffd284e41e783b4da00ca5e529d9f1784",
+      "models/GCT.step": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+      "models/R_0805.step": "607b9c2bb05813ce86aacb0a6bed3586611c3f76885ced56cf5c8ef5dd57af62",
+      "models/R_1206.step": "97ddf7432b9f83f475c35ed64a066233803225640b4571782a1deae596c71421",
+      "models/SOD523_DYA.step": "e2c29a5a5ffd6abf900114d8652930e11f5cb2f22c5cf7ad9d43f20e7a221c94"
+    },
+    "board": "a33cdae9075e6c50f6d8b08d6f8589fc8bd9e7933565bc20ac9e83302028ab58",
+    "runtime_failures": []
+  },
+  "pin": {
+    "erc": {},
+    "drc": {},
+    "causes": [],
+    "version": "10.0.9",
+    "inputs": {
+      "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+      "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+      "BeniPrototype.kicad_sym": "a1ea3128b01f8cd0a73d165d8df3317f495a224999c14b6202faf11ac84fe3f8",
+      "SenseC.kicad_sch": "353e160a9d4a25d2aeb9b016977cc4bdd828ba9e333751006c646eba4d8cd940",
+      "SenseC.kicad_pcb": "92a5326f9196861897715b46f0cc282badf29b5ee99b49d5fce25d533969bc6b",
+      "SenseC.kicad_pro": "d53e0866607181afbc1d18aa7fe9e732f3d175626d4996cf6acaa6792f0c22f9",
+      "BeniPrototype.pretty/C_0805.kicad_mod": "fd1c9efcdc5cf670d7e073f6ff8e25f820a09c7c799de38e0635508d500420b7",
+      "BeniPrototype.pretty/R_0805.kicad_mod": "90a656523bf50abaac95876efc31d6e782fa74230581b44b8325c524af123cd0",
+      "BeniPrototype.pretty/R_0805_R.kicad_mod": "5090869e7de28715b4d84e4a81fd92d4015af3438103dc454d3a678fafb344da",
+      "BeniPrototype.pretty/R_1206.kicad_mod": "c353a252dcdf48dbe079fca065bb8b8b72ba175cd344218bb525883ca07d2f8b",
+      "BeniPrototype.pretty/SOD523_DYA.kicad_mod": "48547be29d5f2770262eeed032088712122a00431644f847d5390b1880ac07c6",
+      "BeniPrototype.pretty/SOD523_DYA_R.kicad_mod": "dfd6918bd1271d4804a2add06716dda95bc5a96756d8a0c599c99e42cf41efee",
+      "BeniPrototype.pretty/TP_100.kicad_mod": "e2a7f095caca21ec40476bc7ed91cbfc92ea824224d85cfa2bf06af963a6cbd8",
+      "BeniPrototype.pretty/USB4105.kicad_mod": "e4beac44aea88c40498a486bf8bb7bca33a7c9ba82a10ead44476d95b959a0fa",
+      "models/C_0805.step": "c96a10a908be19974f045fc96bdffa9ffd284e41e783b4da00ca5e529d9f1784",
+      "models/GCT.step": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+      "models/R_0805.step": "607b9c2bb05813ce86aacb0a6bed3586611c3f76885ced56cf5c8ef5dd57af62",
+      "models/R_1206.step": "97ddf7432b9f83f475c35ed64a066233803225640b4571782a1deae596c71421",
+      "models/SOD523_DYA.step": "e2c29a5a5ffd6abf900114d8652930e11f5cb2f22c5cf7ad9d43f20e7a221c94"
+    },
+    "board": "9b9b1b216e9a145fa296913218638c23cbe5ab4ed94fbb571ceee625df07a88b",
+    "reason": "GCT pin A5",
+    "runtime_failures": []
+  },
+  "value": {
+    "erc": {},
+    "drc": {},
+    "causes": [],
+    "version": "10.0.9",
+    "inputs": {
+      "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+      "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+      "BeniPrototype.kicad_sym": "a1ea3128b01f8cd0a73d165d8df3317f495a224999c14b6202faf11ac84fe3f8",
+      "SenseC.kicad_sch": "0a69723b9166c3bd29711479c345993fd7fee21040116921df14a3e243b82394",
+      "SenseC.kicad_pcb": "a0948002bbbbe47769da5960bdd85d9be1deecc95fae96397b452fdbe7d6376f",
+      "SenseC.kicad_pro": "d53e0866607181afbc1d18aa7fe9e732f3d175626d4996cf6acaa6792f0c22f9",
+      "BeniPrototype.pretty/C_0805.kicad_mod": "fd1c9efcdc5cf670d7e073f6ff8e25f820a09c7c799de38e0635508d500420b7",
+      "BeniPrototype.pretty/R_0805.kicad_mod": "90a656523bf50abaac95876efc31d6e782fa74230581b44b8325c524af123cd0",
+      "BeniPrototype.pretty/R_0805_R.kicad_mod": "5090869e7de28715b4d84e4a81fd92d4015af3438103dc454d3a678fafb344da",
+      "BeniPrototype.pretty/R_1206.kicad_mod": "c353a252dcdf48dbe079fca065bb8b8b72ba175cd344218bb525883ca07d2f8b",
+      "BeniPrototype.pretty/SOD523_DYA.kicad_mod": "48547be29d5f2770262eeed032088712122a00431644f847d5390b1880ac07c6",
+      "BeniPrototype.pretty/SOD523_DYA_R.kicad_mod": "dfd6918bd1271d4804a2add06716dda95bc5a96756d8a0c599c99e42cf41efee",
+      "BeniPrototype.pretty/TP_100.kicad_mod": "e2a7f095caca21ec40476bc7ed91cbfc92ea824224d85cfa2bf06af963a6cbd8",
+      "BeniPrototype.pretty/USB4105.kicad_mod": "7501e1a23b9df4f9d5df2df4235c4be9a0cb78d3f465ba5b9ae1bc02297462c1",
+      "models/C_0805.step": "c96a10a908be19974f045fc96bdffa9ffd284e41e783b4da00ca5e529d9f1784",
+      "models/GCT.step": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+      "models/R_0805.step": "607b9c2bb05813ce86aacb0a6bed3586611c3f76885ced56cf5c8ef5dd57af62",
+      "models/R_1206.step": "97ddf7432b9f83f475c35ed64a066233803225640b4571782a1deae596c71421",
+      "models/SOD523_DYA.step": "e2c29a5a5ffd6abf900114d8652930e11f5cb2f22c5cf7ad9d43f20e7a221c94"
+    },
+    "board": "ad77a52b587c8116b87ea6ab776459ad81f61cd8188fc096702d28f36cf31418",
+    "reason": "wrong passive R2",
+    "runtime_failures": []
+  },
+  "broken": {
+    "erc": {},
+    "drc": {
+      "unconnected_items": 1
+    },
+    "causes": [
+      {
+        "kind": "unconnected_items",
+        "message": "Missing connection between items",
+        "items": [
+          "Pad B5 [/CC2] of J1 on F.Cu",
+          "Track [/CC2] on F.Cu, length 5.5000 mm"
+        ]
+      }
+    ],
+    "version": "10.0.9",
+    "inputs": {
+      "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+      "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+      "BeniPrototype.kicad_sym": "a1ea3128b01f8cd0a73d165d8df3317f495a224999c14b6202faf11ac84fe3f8",
+      "SenseC.kicad_sch": "d73d46deee0bd178ee9f10e5d3c5a59be767f11541f38a81b4be7d690e2e78ba",
+      "SenseC.kicad_pcb": "8979d1f85f2e8d39be6b02268971dd803bb6bb4e2ff20fd6390bd74dbf7af85e",
+      "SenseC.kicad_pro": "d53e0866607181afbc1d18aa7fe9e732f3d175626d4996cf6acaa6792f0c22f9",
+      "BeniPrototype.pretty/C_0805.kicad_mod": "fd1c9efcdc5cf670d7e073f6ff8e25f820a09c7c799de38e0635508d500420b7",
+      "BeniPrototype.pretty/R_0805.kicad_mod": "90a656523bf50abaac95876efc31d6e782fa74230581b44b8325c524af123cd0",
+      "BeniPrototype.pretty/R_0805_R.kicad_mod": "5090869e7de28715b4d84e4a81fd92d4015af3438103dc454d3a678fafb344da",
+      "BeniPrototype.pretty/R_1206.kicad_mod": "c353a252dcdf48dbe079fca065bb8b8b72ba175cd344218bb525883ca07d2f8b",
+      "BeniPrototype.pretty/SOD523_DYA.kicad_mod": "48547be29d5f2770262eeed032088712122a00431644f847d5390b1880ac07c6",
+      "BeniPrototype.pretty/SOD523_DYA_R.kicad_mod": "dfd6918bd1271d4804a2add06716dda95bc5a96756d8a0c599c99e42cf41efee",
+      "BeniPrototype.pretty/TP_100.kicad_mod": "e2a7f095caca21ec40476bc7ed91cbfc92ea824224d85cfa2bf06af963a6cbd8",
+      "BeniPrototype.pretty/USB4105.kicad_mod": "7501e1a23b9df4f9d5df2df4235c4be9a0cb78d3f465ba5b9ae1bc02297462c1",
+      "models/C_0805.step": "c96a10a908be19974f045fc96bdffa9ffd284e41e783b4da00ca5e529d9f1784",
+      "models/GCT.step": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+      "models/R_0805.step": "607b9c2bb05813ce86aacb0a6bed3586611c3f76885ced56cf5c8ef5dd57af62",
+      "models/R_1206.step": "97ddf7432b9f83f475c35ed64a066233803225640b4571782a1deae596c71421",
+      "models/SOD523_DYA.step": "e2c29a5a5ffd6abf900114d8652930e11f5cb2f22c5cf7ad9d43f20e7a221c94"
+    },
+    "board": "f7557fb5036bbcb0d3217b8019b38b7149cb8c63eff7ad58e531d8a94446a7b1",
+    "runtime_failures": []
+  }
+}

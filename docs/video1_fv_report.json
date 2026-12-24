@@ -1,0 +1,21 @@
+{
+  "video": "deliveries/modules/beni_video1_teardown.mp4",
+  "meta": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "duration_sec": 129.5,
+    "size_mb": 185.64
+  },
+  "sha": "381d381297b5aa632ae63bd5d9019a199b2c61b210e40c5d527347962a11c4e7",
+  "frames": 3108,
+  "gates": {
+    "format": true,
+    "duration": true,
+    "frame_coverage": true,
+    "audio": true,
+    "brand": true,
+    "chapters": true
+  },
+  "pass": true
+}

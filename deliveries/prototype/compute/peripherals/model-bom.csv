@@ -1,0 +1,1487 @@
+﻿instance,network,ref,value,package,population,layer_index,u_mm,v_mm,rotation_deg,du_mm,dv_mm,height_mm,install
+PDB_Carrier_Board,bc2,JB,9-pin battery header,blade,candidate,0,0.0,28.83,0.0,20.04,4.12,5.45,
+PDB_Carrier_Board,bc2,JL_HIP,L-HIP,snap4,candidate,0,-26.753023255813954,5.660232558139536,0.0,3.86,6.12,2.74,
+PDB_Carrier_Board,bc2,JL_KNEE,L-KNEE,snap4,candidate,0,-26.753023255813954,-1.8723255813953477,0.0,3.86,6.12,2.74,
+PDB_Carrier_Board,bc2,JGIM,GIM,snap4,candidate,0,27.134418604651163,4.420697674418605,0.0,3.86,6.12,2.74,
+PDB_Carrier_Board,bc2,JR_HIP,R-HIP,snap4,candidate,0,27.134418604651163,-3.111860465116278,0.0,3.86,6.12,2.74,
+PDB_Carrier_Board,bc2,JR_KNEE,R-KNEE,snap4,candidate,0,27.134418604651163,-10.549069767441859,0.0,3.86,6.12,2.74,
+PDB_Carrier_Board,bc2,JF1,VISION,zif,candidate,0,-10.8,-14.97,0.0,11.82,3.52,1.72,
+PDB_Carrier_Board,bc2,JF2,INERTIA,zif,candidate,0,11.11,-14.96,0.0,7.82,3.52,1.72,
+PDB_Carrier_Board,bc2,JC,USB board interconnect,fpc,candidate,5,0.0,28.62,0.0,10.620000000000001,2.54,1.72,
+PDB_Carrier_Board,bc2,JX,head interconnect,fpc,candidate,5,0.0,20.51,0.0,26.779999999999998,2.54,1.72,
+PDB_Carrier_Board,bc2,U1,IP2369,QFNWB-60,candidate,5,0.0,6.98,0,7.0,7.0,0.75,
+PDB_Carrier_Board,bc2,T1,4R7,power,candidate,5,0.0,-1.97,0.0,7.0,6.72,3.78,
+PDB_Carrier_Board,bc2,R2,R005,1206,candidate,5,-7.28,8.68,0,3.2,1.6,0.45,
+PDB_Carrier_Board,bc2,R4,R005,1206,candidate,5,7.28,8.68,0,3.2,1.6,0.45,
+PDB_Carrier_Board,bc2,R1,51,0603,candidate,5,-7.43,6.665,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R3,10,0603,candidate,5,7.43,6.665,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,C2,1u,0603,candidate,5,7.43,5.224,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,C1,470n,0603,candidate,5,-7.43,5.224,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,C16,100n,0603,candidate,5,-4.784,1.624,90,0.8,1.6,0.72,
+PDB_Carrier_Board,bc2,C17,100n,0603,candidate,5,4.784,1.624,90,0.8,1.6,0.72,
+PDB_Carrier_Board,bc2,C12,2u2,0603,candidate,5,-11.043,8.68,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,C13,2u2,0603,candidate,5,11.043,8.68,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,C25,2u2,0603,candidate,5,7.43,3.824,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,C26,2u2,0603,candidate,5,7.43,2.431,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,C4,22u,power,candidate,5,-11.11,4.37,0.0,3.2,2.5,2.02,
+PDB_Carrier_Board,bc2,C5,22u,power,candidate,5,-11.11,1.34,0.0,3.2,2.5,2.02,
+PDB_Carrier_Board,bc2,C10,22u,power,candidate,5,11.11,-0.24,0.0,3.2,2.5,2.02,
+PDB_Carrier_Board,bc2,C20,22u,power,candidate,5,11.11,-3.29,0.0,3.2,2.5,2.02,
+PDB_Carrier_Board,bc2,C7,100u,power,candidate,5,-17.41,2.09,0.0,6.8,7.2,7.91,
+PDB_Carrier_Board,bc2,C8,100u,power,candidate,5,16.84,2.09,0.0,6.8,7.2,7.91,
+PDB_Carrier_Board,bc2,R6,510k,0603,candidate,5,-5.25,11.86,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R36,9k1,0603,candidate,5,-2.59,11.86,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R37,18k,0603,candidate,5,-0.01,11.86,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R38,9k1,0603,candidate,5,2.61,11.86,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R39,10k,0603,candidate,5,5.28,11.86,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R32,2k2,0603,candidate,5,-5.25,13.19,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R33,2k2,0603,candidate,5,-2.59,13.19,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,C22,100n,0603,candidate,5,5.28,13.19,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,R34,43k,0603,candidate,5,7.99,13.19,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R35,10k,0603,candidate,5,7.99,11.86,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R10,10k,0603,candidate,5,-7.99,11.86,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,C3,100n,0603,candidate,5,-7.99,13.19,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,Q1,PD isolation,DFN8,candidate,5,-12.21,12.11,0.0,3.3,3.3,0.89,
+PDB_Carrier_Board,bc2,R40,2k2,0603,candidate,5,4.63,15.69,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R41,2k2,0603,candidate,5,7.63,15.69,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,U3,TPSM63603V5,QFN-RDH30,candidate,0,10.78,5.45,0.0,4.0,6.0,1.9,
+PDB_Carrier_Board,bc2,R50,13k,0603,candidate,0,6.9,9.51,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,C50,1u,0603,candidate,0,10.65,9.51,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,C51,4u7,power,candidate,0,6.329999999999999,5.9,0.0,3.2,2.5,1.94,
+PDB_Carrier_Board,bc2,C53,47u,power,candidate,0,6.329999999999999,2.87,0.0,3.2,2.5,1.94,
+PDB_Carrier_Board,bc2,C52,4u7,power,candidate,0,15.23,5.9,0.0,3.2,2.5,1.94,
+PDB_Carrier_Board,bc2,C54,47u,power,candidate,0,15.23,2.87,0.0,3.2,2.5,1.94,
+PDB_Carrier_Board,bc2,R51,47k,0603,candidate,0,14.76,9.49,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,C56,100n,0603,candidate,0,14.76,10.92,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,U4,TLV75533P,SOT23-5,candidate,0,-12.28,-3.11,0.0,2.9,1.63,1.09,
+PDB_Carrier_Board,bc2,C57,1u,0603,candidate,0,-15.09,-2.21,90,0.8,1.6,0.72,
+PDB_Carrier_Board,bc2,C58,1u,0603,candidate,0,-9.74,-3.81,90,0.8,1.6,0.72,
+PDB_Carrier_Board,bc2,U2,CMS32C030,QFN32,candidate,0,-10.82,6.97,0,4.0,4.0,0.9,
+PDB_Carrier_Board,bc2,C60,100n,0402,candidate,0,-13.5,2.79,90,0.5,1.0,0.49,
+PDB_Carrier_Board,bc2,C61,100n,0402,candidate,0,-12.16,11.132,90,0.5,1.0,0.49,
+PDB_Carrier_Board,bc2,C62,100n,0402,candidate,0,-10.82,2.79,90,0.5,1.0,0.49,
+PDB_Carrier_Board,bc2,C63,100n,0402,candidate,0,-9.48,11.132,90,0.5,1.0,0.49,
+PDB_Carrier_Board,bc2,C64,100n,0402,candidate,0,-8.14,2.79,90,0.5,1.0,0.49,
+PDB_Carrier_Board,bc2,C65,1u,0603,candidate,0,-16.78,7.12,0,1.6,0.8,0.72,
+PDB_Carrier_Board,bc2,R66,10k,0603,candidate,0,-16.8,5.671,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R67,10k,0603,candidate,0,-16.8,4.401,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R68,10k,0603,candidate,0,-16.8,3.1310000000000002,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R69,10k,0603,candidate,0,-16.8,1.8610000000000002,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R70,100k,0603,candidate,0,-19.61,5.671,0,1.6,0.8,0.45,
+PDB_Carrier_Board,bc2,R71,22k,0603,candidate,0,-19.61,4.401,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,U1,BQ40Z50-R2,RSM0032A,candidate,,-2.6,-4.1,0,4.0,4.0,0.96,
+BMS_Substrate,gauge_4s,U2,BQ296100,DSG0008A,candidate,,-9.3,7.3,0,2.0,2.0,0.77,
+BMS_Substrate,gauge_4s,Q1,CSD17575Q3,SON 3.3,candidate,,10.2,-12.5,0,3.3,3.3,1.07,
+BMS_Substrate,gauge_4s,Q2,CSD17575Q3,SON 3.3,candidate,,10.2,-7.2,180,3.3,3.3,1.07,
+BMS_Substrate,gauge_4s,F1,ITV4030L1415,ITV4030,candidate,,10.2,-20.5,90,3.0,4.0,0.9,
+BMS_Substrate,gauge_4s,Q3,NMOS fuse driver,SOT23,candidate,,5.1,-20.5,0.0,1.49,2.95,1.09,
+BMS_Substrate,gauge_4s,R1,1 mΩ 1% 1 W,2512,candidate,,-10.3,-16.8,90,3.2,6.3,0.45,
+BMS_Substrate,gauge_4s,R2,10 MΩ,0603,candidate,,14.45,-14.0,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,R3,10 MΩ,0603,candidate,,14.45,-5.63,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,R4,5.1 kΩ,0603,candidate,,14.45,-12.4,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,R5,5.1 kΩ,0603,candidate,,14.45,-7.25,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,R6,10 kΩ,0603,candidate,,3.4,-2.6,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,R7,51 kΩ,0603,candidate,,4.87,-23.5,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,R8,5.1 kΩ,0603,candidate,,5.15,-16.54,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,R9,5.1 kΩ,0603,candidate,,5.15,-15.1,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,C1,100 nF 50 V,0603,candidate,,5.1,-25.0,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,C2,100 nF 50 V,0603,candidate,,12.7,-22.65,90,0.8,1.6,0.72,
+BMS_Substrate,gauge_4s,C3,100 nF 50 V,0603,candidate,,14.45,-9.82,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,C4,2.2 µF 25 V,0805,candidate,,-6.82,-1.47,0,2.0,1.25,0.93,
+BMS_Substrate,gauge_4s,C5,100 nF 50 V,0603,candidate,,-0.76,-0.24,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,D1,BAT54H,SOD323,candidate,,3.47,-0.46,0,1.78,1.25,0.9,
+BMS_Substrate,gauge_4s,C6,100 nF 50 V,0402,candidate,,-6.09,-6.23,90,0.5,1.0,0.49,
+BMS_Substrate,gauge_4s,R10,100 Ω,0402,candidate,,-8.35,-5.78,0,1.0,0.5,0.45,
+BMS_Substrate,gauge_4s,R11,100 Ω,0402,candidate,,-8.35,-6.81,0,1.0,0.5,0.45,
+BMS_Substrate,gauge_4s,R12,100 Ω,0603,candidate,,-11.38,10.17,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,C7,100 nF 50 V,0603,candidate,,-8.18,10.17,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,C8,470 nF 10 V,0603,candidate,,-6.49,7.55,90,0.8,1.6,0.72,
+BMS_Substrate,gauge_4s,C9,100 nF 50 V,0603,candidate,,-5.16,7.55,90,0.8,1.6,0.72,
+BMS_Substrate,gauge_4s,R20,100 Ω,0402,candidate,,-8.88,-2.66,0,1.0,0.5,0.45,
+BMS_Substrate,gauge_4s,C10,100 nF 25 V,0402,candidate,,-6.73,-2.66,0,1.0,0.5,0.49,
+BMS_Substrate,gauge_4s,R30,1 kΩ,0603,candidate,,-15.6,8.55,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,C14,100 nF 25 V,0603,candidate,,-12.67,8.55,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,R21,100 Ω,0402,candidate,,-8.88,-3.454,0,1.0,0.5,0.45,
+BMS_Substrate,gauge_4s,C11,100 nF 25 V,0402,candidate,,-6.73,-3.454,0,1.0,0.5,0.49,
+BMS_Substrate,gauge_4s,R31,1 kΩ,0603,candidate,,-15.6,7.205000000000001,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,C15,100 nF 25 V,0603,candidate,,-12.67,7.205000000000001,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,R22,100 Ω,0402,candidate,,-8.88,-4.248,0,1.0,0.5,0.45,
+BMS_Substrate,gauge_4s,C12,100 nF 25 V,0402,candidate,,-6.73,-4.248,0,1.0,0.5,0.49,
+BMS_Substrate,gauge_4s,R32,1 kΩ,0603,candidate,,-15.6,5.860000000000001,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,C16,100 nF 25 V,0603,candidate,,-12.67,5.860000000000001,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,R23,100 Ω,0402,candidate,,-8.88,-5.042,0,1.0,0.5,0.45,
+BMS_Substrate,gauge_4s,C13,100 nF 25 V,0402,candidate,,-6.73,-5.042,0,1.0,0.5,0.49,
+BMS_Substrate,gauge_4s,R33,1 kΩ,0603,candidate,,-15.6,4.515000000000001,0,1.6,0.8,0.45,
+BMS_Substrate,gauge_4s,C17,100 nF 25 V,0603,candidate,,-12.67,4.515000000000001,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,R13,0 Ω,0402,candidate,,-7.21,-19.64,0,1.0,0.5,0.45,
+BMS_Substrate,gauge_4s,R14,0 Ω,0402,candidate,,-7.21,-13.96,0,1.0,0.5,0.45,
+BMS_Substrate,gauge_4s,T1,10 kΩ NTC,0603,candidate,,-9.66,1.12,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,T2,10 kΩ NTC,0603,candidate,,11.0,4.1,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,T3,10 kΩ NTC,0603,candidate,,-11.13,-22.36,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,T4,10 kΩ NTC,0603,candidate,,10.28,9.76,0,1.6,0.8,0.72,
+BMS_Substrate,gauge_4s,T5,PTC 10 kΩ,0805,candidate,,6.17,-9.84,90,1.25,2.0,0.93,
+BMS_Substrate,gauge_4s,L1,565 nm,LED,candidate,,-15.0,19.85,90,1.25,2.0,0.8,
+BMS_Substrate,gauge_4s,L2,565 nm,LED,candidate,,-5.0,19.85,90,1.25,2.0,0.8,
+BMS_Substrate,gauge_4s,L3,565 nm,LED,candidate,,5.0,19.85,90,1.25,2.0,0.8,
+BMS_Substrate,gauge_4s,L4,565 nm,LED,candidate,,15.0,19.85,90,1.25,2.0,0.8,
+BMS_Substrate,gauge_4s,S1,Display,Tactile 4.2,candidate,,-0.0,-18.05,0.0,4.2,3.45,1.17,
+BMS_Substrate,gauge_4s,R40,200 Ω,0603,candidate,,-2.53,5.22,90,0.8,1.6,0.45,
+BMS_Substrate,gauge_4s,R44,100 Ω,0603,candidate,,-2.53,12.19,90,0.8,1.6,0.45,
+BMS_Substrate,gauge_4s,D2,5.6 V,SOD323,candidate,,-2.53,8.74,90,1.25,1.78,0.9,
+BMS_Substrate,gauge_4s,R41,200 Ω,0603,candidate,,0.27,5.22,90,0.8,1.6,0.45,
+BMS_Substrate,gauge_4s,R45,100 Ω,0603,candidate,,0.27,12.19,90,0.8,1.6,0.45,
+BMS_Substrate,gauge_4s,D3,5.6 V,SOD323,candidate,,0.27,8.74,90,1.25,1.78,0.9,
+BMS_Substrate,gauge_4s,R42,200 Ω,0603,candidate,,3.07,5.22,90,0.8,1.6,0.45,
+BMS_Substrate,gauge_4s,R46,1 kΩ,0603,candidate,,3.07,12.19,90,0.8,1.6,0.45,
+BMS_Substrate,gauge_4s,D4,5.6 V,SOD323,candidate,,3.07,8.74,90,1.25,1.78,0.9,
+BMS_Substrate,gauge_4s,R43,200 Ω,0603,candidate,,5.869999999999999,5.22,90,0.8,1.6,0.45,
+BMS_Substrate,gauge_4s,R47,100 Ω,0603,candidate,,5.869999999999999,12.19,90,0.8,1.6,0.45,
+BMS_Substrate,gauge_4s,D5,5.6 V,SOD323,candidate,,5.869999999999999,8.74,90,1.25,1.78,0.9,
+BMS_Substrate,gauge_4s,R48,10 kΩ,0603,candidate,,-9.7,22.73,0,1.6,0.8,0.45,
+Stereo_Bridge,Pair,U1,TLV75528PDQN,DQN0004A,candidate,7,-14.875,-0.61,0,1.0,1.0,0.4,
+Stereo_Bridge,Pair,C1,2.2 µF,0402,candidate,7,-16.045,-0.61,0,0.49,1.044,0.419,
+Stereo_Bridge,Pair,C2,2.2 µF,0402,candidate,7,-13.705,-0.61,0,0.49,1.044,0.419,
+Stereo_Bridge,Pair,U2,TLV75518PDQN,DQN0004A,candidate,7,-0.11,-0.61,0,1.0,1.0,0.4,
+Stereo_Bridge,Pair,C3,2.2 µF,0402,candidate,7,-1.28,-0.61,0,0.49,1.044,0.419,
+Stereo_Bridge,Pair,C4,2.2 µF,0402,candidate,7,1.0599999999999998,-0.61,0,0.49,1.044,0.419,
+Stereo_Bridge,Pair,U3,TLV75515PDQN,DQN0004A,candidate,7,17.4,-0.61,0,1.0,1.0,0.4,
+Stereo_Bridge,Pair,C5,2.2 µF,0402,candidate,7,16.229999999999997,-0.61,0,0.49,1.044,0.419,
+Stereo_Bridge,Pair,C6,2.2 µF,0402,candidate,7,18.57,-0.61,0,0.49,1.044,0.419,
+Stereo_Bridge,Pair,R1,4.7 kΩ,0402,candidate,7,1.13,-2.26,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,R2,4.7 kΩ,0402,candidate,7,1.13,-3.31,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C8,100 nF,0402,candidate,7,-24.0,3.46,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C9,100 nF,0402,candidate,7,-24.0,-0.61,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C10,100 nF,0402,candidate,7,-24.0,-3.511,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C11,100 nF,0402,candidate,7,-21.0,3.46,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C12,100 nF,0402,candidate,7,-21.0,-0.61,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C13,100 nF,0402,candidate,7,-21.0,-3.511,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C14,100 nF,0402,candidate,7,-11.0,3.46,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C15,100 nF,0402,candidate,7,-11.0,-0.61,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C16,100 nF,0402,candidate,7,-11.0,-3.511,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C17,100 nF,0402,candidate,7,-8.0,3.46,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C18,100 nF,0402,candidate,7,-8.0,-0.61,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C19,100 nF,0402,candidate,7,-8.0,-3.511,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C20,100 nF,0402,candidate,7,-5.0,3.46,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C21,100 nF,0402,candidate,7,-5.0,-0.61,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C22,100 nF,0402,candidate,7,-5.0,-3.511,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C24,100 nF,0402,candidate,7,12.0,-0.61,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C25,100 nF,0402,candidate,7,12.0,-3.511,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C27,100 nF,0402,candidate,7,14.0,-0.61,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C28,100 nF,0402,candidate,7,14.0,-3.511,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C29,100 nF,0402,candidate,7,22.0,3.46,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C30,100 nF,0402,candidate,7,22.0,-0.61,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C31,100 nF,0402,candidate,7,22.0,-3.511,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C32,100 nF,0402,candidate,7,24.0,3.46,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C33,100 nF,0402,candidate,7,24.0,-0.61,0,1.044,0.49,0.419,
+Stereo_Bridge,Pair,C34,100 nF,0402,candidate,7,24.0,-3.511,0,1.044,0.49,0.419,
+Inertial_Mezzanine,IMU,U1,BMI270,LGA14,candidate,3,-1.155,0.471,0,2.5,3.0,0.984,
+Inertial_Mezzanine,IMU,C1,100 nF,0402,candidate,3,-0.685,-1.536,0,1.044,0.49,0.419,
+Inertial_Mezzanine,IMU,C2,100 nF,0402,candidate,3,-2.996,-0.30900000000000005,0,0.49,1.044,0.419,
+Head_FanPcb,Fan,UF,Motor IC,DFN8,candidate,0,0.0,-2.0,0,1.677,1.381,0.554,
+Head_FanPcb,Fan,C1,1 µF,0402,candidate,0,0.547,2.405,0,1.044,0.49,0.419,
+PCB_CPU_Core,CPU,U4,HPU3501A,HPU3501,candidate,0,20.0,1.0,0,6,6,0.85,reflow
+PCB_CPU_Core,CPU,L101,1uH,L3225,candidate,0,14.54,-0.68,180,3.2,2.5,1.35,reflow
+PCB_CPU_Core,CPU,C101,47u,0805,candidate,0,11.02,-1.438,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C102,47u,0805,candidate,0,11.02,0.085,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C103,47u,0805,candidate,11,13.8,-0.24,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C104,47u,0805,candidate,11,13.8,1.25,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C105,47u,0805,candidate,11,13.8,2.74,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C106,22u,0603,candidate,11,13.8,-3.44,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C107,100n,0603,candidate,11,13.8,-2.26,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,L102,1uH,L3225,candidate,0,18.38,-4.38,270,2.5,3.2,1.35,reflow
+PCB_CPU_Core,CPU,C108,47u,0805,candidate,0,17.6,-7.94,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C109,47u,0805,candidate,0,19.16,-7.94,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C110,47u,0805,candidate,11,16.9,-0.24,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C111,47u,0805,candidate,11,16.9,1.25,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C112,47u,0805,candidate,11,16.9,2.74,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C113,22u,0603,candidate,11,16.9,-3.44,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C114,100n,0603,candidate,11,16.9,-2.26,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,L103,1uH,L3225,candidate,0,21.62,-4.38,270,2.5,3.2,1.35,reflow
+PCB_CPU_Core,CPU,C115,47u,0805,candidate,0,20.84,-7.94,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C116,47u,0805,candidate,0,22.4,-7.94,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C117,47u,0805,candidate,11,20.0,-0.24,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C118,47u,0805,candidate,11,20.0,1.25,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C119,47u,0805,candidate,11,20.0,2.74,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C120,22u,0603,candidate,11,20.0,-3.44,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C121,100n,0603,candidate,11,20.0,-2.26,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,L104,1uH,L3225,candidate,0,25.46,0.45,0,3.2,2.5,1.35,reflow
+PCB_CPU_Core,CPU,C122,47u,0805,candidate,0,28.98,-0.308,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C123,47u,0805,candidate,0,28.98,1.215,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C124,47u,0805,candidate,11,23.1,-0.24,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C125,47u,0805,candidate,11,23.1,1.25,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C126,47u,0805,candidate,11,23.1,2.74,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C127,22u,0603,candidate,11,23.1,-3.44,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C128,100n,0603,candidate,11,23.1,-2.26,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,L105,1uH,L3225,candidate,0,14.54,2.68,180,3.2,2.5,1.35,reflow
+PCB_CPU_Core,CPU,C129,47u,0805,candidate,0,11.02,1.922,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C130,47u,0805,candidate,0,11.02,3.445,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C131,47u,0805,candidate,11,26.2,-0.24,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C132,47u,0805,candidate,11,26.2,1.25,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C133,47u,0805,candidate,11,26.2,2.74,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C134,22u,0603,candidate,11,26.2,-3.44,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C135,100n,0603,candidate,11,26.2,-2.26,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C136,22u,0603,candidate,11,13.75,4.79,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C137,22u,0603,candidate,11,16.246,4.79,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C138,22u,0603,candidate,11,18.742,4.79,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C139,22u,0603,candidate,11,21.238,4.79,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C140,22u,0603,candidate,11,23.734,4.79,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C141,22u,0603,candidate,11,26.23,4.79,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C142,100n,0402,candidate,11,14.5,6.024,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C143,100n,0402,candidate,11,16.718,6.024,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C144,100n,0402,candidate,11,18.936,6.024,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C145,100n,0402,candidate,11,21.154,6.024,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C146,100n,0402,candidate,11,23.372,6.024,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C147,100n,0402,candidate,11,25.59,6.024,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,Y4,32K,XTAL,candidate,0,22.11,6.07,0,2.52,2.0,0.77,reflow
+PCB_CPU_Core,CPU,C148,12p,0402,candidate,0,24.7,5.74,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C149,12p,0402,candidate,0,24.7,6.59,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,FB101,120R,0603,candidate,0,25.4,3.11,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C150,4u7,0402,candidate,0,27.9,4.28,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,FB102,120R,0603,candidate,0,27.98,3.11,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C151,4u7,0402,candidate,0,27.9,5.13,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C152,4u7,0402,candidate,11,14.5,7.05,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C153,100n,0402,candidate,11,14.5,7.9,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C154,4u7,0402,candidate,11,16.5,7.05,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C155,100n,0402,candidate,11,16.5,7.9,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C156,4u7,0402,candidate,11,18.5,7.05,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C157,100n,0402,candidate,11,18.5,7.9,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C158,4u7,0402,candidate,11,20.5,7.05,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C159,100n,0402,candidate,11,20.5,7.9,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C160,4u7,0402,candidate,11,22.5,7.05,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C161,100n,0402,candidate,11,22.5,7.9,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R101,10k,0402,candidate,0,19.18,5.2,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R102,10k,0402,candidate,0,17.0,5.2,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,U2,LPDDR4,LP4,candidate,0,-15.5096,0.30559,180,10,14.5,0.927,reflow
+PCB_CPU_Core,CPU,R103,240R,0402,candidate,0,-14.4,-8.46,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,U3,32 GB,EMMC,candidate,0,3.54,17.7,0,11.5,13.0,0.93,reflow
+PCB_CPU_Core,CPU,C162,100n,0402,candidate,0,-0.92,25.52,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C163,1u,0402,candidate,0,1.18,25.52,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C164,4u7,0402,candidate,0,3.28,25.52,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C165,4u7,0402,candidate,0,5.38,25.52,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C166,100n,0402,candidate,0,7.48,25.52,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R104,47k,0402,candidate,0,10.62,12.07,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R105,47k,0402,candidate,0,10.62,13.351,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R106,47k,0402,candidate,0,10.62,14.632,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R107,47k,0402,candidate,0,10.62,15.913,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R108,47k,0402,candidate,0,10.62,17.194,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R109,47k,0402,candidate,0,10.62,18.475,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R110,47k,0402,candidate,0,10.62,19.756,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R111,47k,0402,candidate,0,10.62,21.037,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R112,47k,0402,candidate,0,10.62,22.318,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R113,47k,0402,candidate,0,10.62,23.599,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,U5,8800D40X2,AIC,candidate,0,-24.52,11.66,0,6,6,0.75,reflow
+PCB_CPU_Core,CPU,Y5,40M,XTAL,candidate,0,-18.81,9.96,0,2.52,2.0,0.77,reflow
+PCB_CPU_Core,CPU,R114,4k7,0402,candidate,0,-18.95,12.06,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,C167,1u,0402,candidate,0,-18.98,12.98,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C168,1u,0402,candidate,0,-18.98,13.83,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,L106,2u2,L2518,candidate,0,-26.92,6.79,0,2.5,2.0,1.12,reflow
+PCB_CPU_Core,CPU,C169,10u,0603,candidate,0,-26.92,4.78,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C170,4u7,0603,candidate,0,-26.92,3.58,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,L107,2u2,L2518,candidate,0,-23.92,6.79,0,2.5,2.0,1.12,reflow
+PCB_CPU_Core,CPU,C171,10u,0603,candidate,0,-23.92,4.78,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C172,4u7,0603,candidate,0,-23.92,3.58,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,FL1,,DIPLEX,candidate,0,-27.14,17.79,0,1.82,1.25,0.74,reflow
+PCB_CPU_Core,CPU,C173,2p,0201,candidate,0,-27.94,15.94,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C174,2p,0201,candidate,0,-26.39,15.94,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,JRF0,RF,IPEX,candidate,0,-27.14,20.59,0,2.55,2.55,1.3,reflow
+PCB_CPU_Core,CPU,FL2,,DIPLEX,candidate,0,-22.0,17.79,0,1.82,1.25,0.74,reflow
+PCB_CPU_Core,CPU,C175,2p,0201,candidate,0,-22.8,15.94,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C176,2p,0201,candidate,0,-21.25,15.94,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,JRF1,RF,IPEX,candidate,0,-22.0,20.59,0,2.55,2.55,1.3,reflow
+PCB_CPU_Core,CPU,C177,1u,0201,candidate,11,-27.22,14.07,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C178,100n,0201,candidate,11,-27.22,14.695,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C179,1u,0201,candidate,11,-25.86,14.07,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C180,100n,0201,candidate,11,-25.86,14.695,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C181,1u,0201,candidate,11,-24.5,14.07,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C182,100n,0201,candidate,11,-24.5,14.695,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C183,1u,0201,candidate,11,-23.14,14.07,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C184,100n,0201,candidate,11,-23.14,14.695,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C185,1u,0201,candidate,11,-21.78,14.07,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C186,100n,0201,candidate,11,-21.78,14.695,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C187,1u,0402,candidate,0,-30.07,12.17,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C188,1u,0402,candidate,0,-30.07,13.02,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C189,1u,0402,candidate,0,-30.07,13.87,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C190,4u7,0402,candidate,0,-30.07,10.51,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C191,4u7,0402,candidate,0,-30.07,11.36,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,L108,3n,0402,candidate,0,-29.07,15.31,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C192,10p,0402,candidate,0,-30.95,15.31,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,TPB1,W_TEST+,TP,candidate,0,-30.42,9.22,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TPB2,W_TEST-,TP,candidate,0,-29.37,9.22,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,ANTB,,IFA,candidate,0,-9.84,24.14,0,14.4,5.21,0.035,no solder
+PCB_CPU_Core,CPU,Y1,24M,XTAL,candidate,0,-8.52,8.28,0,2.52,2.0,0.77,reflow
+PCB_CPU_Core,CPU,C193,12p,0402,candidate,0,-11.13,8.26,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C194,12p,0402,candidate,0,-11.13,9.11,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,U6,DYNW,AW88166,candidate,0,17.0,19.9,0,2.0,2.5,0.55,reflow
+PCB_CPU_Core,CPU,L109,1uH,L3225,candidate,0,16.72,16.62,0,3.2,2.5,1.35,reflow
+PCB_CPU_Core,CPU,C195,10u,0603,candidate,0,20.05,16.49,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C196,10u,0603,candidate,0,20.05,17.75,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C197,1u,0402,candidate,0,19.52,19.17,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C198,100n,0402,candidate,0,19.52,20.02,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C199,1u,0402,candidate,0,19.52,20.87,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C200,1u,0402,candidate,0,14.39,19.17,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C201,10u,0402,candidate,0,14.39,20.32,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R115,2k2,0402,candidate,0,15.82,22.01,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R116,2k2,0402,candidate,0,17.96,22.01,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,JSP,2P,WIRE,candidate,0,23.22,17.7,90,2.0,3.5,0.15,hand solder
+PCB_CPU_Core,CPU,JFAN,4P,WIRE,candidate,0,24.3,24.88,0,5.3,2.0,0.15,hand solder
+PCB_CPU_Core,CPU,U7L,1450,VSON,candidate,0,-13.5,-15.1,0,3.0,3.0,0.91,reflow
+PCB_CPU_Core,CPU,C202,100n,0402,candidate,0,-13.5,-12.85,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R117,120R,0402,candidate,0,-10.98,-15.1,90,0.5,1.0,0.38,reflow
+PCB_CPU_Core,CPU,R118,10k,0402,candidate,0,-16.02,-15.1,90,0.5,1.0,0.38,reflow
+PCB_CPU_Core,CPU,U7R,1450,VSON,candidate,0,-6.0,-15.1,0,3.0,3.0,0.91,reflow
+PCB_CPU_Core,CPU,C203,100n,0402,candidate,0,-6.0,-12.85,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R119,120R,0402,candidate,0,-3.48,-15.1,90,0.5,1.0,0.38,reflow
+PCB_CPU_Core,CPU,R120,10k,0402,candidate,0,-8.52,-15.1,90,0.5,1.0,0.38,reflow
+PCB_CPU_Core,CPU,U7H,1450,VSON,candidate,0,1.5,-15.1,0,3.0,3.0,0.91,reflow
+PCB_CPU_Core,CPU,C204,100n,0402,candidate,0,1.5,-12.85,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R121,120R,0402,candidate,0,4.02,-15.1,90,0.5,1.0,0.38,reflow
+PCB_CPU_Core,CPU,R122,10k,0402,candidate,0,-1.02,-15.1,90,0.5,1.0,0.38,reflow
+PCB_CPU_Core,CPU,U8,53604,TPSM,candidate,0,21.0,-16.23,0,5.0,5.5,4.1,reflow
+PCB_CPU_Core,CPU,C205,10u,0805,candidate,0,19.45,-11.86,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C206,10u,0805,candidate,0,21.0,-11.86,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C207,100n,0805,candidate,0,22.55,-11.86,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C208,22u,0805,candidate,0,19.45,-20.6,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C209,22u,0805,candidate,0,21.0,-20.6,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C210,22u,0805,candidate,0,22.55,-20.6,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C211,1u,0402,candidate,0,25.27,-14.81,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R123,10k,0402,candidate,0,25.2,-15.74,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R124,2k49,0402,candidate,0,25.2,-16.62,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R125,100k,0402,candidate,0,25.2,-17.5,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,TPU8,PG_H,TP,candidate,0,16.8,-16.23,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,U9,53604,TPSM,candidate,11,21.0,-16.23,0,5.0,5.5,4.1,reflow
+PCB_CPU_Core,CPU,C212,10u,0805,candidate,11,19.45,-11.86,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C213,10u,0805,candidate,11,21.0,-11.86,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C214,100n,0805,candidate,11,22.55,-11.86,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C215,22u,0805,candidate,11,19.45,-20.6,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C216,22u,0805,candidate,11,21.0,-20.6,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C217,22u,0805,candidate,11,22.55,-20.6,90,1.25,2.0,1.21,reflow
+PCB_CPU_Core,CPU,C218,1u,0402,candidate,11,16.73,-14.81,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R126,10k,0402,candidate,11,16.8,-15.74,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R127,4k32,0402,candidate,11,16.8,-16.62,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R128,100k,0402,candidate,11,16.8,-17.5,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,TPU9,PG_RF,TP,candidate,11,25.2,-16.23,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,JB,60P,ZIF,candidate,11,0.0,-24.12,180,27.859999999999996,3.85,1.15,reflow
+PCB_CPU_Core,CPU,JI,28P,ZIF,candidate,11,5.47,22.57,0,14.100000000000001,3.85,1.15,reflow
+PCB_CPU_Core,CPU,JU,8P,ZIF,candidate,0,0.0,-24.12,180,6.1,3.85,1.15,reflow
+PCB_CPU_Core,CPU,JM0,5P,ZIF,candidate,11,-30.8,-14.0,90,3.85,4.9,1.15,reflow
+PCB_CPU_Core,CPU,JM1,5P,ZIF,candidate,11,30.8,-14.0,270,3.85,4.9,1.15,reflow
+PCB_CPU_Core,CPU,JM2,5P,ZIF,candidate,11,-30.8,1.9,90,3.85,4.9,1.15,reflow
+PCB_CPU_Core,CPU,JER,5P,ZIF,candidate,0,-21.0,-25.05,180,4.9,3.85,1.15,reflow
+PCB_CPU_Core,CPU,JEL,5P,ZIF,candidate,0,21.0,-25.05,180,4.9,3.85,1.15,reflow
+PCB_CPU_Core,CPU,JA,5P,TAIL,candidate,11,23.14,23.77,0,4.58,2.7,0.12,ACF
+PCB_CPU_Core,CPU,JHV,2P,WIRE,candidate,11,21.88,-24.45,180,5.32,2.0,0.15,hand solder
+PCB_CPU_Core,CPU,C219,1u,0603,candidate,0,-25.46,-13.76,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C220,22u,0603,candidate,0,-25.46,-12.35,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,C221,100n,0603,candidate,0,-25.46,-10.94,0,1.6,0.8,0.77,reflow
+PCB_CPU_Core,CPU,TP1,PACK,TP,candidate,11,-18.67,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP2,V5,TP,candidate,11,-16.3,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP3,3V3,TP,candidate,11,-13.93,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP4,IO_1V8,TP,candidate,11,-11.56,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP5,HEAD_3V3,TP,candidate,11,-9.19,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP6,HEAD_5V,TP,candidate,11,-6.82,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP7,GND,TP,candidate,11,-4.45,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP8,V5_OK,TP,candidate,11,-2.08,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP9,PG_H,TP,candidate,11,0.29,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP10,PG_RF,TP,candidate,11,2.66,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP11,PA_DI,TP,candidate,11,5.03,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP12,PA_CLK,TP,candidate,11,7.4,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP13,PDM0,TP,candidate,11,9.77,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,TP14,PDM1,TP,candidate,11,12.14,16.1,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,C222,100n,0201,candidate,11,5.02831,-2.89281,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C224,100n,0201,candidate,11,1.28181,-3.57861,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C225,100n,0201,candidate,11,-3.17691,-1.62941,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C226,100n,0201,candidate,11,-3.88941,-3.55679,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C227,100n,0201,candidate,11,-3.1761,3.56509,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C228,100n,0201,candidate,11,1.3354,-2.3114,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C229,100n,0201,candidate,11,5.16801,-4.23901,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C230,100n,0201,candidate,11,1.9544,-1.651,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C231,100n,0201,candidate,11,3.9262,2.26068,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C232,100n,0201,candidate,11,0.659,-1.65103,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C233,100n,0201,candidate,11,2.29781,1.93319,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C234,100n,0201,candidate,11,3.2925,2.25961,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C235,100n,0201,candidate,11,2.24701,2.61899,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C236,100n,0201,candidate,11,-0.0014,-1.651,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C237,100n,0201,candidate,11,2.29781,-3.88341,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C238,100n,0201,candidate,11,0.97701,3.88899,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C239,100n,0201,candidate,11,-2.92141,-3.23947,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C240,100n,0201,candidate,11,-1.9412,-3.58135,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C241,100n,0201,candidate,11,5.52643,0.635,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C242,100n,0201,candidate,11,3.2498,-2.26055,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C243,100n,0201,candidate,11,2.61299,-1.64191,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C244,100n,0201,candidate,11,3.2244,-0.99065,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C245,100n,0201,candidate,11,4.93811,-0.63731,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C246,100n,0201,candidate,11,0.31661,2.77139,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C247,100n,0201,candidate,11,2.23375,-0.6604,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C248,100n,0201,candidate,11,0.31661,1.29819,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C249,100n,0201,candidate,11,-1.51219,1.22199,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C250,100n,0201,candidate,11,-2.95999,-3.88341,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C251,100n,0201,candidate,11,-0.29299,3.91439,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C252,100n,0201,candidate,11,-1.30899,-4.18821,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C253,100n,0201,candidate,11,0.675,4.8514,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C254,100n,0201,candidate,11,-0.6204,-4.21645,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C255,100n,0201,candidate,11,-4.52689,-2.32489,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C256,100n,0201,candidate,11,-2.58049,-1.62179,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C257,100n,0201,candidate,11,1.97289,-2.97,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C258,100n,0201,candidate,11,0.92621,1.95859,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C259,100n,0201,candidate,11,-0.95339,3.25399,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C260,100n,0201,candidate,11,-10.70699,1.52679,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C261,100n,0201,candidate,11,-0.64049,-5.53621,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C262,100n,0201,candidate,11,-0.65108,-2.9401,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C263,100n,0201,candidate,11,0.31661,3.33019,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C264,100n,0201,candidate,11,1.18021,2.92379,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C265,100n,0201,candidate,11,-1.28131,-2.88971,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C266,100n,0201,candidate,11,2.60261,0.30759,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C267,100n,0201,candidate,11,0.28889,-5.21211,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C268,100n,0201,candidate,11,-4.51981,-4.90779,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C269,100n,0201,candidate,11,3.5752,-3.24,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C270,100n,0201,candidate,11,4.22821,3.25399,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C271,100n,0201,candidate,11,-20.20659,5.20979,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C272,100n,0201,candidate,11,-10.70699,5.79399,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C273,100n,0201,candidate,11,-14.54239,7.11479,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C274,100n,0201,candidate,11,-4.52359,0.2924,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C275,100n,0201,candidate,11,3.90761,-4.22481,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C276,100n,0201,candidate,11,-5.06819,5.53999,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C277,100n,0201,candidate,11,-12.38339,1.37439,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C278,100n,0201,candidate,11,-4.21811,-0.65049,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C279,100n,0201,candidate,11,-3.8716,1.60929,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C280,100n,0201,candidate,11,-0.95339,2.74599,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C281,100n,0201,candidate,11,-20.05419,-4.69621,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C282,100n,0201,candidate,11,-18.73339,7.08939,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C283,100n,0201,candidate,11,5.52361,-1.29261,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C284,100n,0201,candidate,11,-2.2539,-4.54149,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C285,100n,0201,candidate,11,-4.20871,-1.3015,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C286,100n,0201,candidate,11,-12.40879,6.58139,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C287,100n,0201,candidate,11,4.86321,3.88899,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C288,100n,0201,candidate,11,-2.88379,-5.17881,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C289,100n,0201,candidate,11,-3.8713,0.29741,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C290,100n,0201,candidate,11,0.01181,-2.94361,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C291,100n,0201,candidate,11,5.53252,1.32839,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C292,100n,0201,candidate,11,5.19341,2.89839,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C293,100n,0201,candidate,11,4.60921,2.26339,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C294,100n,0201,candidate,11,-0.9092,-1.3063,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C295,100n,0201,candidate,11,-0.93666,-1.9954,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C296,100n,0201,candidate,11,4.71081,0.91719,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C297,100n,0201,candidate,11,1.76441,3.63499,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C298,100n,0201,candidate,11,-2.9793,0.04089,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C299,100n,0201,candidate,11,-2.881,-0.6604,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C300,100n,0201,candidate,11,-3.19009,1.61211,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C301,100n,0201,candidate,11,-2.9478,0.635,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C302,100n,0201,candidate,11,-17.81899,3.91439,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C303,100n,0201,candidate,11,0.36969,-0.65019,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C304,100n,0201,candidate,11,-10.68159,4.24459,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C305,100n,0201,candidate,11,-20.28279,-3.29921,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C306,100n,0201,candidate,11,-0.92799,-0.75921,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C307,100n,0201,candidate,11,-1.58151,0.05509,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C308,100n,0201,candidate,11,-1.9415,-2.19959,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C309,100n,0201,candidate,11,1.63741,-4.54381,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C310,100n,0201,candidate,11,5.54489,-1.9431,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C311,100n,0201,candidate,11,-20.30819,1.90779,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C312,100n,0201,candidate,11,-13.09459,7.64819,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C313,100n,0201,candidate,11,-16.24419,7.16559,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C314,100n,0201,candidate,11,-20.28279,-0.70841,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C315,100n,0201,candidate,11,-12.43419,-6.60121,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C316,100n,0201,candidate,11,4.45681,-2.28321,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C317,100n,0201,candidate,11,3.6217,1.32611,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C318,100n,0201,candidate,11,1.3194,-1.016,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C319,100n,0201,candidate,11,-1.94981,-0.99469,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C320,100n,0201,candidate,11,-1.58151,0.635,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C321,100n,0201,candidate,11,0.59601,0.33299,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C323,100n,0201,candidate,11,-2.68059,1.60299,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C324,100n,0201,candidate,11,-1.9204,2.9116,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C325,100n,0201,candidate,11,-2.92141,-2.5974,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C326,100n,0201,candidate,11,-2.85839,2.59359,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C327,100n,0201,candidate,11,-0.62319,0.91719,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C328,100n,0201,candidate,11,-11.21499,-4.54381,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C329,100n,0201,candidate,11,-18.70799,-0.65761,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C330,100n,0201,candidate,11,-4.56019,3.58419,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C331,100n,0201,candidate,11,-20.28279,-2.00381,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C332,100n,0201,candidate,11,-14.54239,-1.95301,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C333,100n,0201,candidate,11,-3.89979,2.92379,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C334,100n,0201,candidate,11,-10.60539,-0.98781,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C335,100n,0201,candidate,11,-18.68259,-6.49961,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C336,100n,0201,candidate,11,-5.19519,0.94259,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C337,100n,0201,candidate,11,5.52643,1.9558,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C338,100n,0201,candidate,11,0.0146,-4.2164,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C339,100n,0201,candidate,11,0.67221,-2.89281,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C340,100n,0201,candidate,11,3.26301,-4.21361,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C341,100n,0201,candidate,11,4.20281,-1.29261,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C342,100n,0201,candidate,11,3.16141,0.35839,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C343,100n,0201,candidate,11,-4.56019,-3.55321,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C344,100n,0201,candidate,11,-5.19519,-5.50901,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C345,100n,0201,candidate,11,-18.30159,0.94259,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C346,100n,0201,candidate,11,-4.5317,1.64079,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C347,100n,0201,candidate,11,0.67221,-4.21361,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C348,100n,0201,candidate,11,-3.87439,4.21919,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C349,100n,0201,candidate,11,-12.35799,-0.75921,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C350,100n,0201,candidate,11,4.55841,-4.79781,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C351,100n,0201,candidate,11,-3.8856,-2.31981,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C352,100n,0201,candidate,11,1.76441,1.32359,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C353,100n,0201,candidate,11,1.58661,-5.17881,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C354,100n,0201,candidate,11,3.74561,4.57479,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C355,100n,0201,candidate,11,0.08801,0.33299,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C356,100n,0201,candidate,11,4.40601,-3.29921,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C357,100n,0201,candidate,11,1.96761,4.82879,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C359,100n,0201,candidate,11,-4.83959,2.61899,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C360,100n,0201,candidate,11,2.95821,3.25399,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C361,100n,0201,candidate,11,-0.31839,4.54939,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C362,100n,0201,candidate,11,-1.58839,4.39699,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C363,100n,0201,candidate,11,-1.58839,3.91439,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C364,100n,0201,candidate,11,-3.56959,-4.54381,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C365,100n,0201,candidate,11,-2.70599,7.31799,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C366,100n,0201,candidate,11,-3.59499,5.33679,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C367,100n,0201,candidate,11,0.01181,6.32739,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C368,100n,0201,candidate,11,-2.90919,6.50519,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C369,100n,0201,candidate,11,-2.42659,5.18439,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C370,100n,0201,candidate,11,-2.32499,5.84479,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C371,100n,0201,candidate,11,-2.55359,3.60959,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C372,100n,0201,candidate,11,-0.52159,5.51459,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C373,100n,0201,candidate,11,5.82841,2.87299,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C374,100n,0201,candidate,11,-2.88379,4.54939,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C376,100n,0201,candidate,11,6.51421,0.92941,270,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C377,100n,0201,candidate,11,6.51421,2.23799,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C378,100n,0201,candidate,11,4.93941,0.00279,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C379,100n,0201,candidate,11,6.16371,-2.58239,180,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C380,100n,0201,candidate,11,3.59321,3.91439,0,0.6,0.3,0.31,reflow
+PCB_CPU_Core,CPU,C381,100n,0201,candidate,11,-6.46519,-1.01321,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C383,100n,0201,candidate,11,-13.72959,-7.97281,90,0.3,0.6,0.31,reflow
+PCB_CPU_Core,CPU,C384,1u,0402,candidate,11,3.94881,-0.02261,270,0.5,1.0,0.48,reflow
+PCB_CPU_Core,CPU,C385,1u,0402,candidate,11,-18.70799,-3.24841,90,0.5,1.0,0.48,reflow
+PCB_CPU_Core,CPU,C386,1u,0402,candidate,11,-12.30719,-2.68961,90,0.5,1.0,0.48,reflow
+PCB_CPU_Core,CPU,C387,1u,0402,candidate,11,-13.42479,-3.27381,270,0.5,1.0,0.48,reflow
+PCB_CPU_Core,CPU,C388,1u,0402,candidate,11,-9.94499,-2.89281,90,0.5,1.0,0.48,reflow
+PCB_CPU_Core,CPU,C389,1u,0402,candidate,11,-6.00799,-5.30581,270,0.5,1.0,0.48,reflow
+PCB_CPU_Core,CPU,C390,1u,0402,candidate,11,-18.63179,3.88899,270,0.5,1.0,0.48,reflow
+PCB_CPU_Core,CPU,C391,1u,0402,candidate,11,-11.77379,4.44779,90,0.5,1.0,0.48,reflow
+PCB_CPU_Core,CPU,C392,1u,0402,candidate,11,-0.59779,2.00939,180,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C393,1u,0402,candidate,11,-2.15,10.63,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C394,1u,0402,candidate,11,-2.15,11.48,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C395,100n,0402,candidate,11,-2.15,12.33,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C396,100n,0402,candidate,11,-2.15,13.18,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C397,1u,0402,candidate,11,-0.369,10.63,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C398,1u,0402,candidate,11,-0.369,11.48,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C399,100n,0402,candidate,11,-0.369,12.33,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C400,100n,0402,candidate,11,-0.369,13.18,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C401,1u,0402,candidate,11,1.412,10.63,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C402,1u,0402,candidate,11,1.412,11.48,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C403,100n,0402,candidate,11,1.412,12.33,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C404,100n,0402,candidate,11,1.412,13.18,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C405,1u,0402,candidate,11,3.193,10.63,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C406,1u,0402,candidate,11,3.193,11.48,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C407,100n,0402,candidate,11,3.193,12.33,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C408,100n,0402,candidate,11,3.193,13.18,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C409,1u,0402,candidate,11,4.974,10.63,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C410,1u,0402,candidate,11,4.974,11.48,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C411,100n,0402,candidate,11,4.974,12.33,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C412,100n,0402,candidate,11,4.974,13.18,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C413,1u,0402,candidate,11,6.755,10.63,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C414,1u,0402,candidate,11,6.755,11.48,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C415,100n,0402,candidate,11,6.755,12.33,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C416,100n,0402,candidate,11,6.755,13.18,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R129,4k7,0402,candidate,0,5.58,-11.88,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R130,4k7,0402,candidate,0,5.58,-12.92,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R131,4k7,0402,candidate,0,5.58,-13.96,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R132,4k7,0402,candidate,0,5.58,-15.0,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R133,4k7,0402,candidate,0,5.58,-16.04,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R134,4k7,0402,candidate,0,5.58,-17.08,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R135,4k7,0402,candidate,0,5.58,-18.12,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R136,4k7,0402,candidate,0,5.58,-19.16,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R137,22R,0402,candidate,0,-21.75,-13.14,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R138,22R,0402,candidate,0,-21.75,-14.31,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R139,22R,0402,candidate,0,-21.75,-15.48,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R140,10k,0402,candidate,0,-27.83,-1.3,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R141,10k,0402,candidate,0,-27.83,-2.51,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R142,10k,0402,candidate,0,-27.83,-3.72,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R143,10k,0402,candidate,0,-27.83,-4.93,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R144,10k,0402,candidate,0,-27.83,-6.14,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,TPX,V5,TP,candidate,0,-23.0,-5.2,0,0.77,0.77,0.012,no solder
+PCB_CPU_Core,CPU,U11,18,DBV,candidate,0,-24.33,-17.31,0,1.6,2.92,1.22,reflow
+PCB_CPU_Core,CPU,C417,1u,0402,candidate,0,-27.98,-17.26,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C418,1u,0402,candidate,0,-20.55,-17.26,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R145,150k,0402,candidate,0,-25.0,-20.28,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R146,15k,0402,candidate,0,-25.0,-21.27,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,C419,10n,0402,candidate,0,-25.0,-22.37,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R147,150k,0402,candidate,0,-22.0,-20.28,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R148,15k,0402,candidate,0,-22.0,-21.27,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,C420,10n,0402,candidate,0,-22.0,-22.37,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C421,4u7,0402,candidate,0,-21.74,-6.75,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,C422,22u,0805,candidate,0,-24.48,-7.3,0,2.0,1.25,1.21,reflow
+PCB_CPU_Core,CPU,C423,4u7,0402,candidate,0,-21.74,-7.77,0,1.0,0.5,0.48,reflow
+PCB_CPU_Core,CPU,R149,10k,0402,candidate,0,12.1,11.07,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R150,10k,0402,candidate,0,16.1,11.07,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R151,10k,0402,candidate,0,18.17,11.07,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R152,10k,0402,candidate,0,20.24,11.07,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R153,10k,0402,candidate,0,22.31,11.07,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R154,10k,0402,candidate,0,24.38,11.07,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R155,100k,0402,candidate,0,10.32,-13.18,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R156,100k,0402,candidate,0,10.32,-14.3,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R157,100k,0402,candidate,0,10.32,-15.42,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,R158,100k,0402,candidate,0,10.32,-16.54,0,1.0,0.5,0.38,reflow
+PCB_CPU_Core,CPU,U1,X5,X5,candidate,0,1.31,0.0,0,16,16,1.21,BGA envelope
+PCB_ISP_Core,ISP,U4,ACT88760,ACT88760,candidate,0,17.0,0.5,0,3.85,3.85,0.62,reflow
+PCB_ISP_Core,ISP,L101,1uH,L2518,candidate,0,12.9,1.89,180,2.5,2.0,1.12,reflow
+PCB_ISP_Core,ISP,C101,22u,0603,candidate,0,10.0,1.26,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C102,100n,0603,candidate,0,10.0,2.495,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,L102,1uH,L2518,candidate,0,12.9,-0.85,180,2.5,2.0,1.12,reflow
+PCB_ISP_Core,ISP,C103,22u,0603,candidate,0,10.0,-1.48,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C104,100n,0603,candidate,0,10.0,-0.245,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,L103,1uH,L2518,candidate,0,21.1,1.89,0,2.5,2.0,1.12,reflow
+PCB_ISP_Core,ISP,C105,22u,0603,candidate,0,24.0,1.26,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C106,100n,0603,candidate,0,24.0,2.495,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,L104,1uH,L2518,candidate,0,21.1,-0.85,0,2.5,2.0,1.12,reflow
+PCB_ISP_Core,ISP,C107,22u,0603,candidate,0,24.0,-1.48,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C108,100n,0603,candidate,0,24.0,-0.245,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,L105,1uH,L2518,candidate,0,14.417,-4.15,270,2.0,2.5,1.12,reflow
+PCB_ISP_Core,ISP,C109,22u,0603,candidate,0,14.417,-7.98,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C110,100n,0603,candidate,0,14.417,-6.699,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,L106,1uH,L2518,candidate,0,19.583,-4.15,270,2.0,2.5,1.12,reflow
+PCB_ISP_Core,ISP,C111,22u,0603,candidate,0,19.583,-7.98,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C112,100n,0603,candidate,0,19.583,-6.699,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,L107,1uH,L2518,candidate,0,17.0,-4.15,270,2.0,2.5,1.12,reflow
+PCB_ISP_Core,ISP,C113,22u,0603,candidate,0,17.0,-7.98,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C114,100n,0603,candidate,0,17.0,-6.699,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C115,4u7,0402,candidate,0,11.81,3.62,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C116,100n,0402,candidate,0,11.81,4.47,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C117,4u7,0402,candidate,0,13.88,3.62,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C118,100n,0402,candidate,0,13.88,4.47,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C119,4u7,0402,candidate,0,15.95,3.62,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C120,100n,0402,candidate,0,15.95,4.47,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C121,4u7,0402,candidate,0,18.02,3.62,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C122,100n,0402,candidate,0,18.02,4.47,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C123,4u7,0402,candidate,0,20.09,3.62,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C124,100n,0402,candidate,0,20.09,4.47,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C125,4u7,0402,candidate,0,22.16,3.62,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C126,100n,0402,candidate,0,22.16,4.47,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C127,100n,0402,candidate,0,24.0,3.62,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C128,1u,0402,candidate,0,24.0,4.47,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C129,4u7,0402,candidate,11,11.0,-1.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C130,100n,0402,candidate,11,11.0,-0.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C131,10u,0402,candidate,11,11.0,0.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C132,100n,0402,candidate,11,11.0,1.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C133,4u7,0402,candidate,11,13.0,-1.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C134,100n,0402,candidate,11,13.0,-0.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C135,10u,0402,candidate,11,13.0,0.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C136,100n,0402,candidate,11,13.0,1.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C137,4u7,0402,candidate,11,15.0,-1.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C138,100n,0402,candidate,11,15.0,-0.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C139,10u,0402,candidate,11,15.0,0.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C140,100n,0402,candidate,11,15.0,1.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C141,4u7,0402,candidate,11,17.0,-1.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C142,100n,0402,candidate,11,17.0,-0.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C143,10u,0402,candidate,11,17.0,0.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C144,100n,0402,candidate,11,17.0,1.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C145,4u7,0402,candidate,11,19.0,-1.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C146,100n,0402,candidate,11,19.0,-0.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C147,10u,0402,candidate,11,19.0,0.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C148,100n,0402,candidate,11,19.0,1.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C149,4u7,0402,candidate,11,21.0,-1.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C150,100n,0402,candidate,11,21.0,-0.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C151,10u,0402,candidate,11,21.0,0.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C152,100n,0402,candidate,11,21.0,1.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C153,4u7,0402,candidate,11,23.0,-1.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C154,100n,0402,candidate,11,23.0,-0.85,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C155,10u,0402,candidate,11,23.0,0.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C156,100n,0402,candidate,11,23.0,1.15,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,U2,LPDDR5,LP5,candidate,0,-13.69,-1.95,0,12.4,15.0,1.29,reflow
+PCB_ISP_Core,ISP,R101,240R,0402,candidate,0,-21.56,2.39,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,U3,25N02,W25N,candidate,0,16.0,15.0,0,8.0,6.0,0.75,reflow
+PCB_ISP_Core,ISP,C157,100n,0402,candidate,0,22.14,16.97,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C158,1u,0402,candidate,0,22.14,17.82,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,R102,10k,0402,candidate,0,13.3,10.94,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R103,10k,0402,candidate,0,15.78,10.94,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R104,10k,0402,candidate,0,18.26,10.94,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,JF,27P,ZIF,candidate,0,0.0,-27.37,180,13.700000000000001,3.85,1.15,reflow
+PCB_ISP_Core,ISP,JX,28P,ZIF,candidate,0,3.71,12.38,0,14.100000000000001,3.85,1.15,reflow
+PCB_ISP_Core,ISP,U5,42670,ICM42670,candidate,0,16.0,-18.67,0,3.0,2.5,0.76,reflow
+PCB_ISP_Core,ISP,C159,100n,0402,candidate,0,19.1,-19.1,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C160,2u2,0402,candidate,0,19.1,-18.25,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C161,100n,0402,candidate,0,12.82,-19.1,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C162,100n,0402,candidate,0,12.82,-18.25,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,R105,10k,0402,candidate,0,16.0,-21.47,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,Y1,24M,XTAL,candidate,0,7.62,-9.9,0,2.52,2.0,0.77,reflow
+PCB_ISP_Core,ISP,C163,12p,0402,candidate,0,10.25,-10.38,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C164,12p,0402,candidate,0,10.25,-9.53,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C165,100n,0402,candidate,0,-1.18,-11.44,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C166,100n,0402,candidate,0,1.066,-11.44,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C167,100n,0402,candidate,0,3.312,-11.44,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,R106,2k2,0402,candidate,0,6.75,-15.52,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R107,2k2,0402,candidate,0,6.75,-16.63,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R108,2k2,0402,candidate,0,6.75,-17.74,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R109,2k2,0402,candidate,0,6.75,-18.85,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,JS,microSD,SD,candidate,0,0.0,22.95,0,14.6,13.7,1.89,reflow
+PCB_ISP_Core,ISP,R110,47k,0402,candidate,0,9.02,18.2,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R111,47k,0402,candidate,0,9.02,19.416,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R112,47k,0402,candidate,0,9.02,20.632,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R113,33R,0402,candidate,0,9.02,23.064,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R114,47k,0402,candidate,0,9.02,25.496,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R115,47k,0402,candidate,0,9.02,26.712,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,C168,100n,0402,candidate,0,11.24,23.11,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,C169,10u,0402,candidate,0,11.24,23.96,0,1.0,0.5,0.48,reflow
+PCB_ISP_Core,ISP,TP1,DV_1V2,TP,candidate,11,-20.25,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP2,AV_2V8,TP,candidate,11,-17.75,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP3,CAM_1V8,TP,candidate,11,-15.25,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP4,ISP_IO,TP,candidate,11,-12.75,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP5,HEAD_5V,TP,candidate,11,-10.25,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP6,HEAD_3V3,TP,candidate,11,-7.75,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP7,GND,TP,candidate,11,-5.25,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP8,A3_EN,TP,candidate,11,-2.75,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP9,ISP_OK,TP,candidate,11,-0.25,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP10,IM_INT,TP,candidate,11,2.25,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP11,A3_FSYNC,TP,candidate,11,4.75,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP12,FCLK,TP,candidate,11,7.25,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP13,CARD_DET,TP,candidate,11,9.75,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP14,X_TX,TP,candidate,11,12.25,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP15,X_RX,TP,candidate,11,14.75,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,TP16,A3_NRST,TP,candidate,11,17.25,12.62,0,0.77,0.77,0.012,no solder
+PCB_ISP_Core,ISP,C170,100n,0201,candidate,11,-15.69,5.05,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C171,100n,0201,candidate,11,-11.69,5.05,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C172,100n,0201,candidate,11,-19.29,1.9,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C173,100n,0201,candidate,11,-17.69,1.9,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C174,100n,0201,candidate,11,-9.69,1.9,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C175,100n,0201,candidate,11,-8.09,1.9,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C176,100n,0201,candidate,11,-18.49,1.2,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C177,100n,0201,candidate,11,-8.89,1.2,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C178,100n,0201,candidate,11,-18.09,0.15,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C179,100n,0201,candidate,11,-18.09,-0.55,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C180,100n,0201,candidate,11,-9.29,-0.55,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C181,100n,0201,candidate,11,-18.09,-3.35,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C182,100n,0201,candidate,11,-9.29,-3.35,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C183,100n,0201,candidate,11,-9.29,-4.05,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C184,100n,0201,candidate,11,-18.49,-5.1,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C185,100n,0201,candidate,11,-8.89,-5.1,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C186,100n,0201,candidate,11,-19.29,-5.8,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C187,100n,0201,candidate,11,-17.69,-5.1,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C188,100n,0201,candidate,11,-9.69,-5.1,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C189,100n,0201,candidate,11,-8.09,-5.8,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C190,100n,0201,candidate,11,-15.69,-8.95,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C191,100n,0201,candidate,11,-11.69,-8.95,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C192,100n,0201,candidate,11,-13.69,4.7,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C193,100n,0201,candidate,11,-14.49,3.3,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C194,100n,0201,candidate,11,-12.89,3.3,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C195,100n,0201,candidate,11,-13.69,3.3,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C196,100n,0201,candidate,11,-14.09,2.25,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C197,100n,0201,candidate,11,-14.49,1.2,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C198,100n,0201,candidate,11,-12.89,1.2,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C199,100n,0201,candidate,11,-10.89,-0.55,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C200,100n,0201,candidate,11,-19.29,-0.9,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C201,100n,0201,candidate,11,-18.49,-1.6,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C202,100n,0201,candidate,11,-17.69,-1.6,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C203,100n,0201,candidate,11,-16.89,-1.6,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C204,100n,0201,candidate,11,-16.09,-1.6,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C205,100n,0201,candidate,11,-14.89,-1.25,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C206,100n,0201,candidate,11,-12.09,-0.9,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C207,100n,0201,candidate,11,-11.29,-1.6,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C208,100n,0201,candidate,11,-10.49,-1.6,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C209,100n,0201,candidate,11,-9.69,-1.6,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C210,100n,0201,candidate,11,-8.89,-1.6,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C211,100n,0201,candidate,11,-8.09,-0.9,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C212,100n,0201,candidate,11,-14.49,-2.3,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C213,100n,0201,candidate,11,-13.69,-1.6,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C214,100n,0201,candidate,11,-12.89,-1.6,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C215,100n,0201,candidate,11,-19.29,-2.3,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C216,100n,0201,candidate,11,-16.89,-3.0,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C217,100n,0201,candidate,11,-15.29,-3.0,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C218,100n,0201,candidate,11,-12.09,-3.0,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C219,100n,0201,candidate,11,-10.49,-3.0,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C220,100n,0201,candidate,11,-8.09,-2.3,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C221,100n,0201,candidate,11,-14.49,-5.1,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C222,100n,0201,candidate,11,-12.89,-5.1,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C223,100n,0201,candidate,11,-14.49,-6.5,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C224,100n,0201,candidate,11,-12.89,-6.5,270,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C225,100n,0201,candidate,11,-13.69,-6.5,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C226,100n,0201,candidate,11,-14.09,-7.55,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C227,100n,0201,candidate,11,-14.09,-8.25,180,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C228,100n,0201,candidate,11,-4.77,-4.5,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C229,100n,0201,candidate,11,-4.77,-3.869,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C230,100n,0201,candidate,11,-4.77,-3.238,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C231,100n,0201,candidate,11,-4.77,-2.607,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C232,100n,0201,candidate,11,-4.77,-1.976,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C233,100n,0201,candidate,11,-4.77,-1.345,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C234,100n,0201,candidate,11,-4.77,-0.714,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C235,100n,0201,candidate,11,-4.77,-0.083,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C236,100n,0201,candidate,11,-4.77,0.548,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C237,100n,0201,candidate,11,-4.77,1.179,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C238,100n,0201,candidate,11,-4.77,1.81,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C239,100n,0201,candidate,11,-4.77,2.441,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C240,100n,0201,candidate,11,-4.77,3.072,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C241,100n,0201,candidate,11,-4.77,3.703,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C242,100n,0201,candidate,11,-3.43,-5.1,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C243,100n,0201,candidate,11,-3.43,-4.47,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C244,100n,0201,candidate,11,-3.43,-3.84,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C245,100n,0201,candidate,11,-3.43,-3.21,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C246,100n,0201,candidate,11,-3.43,-2.58,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C247,100n,0201,candidate,11,-3.43,-1.95,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C248,100n,0201,candidate,11,-3.43,-1.32,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C249,100n,0201,candidate,11,-3.43,-0.69,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C250,100n,0201,candidate,11,-3.43,-0.06,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C251,100n,0201,candidate,11,-2.17,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C252,100n,0201,candidate,11,-1.5,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C253,100n,0201,candidate,11,-0.83,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C254,100n,0201,candidate,11,-0.16,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C255,100n,0201,candidate,11,0.51,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C256,100n,0201,candidate,11,1.18,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C257,100n,0201,candidate,11,1.85,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C258,100n,0201,candidate,11,2.52,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C259,100n,0201,candidate,11,3.19,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C260,100n,0201,candidate,11,3.86,-4.42,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C261,100n,0201,candidate,11,-2.17,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C262,100n,0201,candidate,11,-1.5,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C263,100n,0201,candidate,11,-0.83,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C264,100n,0201,candidate,11,-0.16,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C265,100n,0201,candidate,11,0.51,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C266,100n,0201,candidate,11,1.18,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C267,100n,0201,candidate,11,1.85,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C268,100n,0201,candidate,11,2.52,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C269,100n,0201,candidate,11,3.19,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C270,100n,0201,candidate,11,3.86,-3.01,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C271,100n,0201,candidate,11,-2.17,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C272,100n,0201,candidate,11,-1.5,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C273,100n,0201,candidate,11,-0.83,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C274,100n,0201,candidate,11,-0.16,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C275,100n,0201,candidate,11,0.51,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C276,100n,0201,candidate,11,1.18,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C277,100n,0201,candidate,11,1.85,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C278,100n,0201,candidate,11,2.52,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C279,100n,0201,candidate,11,3.19,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C280,100n,0201,candidate,11,3.86,4.14,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C281,100n,0201,candidate,11,-2.17,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C282,100n,0201,candidate,11,-1.5,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C283,100n,0201,candidate,11,-0.83,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C284,100n,0201,candidate,11,-0.16,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C285,100n,0201,candidate,11,0.51,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C286,100n,0201,candidate,11,1.18,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C287,100n,0201,candidate,11,1.85,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C288,100n,0201,candidate,11,2.52,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C289,100n,0201,candidate,11,3.19,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C290,100n,0201,candidate,11,3.86,2.81,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C291,100n,0201,candidate,11,4.11,-1.65,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C292,100n,0201,candidate,11,4.11,-1.045,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C293,100n,0201,candidate,11,4.11,-0.44,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C294,100n,0201,candidate,11,4.11,0.165,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C295,100n,0201,candidate,11,4.11,0.77,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C296,100n,0201,candidate,11,4.11,1.375,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C297,100n,0201,candidate,11,4.11,1.98,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C298,100n,0201,candidate,11,2.65,-1.65,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C299,100n,0201,candidate,11,2.65,-1.045,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C300,100n,0201,candidate,11,2.65,-0.44,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C301,100n,0201,candidate,11,2.65,0.165,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C302,100n,0201,candidate,11,2.65,0.77,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C303,100n,0201,candidate,11,2.65,1.375,0,0.6,0.3,0.31,reflow
+PCB_ISP_Core,ISP,C304,100n,0201,candidate,11,-1.09,-1.57,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C305,100n,0201,candidate,11,-0.18,-1.57,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C306,100n,0201,candidate,11,0.73,-1.57,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C307,100n,0201,candidate,11,1.64,-1.57,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C308,100n,0201,candidate,11,-1.09,0.02,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C309,100n,0201,candidate,11,-0.18,0.02,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C310,100n,0201,candidate,11,0.73,0.02,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C311,100n,0201,candidate,11,1.64,0.02,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C312,100n,0201,candidate,11,-1.09,1.58,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C313,100n,0201,candidate,11,-0.18,1.58,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C314,100n,0201,candidate,11,0.73,1.58,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C315,100n,0201,candidate,11,1.64,1.58,90,0.3,0.6,0.31,reflow
+PCB_ISP_Core,ISP,C316,4u7,0603,candidate,0,-20.6,8.27,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C317,4u7,0603,candidate,0,-20.6,9.5,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C318,4u7,0603,candidate,0,-20.6,10.73,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C319,4u7,0603,candidate,0,-18.084,8.27,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C320,4u7,0603,candidate,0,-18.084,9.5,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C321,4u7,0603,candidate,0,-18.084,10.73,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C322,4u7,0603,candidate,0,-15.568,8.27,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C323,4u7,0603,candidate,0,-15.568,9.5,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C324,4u7,0603,candidate,0,-15.568,10.73,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C325,4u7,0603,candidate,0,-13.052,8.27,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C326,4u7,0603,candidate,0,-13.052,9.5,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C327,4u7,0603,candidate,0,-13.052,10.73,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C328,4u7,0603,candidate,0,-10.536,8.27,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C329,4u7,0603,candidate,0,-10.536,9.5,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C330,4u7,0603,candidate,0,-10.536,10.73,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C331,4u7,0603,candidate,0,-8.02,8.27,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C332,4u7,0603,candidate,0,-8.02,9.5,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C333,4u7,0603,candidate,0,-8.02,10.73,0,1.6,0.8,0.77,reflow
+PCB_ISP_Core,ISP,C334,10u,0805,candidate,0,-25.23,-16.81,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C335,10u,0805,candidate,0,-25.23,-15.19,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C336,10u,0805,candidate,0,-25.23,-13.57,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C337,10u,0805,candidate,0,-25.23,-11.95,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C338,10u,0805,candidate,0,-22.36,-16.81,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C339,10u,0805,candidate,0,-22.36,-15.19,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C340,10u,0805,candidate,0,-22.36,-13.57,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C341,10u,0805,candidate,0,-22.36,-11.95,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C342,10u,0805,candidate,0,-19.49,-16.81,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C343,10u,0805,candidate,0,-19.49,-15.19,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C344,10u,0805,candidate,0,-19.49,-13.57,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C345,10u,0805,candidate,0,-19.49,-11.95,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C346,10u,0805,candidate,0,-16.62,-16.81,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C347,10u,0805,candidate,0,-16.62,-15.19,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C348,10u,0805,candidate,0,-16.62,-13.57,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,C349,10u,0805,candidate,0,-16.62,-11.95,0,2.0,1.25,1.21,reflow
+PCB_ISP_Core,ISP,R116,22R,0402,candidate,0,-7.9,-15.51,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R117,22R,0402,candidate,0,-7.9,-17.02,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R118,22R,0402,candidate,0,-7.9,-18.53,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,R119,22R,0402,candidate,0,-7.9,-20.04,0,1.0,0.5,0.38,reflow
+PCB_ISP_Core,ISP,U1,A350,A350,candidate,0,0.0,-0.3,0,9,10,1.14,BGA envelope
+PCB_Sensor_Core,Sensor,U1,OV50H,OV50H,candidate,0,0.0,0.0,0,10.94,8.48,0.15,die attach
+PCB_Sensor_Core,Sensor,JF,27P,ZIF,candidate,7,0.0,1.27,180,13.700000000000001,3.85,1.15,reflow
+PCB_Sensor_Core,Sensor,C101,1u,0402,candidate,0,-5.84,-8.72,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C102,1u,0402,candidate,0,-3.9,-8.72,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C103,1u,0402,candidate,0,-1.96,-8.72,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C104,1u,0402,candidate,0,-0.02,-8.72,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C105,1u,0402,candidate,0,1.92,-8.72,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C106,1u,0402,candidate,0,3.86,-8.72,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C107,1u,0402,candidate,0,5.8,-8.72,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C108,100n,0402,candidate,7,-5.69,5.49,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C109,100n,0402,candidate,7,-3.763,5.49,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C110,100n,0402,candidate,7,-1.836,5.49,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C111,100n,0402,candidate,7,0.091,5.49,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C112,100n,0402,candidate,7,2.018,5.49,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C113,100n,0402,candidate,7,3.945,5.49,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C114,100n,0402,candidate,7,5.872,5.49,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C115,100n,0402,candidate,0,-5.84,-7.7,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C116,100n,0402,candidate,0,-3.9,-7.7,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C117,100n,0402,candidate,0,-1.96,-7.7,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C118,100n,0402,candidate,0,-0.02,-7.7,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C119,100n,0402,candidate,0,1.92,-7.7,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C120,100n,0402,candidate,0,3.86,-7.7,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C121,100n,0402,candidate,0,5.8,-7.7,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C122,100n,0402,candidate,7,-5.69,6.589,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C123,100n,0402,candidate,7,-3.763,6.589,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C124,100n,0402,candidate,7,-1.836,6.589,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C125,100n,0402,candidate,7,0.091,6.589,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C126,100n,0402,candidate,7,2.018,6.589,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C127,100n,0402,candidate,7,3.945,6.589,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C128,100n,0402,candidate,7,5.872,6.589,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C129,1u,0402,candidate,0,-5.84,-6.68,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C130,1u,0402,candidate,0,-3.9,-6.68,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C131,1u,0402,candidate,0,-1.96,-6.68,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C132,1u,0402,candidate,0,-0.02,-6.68,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C133,1u,0402,candidate,0,1.92,-6.68,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C134,1u,0402,candidate,0,3.86,-6.68,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C135,1u,0402,candidate,0,5.8,-6.68,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C136,100n,0402,candidate,7,-5.69,7.688,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C137,100n,0402,candidate,7,-3.763,7.688,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C138,100n,0402,candidate,7,-1.836,7.688,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C139,100n,0402,candidate,7,0.091,7.688,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C140,100n,0402,candidate,7,2.018,7.688,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C141,100n,0402,candidate,7,3.945,7.688,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C142,100n,0402,candidate,7,5.872,7.688,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C143,100n,0402,candidate,7,-8.88,-5.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C144,100n,0402,candidate,7,-8.88,-4.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C145,100n,0402,candidate,7,-8.88,-3.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C146,100n,0402,candidate,7,-8.88,-2.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C147,100n,0402,candidate,7,-8.88,-1.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C148,100n,0402,candidate,7,-8.88,-0.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C149,100n,0402,candidate,7,-8.88,0.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C150,100n,0402,candidate,7,-8.88,1.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C151,100n,0402,candidate,7,-8.88,2.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C152,100n,0402,candidate,7,-8.88,3.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C153,100n,0402,candidate,7,-8.88,4.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C154,100n,0402,candidate,7,-8.88,5.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C155,100n,0402,candidate,7,8.88,-5.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C156,100n,0402,candidate,7,8.88,-4.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C157,100n,0402,candidate,7,8.88,-3.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C158,100n,0402,candidate,7,8.88,-2.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C159,100n,0402,candidate,7,8.88,-1.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C160,100n,0402,candidate,7,8.88,-0.46,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C161,100n,0402,candidate,7,8.88,0.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C162,100n,0402,candidate,7,8.88,1.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C163,100n,0402,candidate,7,8.88,2.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C164,100n,0402,candidate,7,8.88,3.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C165,100n,0402,candidate,7,8.88,4.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,C166,100n,0402,candidate,7,8.88,5.54,0,1.0,0.5,0.48,reflow
+PCB_Sensor_Core,Sensor,TP0,CAM_1V8,TP,candidate,7,-6.35,-7.21,0,0.77,0.77,0.012,no solder
+PCB_Sensor_Core,Sensor,TP1,DV_1V2,TP,candidate,7,-4.77,-7.21,0,0.77,0.77,0.012,no solder
+PCB_Sensor_Core,Sensor,TP2,AV_2V8,TP,candidate,7,-3.19,-7.21,0,0.77,0.77,0.012,no solder
+PCB_Sensor_Core,Sensor,TP3,STROBE,TP,candidate,7,-1.61,-7.21,0,0.77,0.77,0.012,no solder
+PCB_Sensor_Core,Sensor,TP4,RST_N,TP,candidate,7,-0.03,-7.21,0,0.77,0.77,0.012,no solder
+PCB_Sensor_Core,Sensor,TP5,MCLK,TP,candidate,7,1.55,-7.21,0,0.77,0.77,0.012,no solder
+PCB_Sensor_Core,Sensor,TP6,GND,TP,candidate,7,3.13,-7.21,0,0.77,0.77,0.012,no solder
+PCB_Sensor_Core,Sensor,TP7,CAM_SCL,TP,candidate,7,4.71,-7.21,0,0.77,0.77,0.012,no solder
+PCB_Sensor_Core,Sensor,TP8,CAM_SDA,TP,candidate,7,6.29,-7.21,0,0.77,0.77,0.012,no solder
+PCB_UWB_Core,UWB,U1,MK8000,MK8000,candidate,0,0.0,-0.18,0,5,5,0.53,reflow
+PCB_UWB_Core,UWB,Y1,32K,XTAL,candidate,0,-5.26,1.1,0,2.52,2.0,0.77,reflow
+PCB_UWB_Core,UWB,Y2,38M4,XTAL,candidate,0,5.32,1.1,0,2.52,2.0,0.77,reflow
+PCB_UWB_Core,UWB,L101,2u2,L2518,candidate,0,0.0,-4.77,0,2.5,2.0,1.12,reflow
+PCB_UWB_Core,UWB,C101,10u,0402,candidate,0,3.51,-4.71,0,1.0,0.5,0.48,reflow
+PCB_UWB_Core,UWB,C102,1u,0402,candidate,0,3.51,-3.86,0,1.0,0.5,0.48,reflow
+PCB_UWB_Core,UWB,C103,100n,0402,candidate,0,3.51,-3.01,0,1.0,0.5,0.48,reflow
+PCB_UWB_Core,UWB,C104,100n,0402,candidate,0,3.51,-2.16,0,1.0,0.5,0.48,reflow
+PCB_UWB_Core,UWB,C105,10u,0402,candidate,0,-3.51,-4.71,0,1.0,0.5,0.48,reflow
+PCB_UWB_Core,UWB,C106,1u,0402,candidate,0,-3.51,-3.86,0,1.0,0.5,0.48,reflow
+PCB_UWB_Core,UWB,C107,100n,0402,candidate,0,-3.51,-3.01,0,1.0,0.5,0.48,reflow
+PCB_UWB_Core,UWB,C108,100n,0402,candidate,0,-3.51,-2.16,0,1.0,0.5,0.48,reflow
+PCB_UWB_Core,UWB,JX,8P,TAIL,candidate,0,0.0,7.82,0,3.58,2.7,0.12,ACF
+PCB_UWB_Core,UWB,R101,10k,0402,candidate,0,7.31,-3.16,0,1.0,0.5,0.38,reflow
+PCB_UWB_Core,UWB,AN0,,UWB,candidate,0,-8.27,7.27,0,2.5,2.5,7.0,hand solder
+PCB_UWB_Core,UWB,C109,DNP,0402,candidate,0,-8.27,4.6,0,1.0,0.5,0.48,DNP
+PCB_UWB_Core,UWB,AN1,,UWB,candidate,0,-8.27,-7.27,0,2.5,2.5,7.0,hand solder
+PCB_UWB_Core,UWB,C110,DNP,0402,candidate,0,-8.27,-4.6,0,1.0,0.5,0.48,DNP
+PCB_UWB_Core,UWB,AN2,,UWB,candidate,0,8.27,-7.27,0,2.5,2.5,7.0,hand solder
+PCB_UWB_Core,UWB,C111,DNP,0402,candidate,0,8.27,-4.6,0,1.0,0.5,0.48,DNP
+PCB_UWB_Core,UWB,AN3,,UWB,candidate,0,8.27,7.27,0,2.5,2.5,7.0,hand solder
+PCB_UWB_Core,UWB,C112,DNP,0402,candidate,0,8.27,4.6,0,1.0,0.5,0.48,DNP
+PCB_Yaw_Core,Yaw,U1,G2353,PW20,candidate,7,0.13,3.45,0,4.4,6.5,1.2,reflow
+PCB_Yaw_Core,Yaw,C101,100n,0402,candidate,7,2.83,7.55,0,1.0,0.5,0.48,reflow
+PCB_Yaw_Core,Yaw,C102,4u7,0603,candidate,7,0.53,7.64,0,1.6,0.8,0.77,reflow
+PCB_Yaw_Core,Yaw,R101,47k,0402,candidate,7,-4.92,4.3,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,R102,10k,0402,candidate,7,5.04,3.98,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,R103,100k,0402,candidate,7,5.04,5.09,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,R104,10k,0402,candidate,7,5.04,6.18,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,C103,100n,0402,candidate,7,5.04,7.26,0,1.0,0.5,0.48,reflow
+PCB_Yaw_Core,Yaw,TP7,ADC_VM,TP,candidate,7,7.18,7.04,0,0.77,0.77,0.012,no solder
+PCB_Yaw_Core,Yaw,R105,10k,0402,candidate,7,7.18,5.59,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,R106,100R,0402,candidate,7,5.04,1.77,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,C104,4n7,0402,candidate,7,5.04,0.67,0,1.0,0.5,0.48,reflow
+PCB_Yaw_Core,Yaw,C105,1n,0402,candidate,7,-4.92,5.43,0,1.0,0.5,0.48,reflow
+PCB_Yaw_Core,Yaw,R107,47k,0402,candidate,7,-4.92,3.17,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,TP1,TEST,TP,candidate,7,-7.43,9.33,0,1.02,1.02,0.012,no solder
+PCB_Yaw_Core,Yaw,TP2,RESET_N,TP,candidate,7,-5.73,9.33,0,1.02,1.02,0.012,no solder
+PCB_Yaw_Core,Yaw,TP3,GND,TP,candidate,7,-4.03,9.33,0,1.02,1.02,0.012,no solder
+PCB_Yaw_Core,Yaw,TP4,YAW_3V3,TP,candidate,7,-2.33,9.33,0,1.02,1.02,0.012,no solder
+PCB_Yaw_Core,Yaw,TP5,TRIP_N,TP,candidate,7,-0.63,9.33,0,1.02,1.02,0.012,no solder
+PCB_Yaw_Core,Yaw,U2,DRV8313,RHH36,candidate,0,-10.37,-2.86,0,6.0,6.0,1.0,reflow
+PCB_Yaw_Core,Yaw,C106,10n/50V,0402,candidate,0,-14.47,-3.13,270,0.5,1.0,0.48,reflow
+PCB_Yaw_Core,Yaw,C107,100n/16V,0402,candidate,0,-14.47,-5.12,270,0.5,1.0,0.48,reflow
+PCB_Yaw_Core,Yaw,C108,100n/50V,0603,candidate,0,-13.51,-6.87,0,1.6,0.8,0.77,reflow
+PCB_Yaw_Core,Yaw,C109,100n/50V,0603,candidate,0,-5.86,-5.48,0,1.6,0.8,0.77,reflow
+PCB_Yaw_Core,Yaw,C110,470n/10V,0402,candidate,0,-6.02,-0.99,0,1.0,0.5,0.48,reflow
+PCB_Yaw_Core,Yaw,R108,200k,0402,candidate,0,-4.93,-3.01,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,R109,10k,0402,candidate,0,-4.93,-3.98,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,R15,0R10 0.5W,1206,candidate,0,-10.04,-7.46,0,3.2,1.6,0.38,reflow
+PCB_Yaw_Core,Yaw,C111,22u/35V,0805,candidate,0,-13.77,-8.63,0,2.0,1.25,1.21,reflow
+PCB_Yaw_Core,Yaw,C112,22u/35V,0805,candidate,0,-13.77,-10.39,0,2.0,1.25,1.21,reflow
+PCB_Yaw_Core,Yaw,C113,22u/35V,0805,candidate,0,-13.77,-12.15,0,2.0,1.25,1.21,reflow
+PCB_Yaw_Core,Yaw,C114,10u/35V,1206,candidate,0,-9.73,-10.43,0,3.2,1.6,1.47,reflow
+PCB_Yaw_Core,Yaw,C115,100n/50V,0603,candidate,0,-6.26,-6.9,0,1.6,0.8,0.77,reflow
+PCB_Yaw_Core,Yaw,U3,1450,VSON,candidate,7,-6.27,13.12,0,3.0,3.0,0.91,reflow
+PCB_Yaw_Core,Yaw,R111,120R,0402,candidate,7,-9.05,12.83,90,0.5,1.0,0.38,reflow
+PCB_Yaw_Core,Yaw,R112,10k,0402,candidate,7,-3.75,13.12,90,0.5,1.0,0.38,reflow
+PCB_Yaw_Core,Yaw,C116,100n,0402,candidate,7,-6.56,15.36,0,1.0,0.5,0.48,reflow
+PCB_Yaw_Core,Yaw,JG,4P,WIRE,candidate,7,-10.913,14.6665,270,2.0,6.632,0.15,hand solder
+PCB_Yaw_Core,Yaw,JP,3P,WIRE,candidate,0,-3.47,-12.45,0,4.22,2.0,0.15,hand solder
+PCB_Yaw_Core,Yaw,JH,5P,WIRE,candidate,0,-3.47,-9.65,0,5.98,2.0,0.15,hand solder
+PCB_Yaw_Core,Yaw,JV,2P,WIRE,candidate,0,3.47,-11.14,0,3.82,2.0,0.15,hand solder
+PCB_Yaw_Core,Yaw,U4,365R6,RDN11,candidate,0,9.2,12.0,0,3.5,4.5,2.1,reflow
+PCB_Yaw_Core,Yaw,R113,10k,0402,candidate,0,5.48,14.26,0,1.0,0.5,0.38,reflow
+PCB_Yaw_Core,Yaw,TP6,PG3,TP,candidate,0,3.78,14.26,0,0.77,0.77,0.012,no solder
+PCB_Yaw_Core,Yaw,C117,2u2/50V,0805,candidate,0,5.29,11.48,0,2.0,1.25,1.21,reflow
+PCB_Yaw_Core,Yaw,C118,100n/50V,0603,candidate,0,5.68,12.97,0,1.6,0.8,0.77,reflow
+PCB_Yaw_Core,Yaw,C119,22u/10V,0805,candidate,0,6.47,8.06,270,1.25,2.0,1.21,reflow
+PCB_Yaw_Core,Yaw,C120,22u/10V,0805,candidate,0,8.57,8.06,270,1.25,2.0,1.21,reflow
+PCB_Yaw_Core,Yaw,C121,1u,0603,candidate,0,10.97,15.55,0,1.6,0.8,0.77,reflow
+PCB_Encoder_Core,Encoder,J1,PH_A,WIRE,candidate,5,-13.30528,-4.32315,0,1.026,1.026,0.15,hand solder
+PCB_Encoder_Core,Encoder,J2,PH_B,WIRE,candidate,5,-12.67925,-5.91243,0,1.026,1.026,0.15,hand solder
+PCB_Encoder_Core,Encoder,J3,PH_C,WIRE,candidate,5,-11.86419,-7.41357,0,1.026,1.026,0.15,hand solder
+PCB_Encoder_Core,Encoder,J4,HALL_A,WIRE,candidate,5,-5.38519,-12.09534,0,0.731,0.731,0.15,hand solder
+PCB_Encoder_Core,Encoder,J5,HALL_B,WIRE,candidate,5,-4.17919,-12.56312,0,0.731,0.731,0.15,hand solder
+PCB_Encoder_Core,Encoder,J6,HALL_C,WIRE,candidate,5,-2.9333,-12.91098,0,0.731,0.731,0.15,hand solder
+PCB_Encoder_Core,Encoder,J7,YAW_3V3,WIRE,candidate,5,-1.65941,-13.1356,0,0.731,0.731,0.15,hand solder
+PCB_Encoder_Core,Encoder,J8,GND,WIRE,candidate,5,-0.36968,-13.23484,0,0.731,0.731,0.15,hand solder
+PCB_Encoder_Core,Encoder,L01p,A,WIRE,candidate,0,-0.336,-12.318,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L01n,A,WIRE,candidate,0,0.336,-12.318,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L02p,a,WIRE,candidate,0,6.44998,-10.4997,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L02n,a,WIRE,candidate,0,5.86802,-10.8357,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L08p,A,WIRE,candidate,0,-5.86802,10.8357,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L08n,A,WIRE,candidate,0,-6.44998,10.4997,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L07p,a,WIRE,candidate,0,-0.336,12.318,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L07n,a,WIRE,candidate,0,0.336,12.318,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L11p,b,WIRE,candidate,0,-10.4997,-6.44998,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L11n,b,WIRE,candidate,0,-10.8357,-5.86802,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L12p,B,WIRE,candidate,0,-6.44998,-10.4997,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L12n,B,WIRE,candidate,0,-5.86802,-10.8357,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L05p,B,WIRE,candidate,0,10.8357,5.86802,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L05n,B,WIRE,candidate,0,10.4997,6.44998,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L06p,b,WIRE,candidate,0,5.86802,10.8357,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L06n,b,WIRE,candidate,0,6.44998,10.4997,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L10p,c,WIRE,candidate,0,-12.318,-0.336,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L10n,c,WIRE,candidate,0,-12.318,0.336,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L09p,C,WIRE,candidate,0,-10.4997,6.44998,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L09n,C,WIRE,candidate,0,-10.8357,5.86802,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L03p,c,WIRE,candidate,0,10.8357,-5.86802,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L03n,c,WIRE,candidate,0,10.4997,-6.44998,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L04p,C,WIRE,candidate,0,12.318,-0.336,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,L04n,C,WIRE,candidate,0,12.318,0.336,0,0.379,0.379,0.059,hand solder
+PCB_Encoder_Core,Encoder,H1,13AD,DBZ3,candidate,0,2.71245,-14.33564,0,1.3,2.92,1.12,reflow
+PCB_Encoder_Core,Encoder,C101,100n,0402,candidate,5,3.49577,-14.02077,0,1.0,0.5,0.48,reflow
+PCB_Encoder_Core,Encoder,R101,1k,0402,candidate,5,5.83123,-13.22117,0,1.0,0.5,0.38,reflow
+PCB_Encoder_Core,Encoder,C102,1n5,0402,candidate,5,7.99651,-12.03571,0,1.0,0.5,0.48,reflow
+PCB_Encoder_Core,Encoder,H2,13AD,DBZ3,candidate,0,11.05881,9.51687,0,1.3,2.92,1.12,reflow
+PCB_Encoder_Core,Encoder,C103,100n,0402,candidate,5,10.39446,10.03781,90,0.5,1.0,0.48,reflow
+PCB_Encoder_Core,Encoder,R102,1k,0402,candidate,5,8.53425,11.66058,0,1.0,0.5,0.38,reflow
+PCB_Encoder_Core,Encoder,C104,1n5,0402,candidate,5,6.42498,12.94303,0,1.0,0.5,0.48,reflow
+PCB_Encoder_Core,Encoder,H3,13AD,DBZ3,candidate,0,-13.77126,4.81877,0,1.3,2.92,1.12,reflow
+PCB_Encoder_Core,Encoder,C105,100n,0402,candidate,5,-13.89023,3.98296,90,0.5,1.0,0.48,reflow
+PCB_Encoder_Core,Encoder,R103,1k,0402,candidate,5,-14.36548,1.56059,90,0.5,1.0,0.38,reflow
+PCB_Encoder_Core,Encoder,C106,1n5,0402,candidate,5,-14.42149,-0.90732,90,0.5,1.0,0.48,reflow
+PCB_Mic1_Core,Mic1,U1,,T5838,candidate,3,-0.71,0.87,0,3.5,2.65,0.98,reflow
+PCB_Mic1_Core,Mic1,JP,5P,FT,candidate,3,0.0,-2.14,180,3.38,2.5,0.15,hot bar
+PCB_Mic1_Core,Mic1,C101,100n,0402,candidate,3,-3.37,0.95,90,0.5,1.0,0.48,reflow
+PCB_Mic1_Core,Mic1,TP1,GND,TP,candidate,3,2.42,1.32,0,0.77,0.77,0.012,no solder
+PCB_Mic2_Core,Mic2,U1,,T5838,candidate,3,-0.71,0.87,0,3.5,2.65,0.98,reflow
+PCB_Mic2_Core,Mic2,JP,5P,FT,candidate,3,0.0,-2.14,180,3.38,2.5,0.15,hot bar
+PCB_Mic2_Core,Mic2,C101,100n,0402,candidate,3,-3.37,0.95,90,0.5,1.0,0.48,reflow
+PCB_Mic2_Core,Mic2,TP1,GND,TP,candidate,3,2.42,1.32,0,0.77,0.77,0.012,no solder
+PCB_Mic3_Core,Mic3,U1,,T5838,candidate,3,-0.71,0.87,0,3.5,2.65,0.98,reflow
+PCB_Mic3_Core,Mic3,JP,5P,FT,candidate,3,0.0,-2.14,180,3.38,2.5,0.15,hot bar
+PCB_Mic3_Core,Mic3,C101,100n,0402,candidate,3,-3.37,0.95,90,0.5,1.0,0.48,reflow
+PCB_Mic3_Core,Mic3,TP1,GND,TP,candidate,3,2.42,1.32,0,0.77,0.77,0.012,no solder
+PCB_EyeL_Core,EyeL,JE,5P,TAIL,candidate,3,0.0,-9.9,180,2.38,2.7,0.12,ACF
+PCB_EyeL_Core,EyeL,U1,5009,LP5009,candidate,3,0.0,0.0,0,3.0,3.0,0.8,reflow
+PCB_EyeL_Core,EyeL,R101,6k34,0402,candidate,3,3.53,0.57,0,1.0,0.5,0.38,reflow
+PCB_EyeL_Core,EyeL,C101,1u,0402,candidate,3,3.53,-0.61,0,1.0,0.5,0.48,reflow
+PCB_EyeL_Core,EyeL,C102,1u,0402,candidate,3,-3.62,0.53,0,1.0,0.5,0.48,reflow
+PCB_EyeL_Core,EyeL,D101,ICE,3030,candidate,0,0.0,0.0,0,3.0,3.0,0.76,reflow
+PCB_EyeL_Core,EyeL,D102,ICE,3030,candidate,0,9.3,0.0,0,3.0,3.0,0.76,reflow
+PCB_EyeL_Core,EyeL,D103,ICE,3030,candidate,0,4.65,8.05404,0,3.0,3.0,0.76,reflow
+PCB_EyeL_Core,EyeL,D104,ICE,3030,candidate,0,-4.65,8.05404,0,3.0,3.0,0.76,reflow
+PCB_EyeL_Core,EyeL,D105,ICE,3030,candidate,0,-9.3,0.0,0,3.0,3.0,0.76,reflow
+PCB_EyeL_Core,EyeL,D106,ICE,3030,candidate,0,-4.65,-8.05404,0,3.0,3.0,0.76,reflow
+PCB_EyeL_Core,EyeL,D107,ICE,3030,candidate,0,4.65,-8.05404,0,3.0,3.0,0.76,reflow
+PCB_EyeL_Core,EyeL,C103,4u7,0402,candidate,3,-4.0,3.81,0,1.0,0.5,0.48,reflow
+PCB_EyeL_Core,EyeL,C104,1u,0402,candidate,3,-4.0,4.66,0,1.0,0.5,0.48,reflow
+PCB_EyeL_Core,EyeL,C105,100n,0402,candidate,3,-4.0,5.51,0,1.0,0.5,0.48,reflow
+PCB_EyeL_Core,EyeL,TP1,HEAD_5V,TP,candidate,3,3.6,-4.72,0,0.77,0.77,0.012,no solder
+PCB_EyeL_Core,EyeL,TP2,GND,TP,candidate,3,5.1,-4.72,0,0.77,0.77,0.012,no solder
+PCB_EyeR_Core,EyeR,JE,5P,TAIL,candidate,3,0.0,-9.9,180,2.38,2.7,0.12,ACF
+PCB_EyeR_Core,EyeR,U1,5009,LP5009,candidate,3,0.0,0.0,0,3.0,3.0,0.8,reflow
+PCB_EyeR_Core,EyeR,R101,6k34,0402,candidate,3,3.53,0.57,0,1.0,0.5,0.38,reflow
+PCB_EyeR_Core,EyeR,C101,1u,0402,candidate,3,3.53,-0.61,0,1.0,0.5,0.48,reflow
+PCB_EyeR_Core,EyeR,C102,1u,0402,candidate,3,-3.62,0.53,0,1.0,0.5,0.48,reflow
+PCB_EyeR_Core,EyeR,D101,ICE,3030,candidate,0,0.0,0.0,0,3.0,3.0,0.76,reflow
+PCB_EyeR_Core,EyeR,D102,ICE,3030,candidate,0,9.3,0.0,0,3.0,3.0,0.76,reflow
+PCB_EyeR_Core,EyeR,D103,ICE,3030,candidate,0,4.65,8.05404,0,3.0,3.0,0.76,reflow
+PCB_EyeR_Core,EyeR,D104,ICE,3030,candidate,0,-4.65,8.05404,0,3.0,3.0,0.76,reflow
+PCB_EyeR_Core,EyeR,D105,ICE,3030,candidate,0,-9.3,0.0,0,3.0,3.0,0.76,reflow
+PCB_EyeR_Core,EyeR,D106,ICE,3030,candidate,0,-4.65,-8.05404,0,3.0,3.0,0.76,reflow
+PCB_EyeR_Core,EyeR,D107,ICE,3030,candidate,0,4.65,-8.05404,0,3.0,3.0,0.76,reflow
+PCB_EyeR_Core,EyeR,C103,4u7,0402,candidate,3,-4.0,3.81,0,1.0,0.5,0.48,reflow
+PCB_EyeR_Core,EyeR,C104,1u,0402,candidate,3,-4.0,4.66,0,1.0,0.5,0.48,reflow
+PCB_EyeR_Core,EyeR,C105,100n,0402,candidate,3,-4.0,5.51,0,1.0,0.5,0.48,reflow
+PCB_EyeR_Core,EyeR,TP1,HEAD_5V,TP,candidate,3,3.6,-4.72,0,0.77,0.77,0.012,no solder
+PCB_EyeR_Core,EyeR,TP2,GND,TP,candidate,3,5.1,-4.72,0,0.77,0.77,0.012,no solder
+Stereo_Sensor_PCB_Left,EyeCamL,S1,SC035HGS,CSP32,candidate,0,-0.03898,0.172655,0,3.7038,3.072,0.76,
+Stereo_Sensor_PCB_Left,EyeCamL,C19,"bypass, value unknown",0402,candidate,7,-2.798,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C18,"bypass, value unknown",0402,candidate,7,-1.399,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C17,"bypass, value unknown",0402,candidate,7,0.0,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C16,"bypass, value unknown",0402,candidate,7,1.399,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C15,"bypass, value unknown",0402,candidate,7,2.798,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C14,"bypass, value unknown",0402,candidate,7,3.872,-2.798,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C13,"bypass, value unknown",0402,candidate,7,3.872,-1.399,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C12,"bypass, value unknown",0402,candidate,7,3.872,0.0,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C11,"bypass, value unknown",0402,candidate,7,3.872,1.399,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C10,"bypass, value unknown",0402,candidate,7,3.872,2.798,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C9,"bypass, value unknown",0402,candidate,7,-2.798,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C8,"bypass, value unknown",0402,candidate,7,-1.399,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C7,"bypass, value unknown",0402,candidate,7,0.0,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C6,"bypass, value unknown",0402,candidate,7,1.399,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C5,"bypass, value unknown",0402,candidate,7,2.798,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C4,"bypass, value unknown",0402,candidate,7,-3.872,-2.798,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C3,"bypass, value unknown",0402,candidate,7,-3.872,-1.399,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C2,"bypass, value unknown",0402,candidate,7,-3.872,1.399,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,C1,"bypass, value unknown",0402,candidate,7,-3.872,2.798,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Left,EyeCamL,R1,4.7 kΩ,0402,candidate,7,0.318,1.733,0,1.044,0.49,0.419,
+Hip_ESC_Substrate_Left,foc_8323_left,U1,DRV8323RS,RGZ0048A,candidate,,0.0,-4.057,180,7.0,7.0,1.0,
+Hip_ESC_Substrate_Left,foc_8323_left,U2,STM32G431KBU,UFQFPN32,candidate,,-7.889,-3.525,0,5,5,0.55,
+Hip_ESC_Substrate_Left,foc_8323_left,U3,THVD1450,DRB0008F,candidate,,-5.646,-10.083,0,3.0,3.0,0.91,
+Hip_ESC_Substrate_Left,foc_8323_left,Q1,CSD17575Q3,SON 3.3,candidate,,4.12,7.656,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Left,foc_8323_left,Q2,CSD17575Q3,SON 3.3,candidate,,4.12,3.855,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Left,foc_8323_left,R20,2 mΩ,1206S,candidate,,4.12,1.02,0,3.2,1.6,0.59,
+Hip_ESC_Substrate_Left,foc_8323_left,Q3,CSD17575Q3,SON 3.3,candidate,,0.0,7.656,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Left,foc_8323_left,Q4,CSD17575Q3,SON 3.3,candidate,,0.0,3.855,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Left,foc_8323_left,R21,2 mΩ,1206S,candidate,,0.0,1.02,0,3.2,1.6,0.59,
+Hip_ESC_Substrate_Left,foc_8323_left,Q5,CSD17575Q3,SON 3.3,candidate,,-4.12,7.656,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Left,foc_8323_left,Q6,CSD17575Q3,SON 3.3,candidate,,-4.12,3.855,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Left,foc_8323_left,R22,2 mΩ,1206S,candidate,,-4.12,1.02,0,3.2,1.6,0.59,
+Hip_ESC_Substrate_Left,foc_8323_left,L1,22 µH,L30,candidate,,5.994,-8.13,0,3.0,3.0,1.43,
+Hip_ESC_Substrate_Left,foc_8323_left,D1,40 V 1 A,SOD323,candidate,,5.872,-5.531,0,1.85,1.2,0.98,
+Hip_ESC_Substrate_Left,foc_8323_left,C1,22 µF 10 V,1206,candidate,,4.931,-11.15,0,3.2,1.6,1.29,
+Hip_ESC_Substrate_Left,foc_8323_left,C3,47 nF 50 V,0603,candidate,,4.66,-1.693,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C4,1 µF 16 V,0603,candidate,,6.174,-2.801,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C2,1 µF 10 V,0402,candidate,,-4.65,-3.883,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,C11,10 µF 35 V,1206,candidate,,9.572,2.555,90,1.6,3.2,1.29,
+Hip_ESC_Substrate_Left,foc_8323_left,C19,10 µF 35 V,1206,candidate,,-9.532,2.563,90,1.6,3.2,1.29,
+Hip_ESC_Substrate_Left,foc_8323_left,C20,100 nF 16 V,0402,candidate,,3.366,-8.47,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,C12,1 µF 35 V,0603,candidate,,2.254,-9.259,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,R4,33.2 kΩ,0402,candidate,,4.596,-4.383,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,R5,10 kΩ,0402,candidate,,4.665,-3.435,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,C5,100 nF 50 V,0603,candidate,,6.854,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C6,100 nF 50 V,0603,candidate,,7.981,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C7,100 nF 50 V,0603,candidate,,9.108,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C8,100 nF 50 V,0603,candidate,,-6.854,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C9,100 nF 50 V,0603,candidate,,-7.981,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C10,100 nF 50 V,0603,candidate,,-9.108,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C21,1 µF 35 V,0603,candidate,,7.495,-2.631,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C13,100 nF,0402,candidate,,-11.713,0.282,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,C14,100 nF,0402,candidate,,-8.959,-6.978,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,C15,1 µF,0402,candidate,,-6.992,-6.972,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,C16,4.7 µF,0603,candidate,,-11.49,-1.937,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,C17,100 nF,0402,candidate,,-5.615,-7.0,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,C18,100 nF,0402,candidate,,-11.49,-4.284,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,R1,5.1 kΩ,0402,candidate,,-4.626,-2.021,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,R2,5.1 kΩ,0402,candidate,,-5.37,-0.273,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,R3,10 kΩ,0402,candidate,,-7.182,0.156,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,R6,10 kΩ,0402,candidate,,-8.132,-9.213,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,R7,120 Ω,0603,DNP,,-2.53,-10.78,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Left,foc_8323_left,R8,10 kΩ,0402,candidate,,-1.404,-8.68,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,R9,5.1 kΩ,0402,candidate,,-12.76,-2.958,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,R10,10 kΩ,0402,candidate,,-8.092,3.111,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,R11,1.8 kΩ,0402,candidate,,-7.052,3.111,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,C22,10 nF,0402,candidate,,-6.303,3.111,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Left,foc_8323_left,C23,100 nF,0402,candidate,,-4.615,-5.563,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,U1,DRV8323RS,RGZ0048A,candidate,,0.0,-4.057,180,7.0,7.0,1.0,
+Knee_ESC_Substrate_Left,foc_knee_left,U2,STM32G431KBU,UFQFPN32,candidate,,-7.889,-3.525,0,5,5,0.55,
+Knee_ESC_Substrate_Left,foc_knee_left,U3,THVD1450,DRB0008F,candidate,,-5.646,-10.083,0,3.0,3.0,0.91,
+Knee_ESC_Substrate_Left,foc_knee_left,Q1,CSD17575Q3,SON 3.3,candidate,,4.12,7.656,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Left,foc_knee_left,Q2,CSD17575Q3,SON 3.3,candidate,,4.12,3.855,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Left,foc_knee_left,R20,2 mΩ,1206S,candidate,,4.12,1.02,0,3.2,1.6,0.59,
+Knee_ESC_Substrate_Left,foc_knee_left,Q3,CSD17575Q3,SON 3.3,candidate,,0.0,7.656,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Left,foc_knee_left,Q4,CSD17575Q3,SON 3.3,candidate,,0.0,3.855,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Left,foc_knee_left,R21,2 mΩ,1206S,candidate,,0.0,1.02,0,3.2,1.6,0.59,
+Knee_ESC_Substrate_Left,foc_knee_left,Q5,CSD17575Q3,SON 3.3,candidate,,-4.12,7.656,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Left,foc_knee_left,Q6,CSD17575Q3,SON 3.3,candidate,,-4.12,3.855,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Left,foc_knee_left,R22,2 mΩ,1206S,candidate,,-4.12,1.02,0,3.2,1.6,0.59,
+Knee_ESC_Substrate_Left,foc_knee_left,L1,22 µH,L30,candidate,,5.994,-8.13,0,3.0,3.0,1.43,
+Knee_ESC_Substrate_Left,foc_knee_left,D1,40 V 1 A,SOD323,candidate,,5.872,-5.531,0,1.85,1.2,0.98,
+Knee_ESC_Substrate_Left,foc_knee_left,C1,22 µF 10 V,1206,candidate,,4.931,-11.15,0,3.2,1.6,1.29,
+Knee_ESC_Substrate_Left,foc_knee_left,C3,47 nF 50 V,0603,candidate,,4.66,-1.693,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C4,1 µF 16 V,0603,candidate,,6.174,-2.801,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C2,1 µF 10 V,0402,candidate,,-4.65,-3.883,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,C11,10 µF 35 V,1206,candidate,,9.572,2.555,90,1.6,3.2,1.29,
+Knee_ESC_Substrate_Left,foc_knee_left,C19,10 µF 35 V,1206,candidate,,-9.532,2.563,90,1.6,3.2,1.29,
+Knee_ESC_Substrate_Left,foc_knee_left,C20,100 nF 16 V,0402,candidate,,3.366,-8.47,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,C12,1 µF 35 V,0603,candidate,,2.254,-9.259,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,R4,33.2 kΩ,0402,candidate,,4.596,-4.383,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,R5,10 kΩ,0402,candidate,,4.665,-3.435,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,C5,100 nF 50 V,0603,candidate,,6.854,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C6,100 nF 50 V,0603,candidate,,7.981,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C7,100 nF 50 V,0603,candidate,,9.108,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C8,100 nF 50 V,0603,candidate,,-6.854,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C9,100 nF 50 V,0603,candidate,,-7.981,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C10,100 nF 50 V,0603,candidate,,-9.108,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C21,1 µF 35 V,0603,candidate,,7.495,-2.631,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C13,100 nF,0402,candidate,,-11.713,0.282,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,C14,100 nF,0402,candidate,,-8.959,-6.978,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,C15,1 µF,0402,candidate,,-6.992,-6.972,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,C16,4.7 µF,0603,candidate,,-11.49,-1.937,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,C17,100 nF,0402,candidate,,-5.615,-7.0,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,C18,100 nF,0402,candidate,,-11.49,-4.284,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,R1,5.1 kΩ,0402,candidate,,-4.626,-2.021,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,R2,5.1 kΩ,0402,candidate,,-5.37,-0.273,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,R3,10 kΩ,0402,candidate,,-7.182,0.156,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,R6,10 kΩ,0402,candidate,,-8.132,-9.213,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,R7,120 Ω,0603,DNP,,-2.53,-10.78,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Left,foc_knee_left,R8,10 kΩ,0402,candidate,,-1.404,-8.68,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,R9,5.1 kΩ,0402,candidate,,-12.76,-2.958,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,R10,10 kΩ,0402,candidate,,-8.092,3.111,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,R11,1.8 kΩ,0402,candidate,,-7.052,3.111,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,C22,10 nF,0402,candidate,,-6.303,3.111,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Left,foc_knee_left,C23,100 nF,0402,candidate,,-4.615,-5.563,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,U1,DRV8323RS,RGZ0048A,candidate,,0.0,-4.057,180,7.0,7.0,1.0,
+Wheel_ESC_Substrate_Left,wheel_left,U2,STM32G431KBU,UFQFPN32,candidate,,-7.889,-3.525,0,5,5,0.55,
+Wheel_ESC_Substrate_Left,wheel_left,U3,THVD1450,DRB0008F,candidate,,-5.646,-10.083,0,3.0,3.0,0.91,
+Wheel_ESC_Substrate_Left,wheel_left,Q1,CSD17575Q3,SON 3.3,candidate,,4.12,7.656,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Left,wheel_left,Q2,CSD17575Q3,SON 3.3,candidate,,4.12,3.855,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Left,wheel_left,R20,2 mΩ,1206S,candidate,,4.12,1.02,0,3.2,1.6,0.59,
+Wheel_ESC_Substrate_Left,wheel_left,Q3,CSD17575Q3,SON 3.3,candidate,,0.0,7.656,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Left,wheel_left,Q4,CSD17575Q3,SON 3.3,candidate,,0.0,3.855,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Left,wheel_left,R21,2 mΩ,1206S,candidate,,0.0,1.02,0,3.2,1.6,0.59,
+Wheel_ESC_Substrate_Left,wheel_left,Q5,CSD17575Q3,SON 3.3,candidate,,-4.12,7.656,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Left,wheel_left,Q6,CSD17575Q3,SON 3.3,candidate,,-4.12,3.855,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Left,wheel_left,R22,2 mΩ,1206S,candidate,,-4.12,1.02,0,3.2,1.6,0.59,
+Wheel_ESC_Substrate_Left,wheel_left,L1,22 µH,L30,candidate,,5.994,-8.13,0,3.0,3.0,1.43,
+Wheel_ESC_Substrate_Left,wheel_left,D1,40 V 1 A,SOD323,candidate,,5.872,-5.531,0,1.85,1.2,0.98,
+Wheel_ESC_Substrate_Left,wheel_left,C1,22 µF 10 V,1206,candidate,,4.931,-11.15,0,3.2,1.6,1.29,
+Wheel_ESC_Substrate_Left,wheel_left,C3,47 nF 50 V,0603,candidate,,4.66,-1.693,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C4,1 µF 16 V,0603,candidate,,6.174,-2.801,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C2,1 µF 10 V,0402,candidate,,-4.65,-3.883,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,C11,10 µF 35 V,1206,candidate,,9.572,2.555,90,1.6,3.2,1.29,
+Wheel_ESC_Substrate_Left,wheel_left,C19,10 µF 35 V,1206,candidate,,-9.532,2.563,90,1.6,3.2,1.29,
+Wheel_ESC_Substrate_Left,wheel_left,C20,100 nF 16 V,0402,candidate,,3.366,-8.47,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,C12,1 µF 35 V,0603,candidate,,2.254,-9.259,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,R4,33.2 kΩ,0402,candidate,,4.596,-4.383,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,R5,10 kΩ,0402,candidate,,4.665,-3.435,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,C5,100 nF 50 V,0603,candidate,,6.854,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C6,100 nF 50 V,0603,candidate,,7.981,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C7,100 nF 50 V,0603,candidate,,9.108,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C8,100 nF 50 V,0603,candidate,,-6.854,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C9,100 nF 50 V,0603,candidate,,-7.981,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C10,100 nF 50 V,0603,candidate,,-9.108,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C21,1 µF 35 V,0603,candidate,,7.495,-2.631,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C13,100 nF,0402,candidate,,-11.713,0.282,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,C14,100 nF,0402,candidate,,-8.959,-6.978,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,C15,1 µF,0402,candidate,,-6.992,-6.972,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,C16,4.7 µF,0603,candidate,,-11.49,-1.937,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,C17,100 nF,0402,candidate,,-5.615,-7.0,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,C18,100 nF,0402,candidate,,-11.49,-4.284,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,R1,5.1 kΩ,0402,candidate,,-4.626,-2.021,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,R2,5.1 kΩ,0402,candidate,,-5.37,-0.273,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,R3,10 kΩ,0402,candidate,,-7.182,0.156,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,R6,10 kΩ,0402,candidate,,-8.132,-9.213,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,R7,120 Ω,0603,candidate,,-2.53,-10.78,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Left,wheel_left,R8,10 kΩ,0402,candidate,,-1.404,-8.68,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,R9,5.1 kΩ,0402,candidate,,-12.76,-2.958,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,R10,10 kΩ,0402,candidate,,-8.092,3.111,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,R11,1.8 kΩ,0402,candidate,,-7.052,3.111,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,C22,10 nF,0402,candidate,,-6.303,3.111,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Left,wheel_left,C23,100 nF,0402,candidate,,-4.615,-5.563,90,0.5,1.0,0.48,
+Stereo_Sensor_PCB_Right,EyeCamR,S1,SC035HGS,CSP32,candidate,0,-0.03898,0.172655,0,3.7038,3.072,0.76,
+Stereo_Sensor_PCB_Right,EyeCamR,C19,"bypass, value unknown",0402,candidate,7,-2.798,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C18,"bypass, value unknown",0402,candidate,7,-1.399,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C17,"bypass, value unknown",0402,candidate,7,0.0,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C16,"bypass, value unknown",0402,candidate,7,1.399,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C15,"bypass, value unknown",0402,candidate,7,2.798,3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C14,"bypass, value unknown",0402,candidate,7,3.872,-2.798,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C13,"bypass, value unknown",0402,candidate,7,3.872,-1.399,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C12,"bypass, value unknown",0402,candidate,7,3.872,1.399,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C11,"bypass, value unknown",0402,candidate,7,3.872,2.798,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C10,"bypass, value unknown",0402,candidate,7,-2.798,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C9,"bypass, value unknown",0402,candidate,7,-1.399,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C8,"bypass, value unknown",0402,candidate,7,0.0,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C7,"bypass, value unknown",0402,candidate,7,1.399,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C6,"bypass, value unknown",0402,candidate,7,2.798,-3.872,0,1.044,0.49,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C5,"bypass, value unknown",0402,candidate,7,-3.872,-2.798,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C4,"bypass, value unknown",0402,candidate,7,-3.872,-1.399,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C3,"bypass, value unknown",0402,candidate,7,-3.872,0.0,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C2,"bypass, value unknown",0402,candidate,7,-3.872,1.399,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,C1,"bypass, value unknown",0402,candidate,7,-3.872,2.798,0,0.49,1.044,0.419,
+Stereo_Sensor_PCB_Right,EyeCamR,R1,4.7 kΩ,0402,candidate,7,0.318,1.733,0,1.044,0.49,0.419,
+Hip_ESC_Substrate_Right,foc_8323_right,U1,DRV8323RS,RGZ0048A,candidate,,0.0,-4.057,180,7.0,7.0,1.0,
+Hip_ESC_Substrate_Right,foc_8323_right,U2,STM32G431KBU,UFQFPN32,candidate,,-7.889,-3.525,0,5,5,0.55,
+Hip_ESC_Substrate_Right,foc_8323_right,U3,THVD1450,DRB0008F,candidate,,-5.646,-10.083,0,3.0,3.0,0.91,
+Hip_ESC_Substrate_Right,foc_8323_right,Q1,CSD17575Q3,SON 3.3,candidate,,4.12,7.656,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Right,foc_8323_right,Q2,CSD17575Q3,SON 3.3,candidate,,4.12,3.855,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Right,foc_8323_right,R20,2 mΩ,1206S,candidate,,4.12,1.02,0,3.2,1.6,0.59,
+Hip_ESC_Substrate_Right,foc_8323_right,Q3,CSD17575Q3,SON 3.3,candidate,,0.0,7.656,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Right,foc_8323_right,Q4,CSD17575Q3,SON 3.3,candidate,,0.0,3.855,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Right,foc_8323_right,R21,2 mΩ,1206S,candidate,,0.0,1.02,0,3.2,1.6,0.59,
+Hip_ESC_Substrate_Right,foc_8323_right,Q5,CSD17575Q3,SON 3.3,candidate,,-4.12,7.656,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Right,foc_8323_right,Q6,CSD17575Q3,SON 3.3,candidate,,-4.12,3.855,0,3.3,3.3,1.07,
+Hip_ESC_Substrate_Right,foc_8323_right,R22,2 mΩ,1206S,candidate,,-4.12,1.02,0,3.2,1.6,0.59,
+Hip_ESC_Substrate_Right,foc_8323_right,L1,22 µH,L30,candidate,,5.994,-8.13,0,3.0,3.0,1.43,
+Hip_ESC_Substrate_Right,foc_8323_right,D1,40 V 1 A,SOD323,candidate,,5.872,-5.531,0,1.85,1.2,0.98,
+Hip_ESC_Substrate_Right,foc_8323_right,C1,22 µF 10 V,1206,candidate,,4.931,-11.15,0,3.2,1.6,1.29,
+Hip_ESC_Substrate_Right,foc_8323_right,C3,47 nF 50 V,0603,candidate,,4.66,-1.693,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C4,1 µF 16 V,0603,candidate,,6.174,-2.801,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C2,1 µF 10 V,0402,candidate,,-4.65,-3.883,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,C11,10 µF 35 V,1206,candidate,,9.572,2.555,90,1.6,3.2,1.29,
+Hip_ESC_Substrate_Right,foc_8323_right,C19,10 µF 35 V,1206,candidate,,-9.532,2.563,90,1.6,3.2,1.29,
+Hip_ESC_Substrate_Right,foc_8323_right,C20,100 nF 16 V,0402,candidate,,3.366,-8.47,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,C12,1 µF 35 V,0603,candidate,,2.254,-9.259,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,R4,33.2 kΩ,0402,candidate,,4.596,-4.383,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,R5,10 kΩ,0402,candidate,,4.665,-3.435,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,C5,100 nF 50 V,0603,candidate,,6.854,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C6,100 nF 50 V,0603,candidate,,7.981,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C7,100 nF 50 V,0603,candidate,,9.108,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C8,100 nF 50 V,0603,candidate,,-6.854,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C9,100 nF 50 V,0603,candidate,,-7.981,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C10,100 nF 50 V,0603,candidate,,-9.108,7.715,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C21,1 µF 35 V,0603,candidate,,7.495,-2.631,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C13,100 nF,0402,candidate,,-11.713,0.282,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,C14,100 nF,0402,candidate,,-8.959,-6.978,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,C15,1 µF,0402,candidate,,-6.992,-6.972,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,C16,4.7 µF,0603,candidate,,-11.49,-1.937,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,C17,100 nF,0402,candidate,,-5.615,-7.0,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,C18,100 nF,0402,candidate,,-11.49,-4.284,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,R1,5.1 kΩ,0402,candidate,,-4.626,-2.021,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,R2,5.1 kΩ,0402,candidate,,-5.37,-0.273,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,R3,10 kΩ,0402,candidate,,-7.182,0.156,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,R6,10 kΩ,0402,candidate,,-8.132,-9.213,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,R7,120 Ω,0603,DNP,,-2.53,-10.78,90,0.8,1.6,0.77,
+Hip_ESC_Substrate_Right,foc_8323_right,R8,10 kΩ,0402,candidate,,-1.404,-8.68,0,1.0,0.5,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,R9,5.1 kΩ,0402,candidate,,-12.76,-2.958,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,R10,10 kΩ,0402,candidate,,-8.092,3.111,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,R11,1.8 kΩ,0402,candidate,,-7.052,3.111,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,C22,10 nF,0402,candidate,,-6.303,3.111,90,0.5,1.0,0.48,
+Hip_ESC_Substrate_Right,foc_8323_right,C23,100 nF,0402,candidate,,-4.615,-5.563,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,U1,DRV8323RS,RGZ0048A,candidate,,0.0,-4.057,180,7.0,7.0,1.0,
+Knee_ESC_Substrate_Right,foc_knee_right,U2,STM32G431KBU,UFQFPN32,candidate,,-7.889,-3.525,0,5,5,0.55,
+Knee_ESC_Substrate_Right,foc_knee_right,U3,THVD1450,DRB0008F,candidate,,-5.646,-10.083,0,3.0,3.0,0.91,
+Knee_ESC_Substrate_Right,foc_knee_right,Q1,CSD17575Q3,SON 3.3,candidate,,4.12,7.656,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Right,foc_knee_right,Q2,CSD17575Q3,SON 3.3,candidate,,4.12,3.855,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Right,foc_knee_right,R20,2 mΩ,1206S,candidate,,4.12,1.02,0,3.2,1.6,0.59,
+Knee_ESC_Substrate_Right,foc_knee_right,Q3,CSD17575Q3,SON 3.3,candidate,,0.0,7.656,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Right,foc_knee_right,Q4,CSD17575Q3,SON 3.3,candidate,,0.0,3.855,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Right,foc_knee_right,R21,2 mΩ,1206S,candidate,,0.0,1.02,0,3.2,1.6,0.59,
+Knee_ESC_Substrate_Right,foc_knee_right,Q5,CSD17575Q3,SON 3.3,candidate,,-4.12,7.656,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Right,foc_knee_right,Q6,CSD17575Q3,SON 3.3,candidate,,-4.12,3.855,0,3.3,3.3,1.07,
+Knee_ESC_Substrate_Right,foc_knee_right,R22,2 mΩ,1206S,candidate,,-4.12,1.02,0,3.2,1.6,0.59,
+Knee_ESC_Substrate_Right,foc_knee_right,L1,22 µH,L30,candidate,,5.994,-8.13,0,3.0,3.0,1.43,
+Knee_ESC_Substrate_Right,foc_knee_right,D1,40 V 1 A,SOD323,candidate,,5.872,-5.531,0,1.85,1.2,0.98,
+Knee_ESC_Substrate_Right,foc_knee_right,C1,22 µF 10 V,1206,candidate,,4.931,-11.15,0,3.2,1.6,1.29,
+Knee_ESC_Substrate_Right,foc_knee_right,C3,47 nF 50 V,0603,candidate,,4.66,-1.693,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C4,1 µF 16 V,0603,candidate,,6.174,-2.801,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C2,1 µF 10 V,0402,candidate,,-4.65,-3.883,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,C11,10 µF 35 V,1206,candidate,,9.572,2.555,90,1.6,3.2,1.29,
+Knee_ESC_Substrate_Right,foc_knee_right,C19,10 µF 35 V,1206,candidate,,-9.532,2.563,90,1.6,3.2,1.29,
+Knee_ESC_Substrate_Right,foc_knee_right,C20,100 nF 16 V,0402,candidate,,3.366,-8.47,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,C12,1 µF 35 V,0603,candidate,,2.254,-9.259,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,R4,33.2 kΩ,0402,candidate,,4.596,-4.383,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,R5,10 kΩ,0402,candidate,,4.665,-3.435,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,C5,100 nF 50 V,0603,candidate,,6.854,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C6,100 nF 50 V,0603,candidate,,7.981,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C7,100 nF 50 V,0603,candidate,,9.108,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C8,100 nF 50 V,0603,candidate,,-6.854,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C9,100 nF 50 V,0603,candidate,,-7.981,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C10,100 nF 50 V,0603,candidate,,-9.108,7.715,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C21,1 µF 35 V,0603,candidate,,7.495,-2.631,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C13,100 nF,0402,candidate,,-11.713,0.282,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,C14,100 nF,0402,candidate,,-8.959,-6.978,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,C15,1 µF,0402,candidate,,-6.992,-6.972,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,C16,4.7 µF,0603,candidate,,-11.49,-1.937,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,C17,100 nF,0402,candidate,,-5.615,-7.0,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,C18,100 nF,0402,candidate,,-11.49,-4.284,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,R1,5.1 kΩ,0402,candidate,,-4.626,-2.021,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,R2,5.1 kΩ,0402,candidate,,-5.37,-0.273,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,R3,10 kΩ,0402,candidate,,-7.182,0.156,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,R6,10 kΩ,0402,candidate,,-8.132,-9.213,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,R7,120 Ω,0603,DNP,,-2.53,-10.78,90,0.8,1.6,0.77,
+Knee_ESC_Substrate_Right,foc_knee_right,R8,10 kΩ,0402,candidate,,-1.404,-8.68,0,1.0,0.5,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,R9,5.1 kΩ,0402,candidate,,-12.76,-2.958,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,R10,10 kΩ,0402,candidate,,-8.092,3.111,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,R11,1.8 kΩ,0402,candidate,,-7.052,3.111,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,C22,10 nF,0402,candidate,,-6.303,3.111,90,0.5,1.0,0.48,
+Knee_ESC_Substrate_Right,foc_knee_right,C23,100 nF,0402,candidate,,-4.615,-5.563,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,U1,DRV8323RS,RGZ0048A,candidate,,0.0,-4.057,180,7.0,7.0,1.0,
+Wheel_ESC_Substrate_Right,wheel_right,U2,STM32G431KBU,UFQFPN32,candidate,,-7.889,-3.525,0,5,5,0.55,
+Wheel_ESC_Substrate_Right,wheel_right,U3,THVD1450,DRB0008F,candidate,,-5.646,-10.083,0,3.0,3.0,0.91,
+Wheel_ESC_Substrate_Right,wheel_right,Q1,CSD17575Q3,SON 3.3,candidate,,4.12,7.656,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Right,wheel_right,Q2,CSD17575Q3,SON 3.3,candidate,,4.12,3.855,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Right,wheel_right,R20,2 mΩ,1206S,candidate,,4.12,1.02,0,3.2,1.6,0.59,
+Wheel_ESC_Substrate_Right,wheel_right,Q3,CSD17575Q3,SON 3.3,candidate,,0.0,7.656,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Right,wheel_right,Q4,CSD17575Q3,SON 3.3,candidate,,0.0,3.855,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Right,wheel_right,R21,2 mΩ,1206S,candidate,,0.0,1.02,0,3.2,1.6,0.59,
+Wheel_ESC_Substrate_Right,wheel_right,Q5,CSD17575Q3,SON 3.3,candidate,,-4.12,7.656,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Right,wheel_right,Q6,CSD17575Q3,SON 3.3,candidate,,-4.12,3.855,0,3.3,3.3,1.07,
+Wheel_ESC_Substrate_Right,wheel_right,R22,2 mΩ,1206S,candidate,,-4.12,1.02,0,3.2,1.6,0.59,
+Wheel_ESC_Substrate_Right,wheel_right,L1,22 µH,L30,candidate,,5.994,-8.13,0,3.0,3.0,1.43,
+Wheel_ESC_Substrate_Right,wheel_right,D1,40 V 1 A,SOD323,candidate,,5.872,-5.531,0,1.85,1.2,0.98,
+Wheel_ESC_Substrate_Right,wheel_right,C1,22 µF 10 V,1206,candidate,,4.931,-11.15,0,3.2,1.6,1.29,
+Wheel_ESC_Substrate_Right,wheel_right,C3,47 nF 50 V,0603,candidate,,4.66,-1.693,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C4,1 µF 16 V,0603,candidate,,6.174,-2.801,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C2,1 µF 10 V,0402,candidate,,-4.65,-3.883,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,C11,10 µF 35 V,1206,candidate,,9.572,2.555,90,1.6,3.2,1.29,
+Wheel_ESC_Substrate_Right,wheel_right,C19,10 µF 35 V,1206,candidate,,-9.532,2.563,90,1.6,3.2,1.29,
+Wheel_ESC_Substrate_Right,wheel_right,C20,100 nF 16 V,0402,candidate,,3.366,-8.47,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,C12,1 µF 35 V,0603,candidate,,2.254,-9.259,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,R4,33.2 kΩ,0402,candidate,,4.596,-4.383,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,R5,10 kΩ,0402,candidate,,4.665,-3.435,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,C5,100 nF 50 V,0603,candidate,,6.854,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C6,100 nF 50 V,0603,candidate,,7.981,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C7,100 nF 50 V,0603,candidate,,9.108,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C8,100 nF 50 V,0603,candidate,,-6.854,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C9,100 nF 50 V,0603,candidate,,-7.981,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C10,100 nF 50 V,0603,candidate,,-9.108,7.715,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C21,1 µF 35 V,0603,candidate,,7.495,-2.631,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C13,100 nF,0402,candidate,,-11.713,0.282,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,C14,100 nF,0402,candidate,,-8.959,-6.978,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,C15,1 µF,0402,candidate,,-6.992,-6.972,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,C16,4.7 µF,0603,candidate,,-11.49,-1.937,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,C17,100 nF,0402,candidate,,-5.615,-7.0,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,C18,100 nF,0402,candidate,,-11.49,-4.284,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,R1,5.1 kΩ,0402,candidate,,-4.626,-2.021,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,R2,5.1 kΩ,0402,candidate,,-5.37,-0.273,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,R3,10 kΩ,0402,candidate,,-7.182,0.156,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,R6,10 kΩ,0402,candidate,,-8.132,-9.213,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,R7,120 Ω,0603,candidate,,-2.53,-10.78,90,0.8,1.6,0.77,
+Wheel_ESC_Substrate_Right,wheel_right,R8,10 kΩ,0402,candidate,,-1.404,-8.68,0,1.0,0.5,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,R9,5.1 kΩ,0402,candidate,,-12.76,-2.958,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,R10,10 kΩ,0402,candidate,,-8.092,3.111,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,R11,1.8 kΩ,0402,candidate,,-7.052,3.111,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,C22,10 nF,0402,candidate,,-6.303,3.111,90,0.5,1.0,0.48,
+Wheel_ESC_Substrate_Right,wheel_right,C23,100 nF,0402,candidate,,-4.615,-5.563,90,0.5,1.0,0.48,

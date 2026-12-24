@@ -1,0 +1,2188 @@
+{
+ "sha256": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+ "scenarios": {
+  "catalog": {
+   "source": "https://www.nsk.com/engineering/688avv-esm-md.html",
+   "static_guideline": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e125g.pdf#page=10",
+   "static_limit_N": 710.0,
+   "shock_factor": 1.5,
+   "center_y_mm": [
+    -1.18,
+    7.86
+   ]
+  },
+  "center_measured_mm": [
+   -1.180000016520026,
+   7.859999911777862
+  ],
+  "cases": {
+   "nominal": {
+    "short": {
+     "mass_kg": 1.8,
+     "share_limit": 0.65,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      0.99,
+      6.22
+     ],
+     "drop_m": 0.25,
+     "force_N": 127.25465645454547,
+     "bearings_N": [
+      -554.2755399683645,
+      681.53019642291
+     ],
+     "static_factor": 1.0417733560838787,
+     "overload": "sat",
+     "witness": "[actual_mass = 7/4,\n peak_share = 1/2,\n center_y = 28,\n bound_mass = 9/5,\n stroke_mm = 56,\n fall_m = 63/256]"
+    },
+    "shared": {
+     "mass_kg": 1.8,
+     "share_limit": 0.65,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 127.25465645454547,
+     "bearings_N": [
+      -297.58445104525345,
+      424.8391074997989
+     ],
+     "static_factor": 1.6712209103780213,
+     "overload": "unsat",
+     "witness": null
+    },
+    "one_side": {
+     "mass_kg": 1.8,
+     "share_limit": 1.0,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 195.77639454545454,
+     "bearings_N": [
+      -457.82223237731284,
+      653.5986269227674
+     ],
+     "static_factor": 1.0862935917457142,
+     "overload": "sat",
+     "witness": "[peak_share = 255/256,\n fall_m = 255/1024,\n stroke_mm = 111/2,\n actual_mass = 1843/1024,\n center_y = 21,\n bound_mass = 9/5]"
+    },
+    "recovery": {
+     "mass_kg": 1.8,
+     "share_limit": 1.0,
+     "min_stroke_mm": 90.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 133.37043999999997,
+     "bearings_N": [
+      -311.8861838053096,
+      445.2566238053096
+     ],
+     "static_factor": 1.594586047776463,
+     "overload": "unsat",
+     "witness": null
+    },
+    "limited": {
+     "mass_kg": 1.8,
+     "share_limit": 0.6,
+     "min_stroke_mm": 65.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 102.65299476923076,
+     "bearings_N": [
+      -240.05357405105508,
+      342.70656882028584
+     ],
+     "static_factor": 2.071743189644905,
+     "overload": "unsat",
+     "witness": null
+    },
+    "recentered": {
+     "mass_kg": 1.8,
+     "share_limit": 0.54,
+     "min_stroke_mm": 72.0,
+     "contact_limit_mm": 34.56639862060547,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 85.2590151,
+     "bearings_N": [
+      -251.87624372354207,
+      337.1352588235421
+     ],
+     "static_factor": 2.105979666670275,
+     "overload": "unsat",
+     "witness": null
+    },
+    "deep_recovery": {
+     "mass_kg": 1.8,
+     "share_limit": 1.0,
+     "min_stroke_mm": 95.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 128.2090452631579,
+     "bearings_N": [
+      -299.8162850512342,
+      428.0253303143921
+     ],
+     "static_factor": 1.6587803331136795,
+     "overload": "unsat",
+     "witness": null
+    },
+    "outer_edge": {
+     "mass_kg": 1.8,
+     "share_limit": 0.65,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 34.56639862060547,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 127.25465645454547,
+     "bearings_N": [
+      -375.94176787647075,
+      503.1964243310162
+     ],
+     "static_factor": 1.410979819548445,
+     "overload": "sat",
+     "witness": "[peak_share = 665/1024,\n fall_m = 2047/8192,\n actual_mass = 1843/1024,\n center_y = 33,\n stroke_mm = 56,\n bound_mass = 9/5]"
+    }
+   },
+   "standard": {
+    "short": {
+     "mass_kg": 1.9063142450400001,
+     "share_limit": 0.65,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      0.99,
+      6.22
+     ],
+     "drop_m": 0.25,
+     "force_N": 134.77075797053968,
+     "bearings_N": [
+      -587.0129763994062,
+      721.7837343699458
+     ],
+     "static_factor": 0.9836741480739629,
+     "overload": "sat",
+     "witness": "[peak_share = 1/2,\n fall_m = 7/32,\n actual_mass = 61/32,\n center_y = 28,\n bound_mass = 19063142450400001/10000000000000000,\n stroke_mm = 56]"
+    },
+    "shared": {
+     "mass_kg": 1.9063142450400001,
+     "share_limit": 0.65,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 134.77075797053968,
+     "bearings_N": [
+      -315.1608211833195,
+      449.93157915385916
+     ],
+     "static_factor": 1.5780177095709202,
+     "overload": "unsat",
+     "witness": null
+    },
+    "one_side": {
+     "mass_kg": 1.9063142450400001,
+     "share_limit": 1.0,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 207.3396276469841,
+     "bearings_N": [
+      -484.8628018204914,
+      692.2024294674756
+     ],
+     "static_factor": 1.0257115112210982,
+     "overload": "sat",
+     "witness": "[peak_share = 31/32,\n fall_m = 63/256,\n actual_mass = 61/32,\n stroke_mm = 56,\n center_y = 21,\n bound_mass = 19063142450400001/10000000000000000]"
+    },
+    "recovery": {
+     "mass_kg": 1.9063142450400001,
+     "share_limit": 1.0,
+     "min_stroke_mm": 90.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 141.2477609106959,
+     "bearings_N": [
+      -330.30726389956976,
+      471.55502481026565
+     ],
+     "static_factor": 1.5056567370598475,
+     "overload": "unsat",
+     "witness": null
+    },
+    "limited": {
+     "mass_kg": 1.9063142450400001,
+     "share_limit": 0.6,
+     "min_stroke_mm": 65.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 108.71603679144513,
+     "bearings_N": [
+      -254.23197099238385,
+      362.948007783829
+     ],
+     "static_factor": 1.956203050501036,
+     "overload": "unsat",
+     "witness": null
+    },
+    "recentered": {
+     "mass_kg": 1.9063142450400001,
+     "share_limit": 0.54,
+     "min_stroke_mm": 72.0,
+     "contact_limit_mm": 34.56639862060547,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 90.29470833511692,
+     "bearings_N": [
+      -266.7529285540862,
+      357.04763688920315
+     ],
+     "static_factor": 1.9885301753735536,
+     "overload": "unsat",
+     "witness": null
+    },
+    "deep_recovery": {
+     "mass_kg": 1.9063142450400001,
+     "share_limit": 1.0,
+     "min_stroke_mm": 95.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 135.7815162934089,
+     "bearings_N": [
+      -317.5244750489673,
+      453.3059913423762
+     ],
+     "static_factor": 1.5662709374245753,
+     "overload": "unsat",
+     "witness": null
+    },
+    "outer_edge": {
+     "mass_kg": 1.9063142450400001,
+     "share_limit": 0.65,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 34.56639862060547,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 134.77075797053968,
+     "bearings_N": [
+      -398.14619300468735,
+      532.916950975227
+     ],
+     "static_factor": 1.3322901414577162,
+     "overload": "sat",
+     "witness": "[peak_share = 5/8,\n fall_m = 63/256,\n stroke_mm = 56,\n actual_mass = 61/32,\n center_y = 33,\n bound_mass = 19063142450400001/10000000000000000]"
+    }
+   },
+   "offroad": {
+    "short": {
+     "mass_kg": 1.94751826574,
+     "share_limit": 0.65,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      0.99,
+      6.22
+     ],
+     "drop_m": 0.25,
+     "force_N": 137.6837599142755,
+     "bearings_N": [
+      -599.7009657451619,
+      737.3847256594373
+     ],
+     "static_factor": 0.9628623638292109,
+     "overload": "sat",
+     "witness": "[stroke_mm = 56,\n peak_share = 5/8,\n fall_m = 15/64,\n actual_mass = 997/512,\n center_y = 21,\n bound_mass = 97375913287/50000000000]"
+    },
+    "shared": {
+     "mass_kg": 1.94751826574,
+     "share_limit": 0.65,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 137.6837599142755,
+     "bearings_N": [
+      -321.97286333935665,
+      459.6566232536321
+     ],
+     "static_factor": 1.5446312836184934,
+     "overload": "unsat",
+     "witness": null
+    },
+    "one_side": {
+     "mass_kg": 1.94751826574,
+     "share_limit": 1.0,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 211.82116909888538,
+     "bearings_N": [
+      -495.3428666759332,
+      707.1640357748186
+     ],
+     "static_factor": 1.0040103343520208,
+     "overload": "sat",
+     "witness": "[peak_share = 3/4,\n fall_m = 15/64,\n actual_mass = 31/16,\n stroke_mm = 56,\n center_y = 28,\n bound_mass = 97375913287/50000000000]"
+    },
+    "recovery": {
+     "mass_kg": 1.94751826574,
+     "share_limit": 1.0,
+     "min_stroke_mm": 90.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 144.30076000543374,
+     "bearings_N": [
+      -337.44668877376864,
+      481.7474487792024
+     ],
+     "static_factor": 1.4738012662012285,
+     "overload": "sat",
+     "witness": "[peak_share = 4095/4096,\n fall_m = 8191/32768,\n actual_mass = 7977/4096,\n stroke_mm = 1441/16,\n bound_mass = 97375913287/50000000000,\n center_y = 57/2]"
+    },
+    "limited": {
+     "mass_kg": 1.94751826574,
+     "share_limit": 0.6,
+     "min_stroke_mm": 65.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 111.06587908110535,
+     "bearings_N": [
+      -259.727066789222,
+      370.79294587032734
+     ],
+     "static_factor": 1.9148152841297557,
+     "overload": "unsat",
+     "witness": null
+    },
+    "recentered": {
+     "mass_kg": 1.94751826574,
+     "share_limit": 0.54,
+     "min_stroke_mm": 72.0,
+     "contact_limit_mm": 39.484073638916016,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 92.24638290347362,
+     "bearings_N": [
+      -322.6998236574218,
+      414.9462065608954
+     ],
+     "static_factor": 1.7110651664574357,
+     "overload": "unsat",
+     "witness": null
+    },
+    "deep_recovery": {
+     "mass_kg": 1.94751826574,
+     "share_limit": 1.0,
+     "min_stroke_mm": 95.0,
+     "contact_limit_mm": 29.0,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 138.71636526838137,
+     "bearings_N": [
+      -324.3876063908829,
+      463.1039716592643
+     ],
+     "static_factor": 1.5331330402028882,
+     "overload": "unsat",
+     "witness": null
+    },
+    "outer_edge": {
+     "mass_kg": 1.94751826574,
+     "share_limit": 0.65,
+     "min_stroke_mm": 55.0,
+     "contact_limit_mm": 39.484073638916016,
+     "mount_mm": [
+      -1.18,
+      7.86
+     ],
+     "drop_m": 0.25,
+     "force_N": 137.6837599142755,
+     "bearings_N": [
+      -481.650593187155,
+      619.3343531014305
+     ],
+     "static_factor": 1.146392084412151,
+     "overload": "sat",
+     "witness": "[stroke_mm = 441/8,\n peak_share = 665/1024,\n fall_m = 2047/8192,\n actual_mass = 7977/4096,\n center_y = 30,\n bound_mass = 97375913287/50000000000]"
+    }
+   }
+  },
+  "scope": "Triangular vertical reaction with zero residual unloading speed, level ground, pure radial on one plane, no gyroscopic or axial impulses. sat identifies an overload witness, unsat excludes that overload only over the entered bounds."
+ },
+ "run": {
+  "contact03u": {
+   "name": "contact03u",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.9063142450400001,
+   "samples": 1033,
+   "tire": "standard",
+   "duration_s": 1.72,
+   "dof_min": [
+    -0.031708445634792776,
+    0.039977931889032196,
+    -0.3588989684698481,
+    -2.53,
+    0.5220082644580084,
+    -0.2799746144841168
+   ],
+   "dof_max": [
+    0.025043556721801925,
+    0.07066471285637489,
+    0.05088678374641217,
+    0.26799785299838846,
+    1.1344640137963142,
+    1.1230856528409772
+   ],
+   "joint_closure_mm": 2.864289338439558e-14,
+   "minimum_mm": [
+    -1.4210854715202004e-14,
+    11.267225920570347,
+    14.79870221595641,
+    -1.4210854715202004e-14
+   ],
+   "tread_adjustment_mm": 1.4210854715202004e-14,
+   "ground_after_mm": -1.4210854715202004e-14,
+   "wire_low_mm": {
+    "wire_shin": 40.62370753260102,
+    "wire_arm": 31.26254200139009
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.024787132427872314
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.003639775767779549
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.01592848477397972
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.024787132427872314
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.003639775767779549
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.01592848477397972
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.347420978728984,
+    "self_gap_mm": 0.5476190744648217,
+    "length_err_mm": 4.46931380793103e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "scope": "Pose reconstruction guided by EP4 and projected rigid contact hulls. Derivative screen with 15 ms smoothing. No fall strength, chassis reaction or autonomous stability claim.",
+   "support": null,
+   "events": [
+    {
+     "time": 0.0,
+     "support": "body",
+     "cg_z": 0.05906951211819509,
+     "cg_vz": -3.444858603241627e-21,
+     "theta": -9.536743164062502e-09
+    },
+    {
+     "time": 0.28833333333333333,
+     "support": "wheel",
+     "cg_z": 0.055640838868145776,
+     "cg_vz": 0.03250434073268533,
+     "theta": -0.019601132035168937
+    },
+    {
+     "time": 0.865,
+     "support": "body",
+     "cg_z": 0.06276319418495814,
+     "cg_vz": 0.002075970958806573,
+     "theta": -0.3246392255204459
+    },
+    {
+     "time": 0.8816666666666666,
+     "support": "wheel",
+     "cg_z": 0.0628284116394142,
+     "cg_vz": 0.00608527390539899,
+     "theta": -0.3260873535110136
+    },
+    {
+     "time": 1.72,
+     "support": "wheel",
+     "cg_z": 0.10011286667388919,
+     "cg_vz": 8.540342555455309e-12,
+     "theta": 0.0
+    }
+   ],
+   "rates": [
+    7.99537650953846,
+    2.2986744057734825,
+    11.511257034224109
+   ],
+   "acceleration": [
+    125.57246838835805,
+    43.339637182756306,
+    98.77316042898845
+   ]
+  },
+  "contact03b": {
+   "name": "contact03b",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.9063142450400001,
+   "samples": 1309,
+   "tire": "standard",
+   "duration_s": 2.18,
+   "dof_min": [
+    -0.129021530014572,
+    0.03997801709098291,
+    -0.10297008590880741,
+    -0.6986968638444407,
+    0.373001719089613,
+    -2.11412440489566
+   ],
+   "dof_max": [
+    0.012905401558139181,
+    0.1493903344823375,
+    2.1655448962325226,
+    0.7514549557764805,
+    0.9849937648043933,
+    1.298083427089846
+   ],
+   "joint_closure_mm": 2.847716647714797e-14,
+   "minimum_mm": [
+    -1.4210854715202004e-14,
+    1.651084425386955,
+    7.304353914683482,
+    -2.1316282072803006e-14
+   ],
+   "tread_adjustment_mm": 2.1316282072803006e-14,
+   "ground_after_mm": -1.4210854715202004e-14,
+   "wire_low_mm": {
+    "wire_shin": 25.813471656623186,
+    "wire_arm": 37.78961428582944
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.03294284879549609
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.004723324038272017
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.01950379152510169
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.03294284879549609
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.004723324038272017
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.01950379152510169
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.351126781447885,
+    "self_gap_mm": 0.6599999999999999,
+    "length_err_mm": 4.11404244005098e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "scope": "Pose reconstruction guided by EP4 and projected rigid contact hulls. Derivative screen with 15 ms smoothing. No fall strength, chassis reaction or autonomous stability claim.",
+   "support": {
+    "pitch": 2.1655448962325226,
+    "battery": 24.506578402955245,
+    "ears": -53.990478177047834,
+    "height": 95.34769692734068,
+    "projected_cg_mm": [
+     9.274855637313825,
+     14.007539943788643
+    ],
+    "stable_margin_mm": 10.499038459166602
+   },
+   "events": [
+    {
+     "time": 0.0,
+     "support": "wheel",
+     "cg_z": 0.10012552151301841,
+     "cg_vz": 1.7515248639469853e-09,
+     "theta": 0.0
+    },
+    {
+     "time": 0.4083333333333334,
+     "support": "body",
+     "cg_z": 0.07727702713749271,
+     "cg_vz": 0.02793999013107411,
+     "theta": 0.6687204137798831
+    },
+    {
+     "time": 1.225,
+     "support": "wheel",
+     "cg_z": 0.07691738604351772,
+     "cg_vz": 0.14647047447515077,
+     "theta": 1.8588297165118777
+    },
+    {
+     "time": 2.18,
+     "support": "wheel",
+     "cg_z": 0.10011823684897217,
+     "cg_vz": 1.9873627664861495e-16,
+     "theta": 0.0
+    }
+   ],
+   "rates": [
+    7.028322177682696,
+    3.256414675789017,
+    10.174568814017562
+   ],
+   "acceleration": [
+    117.97678353048967,
+    86.13141240004084,
+    216.89717378445977
+   ]
+  },
+  "contact03c": {
+   "name": "contact03c",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.94751826574,
+   "samples": 1309,
+   "tire": "offroad",
+   "duration_s": 2.18,
+   "dof_min": [
+    -0.11704931916910777,
+    0.04994530593359837,
+    -0.10297008590880741,
+    -0.6986968638444407,
+    0.373001719089613,
+    -1.5447046223378809
+   ],
+   "dof_max": [
+    0.013674821525190596,
+    0.1493903344823375,
+    2.1655448962325226,
+    0.7514549557764805,
+    0.9849937648043933,
+    1.3414745310808576
+   ],
+   "joint_closure_mm": 2.847716647714797e-14,
+   "minimum_mm": [
+    -1.4210854715202004e-14,
+    1.651084425386955,
+    7.304353914683482,
+    -2.842170943040401e-14
+   ],
+   "tread_adjustment_mm": 2.842170943040401e-14,
+   "ground_after_mm": -2.842170943040401e-14,
+   "wire_low_mm": {
+    "wire_shin": 26.10159937808976,
+    "wire_arm": 37.78961428582944
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.0373868174891875
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.005618604083789691
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.0225980933810203
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.0373868174891875
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.005618604083789691
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.0225980933810203
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.351126781447885,
+    "self_gap_mm": 0.6599999999999999,
+    "length_err_mm": 4.11404244005098e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "scope": "Pose reconstruction guided by EP4 and projected rigid contact hulls. Derivative screen with 15 ms smoothing. No fall strength, chassis reaction or autonomous stability claim.",
+   "support": {
+    "pitch": 2.1655448962325226,
+    "battery": 24.506578402955245,
+    "ears": -53.990478177047834,
+    "height": 95.34769692734068,
+    "projected_cg_mm": [
+     9.826347827792958,
+     15.084672425106
+    ],
+    "stable_margin_mm": 9.421905977849246
+   },
+   "events": [
+    {
+     "time": 0.0,
+     "support": "wheel",
+     "cg_z": 0.10885411950889741,
+     "cg_vz": -6.226079444560177e-09,
+     "theta": 0.0
+    },
+    {
+     "time": 0.44,
+     "support": "body",
+     "cg_z": 0.08188992716778369,
+     "cg_vz": 0.0042422199977816535,
+     "theta": 0.8208261712761512
+    },
+    {
+     "time": 1.2083333333333335,
+     "support": "wheel",
+     "cg_z": 0.07881654772605758,
+     "cg_vz": 0.18975042227144154,
+     "theta": 1.9265118628184426
+    },
+    {
+     "time": 2.18,
+     "support": "wheel",
+     "cg_z": 0.10886135116266274,
+     "cg_vz": -1.8455695504858418e-16,
+     "theta": 0.0
+    }
+   ],
+   "rates": [
+    7.028322177682696,
+    3.256414675789017,
+    12.069663438108023
+   ],
+   "acceleration": [
+    117.97678353048967,
+    86.13141240004084,
+    279.1967888853662
+   ]
+  },
+  "sprint02": {
+   "name": "sprint02",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.9063142450400001,
+   "samples": 2620,
+   "tire": "standard",
+   "duration_s": 2.91,
+   "dof_min": [
+    0.0,
+    0.04,
+    -0.16216832658098154,
+    -0.3007712199832378,
+    0.3182892153925701,
+    -335.97301563667156
+   ],
+   "dof_max": [
+    13.43892062546686,
+    0.04,
+    0.0562196046401424,
+    0.22438558673426762,
+    0.8892466050244413,
+    0.0
+   ],
+   "joint_closure_mm": 2.8546336281444334e-14,
+   "minimum_mm": [
+    36.382636990277554,
+    55.480304995342976,
+    14.819998135003516,
+    -0.0032466074319827953
+   ],
+   "tread_adjustment_mm": 0.022067839363735686,
+   "ground_after_mm": -1.4210854715202004e-14,
+   "wire_low_mm": {
+    "wire_shin": 41.248177062275026,
+    "wire_arm": 78.2822305162141
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.014646223882598352
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.0019433865021464133
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.006699043876573528
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.014646223882598352
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.0019433865021464133
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.006699043876573528
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.354342146524102,
+    "self_gap_mm": 0.6599999999999999,
+    "length_err_mm": 4.0543568502471317e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "reaction": {
+    "peak_t": 2.8633333333333333,
+    "vertical_N": 18.969305774327978,
+    "fore_aft_N": 1.1514379849231222,
+    "radial_peak_N": 20.47948299691973,
+    "share_50_N": 9.484652887163989,
+    "share_65_N": 12.330048753313186,
+    "min_normal_N": 18.368731722783078,
+    "friction": 0.4239775905514552,
+    "slip_m_s": 5.861977570020827e-14,
+    "pitch_residual_Nm": 0.0027036109378937023,
+    "min_moment_Nm": 0.4243416156418531
+   },
+   "motor": {
+    "order": [
+     "Hip",
+     "Knee",
+     "Wheel"
+    ],
+    "torque_Nm": [
+     0.09141607091948627,
+     0.3648024789345788,
+     0.1756583843581469
+    ],
+    "angular_speed_rad_s": [
+     0.926213174112601,
+     0.797074001496872,
+     201.20968385602242
+    ],
+    "alpha_rad_s2": [
+     4.551693357797954,
+     4.641161804700655,
+     115.73706233118064
+    ],
+    "torque_reserve_Nm": [
+     1.2835839290805138,
+     3.2351975210654214,
+     0.4243416156418531
+    ],
+    "speed_reserve_rad_s": [
+     208.0737868258874,
+     148.20292599850313,
+     198.79031614397758
+    ],
+    "tie_rod_N": 28.71609693230874,
+    "spring_N": 32.60950522370016,
+    "belt_delta_N": 3.2635461002352453,
+    "hip_delta_N_m": 0.09141607091948627,
+    "pinion_rad_s": 5.0941724576193055
+   },
+   "energy": {
+    "peak_A": 7.910557944236527,
+    "min_A": 0.9435787805200582,
+    "min_bus_V": 15.111070783443694,
+    "inverter_margin_V": [
+     7.829238807989213,
+     7.91396717223131,
+     1.3869126145380894
+    ],
+    "winding_K": [
+     2.1419265281259374,
+     0.47300638633252434,
+     7.993686920803994
+    ],
+    "pack_i2t_A2s": 66.4951840638785,
+    "above_15A_ms": 0.0,
+    "faults": {},
+    "copper_strip_peak_A": 3.456980028879004,
+    "strip_adiabatic_delta_K": 30.091516814031444,
+    "strip_loss_J": 1.2041667732994872
+   },
+   "flight": null,
+   "max_wheel_bottom_mm": 2.1316282072803006e-14,
+   "cg_excursion_mm": 16.830037745739006,
+   "scope": "Inverse dynamics in the sagittal plane. Reaction equally divided, plus a separate 65 percent redistribution scenario. Wire tension entry bounds only rigid bundle inertia, not bending, snag or peel. Adiabatic copper-only, no repeated duty claim."
+  },
+  "sprint19": {
+   "name": "sprint19",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.8,
+   "samples": 2620,
+   "tire": "standard",
+   "duration_s": 2.91,
+   "dof_min": [
+    0.0,
+    0.04,
+    -0.16218366249733857,
+    -0.3016814954816123,
+    0.3177670017271799,
+    -335.95586367093284
+   ],
+   "dof_max": [
+    13.438234546837313,
+    0.04,
+    0.05623228244321564,
+    0.2242540583891424,
+    0.8873253739447118,
+    0.0
+   ],
+   "joint_closure_mm": 2.864289338439558e-14,
+   "minimum_mm": [
+    36.346988324895506,
+    55.4436269452969,
+    14.819996789157699,
+    -0.0032465606432054983
+   ],
+   "tread_adjustment_mm": 0.022074357947197143,
+   "ground_after_mm": -1.4210854715202004e-14,
+   "wire_low_mm": {
+    "wire_shin": 41.250234790385726,
+    "wire_arm": 78.24026848805029
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.014646477698258225
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.0019434391618407523
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.006698874990149234
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.014646477698258225
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.0019434391618407523
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.006698874990149234
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.354414912693812,
+    "self_gap_mm": 0.6599999999999999,
+    "length_err_mm": 4.015987542516086e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "reaction": {
+    "peak_t": 2.8633333333333333,
+    "vertical_N": 17.91113540353523,
+    "fore_aft_N": 1.1439357978091673,
+    "radial_peak_N": 19.33990439093058,
+    "share_50_N": 8.955567701767615,
+    "share_65_N": 11.6422380122979,
+    "min_normal_N": 17.344158170310017,
+    "friction": 0.4243745585044321,
+    "slip_m_s": 3.197442310920451e-14,
+    "pitch_residual_Nm": 0.002552080196179529,
+    "min_moment_Nm": 0.43377214713143347
+   },
+   "motor": {
+    "order": [
+     "Hip",
+     "Knee",
+     "Wheel"
+    ],
+    "torque_Nm": [
+     0.0876474524846236,
+     0.3395095135129578,
+     0.1662278528685665
+    ],
+    "angular_speed_rad_s": [
+     0.9260821060969516,
+     0.7970424400667424,
+     201.20549161085353
+    ],
+    "alpha_rad_s2": [
+     4.550587807812251,
+     4.642699350834878,
+     115.74305886495226
+    ],
+    "torque_reserve_Nm": [
+     1.2873525475153764,
+     3.2604904864870425,
+     0.43377214713143347
+    ],
+    "speed_reserve_rad_s": [
+     208.07391789390306,
+     148.20295755993325,
+     198.79450838914647
+    ],
+    "tie_rod_N": 26.68073907913971,
+    "spring_N": 32.60561846132824,
+    "belt_delta_N": 3.129006736722204,
+    "hip_delta_N_m": 0.0876474524846236,
+    "pinion_rad_s": 5.093451583533234
+   },
+   "energy": {
+    "peak_A": 7.347276754473838,
+    "min_A": 0.9170939301603434,
+    "min_bus_V": 15.17080778942477,
+    "inverter_margin_V": [
+     7.883393775833894,
+     7.99623989049552,
+     1.5672511152587987
+    ],
+    "winding_K": [
+     1.914102487556109,
+     0.3715395222458251,
+     7.198778055173882
+    ],
+    "pack_i2t_A2s": 57.552351500391566,
+    "above_15A_ms": 0.0,
+    "faults": {},
+    "copper_strip_peak_A": 3.198482437392265,
+    "strip_adiabatic_delta_K": 25.453163439306607,
+    "strip_loss_J": 1.0262669524931076
+   },
+   "flight": null,
+   "max_wheel_bottom_mm": 2.1316282072803006e-14,
+   "cg_excursion_mm": 16.808680233457732,
+   "scope": "Inverse dynamics in the sagittal plane. Reaction equally divided, plus a separate 65 percent redistribution scenario. Wire tension entry bounds only rigid bundle inertia, not bending, snag or peel. Adiabatic copper-only, no repeated duty claim."
+  },
+  "rollin02": {
+   "name": "rollin02",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.9063142450400001,
+   "samples": 946,
+   "tire": "standard",
+   "duration_s": 1.05,
+   "dof_min": [
+    -4.731078724665356e-09,
+    0.04,
+    -0.018525,
+    -0.48216131883134017,
+    0.2801399449381316,
+    -16.724814526601627
+   ],
+   "dof_max": [
+    0.668992581064065,
+    0.04,
+    0.1083759581836011,
+    0.2867110298641252,
+    0.8341196367667156,
+    1.1827696811663389e-07
+   ],
+   "joint_closure_mm": 2.8546336281444334e-14,
+   "minimum_mm": [
+    35.344238574175996,
+    55.60240520657687,
+    14.819996336196652,
+    -0.003245250926688925
+   ],
+   "tread_adjustment_mm": 0.021933002071527596,
+   "ground_after_mm": -1.4210854715202004e-14,
+   "wire_low_mm": {
+    "wire_shin": 41.068067040188474,
+    "wire_arm": 79.20925037600449
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.023909787294924146
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.002633030465713738
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.010502931962335316
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.023909787294924146
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.002633030465713738
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.010502931962335316
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.356576830116898,
+    "self_gap_mm": 0.6599999999999999,
+    "length_err_mm": 3.75877107217093e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "reaction": {
+    "peak_t": 0.017777777777777778,
+    "vertical_N": 25.865229949184037,
+    "fore_aft_N": 2.3826109137770555,
+    "radial_peak_N": 25.97473686277912,
+    "share_50_N": 12.932614974592019,
+    "share_65_N": 16.812399466969627,
+    "min_normal_N": 12.748509288849048,
+    "friction": 0.3871669114660046,
+    "slip_m_s": 5.773159728050814e-15,
+    "pitch_residual_Nm": 0.012903076822456783,
+    "min_moment_Nm": 0.4442101699710249
+   },
+   "motor": {
+    "order": [
+     "Hip",
+     "Knee",
+     "Wheel"
+    ],
+    "torque_Nm": [
+     0.17351218838750856,
+     0.5422760061315451,
+     0.15578983002897503
+    ],
+    "angular_speed_rad_s": [
+     4.593574934511752,
+     4.495781580783734,
+     36.323379482916884
+    ],
+    "alpha_rad_s2": [
+     62.079421180719116,
+     95.31504136703494,
+     185.23754463951295
+    ],
+    "torque_reserve_Nm": [
+     1.2014878116124914,
+     3.057723993868455,
+     0.4442101699710249
+    ],
+    "speed_reserve_rad_s": [
+     204.40642506548824,
+     144.50421841921627,
+     363.6766205170831
+    ],
+    "tie_rod_N": 35.12775497416158,
+    "spring_N": 32.4717409346837,
+    "belt_delta_N": 6.194370640300967,
+    "hip_delta_N_m": 0.17351218838750856,
+    "pinion_rad_s": 25.264662139814636
+   },
+   "energy": {
+    "peak_A": 3.6772208410042007,
+    "min_A": 0.7343196830642988,
+    "min_bus_V": 15.560023967842142,
+    "inverter_margin_V": [
+     7.6433377258838116,
+     7.48569134010777,
+     5.381349280457831
+    ],
+    "winding_K": [
+     1.2990343696652054,
+     0.32541023937607255,
+     1.141176156029461
+    ],
+    "pack_i2t_A2s": 4.611934157677753,
+    "above_15A_ms": 0.0,
+    "faults": {},
+    "copper_strip_peak_A": 1.3724321339973733,
+    "strip_adiabatic_delta_K": 0.9132384410654335,
+    "strip_loss_J": 0.03838391700470651
+   },
+   "flight": null,
+   "max_wheel_bottom_mm": 2.1316282072803006e-14,
+   "cg_excursion_mm": 29.36144252152083,
+   "scope": "Inverse dynamics in the sagittal plane. Reaction equally divided, plus a separate 65 percent redistribution scenario. Wire tension entry bounds only rigid bundle inertia, not bending, snag or peel. Adiabatic copper-only, no repeated duty claim."
+  },
+  "follow07": {
+   "name": "follow07",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.9063142450400001,
+   "samples": 2836,
+   "tire": "standard",
+   "duration_s": 3.15,
+   "dof_min": [
+    -5.5860703715283784e-09,
+    0.04,
+    -0.14486288229385574,
+    -0.271233067879312,
+    0.40182912521595326,
+    -234.8406698530804
+   ],
+   "dof_max": [
+    9.393626794123216,
+    0.04,
+    0.04392924609191629,
+    0.23483854514560207,
+    0.8196809487937398,
+    1.3965175928820943e-07
+   ],
+   "joint_closure_mm": 2.864289338439558e-14,
+   "minimum_mm": [
+    39.029525878748274,
+    57.518086027766785,
+    14.819996324202307,
+    -0.0032460368736764167
+   ],
+   "tread_adjustment_mm": 0.022046667103786888,
+   "ground_after_mm": -1.4210854715202004e-14,
+   "wire_low_mm": {
+    "wire_shin": 41.08578809931781,
+    "wire_arm": 80.67092084041134
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.014106414777139678
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.0018810828496774405
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.0065065643276627505
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.014106414777139678
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.0018810828496774405
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.0065065643276627505
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.35721547025291,
+    "self_gap_mm": 0.6599999999999999,
+    "length_err_mm": 4.001776687800884e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "reaction": {
+    "peak_t": 0.051111111111111114,
+    "vertical_N": 18.878245087289486,
+    "fore_aft_N": 0.10263172337838795,
+    "radial_peak_N": 19.7760787669327,
+    "share_50_N": 9.439122543644743,
+    "share_65_N": 12.270859306738165,
+    "min_normal_N": 18.508920291284785,
+    "friction": 0.3318028355397891,
+    "slip_m_s": 2.3092638912203256e-14,
+    "pitch_residual_Nm": 0.0019751009911244677,
+    "min_moment_Nm": 0.460966416594526
+   },
+   "motor": {
+    "order": [
+     "Hip",
+     "Knee",
+     "Wheel"
+    ],
+    "torque_Nm": [
+     0.08924892184690517,
+     0.3247898387379827,
+     0.139033583405474
+    ],
+    "angular_speed_rad_s": [
+     0.7970625343981933,
+     0.5646584774497698,
+     151.00944950628715
+    ],
+    "alpha_rad_s2": [
+     3.475516079366703,
+     3.329340471374621,
+     89.96374294339637
+    ],
+    "torque_reserve_Nm": [
+     1.2857510781530948,
+     3.2752101612620175,
+     0.460966416594526
+    ],
+    "speed_reserve_rad_s": [
+     208.20293746560182,
+     148.43534152255023,
+     248.99055049371285
+    ],
+    "tie_rod_N": 24.180266303472862,
+    "spring_N": 32.4267265572102,
+    "belt_delta_N": 3.186179059261896,
+    "hip_delta_N_m": 0.08924892184690517,
+    "pinion_rad_s": 4.383843939190063
+   },
+   "energy": {
+    "peak_A": 5.0498251906125375,
+    "min_A": 0.8829037493912011,
+    "min_bus_V": 15.414456752510931,
+    "inverter_margin_V": [
+     8.000102781490138,
+     8.037787734817902,
+     3.2748308002555637
+    ],
+    "winding_K": [
+     2.1471402579512633,
+     0.5660623790440804,
+     5.659613604561631
+    ],
+    "pack_i2t_A2s": 30.53040942131888,
+    "above_15A_ms": 0.0,
+    "faults": {},
+    "copper_strip_peak_A": 2.033947924593276,
+    "strip_adiabatic_delta_K": 10.50842051624745,
+    "strip_loss_J": 0.4344077946063674
+   },
+   "flight": null,
+   "max_wheel_bottom_mm": 2.1316282072803006e-14,
+   "cg_excursion_mm": 14.653258699713511,
+   "scope": "Inverse dynamics in the sagittal plane. Reaction equally divided, plus a separate 65 percent redistribution scenario. Wire tension entry bounds only rigid bundle inertia, not bending, snag or peel. Adiabatic copper-only, no repeated duty claim."
+  },
+  "sprint51": {
+   "name": "sprint51",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.94751826574,
+   "samples": 2296,
+   "tire": "offroad",
+   "duration_s": 2.55,
+   "dof_min": [
+    -6.709511873108784e-09,
+    0.05,
+    -0.1337244205660596,
+    -0.30569120127902233,
+    0.3116784665108257,
+    -126.22650402706351
+   ],
+   "dof_max": [
+    6.311325201353175,
+    0.05,
+    0.059993763351960834,
+    0.23483854514560257,
+    0.7812067791196351,
+    1.3419023746217566e-07
+   ],
+   "joint_closure_mm": 2.842170943040401e-14,
+   "minimum_mm": [
+    48.3225318082077,
+    66.87987800992269,
+    24.81999743211719,
+    -0.0171026138908843
+   ],
+   "tread_adjustment_mm": 0.055528605836940415,
+   "ground_after_mm": -1.4210854715202004e-14,
+   "wire_low_mm": {
+    "wire_shin": 51.08578809931783,
+    "wire_arm": 89.78892765537267
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.014628396333312463
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.0019322844529993464
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.006733708311708096
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.014628396333312463
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.0019322844529993464
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.006733708311708096
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.359036106990095,
+    "self_gap_mm": 0.6599999999999999,
+    "length_err_mm": 3.880984422721667e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "reaction": {
+    "peak_t": 0.8422222222222222,
+    "vertical_N": 19.387738154936507,
+    "fore_aft_N": 7.327133489462936,
+    "radial_peak_N": 20.781969944209298,
+    "share_50_N": 9.693869077468253,
+    "share_65_N": 12.60202980070873,
+    "min_normal_N": 18.70119416444711,
+    "friction": 0.3962226554555956,
+    "slip_m_s": 1.687538997430238e-14,
+    "pitch_residual_Nm": 0.0021472667643682164,
+    "min_moment_Nm": 0.3897921123963834
+   },
+   "motor": {
+    "order": [
+     "Hip",
+     "Knee",
+     "Wheel"
+    ],
+    "torque_Nm": [
+     0.09358240559472773,
+     0.3077020415189045,
+     0.21020788760361658
+    ],
+    "angular_speed_rad_s": [
+     1.0176473001389708,
+     0.9659273555948671,
+     101.58048673166982
+    ],
+    "alpha_rad_s2": [
+     5.0265721774700705,
+     6.330861656218355,
+     91.68097090334533
+    ],
+    "torque_reserve_Nm": [
+     1.2814175944052724,
+     3.2922979584810954,
+     0.3897921123963834
+    ],
+    "speed_reserve_rad_s": [
+     207.98235269986102,
+     148.03407264440514,
+     298.4195132683302
+    ],
+    "tie_rod_N": 22.269965538715724,
+    "spring_N": 32.28888257918907,
+    "belt_delta_N": 3.3408840672915567,
+    "hip_delta_N_m": 0.09358240559472773,
+    "pinion_rad_s": 5.597060150764339
+   },
+   "energy": {
+    "peak_A": 7.1264812751587225,
+    "min_A": 0.8788277803560736,
+    "min_bus_V": 15.194223556022619,
+    "inverter_margin_V": [
+     7.878205225581516,
+     8.021766339505433,
+     3.1136853552570587
+    ],
+    "winding_K": [
+     1.904999302505425,
+     0.42176953378198484,
+     8.516829098256856
+    ],
+    "pack_i2t_A2s": 44.313407669096044,
+    "above_15A_ms": 0.0,
+    "faults": {},
+    "copper_strip_peak_A": 3.110399055943497,
+    "strip_adiabatic_delta_K": 19.18063845422072,
+    "strip_loss_J": 0.7814076402635921
+   },
+   "flight": null,
+   "max_wheel_bottom_mm": 2.1316282072803006e-14,
+   "cg_excursion_mm": 14.956576006188493,
+   "scope": "Inverse dynamics in the sagittal plane. Reaction equally divided, plus a separate 65 percent redistribution scenario. Wire tension entry bounds only rigid bundle inertia, not bending, snag or peel. Adiabatic copper-only, no repeated duty claim."
+  },
+  "take20_trace": {
+   "name": "take20_trace",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.9063142450400001,
+   "samples": 2123,
+   "tire": "standard",
+   "duration_s": 1.176158404629402,
+   "dof_min": [
+    0.0,
+    0.04,
+    -0.11025603243552931,
+    -0.6374426192786996,
+    -0.7725902320518201,
+    -36.504719715436735
+   ],
+   "dof_max": [
+    1.5266900995262886,
+    0.2899997542431848,
+    0.0974409988876153,
+    1.2360117386874234,
+    1.1161319476953053,
+    0.0
+   ],
+   "joint_closure_mm": 2.864289338439558e-14,
+   "minimum_mm": [
+    18.712168784301547,
+    35.489428311532095,
+    14.81999732335089,
+    -0.00324599597506392
+   ],
+   "tread_adjustment_mm": 0.021867481201958583,
+   "ground_after_mm": -2.842170943040401e-14,
+   "wire_low_mm": {
+    "wire_shin": 37.51533844916357,
+    "wire_arm": 57.03730022054982
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.22561212038954076
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.03033965320645432
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.1588022425648605
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.22561212038954076
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.03033965320645432
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.1588022425648605
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.3478046124294,
+    "self_gap_mm": 0.4157545546018229,
+    "length_err_mm": 6.301092980720568e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "reaction": {
+    "peak_t": 0.7800097559807533,
+    "vertical_N": 114.9987856697187,
+    "fore_aft_N": -24.254688825984466,
+    "radial_peak_N": 117.52876514094426,
+    "share_50_N": 57.49939283485935,
+    "share_65_N": 74.74921068531715,
+    "min_normal_N": 2.0525690616068992,
+    "friction": 0.6545662041164046,
+    "slip_m_s": 1.2723155862204294e-13,
+    "pitch_residual_Nm": 0.03635504240552848,
+    "min_moment_Nm": 0.09925304291379045
+   },
+   "motor": {
+    "order": [
+     "Hip",
+     "Knee",
+     "Wheel"
+    ],
+    "torque_Nm": [
+     0.855167551560471,
+     2.9539120667520464,
+     0.5007469570862095
+    ],
+    "angular_speed_rad_s": [
+     29.513268061907937,
+     56.89684298547754,
+     113.39527770625756
+    ],
+    "alpha_rad_s2": [
+     2079.9933052425263,
+     3964.964627467377,
+     2591.1111485115603
+    ],
+    "torque_reserve_Nm": [
+     0.519832448439529,
+     0.6460879332479537,
+     0.09925304291379045
+    ],
+    "speed_reserve_rad_s": [
+     179.48673193809208,
+     92.10315701452245,
+     286.60472229374244
+    ],
+    "tie_rod_N": 220.08611255896744,
+    "spring_N": 32.720792678488515,
+    "belt_delta_N": 30.52941019966757,
+    "hip_delta_N_m": 0.855167551560471,
+    "pinion_rad_s": 162.32297434049366
+   },
+   "energy": {
+    "peak_A": 25.77514544701609,
+    "min_A": 0.18100216248107176,
+    "min_bus_V": 13.898900755086215,
+    "inverter_margin_V": [
+     3.1310172013211774,
+     0.5819643254290021,
+     1.6472770932017564
+    ],
+    "winding_K": [
+     4.1065833537003,
+     2.5008398542879737,
+     1.7029546654989105
+    ],
+    "pack_i2t_A2s": 60.58395219448639,
+    "above_15A_ms": 99.82136327433,
+    "faults": {
+     "above_15A_design_envelope": 180
+    },
+    "copper_strip_peak_A": 7.307119868018918,
+    "strip_adiabatic_delta_K": 4.2523017328599275,
+    "strip_loss_J": 0.1776884903804323
+   },
+   "flight": {
+    "lift": 0.3749999999999998,
+    "land": 0.7661584046294019,
+    "wheel_apex": 0.5705792023147008,
+    "torso_apex": 0.5678089586558523,
+    "cg_apex": 0.5678089586558523,
+    "flight": 0.3911584046294021,
+    "com_gain_m": 0.18270825140122296,
+    "touch_speed_m_s": -1.94293570778383,
+    "effective_drop_mm": 192.4713926050921,
+    "compression_after_impact_mm": 52.14902048527407,
+    "land_to_low_ms": 67.59459459459461,
+    "ballistic_max_error_mm": 2.220446049250313e-13,
+    "peak_air_force_N": 1.6909127720675666e-13,
+    "peak_air_moment": 3.39571732589361e-05
+   },
+   "max_wheel_bottom_mm": 250.0181903450065,
+   "cg_excursion_mm": 246.65106070567344,
+   "scope": "Inverse dynamics in the sagittal plane. Reaction equally divided, plus a separate 65 percent redistribution scenario. Wire tension entry bounds only rigid bundle inertia, not bending, snag or peel. Adiabatic copper-only, no repeated duty claim."
+  },
+  "eco05_trace": {
+   "name": "eco05_trace",
+   "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+   "mass": 1.9063142450400001,
+   "samples": 2017,
+   "tire": "standard",
+   "duration_s": 1.1176472792834102,
+   "dof_min": [
+    0.0,
+    0.04,
+    -0.11179032516454615,
+    -0.6359942636141229,
+    -0.7731696812683765,
+    -37.59437114226388
+   ],
+   "dof_max": [
+    1.4670777038023077,
+    0.2399994831221052,
+    0.10963419207494723,
+    1.268389598779453,
+    1.115423646644341,
+    0.0
+   ],
+   "joint_closure_mm": 2.929642751054232e-14,
+   "minimum_mm": [
+    21.854399373209965,
+    37.07673188490453,
+    14.819997424202583,
+    -0.0032458335432536956
+   ],
+   "tread_adjustment_mm": 0.021954296272184592,
+   "ground_after_mm": -2.1316282072803006e-14,
+   "wire_low_mm": {
+    "wire_shin": 37.11487457112773,
+    "wire_arm": 58.896395357975194
+   },
+   "leads_and_jacket": {
+    "Left": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.22468437059395285
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.030170773009823723
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.15961890856846153
+     }
+    },
+    "Right": {
+     "pass": {
+      "parts": 8,
+      "grams": 1.3407290020000002,
+      "max_radius_mm": 56.85638437829525,
+      "inertia_N": 0.22468437059395285
+     },
+     "tail": {
+      "parts": 8,
+      "grams": 0.181991423,
+      "max_radius_mm": 21.387357891519333,
+      "inertia_N": 0.030170773009823723
+     },
+     "lead": {
+      "parts": 8,
+      "grams": 0.605990271,
+      "max_radius_mm": 71.3894656686186,
+      "inertia_N": 0.15961890856846153
+     }
+    }
+   },
+   "flex": {
+    "radius_mm": 9.347819790487936,
+    "self_gap_mm": 0.41433582311090117,
+    "length_err_mm": 6.996003776293946e-11,
+    "envelope": {
+     "poses": 224,
+     "length_mm": 120.4,
+     "max_quadrature_error_mm": 1.3086776107229525e-10,
+     "bend_radius_mm": 9.347420978728984,
+     "self_gap_bound_mm": 0.3973679130325237,
+     "peak_outer_fiber_strain": 0.0018721741579653948,
+     "symmetric_axial_mm": [
+      55.12,
+      58.944
+     ],
+     "outer_edge_to_yaw_mm": 3.8244595860046644
+    },
+    "termination_mm": 0.2306010651320137,
+    "shaft_mm": 0.06908
+   },
+   "reaction": {
+    "peak_t": 0.7320256576617882,
+    "vertical_N": 87.65882242385396,
+    "fore_aft_N": -17.626698366758117,
+    "radial_peak_N": 89.48678300719554,
+    "share_50_N": 43.82941121192698,
+    "share_65_N": 56.97823457550508,
+    "min_normal_N": 7.714405074637721,
+    "friction": 0.433601886298546,
+    "slip_m_s": 1.4410694859634532e-13,
+    "pitch_residual_Nm": 0.03118153666016807,
+    "min_moment_Nm": 0.11899812739518378
+   },
+   "motor": {
+    "order": [
+     "Hip",
+     "Knee",
+     "Wheel"
+    ],
+    "torque_Nm": [
+     0.7052064286795077,
+     2.355657825790877,
+     0.4810018726048162
+    ],
+    "angular_speed_rad_s": [
+     25.981600612607313,
+     51.81986954868718,
+     115.20007667296025
+    ],
+    "alpha_rad_s2": [
+     2079.9782325015444,
+     3964.965688998334,
+     4692.15554229304
+    ],
+    "torque_reserve_Nm": [
+     0.6697935713204923,
+     1.2443421742091232,
+     0.11899812739518378
+    ],
+    "speed_reserve_rad_s": [
+     183.0183993873927,
+     97.18013045131282,
+     284.7999233270398
+    ],
+    "tie_rod_N": 192.5191076573947,
+    "spring_N": 32.720792584963384,
+    "belt_delta_N": 25.17581063186177,
+    "hip_delta_N_m": 0.7052064286795077,
+    "pinion_rad_s": 142.89880336934021
+   },
+   "energy": {
+    "peak_A": 13.380714731526242,
+    "min_A": 0.26201893737083864,
+    "min_bus_V": 14.745042032891892,
+    "inverter_margin_V": [
+     5.045756136823584,
+     1.8566695037391492,
+     2.5202469121087647
+    ],
+    "winding_K": [
+     3.232265390701918,
+     1.9640300986875716,
+     1.4026777686356926
+    ],
+    "pack_i2t_A2s": 30.871636541768062,
+    "above_15A_ms": 0.0,
+    "faults": {},
+    "copper_strip_peak_A": 7.11981362450251,
+    "strip_adiabatic_delta_K": 2.898943941181772,
+    "strip_loss_J": 0.12142202608654334
+   },
+   "flight": {
+    "lift": 0.3749999999999998,
+    "land": 0.7076472792834098,
+    "wheel_apex": 0.5413236396417047,
+    "torso_apex": 0.5363339304524536,
+    "cg_apex": 0.5368883425845926,
+    "flight": 0.33264727928341,
+    "com_gain_m": 0.12875479016342342,
+    "touch_speed_m_s": -1.6730334522002284,
+    "effective_drop_mm": 142.71137096669167,
+    "compression_after_impact_mm": 51.632075599273435,
+    "land_to_low_ms": 72.02702702702712,
+    "ballistic_max_error_mm": 1.6653345369377348e-13,
+    "peak_air_force_N": 1.3181206002313615e-13,
+    "peak_air_moment": 3.3554347451336675e-05
+   },
+   "max_wheel_bottom_mm": 200.00448610109063,
+   "cg_excursion_mm": 196.11405325693917,
+   "scope": "Inverse dynamics in the sagittal plane. Reaction equally divided, plus a separate 65 percent redistribution scenario. Wire tension entry bounds only rigid bundle inertia, not bending, snag or peel. Adiabatic copper-only, no repeated duty claim."
+  }
+ },
+ "excluded": {},
+ "upper_lateral_limit": 0.33259979711001364
+}

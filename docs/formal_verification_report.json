@@ -1,0 +1,489 @@
+{
+  "target": "web/index.html",
+  "total_gates": 25,
+  "passed": 25,
+  "failed_count": 0,
+  "all_pass": true,
+  "gates": [
+    {
+      "gate": "G0_page_and_glb_loaded",
+      "pass": true,
+      "detail": {
+        "loaded": true,
+        "js_errors": []
+      }
+    },
+    {
+      "gate": "G1_zero_emoji_ui",
+      "pass": true,
+      "detail": {
+        "found_emojis": []
+      }
+    },
+    {
+      "gate": "G2_editorial_style_anti_slop",
+      "pass": true,
+      "detail": {
+        "bodyBg": "rgb(245, 241, 232)",
+        "h1Font": "Georgia, \"Songti SC\", STSong, \"Noto Serif SC\", SimSun, serif",
+        "hudMonoFont": "\"Cascadia Mono\", \"JetBrains Mono\", Consolas, monospace",
+        "popupRadius": "0px",
+        "popupShadow": "none",
+        "hasBluePurpleGrad": false
+      }
+    },
+    {
+      "gate": "G3_simplified_hud_no_led_and_street_label",
+      "pass": true,
+      "detail": {
+        "hudCount": 3,
+        "hasSpeed": true,
+        "hasHeight": true,
+        "hasJoints": true,
+        "hasBattery": false,
+        "hasStatus": false,
+        "ledCount": 0,
+        "streetBtnText": "街景"
+      }
+    },
+    {
+      "gate": "G4_top_right_main_cam_and_hybridflow",
+      "pass": true,
+      "detail": {
+        "studio_pip_hidden": true,
+        "pip_layout": {
+          "visible": true,
+          "top": 14,
+          "rightGap": 16,
+          "width": 576,
+          "height": 324,
+          "vpAreaPct": 15.14,
+          "rawPitchDeg": 0.046,
+          "stabPitchDeg": 3.321,
+          "camY": 0.182
+        },
+        "z15": 1.5,
+        "z20": 2,
+        "bounce_raw_pitch_span_deg": 2.37,
+        "bounce_stab_pitch_span_deg": 1.5,
+        "recover_fall_tilt_deg": 76.58
+      }
+    },
+    {
+      "gate": "G5_all_6_freecad_environments_and_actors",
+      "pass": true,
+      "detail": {
+        "studio": {
+          "ok": true,
+          "ready": true,
+          "meshes": 3,
+          "inFrustum": true,
+          "wheelType": "std",
+          "beniPos": [
+            0,
+            0.114,
+            0
+          ],
+          "headYawDeg": 0
+        },
+        "street": {
+          "ok": true,
+          "ready": true,
+          "meshes": 1,
+          "inFrustum": true,
+          "wheelType": "std",
+          "beniPos": [
+            0,
+            0.114,
+            0
+          ],
+          "headYawDeg": 9.1
+        },
+        "coastal": {
+          "ok": true,
+          "ready": true,
+          "meshes": 2,
+          "inFrustum": true,
+          "wheelType": "std",
+          "beniPos": [
+            6.174,
+            0.114,
+            -0.926
+          ],
+          "headYawDeg": -129.8
+        },
+        "park": {
+          "ok": true,
+          "ready": true,
+          "meshes": 2,
+          "inFrustum": true,
+          "wheelType": "offroad",
+          "beniPos": [
+            4.5,
+            0.125,
+            1.455
+          ],
+          "headYawDeg": -227.1
+        },
+        "court": {
+          "ok": true,
+          "ready": true,
+          "meshes": 2,
+          "inFrustum": true,
+          "wheelType": "std",
+          "beniPos": [
+            -0.625,
+            0.115,
+            3.2
+          ],
+          "headYawDeg": -209.3
+        },
+        "dance": {
+          "ok": true,
+          "ready": true,
+          "meshes": 2,
+          "inFrustum": true,
+          "wheelType": "std",
+          "beniPos": [
+            1.747,
+            0.114,
+            1.073
+          ],
+          "headYawDeg": -90
+        }
+      }
+    },
+    {
+      "gate": "G6_motion_idle",
+      "pass": true,
+      "detail": {
+        "samples": 7,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": "n/a",
+        "peak_vx": 0,
+        "min_vx": 0,
+        "peak_y_m": 0.114,
+        "max_head_yaw_deg": 44.7
+      }
+    },
+    {
+      "gate": "G6_motion_full_demo",
+      "pass": true,
+      "detail": {
+        "samples": 96,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 7.38,
+        "min_vx": -3.2,
+        "peak_y_m": 0.525,
+        "max_head_yaw_deg": 180
+      }
+    },
+    {
+      "gate": "G6_motion_sprint",
+      "pass": true,
+      "detail": {
+        "samples": 8,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 5.69,
+        "min_vx": 0,
+        "peak_y_m": 0.155,
+        "max_head_yaw_deg": 0.9
+      }
+    },
+    {
+      "gate": "G6_motion_jump",
+      "pass": true,
+      "detail": {
+        "samples": 22,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 0,
+        "min_vx": 0,
+        "peak_y_m": 0.383,
+        "max_head_yaw_deg": 0.9
+      }
+    },
+    {
+      "gate": "G6_motion_stairs",
+      "pass": true,
+      "detail": {
+        "samples": 10,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 1.7,
+        "min_vx": 0,
+        "peak_y_m": 0.421,
+        "max_head_yaw_deg": 0.4
+      }
+    },
+    {
+      "gate": "G6_motion_obstacle",
+      "pass": true,
+      "detail": {
+        "samples": 8,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 3,
+        "min_vx": 0,
+        "peak_y_m": 0.327,
+        "max_head_yaw_deg": 0
+      }
+    },
+    {
+      "gate": "G6_motion_bounce",
+      "pass": true,
+      "detail": {
+        "samples": 9,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 2.15,
+        "min_vx": 0,
+        "peak_y_m": 0.144,
+        "max_head_yaw_deg": 1.2
+      }
+    },
+    {
+      "gate": "G6_motion_reverse",
+      "pass": true,
+      "detail": {
+        "samples": 7,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 0,
+        "min_vx": -2.4,
+        "peak_y_m": 0.113,
+        "max_head_yaw_deg": 0.9
+      }
+    },
+    {
+      "gate": "G6_motion_reverse_head",
+      "pass": true,
+      "detail": {
+        "samples": 11,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 0,
+        "min_vx": -3.2,
+        "peak_y_m": 0.113,
+        "max_head_yaw_deg": 180
+      }
+    },
+    {
+      "gate": "G6_motion_recover",
+      "pass": true,
+      "detail": {
+        "samples": 13,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 0,
+        "min_vx": 0,
+        "peak_y_m": 0.117,
+        "max_head_yaw_deg": 2.2
+      }
+    },
+    {
+      "gate": "G6_motion_tour",
+      "pass": true,
+      "detail": {
+        "samples": 17,
+        "all_in_frustum": true,
+        "all_above_ground": true,
+        "no_clip": true,
+        "kin_ok": true,
+        "returned_idle": true,
+        "peak_vx": 6.3,
+        "min_vx": 0,
+        "peak_y_m": 0.454,
+        "max_head_yaw_deg": 1.2
+      }
+    },
+    {
+      "gate": "G12_zero_obstacle_clipping",
+      "pass": true,
+      "detail": {
+        "total_clip_frames": 0,
+        "rec_dt042_clip": 0,
+        "rec_dt042_done": true,
+        "rec_dt042_max_x": 12.6,
+        "rec_dt042_min_vx": -3.2,
+        "rec_dt042_max_yaw": 180
+      }
+    },
+    {
+      "gate": "G7_dual_reset_camera_and_beni",
+      "pass": true,
+      "detail": {
+        "cam_reset_ok": true,
+        "beni_reset_ok": true
+      }
+    },
+    {
+      "gate": "G8_assembly_controls_and_non_overlapping_popup",
+      "pass": true,
+      "detail": {
+        "popOpen": true,
+        "popTitle": "头部地平线旭日 X5 SoC 与铝合金鳍片散热器 (8核A55 + 10 TOPS BPU)",
+        "overlapsMainCam": false,
+        "partCount": 172
+      }
+    },
+    {
+      "gate": "G14_cad_engineering_viewer_modes",
+      "pass": true,
+      "detail": {
+        "iso_front": "front",
+        "cad_edges_auto_on": true,
+        "iso_exit_clean": true,
+        "slice_x_y_off": [
+          "x",
+          "y",
+          "off"
+        ],
+        "fem_25g_1g_off": [
+          "25g",
+          "1g",
+          "off"
+        ],
+        "fem_mesh_count": 11,
+        "fem_legend_toggle": true
+      }
+    },
+    {
+      "gate": "G9_spec_nav_speed_and_accuracy",
+      "pass": true,
+      "detail": {
+        "timings": [
+          {
+            "mod": "outer_shell",
+            "arrived": true,
+            "ms": 124.2
+          },
+          {
+            "mod": "inner_frame",
+            "arrived": true,
+            "ms": 124.0
+          },
+          {
+            "mod": "locomotion",
+            "arrived": true,
+            "ms": 151.5
+          },
+          {
+            "mod": "gimbal_cam",
+            "arrived": true,
+            "ms": 152.5
+          },
+          {
+            "mod": "stereo_vision",
+            "arrived": true,
+            "ms": 122.8
+          },
+          {
+            "mod": "compute_elec",
+            "arrived": true,
+            "ms": 122.1
+          },
+          {
+            "mod": "power_bms",
+            "arrived": true,
+            "ms": 123.8
+          },
+          {
+            "mod": "rf_uwb",
+            "arrived": true,
+            "ms": 122.1
+          },
+          {
+            "mod": "interaction",
+            "arrived": true,
+            "ms": 121.5
+          },
+          {
+            "mod": "fasteners",
+            "arrived": true,
+            "ms": 138.5
+          },
+          {
+            "mod": "bom",
+            "arrived": true,
+            "ms": 123.4
+          },
+          {
+            "mod": "fem",
+            "arrived": true,
+            "ms": 119.5
+          }
+        ]
+      }
+    },
+    {
+      "gate": "G10_spec_format_multisource_and_uncropped_media",
+      "pass": true,
+      "detail": {
+        "moduleCount": 10,
+        "rowCount": 26,
+        "bomCount": 54,
+        "femCount": 10,
+        "linkCount": 200,
+        "badLinks": [],
+        "missingDomains": [],
+        "forbiddenWords": [],
+        "imgTotal": 30,
+        "brokenImgs": [],
+        "distortedImgs": []
+      }
+    },
+    {
+      "gate": "G13_cad_structural_fem_pass",
+      "pass": true,
+      "detail": {
+        "overall_passed": true,
+        "parts": 172,
+        "mfg_single_solid": "12/12",
+        "floating": [],
+        "interference_failures": 0,
+        "fem_passed": "10/10",
+        "min_sf_p99": 68.1
+      }
+    },
+    {
+      "gate": "G11_zero_js_runtime_errors",
+      "pass": true,
+      "detail": {
+        "js_errors": []
+      }
+    }
+  ]
+}

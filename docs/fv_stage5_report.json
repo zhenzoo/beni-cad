@@ -1,0 +1,78 @@
+{
+  "scope": "whole",
+  "overall_pass": true,
+  "gates_passed": 6,
+  "gates_total": 6,
+  "gates": {
+    "FV-01_evidence_traceability": {
+      "pass": true,
+      "catalog_ref_count": 28,
+      "checked_parts": 146,
+      "missing_ref_parts": [],
+      "missing_ref_count": 0,
+      "invalid_ref_parts": []
+    },
+    "FV-02_freecad_brep_and_visibility": {
+      "pass": true,
+      "invalid_brep": [],
+      "non_single_solid_mfg": [],
+      "gui_visibility": {
+        "pass": true,
+        "visible_real_objects": 155,
+        "hidden_real_objects": []
+      }
+    },
+    "FV-03_zero_floating_and_joints": {
+      "pass": true,
+      "missing_joint_meta_count": 0,
+      "missing_joint_meta_sample": [],
+      "invalid_joint_type": [],
+      "missing_mate_target_count": 0,
+      "missing_mate_target_sample": [],
+      "floating_parts": [],
+      "broken_mate_gaps": []
+    },
+    "FV-04_load_path_and_mechanics": {
+      "pass": true,
+      "missing_load_roles": [],
+      "bearing_and_shaft_detail_count": 18,
+      "bearing_and_shaft_detail_sample": [
+        "Head_Neck_Bearing_Races",
+        "Head_Neck_Bearing_Balls",
+        "Hip_Bearing_Balls_Cage_Left",
+        "Hip_Bearing_Seals_2RS_Left",
+        "Knee_Bearing_Races_Left",
+        "Knee_Bearing_Balls_Left",
+        "Wheel_Hub_Shaft_Left",
+        "Wheel_Hub_Circlip_DIN471_Left",
+        "Wheel_Hub_Bearing_Races_Left",
+        "Wheel_Hub_Bearing_Balls_Left",
+        "Hip_Bearing_Balls_Cage_Right",
+        "Hip_Bearing_Seals_2RS_Right"
+      ],
+      "non_structural_load_carriers": [],
+      "interference_violations_mm3": {}
+    },
+    "FV-05_battery_pcb_harness_seals": {
+      "pass": true,
+      "discrete_18650_cells": 4,
+      "bad_cell_dims": [],
+      "has_cell_holder": true,
+      "has_nickel_busbars": true,
+      "has_bms_pcb": true,
+      "missing_pcb_layer_specs": [],
+      "discrete_connectors_count": 13,
+      "discrete_smd_groups_count": 10,
+      "harnesses_count": 6,
+      "unterminated_harnesses": [],
+      "harness_gap_failures": [],
+      "seals_and_grommets_count": 11
+    },
+    "FV-06_mass_and_balance": {
+      "pass": true,
+      "cad_mass_std_wheels_g": 1907.6,
+      "official_mass_g": 1800.0,
+      "mass_error_pct": 5.98
+    }
+  }
+}

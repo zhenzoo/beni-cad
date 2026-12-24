@@ -1,0 +1,1117 @@
+{
+ "plates": {
+  "Hip_ESC_Mask_Left": {
+   "source": "foc_8323_left.json",
+   "signature": "89d6d7fa8e9befcdbd85e1476020c4fd61f78969a4e2d7ecfb6efd102ba4c3f4",
+   "orient": "Y",
+   "origin": [
+    19.6,
+    3.56,
+    -8.68
+   ],
+   "width": 29.64,
+   "height": 29.64,
+   "faces": [
+    {
+     "image": "Hip_ESC_Mask_Left_F.png",
+     "layer": 1,
+     "sha": "7ab7182c5a092c879fec567bc183f9cb4a3c4ffefc22f52506518ed5015fa4f6",
+     "visible": [
+      "HIP / 6L",
+      "Q2",
+      "U3",
+      "L1",
+      "R20",
+      "C1",
+      "C11",
+      "C19",
+      "C12",
+      "C7",
+      "C10",
+      "C21",
+      "C13",
+      "C14",
+      "C15",
+      "C18",
+      "R6",
+      "R8",
+      "R9",
+      "R11"
+     ],
+     "copper_pixels": 1762257,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": -1
+    },
+    {
+     "image": "Hip_ESC_Mask_Left_B.png",
+     "layer": 6,
+     "sha": "56da61827002cf1814889a821c6cdfbcee36cadb518546dbba8fbedc642caa52",
+     "visible": [],
+     "copper_pixels": 2250369,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": 1
+    }
+   ]
+  },
+  "Knee_ESC_Mask_Left": {
+   "source": "foc_knee_left.json",
+   "signature": "f5574af298fe4aee3fad6bdd0c14f120cef3cbb18fa1177c5b747f603eaf71ed",
+   "orient": "Y",
+   "origin": [
+    0.0,
+    -39.35,
+    0.0
+   ],
+   "width": 29.64,
+   "height": 29.64,
+   "faces": [
+    {
+     "image": "Knee_ESC_Mask_Left_F.png",
+     "layer": 1,
+     "sha": "777db1007defc2f65c813ac75414fc3cdb62c9e4a9d51fcc48cf4d4ce0fd43a6",
+     "visible": [
+      "Q2",
+      "U3",
+      "L1",
+      "R20",
+      "C1",
+      "C11",
+      "C19",
+      "C12",
+      "C7",
+      "C10",
+      "C21",
+      "C13",
+      "C14",
+      "C15",
+      "C18",
+      "R6",
+      "R8",
+      "R9",
+      "R11"
+     ],
+     "copper_pixels": 1762257,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": -1
+    },
+    {
+     "image": "Knee_ESC_Mask_Left_B.png",
+     "layer": 6,
+     "sha": "e7ecb00bd5dbdfbb31c0fb442242f3ca72fb01dfbfca014cb80f777cc8e8da16",
+     "visible": [],
+     "copper_pixels": 2247518,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": 1
+    }
+   ]
+  },
+  "Wheel_ESC_Mask_Left": {
+   "source": "foc_8323_left.json",
+   "signature": "89d6d7fa8e9befcdbd85e1476020c4fd61f78969a4e2d7ecfb6efd102ba4c3f4",
+   "orient": "Y",
+   "origin": [
+    0.0,
+    -8.02,
+    -75.0
+   ],
+   "width": 29.64,
+   "height": 29.64,
+   "faces": [
+    {
+     "image": "Wheel_ESC_Mask_Left_F.png",
+     "layer": 1,
+     "sha": "cff5b04041edd4b50d9944af568769dd4e47d4efaa5317f8741daefa10a65c9d",
+     "visible": [
+      "Q2",
+      "U3",
+      "L1",
+      "R20",
+      "C1",
+      "C11",
+      "C19",
+      "C12",
+      "C7",
+      "C10",
+      "C21",
+      "R7",
+      "C13",
+      "C14",
+      "C15",
+      "C18",
+      "R6",
+      "R8",
+      "R9",
+      "R11"
+     ],
+     "copper_pixels": 1762257,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": -1
+    },
+    {
+     "image": "Wheel_ESC_Mask_Left_B.png",
+     "layer": 6,
+     "sha": "56da61827002cf1814889a821c6cdfbcee36cadb518546dbba8fbedc642caa52",
+     "visible": [],
+     "copper_pixels": 2250369,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": 1
+    }
+   ]
+  },
+  "Wheel_Star_Coat_Left": {
+   "source": "phase_star.json",
+   "signature": "570153d3f6ac9175ded5cc136b8870eed4d06debc5f6343233ac7222dfdcb115",
+   "orient": "Y",
+   "origin": [
+    0,
+    0,
+    -75.0
+   ],
+   "width": 42.2,
+   "height": 42.2,
+   "faces": [
+    {
+     "image": "Wheel_Star_Coat_Left_F.png",
+     "layer": 1,
+     "sha": "7679c536f8114f93fff365dafc8323b4a5f479c23c8a24ed2d6f39bfd5ee40e5",
+     "visible": [],
+     "copper_pixels": 609317,
+     "size": [
+      2532,
+      2532
+     ],
+     "normal": 1
+    },
+    {
+     "image": "Wheel_Star_Coat_Left_B.png",
+     "layer": 6,
+     "sha": "901b6241825a5392a38e0bab1ca4afdb98d93b9952b157bc7dbfbb1f5dc239d5",
+     "visible": [],
+     "copper_pixels": 98731,
+     "size": [
+      2532,
+      2532
+     ],
+     "normal": -1
+    }
+   ]
+  },
+  "Hip_ESC_Mask_Right": {
+   "source": "foc_8323_right.json",
+   "signature": "24c87aa1b3fd426e8290f1e92c797ec4447ed392442ad0dfad0c49ca2b108436",
+   "orient": "Y",
+   "origin": [
+    19.6,
+    -3.56,
+    -8.68
+   ],
+   "width": 29.64,
+   "height": 29.64,
+   "faces": [
+    {
+     "image": "Hip_ESC_Mask_Right_F.png",
+     "layer": 1,
+     "sha": "b794fb5c8252011bbe72ee3914d5dbab171eb44a6efcdf25a4cc0ae4e6670408",
+     "visible": [
+      "HIP / 6L",
+      "Q2",
+      "U3",
+      "L1",
+      "R20",
+      "R22",
+      "C1",
+      "C11",
+      "C19",
+      "C12",
+      "C7",
+      "C10",
+      "C21",
+      "C13",
+      "C14",
+      "C15",
+      "R6",
+      "R8",
+      "R9",
+      "R11"
+     ],
+     "copper_pixels": 1725041,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": 1
+    },
+    {
+     "image": "Hip_ESC_Mask_Right_B.png",
+     "layer": 6,
+     "sha": "82e2d2cbc29f0f51f12247032df141d9c55259121c8e941a825062f9524c54bb",
+     "visible": [],
+     "copper_pixels": 2260080,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": -1
+    }
+   ]
+  },
+  "Knee_ESC_Mask_Right": {
+   "source": "foc_knee_right.json",
+   "signature": "1a74ecc272fa863e36970cd98e8e6b0800748fb784476964cde8eff6fbc46ea8",
+   "orient": "Y",
+   "origin": [
+    0.0,
+    39.35,
+    0.0
+   ],
+   "width": 29.64,
+   "height": 29.64,
+   "faces": [
+    {
+     "image": "Knee_ESC_Mask_Right_F.png",
+     "layer": 1,
+     "sha": "ae70ab07f49a74222ade53ce3ab7538c40ac200c90bc3239654daa6a1b87743f",
+     "visible": [
+      "Q2",
+      "U3",
+      "L1",
+      "R20",
+      "R22",
+      "C1",
+      "C11",
+      "C19",
+      "C12",
+      "C7",
+      "C10",
+      "C21",
+      "C13",
+      "C14",
+      "C15",
+      "R6",
+      "R8",
+      "R9",
+      "R11"
+     ],
+     "copper_pixels": 1725042,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": 1
+    },
+    {
+     "image": "Knee_ESC_Mask_Right_B.png",
+     "layer": 6,
+     "sha": "fc3fcb4a4820482863d2a3fa3ca41b69a3992687e994356bc69f0a710628021d",
+     "visible": [],
+     "copper_pixels": 2257236,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": -1
+    }
+   ]
+  },
+  "Wheel_ESC_Mask_Right": {
+   "source": "foc_8323_right.json",
+   "signature": "24c87aa1b3fd426e8290f1e92c797ec4447ed392442ad0dfad0c49ca2b108436",
+   "orient": "Y",
+   "origin": [
+    0.0,
+    8.02,
+    -75.0
+   ],
+   "width": 29.64,
+   "height": 29.64,
+   "faces": [
+    {
+     "image": "Wheel_ESC_Mask_Right_F.png",
+     "layer": 1,
+     "sha": "33574bd331b0f5a37a0fcc6a2735c803ed49b84ed5f94e3fe3c6af51ec77416e",
+     "visible": [
+      "Q2",
+      "U3",
+      "L1",
+      "R20",
+      "R22",
+      "C1",
+      "C11",
+      "C19",
+      "C12",
+      "C7",
+      "C10",
+      "C21",
+      "R7",
+      "C13",
+      "C14",
+      "C15",
+      "R6",
+      "R8",
+      "R9",
+      "R11"
+     ],
+     "copper_pixels": 1725041,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": 1
+    },
+    {
+     "image": "Wheel_ESC_Mask_Right_B.png",
+     "layer": 6,
+     "sha": "82e2d2cbc29f0f51f12247032df141d9c55259121c8e941a825062f9524c54bb",
+     "visible": [],
+     "copper_pixels": 2260080,
+     "size": [
+      1778,
+      1778
+     ],
+     "normal": -1
+    }
+   ]
+  },
+  "Wheel_Star_Coat_Right": {
+   "source": "phase_star.json",
+   "signature": "570153d3f6ac9175ded5cc136b8870eed4d06debc5f6343233ac7222dfdcb115",
+   "orient": "Y",
+   "origin": [
+    0,
+    -0.0,
+    -75.0
+   ],
+   "width": 42.2,
+   "height": 42.2,
+   "faces": [
+    {
+     "image": "Wheel_Star_Coat_Right_F.png",
+     "layer": 1,
+     "sha": "bc488ff0abf3f48eff83102412bcc516c435385c17f79711a9a0b0ca086a31ea",
+     "visible": [],
+     "copper_pixels": 609319,
+     "size": [
+      2532,
+      2532
+     ],
+     "normal": -1
+    },
+    {
+     "image": "Wheel_Star_Coat_Right_B.png",
+     "layer": 6,
+     "sha": "4c2101059940152e304637273dab8aa9456876043ebb3febd9eb16ec592c81c6",
+     "visible": [],
+     "copper_pixels": 98731,
+     "size": [
+      2532,
+      2532
+     ],
+     "normal": 1
+    }
+   ]
+  },
+  "USB_Mask": {
+   "source": "interfaces/Charge.json",
+   "signature": "0759578d7560b0431afbadcd9724084c981defae00620952e4098b8ffcc90b03",
+   "orient": "Z",
+   "origin": [
+    -40.9525,
+    0.0,
+    36.7555
+   ],
+   "width": 12.86,
+   "height": 11.655,
+   "faces": [
+    {
+     "image": "USB_Mask_F.png",
+     "layer": 1,
+     "sha": "a88ab0b615272b5ec0d5b09cf8942ba40cf247aae686be4fc7648095b90e271d",
+     "visible": [],
+     "copper_pixels": 38251,
+     "size": [
+      772,
+      699
+     ],
+     "normal": 1
+    }
+   ]
+  },
+  "Stereo_Mask_Left": {
+   "source": "interfaces/EyeCamL.json",
+   "signature": "f1984bd286376b359e315a03c05d7d2c121638719957733c8c0cf550ddd59d71",
+   "orient": "X",
+   "origin": [
+    57.6885,
+    30.035,
+    -16.0
+   ],
+   "width": 9.75,
+   "height": 9.75,
+   "faces": [
+    {
+     "image": "Stereo_Mask_Left_F.png",
+     "layer": 1,
+     "sha": "9d4ad46ae4d4f07f4521493bd575dba470b6c176782988c5b593d2770334bc08",
+     "visible": [
+      "S1"
+     ],
+     "copper_pixels": 27509,
+     "size": [
+      585,
+      585
+     ],
+     "normal": 1
+    }
+   ]
+  },
+  "Stereo_Mask_Right": {
+   "source": "interfaces/EyeCamR.json",
+   "signature": "8b3a7919c3026ae4d4c4a9a49ff4a2aea28decc0fe22009acc0835116959a8a1",
+   "orient": "X",
+   "origin": [
+    57.6885,
+    -30.035,
+    -16.0
+   ],
+   "width": 9.75,
+   "height": 9.75,
+   "faces": [
+    {
+     "image": "Stereo_Mask_Right_F.png",
+     "layer": 1,
+     "sha": "9bece3d443e37b508f36c2dc714d28d392dca70f43a048b39bca42476a62fb19",
+     "visible": [
+      "S1"
+     ],
+     "copper_pixels": 23496,
+     "size": [
+      585,
+      585
+     ],
+     "normal": 1
+    }
+   ]
+  },
+  "PCB_Fan_Mask_F": {
+   "source": "interfaces/Fan.json",
+   "signature": "e277f982885d34791d51d231903e49f2215f01c1536bbe32d5ba320ca94b0d72",
+   "orient": "Z",
+   "origin": [
+    -10.97,
+    -17.396,
+    75.351
+   ],
+   "width": 6.88,
+   "height": 6.88,
+   "faces": [
+    {
+     "image": "PCB_Fan_Mask_F_F.png",
+     "layer": 1,
+     "sha": "394f917624a5010ee8c415682340e69cc2902bd11c41f18f74070a6254ac23eb",
+     "visible": [
+      "UF",
+      "C1"
+     ],
+     "copper_pixels": 12997,
+     "size": [
+      413,
+      413
+     ],
+     "normal": 1
+    }
+   ]
+  },
+  "PCB_Fan_Mask_B": {
+   "source": "interfaces/Fan.json",
+   "signature": "e277f982885d34791d51d231903e49f2215f01c1536bbe32d5ba320ca94b0d72",
+   "orient": "Z",
+   "origin": [
+    -10.97,
+    -17.396,
+    75.351
+   ],
+   "width": 6.88,
+   "height": 6.88,
+   "faces": [
+    {
+     "image": "PCB_Fan_Mask_B_B.png",
+     "layer": 4,
+     "sha": "448c291bfd0d2741ded71b450f5520146446056bdc24bb574da4fe43f2b8e176",
+     "visible": [],
+     "copper_pixels": 4394,
+     "size": [
+      413,
+      413
+     ],
+     "normal": -1
+    }
+   ]
+  },
+  "PCB_IMU_Mask_F": {
+   "source": "interfaces/IMU.json",
+   "signature": "f4a748f39843f9216bd59d91e8e79d8b3ba1f8bf76c8b4d07cd6b2f8b047f8c7",
+   "orient": "Z",
+   "origin": [
+    22.585,
+    -9.595,
+    -33.292
+   ],
+   "width": 12.33,
+   "height": 20.27,
+   "faces": [
+    {
+     "image": "PCB_IMU_Mask_F_F.png",
+     "layer": 1,
+     "sha": "00fa1b16f8f3d8f6dd398a6d94b0c8f9557aa07108b3e654b7797e90ed748b9c",
+     "visible": [],
+     "copper_pixels": 2470,
+     "size": [
+      740,
+      1216
+     ],
+     "normal": 1
+    }
+   ]
+  },
+  "PCB_IMU_Mask_B": {
+   "source": "interfaces/IMU.json",
+   "signature": "f4a748f39843f9216bd59d91e8e79d8b3ba1f8bf76c8b4d07cd6b2f8b047f8c7",
+   "orient": "Z",
+   "origin": [
+    22.585,
+    -9.595,
+    -33.292
+   ],
+   "width": 12.33,
+   "height": 20.27,
+   "faces": [
+    {
+     "image": "PCB_IMU_Mask_B_B.png",
+     "layer": 4,
+     "sha": "90a2c1bee3df8524e42ba2dd3b8cabd7ecb5a52d465f844f461020e97bdc9577",
+     "visible": [
+      "U1",
+      "C1",
+      "C2"
+     ],
+     "copper_pixels": 33558,
+     "size": [
+      740,
+      1216
+     ],
+     "normal": -1
+    }
+   ]
+  },
+  "Stereo_Bridge_Mask": {
+   "source": "interfaces/Pair.json",
+   "signature": "eb014968e8ba3e602c9ac621c16d3f72cea8bc386c296737792ddb64fed3dad1",
+   "orient": "Z",
+   "origin": [
+    42.545,
+    0.0,
+    -33.074
+   ],
+   "width": 57.02,
+   "height": 10.09,
+   "faces": [
+    {
+     "image": "Stereo_Bridge_Mask_F.png",
+     "layer": 1,
+     "sha": "10e70b6e16d00734990a736cfec03372260895ce017170c6b9e0918329b46662",
+     "visible": [],
+     "copper_pixels": 112563,
+     "size": [
+      3421,
+      605
+     ],
+     "normal": 1
+    }
+   ]
+  }
+ },
+ "cases": {
+  "Hip_ESC_U1_Left": {
+   "finish": "esc_U1",
+   "orient": "Y",
+   "angle": 180,
+   "normal": -1
+  },
+  "Hip_ESC_U2_Left": {
+   "finish": "esc_U2",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Hip_ESC_U3_Left": {
+   "finish": "esc_U3",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Hip_ESC_Q1_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Hip_ESC_Q2_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Hip_ESC_Q3_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Hip_ESC_Q4_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Hip_ESC_Q5_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Hip_ESC_Q6_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Hip_ESC_Coil_L1_Left": {
+   "finish": "esc_L1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Knee_ESC_U1_Left": {
+   "finish": "esc_U1",
+   "orient": "Y",
+   "angle": 180,
+   "normal": -1
+  },
+  "Knee_ESC_U2_Left": {
+   "finish": "esc_U2",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Knee_ESC_U3_Left": {
+   "finish": "esc_U3",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Knee_ESC_Q1_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Knee_ESC_Q2_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Knee_ESC_Q3_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Knee_ESC_Q4_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Knee_ESC_Q5_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Knee_ESC_Q6_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Knee_ESC_Coil_L1_Left": {
+   "finish": "esc_L1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Wheel_ESC_U1_Left": {
+   "finish": "esc_U1",
+   "orient": "Y",
+   "angle": 180,
+   "normal": -1
+  },
+  "Wheel_ESC_U2_Left": {
+   "finish": "esc_U2",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Wheel_ESC_U3_Left": {
+   "finish": "esc_U3",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Wheel_ESC_Q1_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Wheel_ESC_Q2_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Wheel_ESC_Q3_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Wheel_ESC_Q4_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Wheel_ESC_Q5_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Wheel_ESC_Q6_Left": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Wheel_ESC_Coil_L1_Left": {
+   "finish": "esc_L1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": -1
+  },
+  "Hip_ESC_U1_Right": {
+   "finish": "esc_U1",
+   "orient": "Y",
+   "angle": 180,
+   "normal": 1
+  },
+  "Hip_ESC_U2_Right": {
+   "finish": "esc_U2",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Hip_ESC_U3_Right": {
+   "finish": "esc_U3",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Hip_ESC_Q1_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Hip_ESC_Q2_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Hip_ESC_Q3_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Hip_ESC_Q4_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Hip_ESC_Q5_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Hip_ESC_Q6_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Hip_ESC_Coil_L1_Right": {
+   "finish": "esc_L1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Knee_ESC_U1_Right": {
+   "finish": "esc_U1",
+   "orient": "Y",
+   "angle": 180,
+   "normal": 1
+  },
+  "Knee_ESC_U2_Right": {
+   "finish": "esc_U2",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Knee_ESC_U3_Right": {
+   "finish": "esc_U3",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Knee_ESC_Q1_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Knee_ESC_Q2_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Knee_ESC_Q3_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Knee_ESC_Q4_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Knee_ESC_Q5_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Knee_ESC_Q6_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Knee_ESC_Coil_L1_Right": {
+   "finish": "esc_L1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Wheel_ESC_U1_Right": {
+   "finish": "esc_U1",
+   "orient": "Y",
+   "angle": 180,
+   "normal": 1
+  },
+  "Wheel_ESC_U2_Right": {
+   "finish": "esc_U2",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Wheel_ESC_U3_Right": {
+   "finish": "esc_U3",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Wheel_ESC_Q1_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Wheel_ESC_Q2_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Wheel_ESC_Q3_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Wheel_ESC_Q4_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Wheel_ESC_Q5_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Wheel_ESC_Q6_Right": {
+   "finish": "esc_Q1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Wheel_ESC_Coil_L1_Right": {
+   "finish": "esc_L1",
+   "orient": "Y",
+   "angle": 0,
+   "normal": 1
+  },
+  "Inertial_Mezzanine_IMU": {
+   "finish": "Inertial_Mezzanine_IMU",
+   "orient": "Z",
+   "angle": 0,
+   "normal": -1
+  },
+  "PCB_Yaw_U1_Case": {
+   "finish": "PCB_Yaw_U1_Case",
+   "orient": "Z",
+   "angle": 0,
+   "normal": -1
+  },
+  "PCB_Yaw_U2_Case": {
+   "finish": "PCB_Yaw_U2_Case",
+   "orient": "Z",
+   "angle": 0,
+   "normal": 1
+  },
+  "PCB_Yaw_U3_Case": {
+   "finish": "PCB_Yaw_U3_Case",
+   "orient": "Z",
+   "angle": 0,
+   "normal": -1
+  },
+  "PCB_Yaw_U4_Case": {
+   "finish": "PCB_Yaw_U4_Case",
+   "orient": "Z",
+   "angle": 0,
+   "normal": 1
+  }
+ },
+ "markers": {
+  "Inertial_Mezzanine_IMU": {
+   "image": "Inertial_Mezzanine_IMU.png",
+   "sha": "1d5fc9f82c46b0ee1e6cf7796144b156c2c576a7084bd13f1f063d62d83b2c45",
+   "legend": [
+    "BMI270"
+   ]
+  },
+  "PCB_Yaw_U1_Case": {
+   "image": "PCB_Yaw_U1_Case.png",
+   "sha": "3491c55aaa795366c136ece41af0ecaedf19f1722ca4500f941d9b505d108f01",
+   "legend": [
+    "G2353"
+   ]
+  },
+  "PCB_Yaw_U2_Case": {
+   "image": "PCB_Yaw_U2_Case.png",
+   "sha": "b5bd47d86558dde9112d21030767e042c98777936756be0bf245b97d39a57fc3",
+   "legend": [
+    "DRV8313"
+   ]
+  },
+  "PCB_Yaw_U3_Case": {
+   "image": "PCB_Yaw_U3_Case.png",
+   "sha": "f48fd825e5d82af8201407022fbf910aabc5d487160522e5d1752615706206a9",
+   "legend": [
+    "1450"
+   ]
+  },
+  "PCB_Yaw_U4_Case": {
+   "image": "PCB_Yaw_U4_Case.png",
+   "sha": "536f111e2c310c0210e28ced431c915fc0ae9012e619b20c35bd9babd6c80084",
+   "legend": [
+    "365R6"
+   ]
+  },
+  "esc_U1": {
+   "image": "esc_U1.png",
+   "sha": "2d3e7b04720fe3560a3bac778074c0343d57d48cdf6ca4ddd52fc366cf006e7e",
+   "legend": [
+    "TI",
+    "DRV8323RS"
+   ]
+  },
+  "esc_U2": {
+   "image": "esc_U2.png",
+   "sha": "af777a4f22068faa20e1efa385f66b8eefb706857032de671c58fe54c31c3c92",
+   "legend": [
+    "STM32",
+    "G431KBU"
+   ]
+  },
+  "esc_U3": {
+   "image": "esc_U3.png",
+   "sha": "037608aa313d6549707277fd09c2359711396ea12dc4ce53230c859f5351d1a1",
+   "legend": [
+    "1450"
+   ]
+  },
+  "esc_Q1": {
+   "image": "esc_Q1.png",
+   "sha": "5bda007e99bc989d17dc50c4b783908a1ab76b70be192fe30b74b7b70f737d13",
+   "legend": [
+    "17575"
+   ]
+  },
+  "esc_L1": {
+   "image": "esc_L1.png",
+   "sha": "c46582df73a2fd768f4c43e52789037e972f190bff871783d305ecd5ec20a1a9",
+   "legend": [
+    "470"
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+rc
+V1 src 0 3.3
+R1 src out 10k
+C2 out 0 10n ic=0
+.tran 20u 5m 0 5u uic
+.end

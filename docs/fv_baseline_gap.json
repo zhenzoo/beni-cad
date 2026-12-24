@@ -1,0 +1,129 @@
+{
+  "scope": "whole",
+  "overall_pass": false,
+  "gates_passed": 2,
+  "gates_total": 6,
+  "gates": {
+    "FV-01_evidence_traceability": {
+      "pass": false,
+      "catalog_ref_count": 28,
+      "checked_parts": 82,
+      "missing_ref_parts": [
+        "Front_Torso_Shell",
+        "Rear_Service_Cover",
+        "Chest_Protection_Plate",
+        "Mondo_Brand_Badge",
+        "Hip_Bearing_Clamp_Left",
+        "Hip_Bearing_Clamp_Right",
+        "Main_Structural_Frame",
+        "Hip_Belt_Tensioner_Left",
+        "Hip_Belt_Tensioner_Right",
+        "Central_Hip_Motor_Bracket",
+        "Battery_Bay_Housing",
+        "Battery_QuickRelease_Latch",
+        "FCC_ID_Label_Plate",
+        "Brass_Inserts_Torso_M25",
+        "Brass_Inserts_Torso_M2",
+        "Fasteners_Torso_M25",
+        "Fasteners_Torso_M2",
+        "PDB_Carrier_Board",
+        "Battery_9Pin_Blade_Contacts",
+        "Compute_Mainboard_X5",
+        "Sunrise_X5_SoC_Heatsink",
+        "Stereo_Vision_Bar",
+        "Stereo_Vision_Lenses",
+        "Battery_Pack_Housing",
+        "Battery_Cells_4S_18650"
+      ],
+      "missing_ref_count": 82,
+      "invalid_ref_parts": []
+    },
+    "FV-02_freecad_brep_and_visibility": {
+      "pass": true,
+      "invalid_brep": [],
+      "non_single_solid_mfg": [],
+      "gui_visibility": {
+        "pass": true,
+        "visible_real_objects": 91,
+        "hidden_real_objects": []
+      }
+    },
+    "FV-03_zero_floating_and_joints": {
+      "pass": false,
+      "missing_joint_meta_count": 82,
+      "missing_joint_meta_sample": [
+        "Front_Torso_Shell",
+        "Rear_Service_Cover",
+        "Chest_Protection_Plate",
+        "Mondo_Brand_Badge",
+        "Hip_Bearing_Clamp_Left",
+        "Hip_Bearing_Clamp_Right",
+        "Main_Structural_Frame",
+        "Hip_Belt_Tensioner_Left",
+        "Hip_Belt_Tensioner_Right",
+        "Central_Hip_Motor_Bracket",
+        "Battery_Bay_Housing",
+        "Battery_QuickRelease_Latch",
+        "FCC_ID_Label_Plate",
+        "Brass_Inserts_Torso_M25",
+        "Brass_Inserts_Torso_M2"
+      ],
+      "invalid_joint_type": [],
+      "missing_mate_target_count": 0,
+      "missing_mate_target_sample": [],
+      "floating_parts": [],
+      "broken_mate_gaps": []
+    },
+    "FV-04_load_path_and_mechanics": {
+      "pass": false,
+      "missing_load_roles": [],
+      "bearing_and_shaft_detail_count": 0,
+      "bearing_and_shaft_detail_sample": [],
+      "non_structural_load_carriers": [],
+      "interference_violations_mm3": {}
+    },
+    "FV-05_battery_pcb_harness_seals": {
+      "pass": false,
+      "discrete_18650_cells": 0,
+      "bad_cell_dims": [],
+      "has_cell_holder": false,
+      "has_nickel_busbars": false,
+      "has_bms_pcb": true,
+      "missing_pcb_layer_specs": [
+        "Compute_Mainboard_X5",
+        "PDB_Carrier_Board",
+        "Head_A350_ISP_Board",
+        "Leg_FOC_ESC_Board_Left",
+        "Battery_BMS_PCB"
+      ],
+      "discrete_connectors_count": 1,
+      "discrete_smd_groups_count": 0,
+      "harnesses_count": 3,
+      "unterminated_harnesses": [
+        {
+          "harness": "FPC_Bus_Cables",
+          "start": null,
+          "end": null
+        },
+        {
+          "harness": "Wire_Harness_Motor_Power",
+          "start": null,
+          "end": null
+        },
+        {
+          "harness": "Wire_Harness_Signal_UART",
+          "start": null,
+          "end": null
+        }
+      ],
+      "harness_gap_failures": [],
+      "seals_and_grommets_count": 0
+    },
+    "FV-06_mass_and_balance": {
+      "pass": true,
+      "cad_mass_std_wheels_g": 2023.0,
+      "official_mass_g": 1800.0,
+      "mass_error_pct": 12.39
+    }
+  }
+}

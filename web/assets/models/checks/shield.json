@@ -1,0 +1,81 @@
+{
+ "assembly": {
+  "trunk02": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+  "esc03L": "3b4fbd54d9956611ce1f869a782bdc4c8b5b14f03e3eb832429aace6c3f8a5a7",
+  "esc02R": "5500ce497d4c6d53e68e41fe577ebdb936943d4f42f0db1da64aac480630fe59",
+  "planet01": "c3295cf7050661c631545e49d9075a244d770728174d6d5d0b18d016b866df9d",
+  "coil01": "05b3fd661e120c83566f8493995f013331ca9e34da71458b53d68ce505b2cea4",
+  "tails01": "c9de282b32f52c0fda34b4aa88ce93782f16fc1fd35ccecaabf9a987e1f40471",
+  "seat01": "d34c654aff1e802c396ca70e05705082e4e0532f84a6be88b68e951aabf4b0ef",
+  "nest03": "1a88703912608d503915e1eac66c3763f252edff6db3611164619be609b011f4",
+  "pocket01": "a1a551f9ac953ac53ab0bcaf8fa45101d10f8525fe2d6faef8072d4376280955",
+  "cap03": "e5bd36b877411244e98d30e52421a1ab00e0fcd09420826528125a0cb2fc84a0",
+  "visor03": "ca638c31cb422b28a5c148b43dfde3214d5b0de8cccf3b490df3aac581eeb878",
+  "lens05": "34883372a643d3a4f36f514b2d6ee1fc982e59389da878ee9cacdf628506b6f1",
+  "ears05": "fcbddb0eebcf56fcd6340ca44b4ae74a0300fc83fabcf1370f90dd79c920eea9",
+  "voice04": "b9a6d6f4bce089a21f6720ddf6cbf0f7291270552692f3102ef160bdf89271a6",
+  "roof04": "58512783e121b0d24580bc6b79d9d1ddd797c78cffd2095d673f3971d78bd1c0",
+  "swivel02": "9cbb5ac9ea4a9ddc281380f66736f8f347b0f9092d488df11a07a369fd26ecd4",
+  "swind01": "4da22719490c3ef2957b9f31658ef2eea83252b15999b9ecd314522bbc37ea55",
+  "yawpcb03": "92a15823d72e2ce8ed41e8ce3f4d3b27bd8b398752e872e34f88e919a420b64d",
+  "hall02": "701dda90f81165495550a7b0ce675c802d57ab560bf466437a57949705fa0d0e",
+  "yw03": "511bf5c99bf32d3f27b3fb704b3ee929a84d4166235d316ca7c5f59528a835ef",
+  "clock01": "02c62ce3c679141e1bf5ef9ae6ff0cc99e30de48e4be28a022b7326a70031573",
+  "pigtail01": "80f6dd17bb48cc0dcb40534c61c318250a941ced32b7309f8ec885ccfe17052e",
+  "recess01": "9f16f5ab441a785e7afaa0c55dbbe6956564fac4910db70d4d1fd9f03b19549d",
+  "brace03": "445cad7c614e6e68ce3fbe16a03347152509f579f411d80724fdeeeabb2e0dfa",
+  "second03": "aa569c6e13b3f134f342dbd564334a33bebe2f94cbc9389e1964a32ea16d95a5",
+  "anchor01": "3cd1623a5295524b946004e5abbe9b0aa96921f454ea07444f7f7b74f89d59a0",
+  "clear02": "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50",
+  "taps01": "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+  "gel01": "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f",
+  "term01": "69ab615a9477f629636d1e1b579a10762aa357ca388703386f88bf5ba3c077a9",
+  "iris01": "e02b2f089e1731971245f509983acc8e01177f0b48a90b4618124d3166a807d4"
+ },
+ "direct_paths": {
+  "R": {
+   "samples": 81,
+   "emitters_to_lens": 9882,
+   "direct": 0,
+   "opaque_parts": {
+    "Head_EyeR_Well": 9597,
+    "Head_EyeR_Foam": 285
+   },
+   "removed_shield_open": 10,
+   "removed": [
+    "Head_EyeR_",
+    "Head_Cowl",
+    "Head_Prime_Escutcheon",
+    "Head_Prime_Window",
+    "Head_Prime_Seal"
+   ],
+   "diffuser_to_lens": 11834,
+   "diffuser_clear": 0,
+   "forward_open": 81,
+   "chamber_open": 81
+  },
+  "L": {
+   "samples": 81,
+   "emitters_to_lens": 9882,
+   "direct": 0,
+   "opaque_parts": {
+    "Head_EyeL_Well": 9561,
+    "Head_EyeL_Foam": 321
+   },
+   "removed_shield_open": 10,
+   "removed": [
+    "Head_EyeL_",
+    "Head_Cowl",
+    "Head_Prime_Escutcheon",
+    "Head_Prime_Window",
+    "Head_Prime_Seal"
+   ],
+   "diffuser_to_lens": 11834,
+   "diffuser_clear": 0,
+   "forward_open": 81,
+   "chamber_open": 81
+  }
+ },
+ "entrance_samples": 122,
+ "scope": "Straight geometric segments from sampled emitter surfaces and diffuser extremities to exposed first lens, plus forward emission. Does not model internal scattering, reflections or sensitivity."
+}

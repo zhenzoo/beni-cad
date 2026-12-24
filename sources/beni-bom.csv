@@ -1,0 +1,55 @@
+Part number,Module,早期估算物料,Preliminary item,Qty,Unit mass g,Mass g,Wheel set
+BN-SH-01,outer_shell,前躯干主外壳（带止口/加强筋/拉栓柱）,Front Torso Outer Shell,1,56.0,56.0,common
+BN-SH-02,outer_shell,后背主板与电池仓护罩（带止口/检修孔）,Rear Service Cover,1,30.0,30.0,common
+BN-SH-03,outer_shell,前胸可拆防撞护甲,Snap-on Chest Armor,1,18.0,18.0,common
+BN-SH-04,outer_shell,Mondo 品牌橙红铭牌,Mondo Brand Badge,1,0.4,0.4,common
+BN-FR-01,inner_frame,中壳一体化承力主骨架（含筋格/FPC槽/轴承座）,Main Load-Bearing Structural Frame,1,102.0,102.0,common
+BN-FR-02,inner_frame,中置双髋电机刚性支架,Central Dual-Hip Motor Cradle,1,22.0,22.0,common
+BN-FR-03,inner_frame,后置电池滑轨仓与止挡锁扣,Battery Bay Guide Rails,1,18.0,18.0,common
+BN-FR-04,inner_frame,左/右髋主轴承压盖法兰环,Hip Bearing Retention Flanges,2,7.5,15.0,common
+BN-FR-05,inner_frame,电池仓 FCC 认证铭牌贴片,FCC ID Rating Label,1,0.8,0.8,common
+BN-DR-01,locomotion,左/右髋关节无刷电机与 16T 金属主动带轮,Hip Brushless Motor + 16T Pinion,2,46.0,92.0,common
+BN-DR-02,locomotion,左/右髋闭环齿形同步带 (104/105),Hip Closed-Loop Timing Belt,2,5.0,10.0,common
+BN-DR-03,locomotion,左/右髋 6 辐外齿大从动带轮 (丝印 M2),Hip Driven Toothed Pulley (6-Spoke),2,22.0,44.0,common
+BN-DR-04,locomotion,左/右髋大直径薄壁主轴承,Thin-Section Hip Bearing,2,28.0,56.0,common
+BN-DR-05,locomotion,左/右膝同轴高扭矩外转子无刷电机壳,Coaxial Knee Outrunner Rotor,2,48.0,96.0,common
+BN-DR-06,locomotion,左/右膝电机 12 槽紫铜绕组定子,Knee Motor 12-Slot Stator,2,44.0,88.0,common
+BN-DR-07,locomotion,左/右大腿承力主结构壳（含悬架腔与加强筋）,Thigh Load-Bearing Core Shell,2,46.0,92.0,common
+BN-DR-08,locomotion,左/右大腿外侧检修护盖（带止口）,Thigh Side Service Cover,2,15.0,30.0,common
+BN-DR-09,locomotion,左/右膝弹簧储能推杆与高强铰链销轴,Active Spring Strut & Knee Pin,2,24.0,48.0,common
+BN-DR-10,locomotion,左/右小腿 CNC 金属工字连杆与轮端电机座,CNC Aluminum Shin Link & Hub Pod,2,44.9,89.8,common
+BN-DR-11,locomotion,左/右轮毂无刷驱动电机定子组件,Wheel Hub Brushless Motor Core,2,38.0,76.0,common
+BN-DR-12,locomotion,标准静音快拆轮组（三辐轮毂+硅胶胎，配对）,Standard Quiet Quick-Release Wheel,2,77.0,154.0,standard
+BN-DR-13,locomotion,越野大钉快拆轮组（选配互换）,Off-Road Knobby Wheel (Optional),2,72.0,144.0,offroad
+BN-OP-01,gimbal_cam,颈部中空轴无刷云台电机 (GIM 0x023F),Hollow-Shaft Neck Gimbal Motor,1,52.0,52.0,common
+BN-OP-02,gimbal_cam,头部双圆筒上壳（含 7 孔蜂窝音口+散热栅+止口）,Head Upper Shell,1,42.0,42.0,common
+BN-OP-03,gimbal_cam,头部双圆筒下壳（含颈座法兰/电路柱/M4耳座）,Head Lower Shell,1,44.0,44.0,common
+BN-OP-04,gimbal_cam,"4K 主相机模组 (OmniVision OV50H 1/1.3"")",Main 4K Camera Module (OV50H),1,22.0,22.0,common
+BN-OP-05,gimbal_cam,主相机 155° f/2.8 超广角光学镜组,155° f/2.8 Wide-Angle Optics,1,11.0,11.0,common
+BN-OP-06,stereo_vision,前双目避障一体刚性横梁 (2×SC035HGS),Front Stereo Vision Bar,1,20.0,20.0,common
+BN-OP-07,stereo_vision,双目 150° 鱼眼避障光学镜组,Stereo Fisheye Lenses (Pair),2,4.0,8.0,common
+BN-EL-01,compute_elec,主控计算板 (Sunrise X5 + 32GB eMMC + IP2369 + PMU + IMU),Main Compute PCBA (Sunrise X5),1,38.0,38.0,common
+BN-EL-02,compute_elec,Sunrise X5 铝合金 6 鳍片散热器与导热硅脂垫,Sunrise X5 Finned Aluminum Heatsink,1,12.0,12.0,common
+BN-EL-03,compute_elec,头部 A350 影像副板 (ISP + 头部 IMU + AW88166 功放),Head A350 Vision & Audio PCBA,1,16.0,16.0,common
+BN-EL-04,compute_elec,主电源配电与电机载板 (BC-2 E466435),Power Distribution Board (BC-2),1,24.0,24.0,common
+BN-EL-05,compute_elec,左/右腿 3 路分布式 FOC 电调板 (0x0200/01/02),3-Axis Leg FOC ESC PCBA,2,9.5,19.0,common
+BN-EL-06,compute_elec,主控/云台/双目屏蔽 FPC 排线组（3 条）,EMI-Shielded FPC Ribbon Harness,3,3.5,10.5,common
+BN-EL-07,compute_elec,电机大电流红黑硅胶电源线束,High-Current Silicone Motor Harness,1,16.0,16.0,common
+BN-EL-08,compute_elec,四芯绞合编码器 / 3Mbps UART 信号线束,4-Wire Twisted UART Signal Harness,1,8.0,8.0,common
+BN-PW-01,power_bms,4S 智能电池包阻燃外盒（含查电按键/锁扣）,4S Smart Battery Enclosure,1,48.0,48.0,common
+BN-PW-02,power_bms,4S 2210mAh 18650 动力串联电芯组,4S 18650 Li-ion Cell Pack,4,46.5,186.0,common
+BN-PW-03,power_bms,智能电池 BMS 保护板 (NB401 STM32),Smart Battery BMS (NB401),1,15.0,15.0,common
+BN-PW-04,power_bms,9 针镀金刀片式防呆电池连接器,9-Pin Gold Blade Battery Connector,1,7.0,7.0,common
+BN-RF-01,rf_uwb,Wi-Fi 6 FPC 天线 (INPAQ WA-F-LB-02-403),Wi-Fi 6 MIMO FPC Antenna,2,1.6,3.2,common
+BN-RF-02,rf_uwb,蓝牙 BLE 5.4 板载 FR-4 走线天线,BLE 5.4 PCB Trace Antenna,1,0.1,0.1,common
+BN-RF-03,rf_uwb,UWB 黄铜立柱天线 (INPAQ WAG-M-UWB-00-001),UWB Brass Monopole Antenna,1,0.4,0.4,common
+BN-IN-01,interaction,左/右眼 RGBW 乳白柔光扩散罩,RGBW LED Eye Diffuser Lens,2,5.0,10.0,common
+BN-IN-02,interaction,左/右眼环形 RGBW LED 驱动灯板,RGBW LED Ring PCBA,2,4.2,8.4,common
+BN-IN-03,interaction,1W 8Ω 腔体扬声器 (MD20N),1W 8Ω Cavity Speaker (MD20N),1,7.5,7.5,common
+BN-IN-04,interaction,头部左/右橙红可换耳朵与一字手拧栓,Swappable Orange Ears & Thumb Bolts,2,8.5,17.0,common
+BN-HW-01,fasteners,M2.5×8 304 不锈钢内六角圆柱头螺钉 (ISO 4762),M2.5x8 304 SS SHCS,24,0.42,10.1,common
+BN-HW-02,fasteners,M2.5×4.5×OD3.8 mm 滚花热熔黄铜螺母,M2.5x4.5 Brass Heat-Set Insert,20,0.28,5.6,common
+BN-HW-03,fasteners,M2×6 / M2×8 304 不锈钢内六角盘头螺钉 (ISO 7380),M2x6/8 304 SS BHCS,32,0.24,7.7,common
+BN-HW-04,fasteners,M2×4.0×OD3.2 mm 滚花热熔黄铜螺母,M2x4.0 Brass Heat-Set Insert,32,0.17,5.4,common
+BN-HW-05,fasteners,M1.6×4 304 不锈钢微型螺钉,M1.6x4 Micro SS Screw,20,0.11,2.2,common
+BN-HW-06,fasteners,M4×6×OD6.0 mm 头部外设滚花热熔黄铜螺母,M4x6 Head Accessory Brass Insert,2,0.95,1.9,common

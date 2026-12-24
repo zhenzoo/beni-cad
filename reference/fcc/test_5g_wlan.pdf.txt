@@ -1,0 +1,1541 @@
+--- PAGE 1 ---
+ 
+Prüfbericht - Produkte 
+Test Report - Products 
+Prüfbericht-Nr.: 
+Test report no.: 
+ 
+CN26BMHD 004 
+Auftrags-Nr.: 
+Order no.: 
+ 
+27228361 
+Seite 1 von 23 
+Page 1 of 23 
+Kunden-Referenz-Nr.: 
+Client reference no.: 
+ 
+N/A 
+Auftragsdatum: 
+Order date: 
+ 
+2026-04-09 
+Auftraggeber: 
+Client: 
+ 
+Shenzhen Mondo Technology Co., Ltd 
+ 
+Room 417, Building T2-A, Hi-Tech Industrial Park, No. 022, 7th Gaoxinnan Road, High-Tech 
+Zone Community, Yuehai Subdistrict, Nanshan District, Shenzhen City, 518063 Guangdong, 
+P.R. China 
+Prüfgegenstand: 
+Test item: 
+ 
+Beni 
+Bezeichnung / Typ-Nr.: 
+Identification / Type no.: 
+ 
+LZA5211 
+Auftrags-Inhalt: 
+Order content: 
+ 
+Test Report 
+Prüfgrundlage: 
+Test specification: 
+ 
+CFR Title 47 FCC Part 15: Subpart E Section 15.407 
+RSS-247 Issue 4 July 2025 
+RSS-Gen Issue 6 July 2026 
+Wareneingangsdatum: 
+Date of sample receipt: 
+ 
+2026-07-15 
+Please refer to Photo Document 
+Prüfmuster-Nr.: 
+Test sample no: 
+ 
+A004288251-001 
+A004329856-001~002 
+Prüfzeitraum: 
+Testing period: 
+ 
+2026-08-01 - 2026-08-17 
+Ort der Prüfung: 
+Place of testing: 
+ 
+TÜV Rheinland 
+(Shenzhen) Co., Ltd. 
+Prüflaboratorium: 
+Testing laboratory: 
+ 
+TÜV Rheinland 
+(Shenzhen) Co., Ltd. 
+Prüfergebnis*: 
+Test result*: 
+Pass 
+geprüft von: 
+tested by: 
+X
+Signed by: Bell Hu
+ 
+genehmigt von: 
+authorized by: 
+X
+Signed by: Jonathan Li
+ 
+Datum: 
+Date:    2026-09-09 
+Ausstellungsdatum: 
+Issue date:   2026-09-09 
+Stellung / Position: 
+Sachverständige(r)/Expert 
+Stellung / Position: 
+Sachverständige(r)/Expert 
+Sonstiges / 
+Other: 
+ 
+FCC ID: 2BXIE-LZA5211 
+IC: 36011-LZA5211                   HVIN: LZA5211 
+ 
+This report is for 5GHz Wi-Fi. 
+Zustand des Prüfgegenstandes bei Anlieferung: 
+Condition of the test item at delivery: 
+Prüfmuster vollständig und unbeschädigt  
+Test item complete and undamaged 
+* Legende: 
+P(ass) = entspricht o.g. Prüfgrundlage(n) 
+F(ail) = entspricht nicht o.g. Prüfgrundlage(n) 
+N/A = nicht anwendbar 
+N/T = nicht getestet 
+* Legend: 
+P(ass) = passed a.m. test specification(s) 
+F(ail) = failed a.m. test specification(s) 
+N/A = not applicable 
+N/T = not tested 
+Dieser Prüfbericht bezieht sich nur auf das o.g. Prüfmuster und darf ohne Genehmigung der Prüfstelle nicht 
+auszugsweise vervielfältigt werden. Dieser Bericht berechtigt nicht zur Verwendung eines Prüfzeichens. 
+This test report only relates to the above mentioned test sample. Without permission of the test center this test report is not 
+permitted to be duplicated in extracts. This test report does not entitle to carry any test mark. 
+TUV Rheinland (Shenzhen) Co., Ltd., 1601-1604, 1801-1804, Tower A Building 2, Shenzhen International Innovation Valley, Dashi 1st Road, 
+Xili Street, Xili Community, Nanshan District, Shenzhen, 518000 
+Mail: service-gc@tuv.com · Web: www.tuv.com 
+V101023GCNSR 
+ 
+ 
+
+--- PAGE 2 ---
+ 
+Prüfbericht - Produkte 
+Test Report - Products 
+Prüfbericht-Nr.: CN26BMHD 004 
+Test report no.: 
+ 
+Seite 2 von 23 
+Page 2 of 23 
+Anmerkungen 
+Remarks 
+ 
+ 
+1 
+Alle eingesetzten Prüfmittel waren zum angegebenen Prüfzeitraum gemäß eines festgelegten 
+Kalibrierungsprogramms unseres Prüfhauses kalibriert. Sie entsprechen den in den Prüfprogrammen 
+hinterlegten Anforderungen. Die Rückverfolgbarkeit der eingesetzten Prüfmittel ist durch die Einhaltung der 
+Regelungen unseres Managementsystems gegeben. 
+Detaillierte Informationen bezüglich Prüfkonditionen, Prüfequipment und Messunsicherheiten sind im Prüflabor 
+vorhanden und können auf Wunsch bereitgestellt werden. 
+ 
+The equipment used during the specified testing period was calibrated according to our test laboratory 
+calibration program. The equipment fulfils the requirements included in the relevant standards. The traceability 
+of the test equipment used is ensured by compliance with the regulations of our management system. 
+Detailed information regarding test conditions, equipment and measurement uncertainty is available in the test 
+laboratory and could be provided on request. 
+2 
+Wie vertraglich vereinbart, wurde dieses Dokument nur digital unterzeichnet. Der TÜV Rheinland hat nicht 
+überprüft, welche rechtlichen oder sonstigen diesbezüglichen Anforderungen für dieses Dokument gelten. 
+Diese Überprüfung liegt in der Verantwortung des Benutzers dieses Dokuments. Auf Verlangen des Kunden 
+kann der TÜV Rheinland die Gültigkeit der digitalen Signatur durch ein gesondertes Dokument bestätigen. 
+Diese Anfrage ist an unseren Vertrieb zu richten. Eine Umweltgebühr für einen solchen zusätzlichen Service 
+wird erhoben. Informationen zur Verifizierung der Authentizität unserer Dokumente erhalten Sie auf folgender 
+Webseite: go.tuv.com/digital-signature 
+ 
+As contractually agreed, this document has been signed digitally only. TUV Rheinland has not verified and 
+unable to verify which legal or other pertaining requirements are applicable for this document. Such verification 
+is within the responsibility of the user of this document. Upon request by its client, TUV Rheinland can confirm 
+the validity of the digital signature by a separate document. Such request shall be addressed to our Sales 
+department. An environmental fee for such additional service will be charged. For information on verifying the 
+authenticity of our documents, please visit the following website: go.tuv.com/digital-signature 
+3 
+Prüfklausel mit der Note * wurden an qualifizierte Unterauftragnehmer vergeben und sind unter der jeweiligen 
+Prüfklausel des Berichts beschrieben. 
+Abweichungen von Prüfspezifikation(en) oder Kundenanforderungen sind in der jeweiligen Prüfklausel im 
+Bericht aufgeführt. 
+ 
+Test clauses with remark of * are subcontracted to qualified subcontractors and descripted under the respective 
+test clause in the report. 
+Deviations of testing specification(s) or customer requirements are listed in specific test clause in the report. 
+4 
+Die Entscheidungsregel für Konformitätserklärungen basierend auf numerischen Messergebnisen in diesem 
+Prüfbericht basiert auf der "Null-Grenzwert-Regel" und der "Einfachen Akzeptanz" gemäß ILAC G8:2019 und 
+IEC Guide 115:2023, es sei denn, in der auf Seite 1 dieses Berichts genannten angewandten Norm ist etwas 
+anderes festgelegt oder vom Kunden gewünscht. Dies bedeutet, dass die Messunsicherheit nicht berücksichtigt 
+wird und daher auch nicht im Prüfbericht angegeben wird. Zu weiteren Informationen bezueglich des Risikos 
+durch diese Entscheidungsregel siehe ILAC G8:2019. 
+ 
+The decision rule for statements of conformity, based on numerical measurement results, in this test report is 
+based on the “Zero Guard Band Rule” and “Simple Acceptance” in accordance with ILAC G8:2019 and IEC 
+Guide 115:2023, unless otherwise specified in the applied standard mentioned on Page 1 of this report or 
+requested by the customer. This means that measurement uncertainty is not taken in account and hence also 
+not declared in the test report. For additional information to the resulting risk based of this decision rule please 
+refer to ILAC G8:2019. 
+ 
+ 
+
+--- PAGE 3 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 3 von 23 
+Page 3 of 23 
+ 
+ 
+ 
+Test Summary 
+5.1.1 
+ANTENNA REQUIREMENT 
+RESULT: 
+Pass 
+5.1.2 
+MAXIMUM PEAK CONDUCTED OUTPUT POWER 
+RESULT: 
+Pass 
+5.1.3 
+CONDUCTED POWER SPECTRAL DENSITY 
+RESULT: 
+Pass 
+5.1.4 
+FREQUENCY STABILITY 
+RESULT: 
+Pass 
+5.1.5 
+26DB BANDWIDTH AND 99% BANDWIDTH 
+RESULT: 
+Pass 
+5.1.6 
+6DB BANDWIDTH 
+RESULT: 
+Pass 
+5.1.7 
+RADIATED SPURIOUS EMISSION 
+RESULT: 
+Pass 
+5.1.8 
+DYNAMIC FREQUENCY SELECTION (DFS) 
+RESULT: 
+Pass 
+5.1.9 
+CONDUCTED EMISSION ON AC MAINS 
+RESULT: 
+Pass 
+ 
+ 
+
+--- PAGE 4 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 4 von 23 
+Page 4 of 23 
+ 
+ 
+ 
+Contents 
+1 
+GENERAL REMARKS ........................................................................................................................... 5 
+1.1 
+COMPLEMENTARY MATERIALS ............................................................................................................ 5 
+2 
+TEST SITES ........................................................................................................................................ 6 
+2.1 
+TEST FACILITIES ................................................................................................................................. 6 
+2.2 
+LIST OF TEST AND MEASUREMENT INSTRUMENTS................................................................................. 6 
+2.3 
+TRACEABILITY .................................................................................................................................... 7 
+2.4 
+CALIBRATION ..................................................................................................................................... 7 
+2.5 
+MEASUREMENT UNCERTAINTY............................................................................................................. 7 
+2.6 
+LOCATION OF ORIGINAL DATA ............................................................................................................. 7 
+2.7 
+STATUS OF FACILITY USED FOR TESTING ............................................................................................. 8 
+3 
+GENERAL PRODUCT INFORMATION ...................................................................................................... 9 
+3.1 
+PRODUCT FUNCTION AND INTENDED USE ............................................................................................. 9 
+3.2 
+RATINGS AND SYSTEM DETAILS .......................................................................................................... 9 
+3.3 
+INDEPENDENT OPERATION MODES ....................................................................................................10 
+3.4 
+NOISE GENERATING AND NOISE SUPPRESSING PARTS .......................................................................10 
+3.5 
+SUBMITTED DOCUMENTS...................................................................................................................10 
+4 
+TEST SET-UP AND OPERATION MODES ..............................................................................................11 
+4.1 
+PRINCIPLE OF CONFIGURATION SELECTION .......................................................................................11 
+4.2 
+TEST OPERATION AND TEST SOFTWARE ............................................................................................11 
+4.3 
+SPECIAL ACCESSORIES AND AUXILIARY EQUIPMENT ..........................................................................11 
+4.4 
+COUNTERMEASURES TO ACHIEVE EMC COMPLIANCE ........................................................................11 
+4.5 
+TEST SETUP DIAGRAM ......................................................................................................................12 
+5 
+TEST RESULTS .................................................................................................................................14 
+5.1 
+TRANSMITTER REQUIREMENT & TEST SUITES ....................................................................................14 
+5.1.1 
+Antenna Requirement ................................................................................................................14 
+5.1.2 
+Maximum Peak Conducted Output Power .................................................................................15 
+5.1.3 
+Conducted Power Spectral Density ...........................................................................................16 
+5.1.4 
+Frequency Stability .....................................................................................................................17 
+5.1.5 
+26dB Bandwidth and 99% Bandwidth ........................................................................................18 
+5.1.6 
+6dB Bandwidth ...........................................................................................................................19 
+5.1.7 
+Radiated Spurious Emission ......................................................................................................20 
+5.1.8 
+Dynamic Frequency Selection (DFS) .........................................................................................21 
+5.1.9 
+Conducted Emission on AC Mains .............................................................................................22 
+6 
+PHOTOGRAPHS OF THE TEST SET-UP ................................................................................................23 
+7 
+LIST OF TABLES................................................................................................................................23 
+ 
+ 
+
+--- PAGE 5 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 5 von 23 
+Page 5 of 23 
+ 
+ 
+ 
+1 General Remarks 
+1.1 Complementary Materials 
+All attachments are integral parts of this test report. This applies especially to the following appendix: 
+Appendix A: Test Results of 5GHz Wi-Fi 
+Appendix B: Photographs of the Test Set-up 
+ 
+ 
+ 
+
+--- PAGE 6 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 6 von 23 
+Page 6 of 23 
+ 
+ 
+ 
+2 Test Sites 
+2.1 Test Facilities 
+TÜV Rheinland (Shenzhen) Co., Ltd. 
+2-3F, 101 & 102, No.2, Nuclear Power Industrial Park, Fuming Community, Fucheng Street, Longhua 
+District, Shenzhen 518000, People’s Republic of China 
+FCC Accreditation Designation No.: 694916 
+ISED Wireless Device Testing Laboratory: 25069 
+ 
+ 
+2.2 List of Test and Measurement Instruments 
+Table 1: List of Test and Measurement Equipment 
+Radio Spectrum Testing (SRD-Tonscend 2) 
+Equipment 
+Manufacturer 
+Model 
+Serial No. 
+Cal. Date 
+Cal. until 
+Wireless Connectivity 
+Tester 
+R&S 
+CMW270 
+101375 
+2025-09-23 2026-09-22 
+Signal Analyzer  
+R&S 
+FSV 40 
+101441 
+2025-09-23 2026-09-22 
+Vector Signal 
+Generator 
+R&S 
+SMBV100A  
+263301 
+2025-10-30 2026-10-29 
+Signal Generator 
+R&S 
+SMB100A 
+115186 
+2025-09-23 2026-09-22 
+Automation Control 
+Unit 
+Tonscend 
+JS0806-2 
+21C8060396 
+2025-09-23 2026-09-22 
+Control PC 
+Lenovo 
+1HH43Q4 
+F807B09DD5F
+1 
+N/A 
+N/A 
+Test Software 
+Tonscend 
+JS1120-3 
+N/A 
+N/A 
+N/A 
+Power Meter 
+R&S 
+NRP2 
+107105 
+2025-10-30 2026-10-29 
+Power Sensor 
+R&S 
+NRP-Z81 
+105677 
+2025-09-23 2026-09-22 
+Shielding Room 
+Albatross 
+SR1 
+APC17151-
+SR1 
+2024-09-14 2027-09-13 
+Unwanted Emission Testing (TS9975) 
+Equipment 
+Manufacturer 
+Model 
+Serial No. 
+Cal. Date 
+Cal. until 
+EMI Test Receiver 
+R&S 
+ESR 7 
+102021 
+2025-09-22 2026-09-21 
+Signal Analyzer 
+R&S 
+FSV 40 
+101439 
+2025-09-22 2026-09-21 
+System Controller 
+Interface 
+R&S 
+SCI-100 
+S10010038 
+N/A 
+N/A 
+Filterbank 
+R&S 
+Wlan 
+100759 
+2025-09-22 2026-09-21 
+OSP 
+R&S 
+OSP 120 
+102040 
+N/A 
+N/A 
+Pre-amplifier 
+R&S 
+SCU08F1 
+08320031 
+2025-09-22 2026-09-21 
+Amplifier 
+R&S 
+SCU-18F 
+180070 
+2025-09-22 2026-09-21 
+Amplifier 
+R&S 
+SCU40A 
+100475 
+2025-09-22 2026-09-21 
+Trilog Broadband 
+Antenna 
+(30 MHz - 7 GHz) 
+Schwarzbeck 
+VULB 9162 
+193 
+2024-09-28 2026-09-27 
+Double-Ridged 
+Antenna(1 -18 GHz) 
+ETS-LINDGREN 
+3117 
+00218717 
+2024-09-28 2026-09-27 
+Wideband Ridged 
+Steatite 
+QMS-00880 
+19067 
+2024-09-28 2026-09-27 
+
+--- PAGE 7 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 7 von 23 
+Page 7 of 23 
+ 
+ 
+ 
+Horn Antenna(18-40 
+GHz) 
+Active Loop Antenna 
+Schwarzbeck 
+FMZB 1513 
+302 
+2024-09-28 2026-09-27 
+Test software 
+R&S 
+EMC32 (V10.60.10) 
+N/A 
+N/A 
+N/A 
+Control PC 
+Dell 
+OptiPlex 7050 
+36NV9P2 
+N/A 
+N/A 
+3m Semi-Anechoic 
+Chamber 
+Albatross 
+SAC-3m 
+APC17151-
+SAC 
+2024-09-14 2027-09-13 
+ 
+Conducted Emission 
+Equipment 
+Manufacturer 
+Model No. 
+Serial No. 
+Cal. Until 
+EMI Test Receiver 
+R&S 
+ESR3 
+102680 
+2027-02-03 
+Artificial Mains Network 
+R&S 
+ENV216 
+102333 
+2027-07-20 
+Artificial Mains Network 
+R&S 
+ENV216 
+101445 
+2027-02-03 
+EMC32 Test Software 
+R&S 
+EMC32(Ver.10.60.20) 
+N/A 
+N/A 
+ 
+2.3 Traceability 
+All measurement equipment calibrations are traceable to NIM (National Institute of Metrology) or where 
+calibration is performed in other countries, to equivalent nationally recognized standards organizations. 
+2.4 Calibration 
+Equipment requiring calibration is calibrated periodically by the manufacturer or according to 
+manufacturer’s specifications. Additionally all equipment is verified for proper performance on a regular 
+basics using in house standards or comparisons. 
+2.5 Measurement Uncertainty 
+The estimated combined standard uncertainty for radiated emissions and conducted emissions 
+measurements as below table. 
+Table 2: Measurement Uncertainty 
+Parameter 
+Uncertainty (k=2) 
+RF output power, conducted 
+± 0.99 dB 
+Occupied Channel Bandwidth 
+± 2.08 % 
+RF power density, conducted 
+± 0.99 dB 
+Unwanted Emissions, conducted 
+± 0.89 dB 
+All emissions, radiated 
+± 4.17 dB 
+Conducted Emission, (9kHz to 150kHz)/(150kHz to 30MHz) 
+± 3.24 dB / ± 3.24 dB 
+ 
+2.6 Location of Original Data 
+The original copies of all test data taken during actual testing were attached at Appendix A & B of this 
+report and delivered to the applicant. A copy has been retained in the TÜV Rheinland (Shenzhen) Co., 
+Ltd. File for certification follow-up purposes. 
+
+--- PAGE 8 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 8 von 23 
+Page 8 of 23 
+ 
+ 
+ 
+2.7 Status of Facility Used for Testing 
+The TÜV Rheinland (Shenzhen) Co., Ltd. Test facility located at 2-3F, 101 & 102, No.2, Nuclear Power 
+Industrial Park, Fuming Community, Fucheng Street, Longhua District, Shenzhen 518000, People’s 
+Republic of China is listed on the US Federal Communications Commission list of facilities approved to 
+perform measurements. 
+ 
+ 
+
+--- PAGE 9 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 9 von 23 
+Page 9 of 23 
+ 
+ 
+ 
+3 General Product Information 
+3.1 Product Function and Intended Use 
+The product is Beni, which supports Bluetooth, 2.4GHz Wi-Fi, 5GHz Wi-Fi and SRD  
+wireless technology. 
+This report is for 5GHz Wi-Fi operation. 
+ 
+For details refer to the User Manual, Technical Description and Circuit Diagram. 
+3.2 Ratings and System Details 
+Table 3: Technical Specification of EUT 
+General Information of EUT 
+Value 
+Kind of Equipment: 
+Beni 
+Type Designation: 
+LZA5211 
+FCC ID: 
+2BXIE-LZA5211 
+IC: 
+36011-LZA5211 
+HVIN: 
+LZA5211 
+Operating Voltage: 
+14.4Vdc Battery Powered or Charging by USB-C port 
+Testing Voltage: 
+Fully charged battery or AC 120V, 60Hz 
+Combined weight: 
+1900g (4.19lbs) 
+Information on the Weighing 
+instrument: 
+Description: 
+Weight Scale 
+Model/Type: 
+ALH-15kg 
+Manufacturer: 
+SHYingzhan Jidian Co., Ltd 
+Serial No.: 
+S14209560 
+Cal. date: 
+2026-07-27 
+Maximum Indication 
+error: 
+3g 
+Technical Specification of 5GHz Wi-Fi 
+Frequency Band: 
+5150-5250MHz, 5250-5350MHz, 5470-5725MHz, 5725-5850MHz 
+Protocol: 
+802.11 a/n20/n40/ac20/ac40/ax20/ax40 
+Type of Modulation: 
+OFDM, OFDMA 
+Channel Number: 
+5150-5250MHz, 6CHs 
+5250-5350MHz, 6CHs 
+5470-5725MHz, 16CHs 
+5725-5850MHz, 7CHs 
+Data Rate: 
+6/9/12/18/24/36/48/54 Mbps for 802.11a 
+MCS0~MCS7 for 802.11n 
+MCS0~MCS9 for 802.11ac 
+MCS0 ~ MCS11 for 802.11ax 
+(All data rates considered, only the Worst-cases reported.) 
+Channel Separation: 
+20MHz, 40MHz 
+Antenna Type: 
+Integral Antenna 
+Antenna Number: 
+2Tx2Rx 
+Equipment type for bands 
+(5250-5350MHz, 5470-
+5725MHz): 
+Slave without DFS, Non-TPC 
+Antenna Gain: 
+3.4 dBi for ANT1, 3.4 dBi for ANT2 (Provided by the Client) 
+
+--- PAGE 10 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 10 von 23 
+Page 10 of 23 
+ 
+ 
+ 
+RU Mode for 802.11ax: 
+Full RU, 
+ Single RU 
+Note: The correctness of all data provided by customer in the test report is ensured and responsible of the 
+customer. Any misjudgment of the test results caused by the use of incorrect data provided by customer 
+shall be borne by the customer. 
+This device is battery powered only, test for AC power-line conducted emissions is not applicable. 
+Table 4: RF Channel and Frequency of 5GHz Wi-Fi 
+Technologies 
+Bandwidth 
+Test Channels (MHz) 
+U-NII-1 
+20MHz 
+L/M/H: 5180, 5200, 5240 
+40MHz 
+L/M/H: 5190, 5230 
+U-NII-2A 
+20MHz 
+L/M/H: 5260, 5280, 5320 
+40MHz 
+L/M/H: 5270, 5310 
+U-NII-2C 
+20MHz 
+L/M/H: 5500, 5580, 5700, 5720 
+40MHz 
+L/M/H: 5510, 5550, 5670, 5710 
+U-NII-3 
+20MHz 
+L/M/H: 5745, 5785, 5825 
+40MHz 
+L/M/H: 5755, 5795 
+3.3 Independent Operation Modes 
+The basic operation modes are: 
+A. On, 5G Wi-Fi wireless transmitting mode (Low / Middle / High channel) 
+B. Charging + Normal working 
+3.4 Noise Generating and Noise Suppressing Parts 
+Refer to Circuit Diagram for further details. 
+3.5 Submitted Documents 
+- Application Form 
+- User Manual 
+- Operation Description 
+- FCC/IC Label and Location Info 
+ 
+ 
+ 
+
+--- PAGE 11 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 11 von 23 
+Page 11 of 23 
+ 
+ 
+ 
+4 Test Set-up and Operation Modes 
+4.1 Principle of Configuration Selection 
+Radio Spectrum: 
+The equipment under test (EUT) was configured at its highest power output in 
+order to measure its highest possible radiation and conducted level. The test modes were adapted 
+accordingly in reference to the instructions for use. 
+ 
+Emission: 
+The equipment under test (EUT) was configured to measure its highest possible 
+radiation level. The test modes were adapted accordingly in reference to the instructions for use. 
+4.2 Test Operation and Test Software 
+Test operation refers to test setup in chapter 5. All tests were performed according to the procedures in 
+ANSI C63.10:2020, ANSI C63.10:2020+Cor. 1:2023+ C63.10a:2024. 
+According to clause 3.1, all tests were performed on model LZA5211 in this report. 
+4.3 Special Accessories and Auxiliary Equipment 
+Table 5: List of Accessories and Auxiliary Equipment 
+Description 
+Manufacturer 
+Model 
+Remark 
+Laptop 
+Lenovo 
+ThinkPad T14 
+--- 
+Adapter 
+Anker 
+AI2ID 
+Output: 5V/3A, 9V/3A, 
+15V/6A, 20V/2.25A 
+ 
+4.4 Countermeasures to Achieve EMC Compliance 
+The test sample which has been tested contained the noise suppression parts as described in the 
+Technical Construction File (TCF). 
+No additional measures were employed to achieve compliance. 
+ 
+ 
+ 
+
+--- PAGE 12 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 12 von 23 
+Page 12 of 23 
+ 
+ 
+ 
+4.5 Test Setup Diagram 
+Diagram of Measurement Configuration for Radiation Test (Below 1GHz) 
+ 
+Diagram of Measurement Configuration for Radiation Test (Above 1GHz) 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 13 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 13 von 23 
+Page 13 of 23 
+ 
+ 
+ 
+ 
+Diagram of Measurement Configuration for Mains Conduction Measurement 
+ 
+Diagram of Measurement Configuration for Conducted Transmitter Measurement 
+ 
+ 
+ 
+
+--- PAGE 14 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 14 von 23 
+Page 14 of 23 
+ 
+ 
+ 
+5 Test Results 
+5.1 Transmitter Requirement & Test Suites 
+5.1.1 Antenna Requirement 
+RESULT: 
+Pass 
+ 
+ 
+ 
+Test Specification 
+ 
+Test standard 
+: 
+FCC Part 15.203 
+ 
+RSS-247 clause 6.8 
+ 
+ 
+According to the manufacturer declared, the EUT has Integral Antennas, permanent attachment and no 
+consideration of replacement, refer to section 3.2 for details. 
+ 
+Therefore, the EUT is considered sufficient to comply with the provision. 
+ 
+Refer to EUT Photo for further details. 
+
+--- PAGE 15 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 15 von 23 
+Page 15 of 23 
+ 
+ 
+ 
+5.1.2 Maximum Peak Conducted Output Power 
+RESULT: 
+Pass 
+ 
+ 
+ 
+Test Specification 
+ 
+Test standard 
+: 
+FCC Part 15.407(a)(1)&(2)&(3) 
+ 
+RSS-247 clause 7.3 
+Basic standard 
+: 
+ANSI C63.10:2020, ANSI C63.10:2020+Cor. 1:2023+ 
+C63.10a:2024 
+Limits 
+: 
+FCC:  
+<250mW (24dBm) (5150-5250MHz) 
+*<250mW (24dBm) (5250-5350MHz, 5470-5725MHz) 
+*250 mW (24dBm) or 11 dBm + 10 log B, where B is the 26 dB emission 
+bandwidth in MHz, where is lesser. 
+<1W (30dBm) (5725-5850MHz) 
+ 
+IC:  
+* Max e.i.r.p.<200mW (23dBm) (5150-5250MHz) 
+*200 mW (23dBm) or 10 dBm + 10 logB, where B is the 99% emission 
+bandwidth in MHz, where is lesser. 
+*Max conducted output power < 250mW (24dBm) (5250-
+5350MHz) 
+*250 mW (24dBm) or 11 dBm + 10 logB, where B is the 99% emission 
+bandwidth in MHz, where is lesser. 
+*Max e.i.r.p.<1W (30dBm) (5250-5350MHz, 5470-5725MHz) 
+*1 W (30dBm) or 17 dBm + 10 log B, where B is the 99% emission bandwidth 
+in MHz, where is lesser. 
+Max conducted output power <1W (30dBm) (5725-5850MHz) 
+Kind of test site 
+: 
+Shielded Room 
+ 
+ 
+Test Setup 
+ 
+Date of testing 
+: 
+2026-08-08 to 2026-08-17 
+Input voltage 
+: 
+Fully charged battery 
+Operation mode 
+: 
+A 
+Test channel 
+: 
+Low / Middle / High 
+Ambient temperature 
+: 
+23.8 ℃ 
+Relative humidity  
+: 
+54 % 
+Atmospheric pressure  
+: 
+101 kPa 
+ 
+For the measurement records, refer to the appendix A. 
+
+--- PAGE 16 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 16 von 23 
+Page 16 of 23 
+ 
+ 
+ 
+5.1.3 Conducted Power Spectral Density 
+RESULT: 
+Pass 
+ 
+ 
+ 
+Test Specification 
+ 
+Test standard 
+: 
+FCC part 15.407(a) 
+ 
+RSS-247 clause 7.3 
+Basic standard 
+: 
+ANSI C63.10:2020, ANSI C63.10:2020+Cor. 1:2023+ 
+C63.10a:2024 
+ 
+KDB 789033 D02 v01r03 
+Limits 
+: 
+FCC:  
+<11dBm/MHz (5150-5250MHz, 5250-5350MHz, 5470-
+5725MHz) 
+<30dBm/500kHz (5725-5850MHz) 
+ 
+IC: 
+e.i.r.p. spectral density <10dBm/MHz (5150-5250MHz) 
+<11dBm/1MHz (5250-5350MHz, 5470-5725MHz) 
+<30dBm/500kHz (5725-5850MHz) 
+Kind of test site 
+: 
+Shielded Room 
+ 
+ 
+Test Setup 
+ 
+Date of testing 
+: 
+2026-08-08 to 2026-08-17 
+Input voltage 
+: 
+Fully charged battery 
+Operation mode 
+: 
+A 
+Test channel 
+: 
+Low / Middle / High 
+Ambient temperature 
+: 
+23.8 ℃ 
+Relative humidity  
+: 
+54 % 
+Atmospheric pressure  
+: 
+101 kPa 
+ 
+For the measurement records, refer to the appendix A. 
+
+--- PAGE 17 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 17 von 23 
+Page 17 of 23 
+ 
+ 
+ 
+5.1.4 Frequency Stability 
+RESULT: 
+Pass 
+ 
+ 
+ 
+Test Specification 
+ 
+Test standard 
+: 
+FCC Part 15.407(g) 
+ 
+RSS-Gen Clause 6.11 
+Basic standard 
+: 
+ANSI C63.10:2020, ANSI C63.10:2020+Cor. 1:2023+ 
+C63.10a:2024 
+Limits 
+: 
+Within assigned bands 
+Kind of test site 
+: 
+Shielded Room 
+ 
+ 
+Test Setup 
+ 
+Date of testing 
+: 
+2026-08-08 to 2026-08-17 
+Input voltage 
+: 
+Fully charged battery 
+Operation mode 
+: 
+A 
+Test channel 
+: 
+Low / Middle / High 
+Ambient temperature 
+: 
+23.8 ℃ 
+Relative humidity  
+: 
+54 % 
+Atmospheric pressure  
+: 
+101 kPa 
+ 
+For the measurement records, refer to the appendix A. 
+
+--- PAGE 18 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 18 von 23 
+Page 18 of 23 
+ 
+ 
+ 
+5.1.5 26dB Bandwidth and 99% Bandwidth 
+RESULT: 
+Pass 
+ 
+ 
+ 
+Test Specification 
+ 
+Test standard 
+: 
+FCC Part 15.407 
+ 
+RSS-Gen Clause 6.7 
+Basic standard 
+: 
+ANSI C63.10:2020, ANSI C63.10:2020+Cor. 1:2023+ 
+C63.10a:2024 
+Limits 
+: 
+N/A 
+Kind of test site 
+: 
+Shielded Room 
+ 
+ 
+Test Setup 
+ 
+Date of testing 
+: 
+2026-08-08 to 2026-08-17 
+Input voltage 
+: 
+Fully charged battery 
+Operation mode 
+: 
+A 
+Test channel 
+: 
+Low / Middle / High 
+Ambient temperature 
+: 
+23.8 ℃ 
+Relative humidity  
+: 
+54 % 
+Atmospheric pressure  
+: 
+101 kPa 
+ 
+For the measurement records, refer to the appendix A. 
+
+--- PAGE 19 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 19 von 23 
+Page 19 of 23 
+ 
+ 
+ 
+5.1.6 6dB Bandwidth 
+RESULT: 
+Pass 
+ 
+ 
+ 
+Test Specification 
+ 
+Test standard 
+: 
+FCC Part 15.407(e) 
+ 
+RSS-247 clause 7.3.4.2 
+Basic standard 
+: 
+ANSI C63.10:2020, ANSI C63.10:2020+Cor. 1:2023+ 
+C63.10a:2024 
+Limits 
+: 
+At least 500kHz (5725-5850MHz) 
+Kind of test site 
+: 
+Shielded Room 
+ 
+ 
+Test Setup 
+ 
+Date of testing 
+: 
+2026-08-08 to 2026-08-17 
+Input voltage 
+: 
+Fully charged battery 
+Operation mode 
+: 
+A 
+Test channel 
+: 
+Low / Middle / High 
+Ambient temperature 
+: 
+23.8 ℃ 
+Relative humidity  
+: 
+54 % 
+Atmospheric pressure  
+: 
+101 kPa 
+ 
+For the measurement records, refer to the appendix A. 
+
+--- PAGE 20 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 20 von 23 
+Page 20 of 23 
+ 
+ 
+ 
+5.1.7 Radiated Spurious Emission 
+RESULT: 
+Pass 
+ 
+ 
+ 
+Test Specification 
+ 
+Test standard 
+: 
+FCC Part 15.407(b) & FCC Part 15.205 & FCC Part 15.209 
+ 
+RSS-247 clause 7.3 & RSS-GEN clause 8.9 and 8.10 
+Basic standard 
+: 
+ANSI C63.10:2020, ANSI C63.10:2020+Cor. 1:2023+ 
+C63.10a:2024 
+ 
+KDB 789033 D02 v01r03 
+Limits 
+: 
+• For transmitters operating in the 5.15-5.25 GHz band: All 
+emissions outside of the 5.15-5.35 GHz band shall not 
+exceed an e.i.r.p. of −27 dBm/MHz. 
+• For transmitters operating in the 5.25-5.35 GHz band: All 
+emissions outside of the 5.15-5.35 GHz band shall not 
+exceed an e.i.r.p. of −27 dBm/MHz. 
+• For transmitters operating in the 5.47-5.725 GHz band: All 
+emissions outside of the 5.47-5.725 GHz band shall not 
+exceed an e.i.r.p. of −27 dBm/MHz. 
+• For transmitters operating in the 5.725-5.85 GHz band: All 
+emissions shall be limited to a level of −27 dBm/MHz at 75 
+MHz or more above or below the band edge increasing 
+linearly to 10 dBm/MHz at 25 MHz above or below the 
+band edge, and from 25 MHz above or below the band 
+edge increasing linearly to a level of 15.6 dBm/MHz at 5 
+MHz above or below the band edge, and from 5 MHz 
+above or below the band edge increasing linearly to a 
+level of 27 dBm/MHz at the band edge. 
+• Restricted Bands meet the requirement of 15.209 limit and 
+RSS-GEN 
+Kind of test site 
+: 
+3m Semi-anechoic Chamber 
+ 
+ 
+Test Setup 
+ 
+Date of testing 
+: 
+2026-08-10 to 2026-08-11 
+Input voltage 
+: 
+Fully charged battery 
+Operation mode 
+: 
+A 
+Test channel 
+: 
+Low / Middle / High 
+Ambient temperature 
+: 
+Refer to test result 
+Relative humidity  
+: 
+Refer to test result 
+Atmospheric pressure  
+: 
+101 kPa 
+ 
+Remark: Testing was carried out within frequency range 9kHz to the tenth harmonics. Only the worst 
+case spurious emissions configuration of the each mode were reported. 
+ 
+For the measurement records, refer to the appendix A. 
+
+--- PAGE 21 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 21 von 23 
+Page 21 of 23 
+ 
+ 
+ 
+5.1.8 Dynamic Frequency Selection (DFS) 
+RESULT: 
+Pass 
+ 
+ 
+ 
+Test Specification 
+ 
+Test standard 
+: 
+FCC Part 15.407(h) 
+ 
+RSS-247 clause 7.3.6 
+Basic standard 
+: 
+ANSI C63.10:2020, ANSI C63.10:2020+Cor. 1:2023+ 
+C63.10a:2024, EN 301 893 V2.2.1 
+Limits 
+: 
+5250-5350MHz, 5470-5725MHz 
+Channel Move Time: Within 10 seconds. 
+Channel Closing Transmission Time: 200ms+aggregate of 
+60ms over remaining 10s period; 
+Non-Occupancy Period: at least 30 minutes. 
+Kind of test site 
+: 
+Shielded Room 
+ 
+ 
+Test Setup 
+ 
+Date of testing 
+: 
+2026-08-08 to 2026-08-17 
+Input voltage 
+: 
+Fully charged battery 
+Operation mode 
+: 
+A 
+Ambient temperature 
+: 
+23.8 ℃ 
+Relative humidity  
+: 
+54 % 
+Atmospheric pressure  
+: 
+101 kPa 
+ 
+For the measurement records, refer to the appendix A. 
+
+--- PAGE 22 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 22 von 23 
+Page 22 of 23 
+ 
+ 
+ 
+5.1.9 Conducted Emission on AC Mains 
+RESULT: 
+Pass 
+ 
+ 
+ 
+Test Specification 
+ 
+Test standard 
+: 
+FCC Part 15.207 
+ 
+RSS-Gen Section 8.8 
+Basic standard 
+: 
+ANSI C63.10:2020, ANSI C63.10:2020+Cor. 1:2023+ 
+C63.10a:2024 
+Frequency range 
+: 
+0.15 – 30MHz 
+Classification 
+: 
+Class B 
+Limits 
+: 
+FCC Part 15.207(a) 
+ 
+RSS-Gen Table 4 
+Kind of test site 
+: 
+Shielded Room 
+ 
+ 
+Test Setup 
+ 
+Date of testing 
+: 
+2026-06-14 
+Input voltage 
+: 
+AC 120V, 60Hz 
+Operation mode 
+: 
+B 
+Ambient temperature 
+: 
+Refer to test result 
+Relative humidity  
+: 
+Refer to test result 
+Atmospheric pressure  
+: 
+101 kPa 
+ 
+For the measurement records, refer to the appendix A. 
+
+--- PAGE 23 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 004 
+Seite 23 von 23 
+Page 23 of 23 
+ 
+ 
+ 
+6 Photographs of the Test Set-Up 
+For photographs of the test set-up, refer to the appendix B. 
+7 List of Tables 
+Table 1: List of Test and Measurement Equipment ..................................................................... 6 
+Table 2: Measurement Uncertainty ............................................................................................. 7 
+Table 3: Technical Specification of EUT ..................................................................................... 9 
+Table 4: RF Channel and Frequency of 5GHz Wi-Fi ................................................................. 10 
+Table 5: List of Accessories and Auxiliary Equipment ............................................................... 11 
+ 

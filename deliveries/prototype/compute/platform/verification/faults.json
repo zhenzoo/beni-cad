@@ -1,0 +1,343 @@
+{
+  "negative": {
+    "lost": {
+      "erc": {
+        "code": 5,
+        "detected": {
+          "pin_not_connected": 1,
+          "unconnected_wire_endpoint": 1,
+          "isolated_pin_label": 1
+        },
+        "tool": "10.0.9",
+        "ignored": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "details": [
+          {
+            "kind": "unconnected_wire_endpoint",
+            "message": "Unconnected wire endpoint",
+            "severity": "warning",
+            "items": [
+              {
+                "description": "Horizontal Wire, length 10.16 mm",
+                "pos": {
+                  "x": 109.22,
+                  "y": 133.35
+                },
+                "uuid": "d121b2c7-fb63-479f-9076-c9fe772951c7"
+              }
+            ]
+          },
+          {
+            "kind": "isolated_pin_label",
+            "message": "Label connected to only one pin",
+            "severity": "warning",
+            "items": [
+              {
+                "description": "Label 'RX18'",
+                "pos": {
+                  "x": 436.88,
+                  "y": 198.12
+                },
+                "uuid": "64ce7dc3-8691-4829-b4d3-69ece7307547"
+              }
+            ]
+          },
+          {
+            "kind": "pin_not_connected",
+            "message": "Pin not connected",
+            "severity": "error",
+            "items": [
+              {
+                "description": "Symbol J1 Pin 68 [068_DEBUG_UART0_RXD, Passive, Line]",
+                "pos": {
+                  "x": 109.22,
+                  "y": 133.35
+                },
+                "uuid": "db50637c-7f6e-42f2-8478-240d081c8acb"
+              }
+            ]
+          }
+        ]
+      },
+      "drc": {
+        "code": 5,
+        "detected": {
+          "net_conflict": 1
+        },
+        "tool": "10.0.9",
+        "ignored": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ],
+        "details": [
+          {
+            "kind": "net_conflict",
+            "message": "Pad net (/RX18) doesn't match net given by schematic (unconnected-(J1-068_DEBUG_UART0_RXD-Pad68))",
+            "severity": "warning",
+            "items": [
+              {
+                "description": "Pad 68 [/RX18] of J1 on F.Cu",
+                "pos": {
+                  "x": 141.6,
+                  "y": 51.54
+                },
+                "uuid": "ac99e8e8-3d11-4241-908a-e37833a56807"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "gap": {
+      "erc": {
+        "code": 0,
+        "detected": {},
+        "tool": "10.0.9",
+        "ignored": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "details": []
+      },
+      "drc": {
+        "code": 5,
+        "detected": {
+          "clearance": 3,
+          "diff_pair_gap_out_of_range": 1
+        },
+        "tool": "10.0.9",
+        "ignored": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ],
+        "details": [
+          {
+            "kind": "clearance",
+            "message": "Clearance violation ( clearance 0.1500 mm; actual 0.1275 mm)",
+            "severity": "error",
+            "items": [
+              {
+                "description": "Track [/USB_DN] on F.Cu, length 0.4101 mm",
+                "pos": {
+                  "x": 160.4,
+                  "y": 33.0
+                },
+                "uuid": "1de90fc6-33c7-4ab5-a21f-e5aabd5d3be3"
+              },
+              {
+                "description": "Track [/USB_DP] on F.Cu, length 39.4172 mm",
+                "pos": {
+                  "x": 160.0,
+                  "y": 72.417157
+                },
+                "uuid": "8226a1a8-b18a-4ec5-a593-a6fd9c2dae2a"
+              }
+            ]
+          },
+          {
+            "kind": "clearance",
+            "message": "Clearance violation ( clearance 0.1500 mm; actual 0.1275 mm)",
+            "severity": "error",
+            "items": [
+              {
+                "description": "Track [/USB_DN] on F.Cu, length 39.5828 mm",
+                "pos": {
+                  "x": 160.4,
+                  "y": 72.582843
+                },
+                "uuid": "cdf20827-ff5c-44b2-987a-90ccb22a2e72"
+              },
+              {
+                "description": "Track [/USB_DP] on F.Cu, length 39.4172 mm",
+                "pos": {
+                  "x": 160.0,
+                  "y": 72.417157
+                },
+                "uuid": "8226a1a8-b18a-4ec5-a593-a6fd9c2dae2a"
+              }
+            ]
+          },
+          {
+            "kind": "diff_pair_gap_out_of_range",
+            "message": "Differential pair gap out of range (board minimum minimum gap 0.1500 mm; actual 0.1275 mm)",
+            "severity": "error",
+            "items": [
+              {
+                "description": "Track [/USB_DN] on F.Cu, length 39.5828 mm",
+                "pos": {
+                  "x": 160.4,
+                  "y": 72.582843
+                },
+                "uuid": "cdf20827-ff5c-44b2-987a-90ccb22a2e72"
+              },
+              {
+                "description": "Track [/USB_DP] on F.Cu, length 39.4172 mm",
+                "pos": {
+                  "x": 160.0,
+                  "y": 72.417157
+                },
+                "uuid": "8226a1a8-b18a-4ec5-a593-a6fd9c2dae2a"
+              }
+            ]
+          },
+          {
+            "kind": "clearance",
+            "message": "Clearance violation ( clearance 0.1500 mm; actual 0.1275 mm)",
+            "severity": "error",
+            "items": [
+              {
+                "description": "Track [/USB_DN] on F.Cu, length 8.4853 mm",
+                "pos": {
+                  "x": 154.4,
+                  "y": 78.582843
+                },
+                "uuid": "0a3d8edd-6ca7-4271-bb5f-faf4fbc75ad1"
+              },
+              {
+                "description": "Track [/USB_DP] on F.Cu, length 39.4172 mm",
+                "pos": {
+                  "x": 160.0,
+                  "y": 72.417157
+                },
+                "uuid": "8226a1a8-b18a-4ec5-a593-a6fd9c2dae2a"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "boot": {
+      "erc": {
+        "code": 0,
+        "detected": {},
+        "tool": "10.0.9",
+        "ignored": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "details": []
+      },
+      "drc": {
+        "code": 5,
+        "detected": {
+          "unconnected_items": 1
+        },
+        "tool": "10.0.9",
+        "ignored": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ],
+        "details": [
+          {
+            "kind": "unconnected_items",
+            "message": "Missing connection between items",
+            "severity": "error",
+            "items": [
+              {
+                "description": "Pad 60 [/BOOT] of J2 on F.Cu",
+                "pos": {
+                  "x": 143.2,
+                  "y": 85.54
+                },
+                "uuid": "0a82f238-2a6f-4741-aa72-fad20e9eb770"
+              },
+              {
+                "description": "Track [/BOOT] on F.Cu, length 3.7000 mm",
+                "pos": {
+                  "x": 143.2,
+                  "y": 90.0
+                },
+                "uuid": "293f7e6b-161f-4f65-8eac-f2f3de21e53a"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "swap": {
+      "erc": {
+        "code": 0,
+        "detected": {},
+        "tool": "10.0.9",
+        "ignored": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "details": []
+      },
+      "drc": {
+        "code": 5,
+        "detected": {
+          "net_conflict": 2
+        },
+        "tool": "10.0.9",
+        "ignored": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ],
+        "details": [
+          {
+            "kind": "net_conflict",
+            "message": "Pad net (/USB_DN) doesn't match net given by schematic (/USB_DP)",
+            "severity": "warning",
+            "items": [
+              {
+                "description": "Pad 3 [/USB_DN] of J2 on F.Cu",
+                "pos": {
+                  "x": 154.4,
+                  "y": 82.46
+                },
+                "uuid": "dd50eccd-9b6f-47f1-ac36-2feef076da72"
+              }
+            ]
+          },
+          {
+            "kind": "net_conflict",
+            "message": "Pad net (/USB_DP) doesn't match net given by schematic (/USB_DN)",
+            "severity": "warning",
+            "items": [
+              {
+                "description": "Pad 5 [/USB_DP] of J2 on F.Cu",
+                "pos": {
+                  "x": 154.0,
+                  "y": 82.46
+                },
+                "uuid": "1c5ea48b-2283-4b61-ad23-82880b5ac9a7"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "witnesses": [
+    "signal function",
+    "held open",
+    "delay",
+    "joint release",
+    "spacing witness"
+  ],
+  "runtime_crashes": []
+}

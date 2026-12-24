@@ -1,0 +1,27 @@
+{
+  "tire": "standard",
+  "kg": 1.9168281742720477,
+  "spec": {
+    "modelled": "coil01",
+    "field": 0.82,
+    "temp": 45.0,
+    "voltage": 14.4,
+    "cell": 0.022,
+    "load": 10.0,
+    "bus_temp": 50.0,
+    "limit": 14.35,
+    "flux_factor": 1.0,
+    "mu": 0.655
+  },
+  "initial": 1.3,
+  "goal": 0.2,
+  "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+  "status": "Solve_Succeeded",
+  "guard": {
+    "nodes": [
+      25
+    ],
+    "reserve_W": 1.5,
+    "axis": "Knee"
+  }
+}

@@ -1,0 +1,868 @@
+{
+ "source": {
+  "trunk02": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+  "esc03L": "3b4fbd54d9956611ce1f869a782bdc4c8b5b14f03e3eb832429aace6c3f8a5a7",
+  "esc02R": "5500ce497d4c6d53e68e41fe577ebdb936943d4f42f0db1da64aac480630fe59",
+  "planet01": "c3295cf7050661c631545e49d9075a244d770728174d6d5d0b18d016b866df9d",
+  "coil01": "05b3fd661e120c83566f8493995f013331ca9e34da71458b53d68ce505b2cea4",
+  "tails01": "c9de282b32f52c0fda34b4aa88ce93782f16fc1fd35ccecaabf9a987e1f40471",
+  "seat01": "d34c654aff1e802c396ca70e05705082e4e0532f84a6be88b68e951aabf4b0ef",
+  "nest03": "1a88703912608d503915e1eac66c3763f252edff6db3611164619be609b011f4",
+  "pocket01": "a1a551f9ac953ac53ab0bcaf8fa45101d10f8525fe2d6faef8072d4376280955",
+  "cap03": "e5bd36b877411244e98d30e52421a1ab00e0fcd09420826528125a0cb2fc84a0",
+  "visor03": "ca638c31cb422b28a5c148b43dfde3214d5b0de8cccf3b490df3aac581eeb878",
+  "lens05": "34883372a643d3a4f36f514b2d6ee1fc982e59389da878ee9cacdf628506b6f1",
+  "ears05": "fcbddb0eebcf56fcd6340ca44b4ae74a0300fc83fabcf1370f90dd79c920eea9",
+  "voice04": "b9a6d6f4bce089a21f6720ddf6cbf0f7291270552692f3102ef160bdf89271a6",
+  "roof04": "58512783e121b0d24580bc6b79d9d1ddd797c78cffd2095d673f3971d78bd1c0",
+  "swivel02": "9cbb5ac9ea4a9ddc281380f66736f8f347b0f9092d488df11a07a369fd26ecd4",
+  "swind01": "4da22719490c3ef2957b9f31658ef2eea83252b15999b9ecd314522bbc37ea55",
+  "yawpcb03": "92a15823d72e2ce8ed41e8ce3f4d3b27bd8b398752e872e34f88e919a420b64d",
+  "hall02": "701dda90f81165495550a7b0ce675c802d57ab560bf466437a57949705fa0d0e",
+  "yw03": "511bf5c99bf32d3f27b3fb704b3ee929a84d4166235d316ca7c5f59528a835ef",
+  "clock01": "02c62ce3c679141e1bf5ef9ae6ff0cc99e30de48e4be28a022b7326a70031573",
+  "pigtail01": "80f6dd17bb48cc0dcb40534c61c318250a941ced32b7309f8ec885ccfe17052e",
+  "recess01": "9f16f5ab441a785e7afaa0c55dbbe6956564fac4910db70d4d1fd9f03b19549d",
+  "brace03": "445cad7c614e6e68ce3fbe16a03347152509f579f411d80724fdeeeabb2e0dfa",
+  "second03": "aa569c6e13b3f134f342dbd564334a33bebe2f94cbc9389e1964a32ea16d95a5",
+  "anchor01": "3cd1623a5295524b946004e5abbe9b0aa96921f454ea07444f7f7b74f89d59a0",
+  "clear02": "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50",
+  "taps01": "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+  "gel01": "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f",
+  "term01": "69ab615a9477f629636d1e1b579a10762aa357ca388703386f88bf5ba3c077a9",
+  "iris01": "e02b2f089e1731971245f509983acc8e01177f0b48a90b4618124d3166a807d4",
+  "fixture03": "5259893cb9c6c22b95298ea2c23cc5aceb1f601baf394864eeced7acf0e3c859",
+  "feedstand02": "86960b8ea87e724af838bb8bfe6cb0cc01bd3ed5e984794db44ea4b16d2d8750"
+ },
+ "wheel": [
+  {
+   "a": "Wheel_OffRoad_Hub_Left",
+   "b": "Wheel_Hub_Shaft_Left",
+   "gap_mm": 6.825000000000003,
+   "witness": [
+    [
+     -15.043946856294097,
+     90.75,
+     -66.58185417428709
+    ],
+    [
+     -15.043946856294097,
+     83.925,
+     -66.58185417428709
+    ]
+   ],
+   "path": "nonadjacent"
+  },
+  {
+   "a": "Wheel_OffRoad_Tire_Left",
+   "b": "Wheel_OffRoad_Hub_Left",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     8.065279594595292,
+     87.25,
+     -45.528978137998934
+    ],
+    [
+     8.065279594595292,
+     87.25,
+     -45.528978137998934
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_OffRoad_Hub_Left",
+   "b": "Wheel_Quick_Plate_Left",
+   "gap_mm": 0.0914827024701463,
+   "witness": [
+    [
+     -28.665008320513227,
+     86.97,
+     -74.4608321989255
+    ],
+    [
+     -28.62787682599554,
+     86.97,
+     -74.54444043396325
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_Quick_Plate_Left",
+   "b": "Wheel_Hub_Rotor_Cup_Left",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     -31.111309294434715,
+     83.1,
+     -50.94526681382951
+    ],
+    [
+     -31.111309294434715,
+     83.1,
+     -50.94526681382951
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_OffRoad_Pivot_Left",
+   "b": "Wheel_OffRoad_Hub_Left",
+   "gap_mm": 0.019999999999992028,
+   "witness": [
+    [
+     -14.870367396469526,
+     90.75,
+     -66.71870671344934
+    ],
+    [
+     -14.884714518287515,
+     90.75,
+     -66.7047725792624
+    ]
+   ],
+   "path": "pivot"
+  },
+  {
+   "a": "Wheel_OffRoad_Grip_A_Left",
+   "b": "Wheel_Quick_Plate_Left",
+   "gap_mm": 0.1599999999999966,
+   "witness": [
+    [
+     4.227949687949941,
+     88.69,
+     -61.11024168832147
+    ],
+    [
+     4.227949687949941,
+     88.85,
+     -61.11024168832147
+    ]
+   ],
+   "path": "jaw"
+  },
+  {
+   "a": "Wheel_OffRoad_Grip_B_Left",
+   "b": "Wheel_Quick_Plate_Left",
+   "gap_mm": 0.1599999999999966,
+   "witness": [
+    [
+     -19.918779253545278,
+     88.69,
+     -85.97264483312885
+    ],
+    [
+     -19.918779253545278,
+     88.85,
+     -85.97264483312885
+    ]
+   ],
+   "path": "jaw"
+  },
+  {
+   "a": "Wheel_Standard_Hub_Left",
+   "b": "Wheel_Hub_Shaft_Left",
+   "gap_mm": 6.825000000000003,
+   "witness": [
+    [
+     -15.043946856294097,
+     90.75,
+     -66.58185417428709
+    ],
+    [
+     -15.043946856294097,
+     83.925,
+     -66.58185417428709
+    ]
+   ],
+   "path": "nonadjacent"
+  },
+  {
+   "a": "Wheel_Standard_Tire_Left",
+   "b": "Wheel_Standard_Hub_Left",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     8.065279594595292,
+     87.25,
+     -45.528978137998934
+    ],
+    [
+     8.065279594595292,
+     87.25,
+     -45.528978137998934
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_Standard_Hub_Left",
+   "b": "Wheel_Quick_Plate_Left",
+   "gap_mm": 0.0914827024701463,
+   "witness": [
+    [
+     -28.665008320513227,
+     86.97,
+     -74.4608321989255
+    ],
+    [
+     -28.62787682599554,
+     86.97,
+     -74.54444043396325
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_Quick_Plate_Left",
+   "b": "Wheel_Hub_Rotor_Cup_Left",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     -31.111309294434715,
+     83.1,
+     -50.94526681382951
+    ],
+    [
+     -31.111309294434715,
+     83.1,
+     -50.94526681382951
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_Standard_Pivot_Left",
+   "b": "Wheel_Standard_Hub_Left",
+   "gap_mm": 0.019999999999992028,
+   "witness": [
+    [
+     -14.870367396469526,
+     90.75,
+     -66.71870671344934
+    ],
+    [
+     -14.884714518287515,
+     90.75,
+     -66.7047725792624
+    ]
+   ],
+   "path": "pivot"
+  },
+  {
+   "a": "Wheel_Standard_Grip_A_Left",
+   "b": "Wheel_Quick_Plate_Left",
+   "gap_mm": 0.1599999999999966,
+   "witness": [
+    [
+     4.227949687949941,
+     88.69,
+     -61.11024168832147
+    ],
+    [
+     4.227949687949941,
+     88.85,
+     -61.11024168832147
+    ]
+   ],
+   "path": "jaw"
+  },
+  {
+   "a": "Wheel_Standard_Grip_B_Left",
+   "b": "Wheel_Quick_Plate_Left",
+   "gap_mm": 0.1599999999999966,
+   "witness": [
+    [
+     -19.918779253545278,
+     88.69,
+     -85.97264483312885
+    ],
+    [
+     -19.918779253545278,
+     88.85,
+     -85.97264483312885
+    ]
+   ],
+   "path": "jaw"
+  },
+  {
+   "a": "Wheel_Hub_Rotor_Cup_Left",
+   "b": "Wheel_Hub_Front_Outer_Race_Left",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     -18.71826546805457,
+     82.36,
+     -62.98157192451116
+    ],
+    [
+     -18.71826546805457,
+     82.36,
+     -62.98157192451116
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Front_Outer_Race_Left",
+   "b": "Wheel_Hub_Front_Balls_Left",
+   "gap_mm": 0.00799999999997628,
+   "witness": [
+    [
+     -8.66751453746601,
+     79.86,
+     -62.70835715678885
+    ],
+    [
+     -8.673060716325905,
+     79.86,
+     -62.714122562243254
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Front_Balls_Left",
+   "b": "Wheel_Hub_Front_Inner_Race_Left",
+   "gap_mm": 0.007999999999987469,
+   "witness": [
+    [
+     -9.990300408035715,
+     78.90404260861563,
+     -64.08342944815342
+    ],
+    [
+     -9.993605902870627,
+     78.89761870342363,
+     -64.08686560094117
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Front_Inner_Race_Left",
+   "b": "Wheel_Hub_Shaft_Left",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     -16.560467547236286,
+     77.51,
+     -65.14370779997596
+    ],
+    [
+     -16.560467547236286,
+     77.51,
+     -65.14370779997596
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Rotor_Cup_Left",
+   "b": "Wheel_Hub_Rear_Outer_Race_Left",
+   "gap_mm": 0.0059999999999888155,
+   "witness": [
+    [
+     -19.401188466590916,
+     68.47,
+     -62.318307137212656
+    ],
+    [
+     -19.39688433004552,
+     68.47,
+     -62.32248737746874
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Rear_Outer_Race_Left",
+   "b": "Wheel_Hub_Rear_Balls_Left",
+   "gap_mm": 0.00799999999997628,
+   "witness": [
+    [
+     -8.66751453746601,
+     70.82,
+     -62.70835715678885
+    ],
+    [
+     -8.673060716325905,
+     70.82,
+     -62.714122562243254
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Rear_Balls_Left",
+   "b": "Wheel_Hub_Rear_Inner_Race_Left",
+   "gap_mm": 0.007999999999987469,
+   "witness": [
+    [
+     -9.990300408035715,
+     69.86404260861562,
+     -64.08342944815342
+    ],
+    [
+     -9.993605902870627,
+     69.85761870342363,
+     -64.08686560094117
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Rear_Inner_Race_Left",
+   "b": "Wheel_Hub_Shaft_Left",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     -16.560467547236286,
+     68.47,
+     -65.14370779997596
+    ],
+    [
+     -16.560467547236286,
+     68.47,
+     -65.14370779997596
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Shaft_Left",
+   "b": "Shin_Metal_Link_Left",
+   "gap_mm": 1.7763568394002505e-15,
+   "witness": [
+    [
+     -9.00226162115408,
+     67.99,
+     -66.24466636840448
+    ],
+    [
+     -9.002261621154082,
+     67.99,
+     -66.24466636840448
+    ]
+   ],
+   "path": "fork"
+  },
+  {
+   "a": "Wheel_OffRoad_Hub_Right",
+   "b": "Wheel_Hub_Shaft_Right",
+   "gap_mm": 6.825000000000003,
+   "witness": [
+    [
+     -15.043946856294092,
+     -90.75,
+     -66.58185417428709
+    ],
+    [
+     -15.043946856294092,
+     -83.925,
+     -66.58185417428709
+    ]
+   ],
+   "path": "nonadjacent"
+  },
+  {
+   "a": "Wheel_OffRoad_Tire_Right",
+   "b": "Wheel_OffRoad_Hub_Right",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     8.065279594595292,
+     -87.25,
+     -45.528978137998934
+    ],
+    [
+     8.065279594595292,
+     -87.25,
+     -45.528978137998934
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_OffRoad_Hub_Right",
+   "b": "Wheel_Quick_Plate_Right",
+   "gap_mm": 0.0914827024701463,
+   "witness": [
+    [
+     -28.665008320513227,
+     -86.97,
+     -74.4608321989255
+    ],
+    [
+     -28.62787682599554,
+     -86.97,
+     -74.54444043396325
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_Quick_Plate_Right",
+   "b": "Wheel_Hub_Rotor_Cup_Right",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     -31.111309294434715,
+     -83.1,
+     -50.94526681382951
+    ],
+    [
+     -31.111309294434715,
+     -83.1,
+     -50.94526681382951
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_OffRoad_Pivot_Right",
+   "b": "Wheel_OffRoad_Hub_Right",
+   "gap_mm": 0.019999999999992028,
+   "witness": [
+    [
+     -14.870367396469526,
+     -90.75,
+     -66.71870671344934
+    ],
+    [
+     -14.884714518287515,
+     -90.75,
+     -66.7047725792624
+    ]
+   ],
+   "path": "pivot"
+  },
+  {
+   "a": "Wheel_OffRoad_Grip_A_Right",
+   "b": "Wheel_Quick_Plate_Right",
+   "gap_mm": 0.1599999999999966,
+   "witness": [
+    [
+     4.227949687949941,
+     -88.69,
+     -61.11024168832147
+    ],
+    [
+     4.227949687949941,
+     -88.85,
+     -61.11024168832147
+    ]
+   ],
+   "path": "jaw"
+  },
+  {
+   "a": "Wheel_OffRoad_Grip_B_Right",
+   "b": "Wheel_Quick_Plate_Right",
+   "gap_mm": 0.1599999999999966,
+   "witness": [
+    [
+     -19.918779253545278,
+     -88.69,
+     -85.97264483312885
+    ],
+    [
+     -19.918779253545278,
+     -88.85,
+     -85.97264483312885
+    ]
+   ],
+   "path": "jaw"
+  },
+  {
+   "a": "Wheel_Standard_Hub_Right",
+   "b": "Wheel_Hub_Shaft_Right",
+   "gap_mm": 6.825000000000003,
+   "witness": [
+    [
+     -15.043946856294092,
+     -90.75,
+     -66.58185417428709
+    ],
+    [
+     -15.043946856294092,
+     -83.925,
+     -66.58185417428709
+    ]
+   ],
+   "path": "nonadjacent"
+  },
+  {
+   "a": "Wheel_Standard_Tire_Right",
+   "b": "Wheel_Standard_Hub_Right",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     8.065279594595292,
+     -87.25,
+     -45.528978137998934
+    ],
+    [
+     8.065279594595292,
+     -87.25,
+     -45.528978137998934
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_Standard_Hub_Right",
+   "b": "Wheel_Quick_Plate_Right",
+   "gap_mm": 0.0914827024701463,
+   "witness": [
+    [
+     -28.665008320513227,
+     -86.97,
+     -74.4608321989255
+    ],
+    [
+     -28.62787682599554,
+     -86.97,
+     -74.54444043396325
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_Quick_Plate_Right",
+   "b": "Wheel_Hub_Rotor_Cup_Right",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     -31.111309294434715,
+     -83.1,
+     -50.94526681382951
+    ],
+    [
+     -31.111309294434715,
+     -83.1,
+     -50.94526681382951
+    ]
+   ],
+   "path": "quick"
+  },
+  {
+   "a": "Wheel_Standard_Pivot_Right",
+   "b": "Wheel_Standard_Hub_Right",
+   "gap_mm": 0.019999999999992028,
+   "witness": [
+    [
+     -14.870367396469526,
+     -90.75,
+     -66.71870671344934
+    ],
+    [
+     -14.884714518287515,
+     -90.75,
+     -66.7047725792624
+    ]
+   ],
+   "path": "pivot"
+  },
+  {
+   "a": "Wheel_Standard_Grip_A_Right",
+   "b": "Wheel_Quick_Plate_Right",
+   "gap_mm": 0.1599999999999966,
+   "witness": [
+    [
+     4.227949687949941,
+     -88.69,
+     -61.11024168832147
+    ],
+    [
+     4.227949687949941,
+     -88.85,
+     -61.11024168832147
+    ]
+   ],
+   "path": "jaw"
+  },
+  {
+   "a": "Wheel_Standard_Grip_B_Right",
+   "b": "Wheel_Quick_Plate_Right",
+   "gap_mm": 0.1599999999999966,
+   "witness": [
+    [
+     -19.918779253545278,
+     -88.69,
+     -85.97264483312885
+    ],
+    [
+     -19.918779253545278,
+     -88.85,
+     -85.97264483312885
+    ]
+   ],
+   "path": "jaw"
+  },
+  {
+   "a": "Wheel_Hub_Rotor_Cup_Right",
+   "b": "Wheel_Hub_Front_Outer_Race_Right",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     -18.718265468054575,
+     -82.36,
+     -62.98157192451116
+    ],
+    [
+     -18.718265468054575,
+     -82.36,
+     -62.98157192451116
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Front_Outer_Race_Right",
+   "b": "Wheel_Hub_Front_Balls_Right",
+   "gap_mm": 0.00799999999997628,
+   "witness": [
+    [
+     -8.66751453746601,
+     -79.86,
+     -62.70835715678885
+    ],
+    [
+     -8.673060716325905,
+     -79.86,
+     -62.714122562243254
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Front_Balls_Right",
+   "b": "Wheel_Hub_Front_Inner_Race_Right",
+   "gap_mm": 0.007999999999990978,
+   "witness": [
+    [
+     -9.990300408035715,
+     -78.90404260861563,
+     -64.08342944815342
+    ],
+    [
+     -9.993605902870627,
+     -78.89761870342363,
+     -64.08686560094117
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Front_Inner_Race_Right",
+   "b": "Wheel_Hub_Shaft_Right",
+   "gap_mm": 3.552713678800501e-15,
+   "witness": [
+    [
+     -16.56046754723628,
+     -77.51,
+     -65.14370779997596
+    ],
+    [
+     -16.560467547236286,
+     -77.51,
+     -65.14370779997596
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Rotor_Cup_Right",
+   "b": "Wheel_Hub_Rear_Outer_Race_Right",
+   "gap_mm": 0.0059999999999888155,
+   "witness": [
+    [
+     -19.401188466590916,
+     -68.47,
+     -62.318307137212656
+    ],
+    [
+     -19.396884330045516,
+     -68.47,
+     -62.32248737746874
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Rear_Outer_Race_Right",
+   "b": "Wheel_Hub_Rear_Balls_Right",
+   "gap_mm": 0.00799999999997628,
+   "witness": [
+    [
+     -8.66751453746601,
+     -70.82000000000001,
+     -62.70835715678885
+    ],
+    [
+     -8.673060716325905,
+     -70.82000000000001,
+     -62.714122562243254
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Rear_Balls_Right",
+   "b": "Wheel_Hub_Rear_Inner_Race_Right",
+   "gap_mm": 0.007999999999990333,
+   "witness": [
+    [
+     -9.990300408035715,
+     -69.86404260861563,
+     -64.08342944815342
+    ],
+    [
+     -9.993605902870627,
+     -69.85761870342364,
+     -64.08686560094117
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Rear_Inner_Race_Right",
+   "b": "Wheel_Hub_Shaft_Right",
+   "gap_mm": 0.0,
+   "witness": [
+    [
+     -16.56046754723628,
+     -68.47,
+     -65.14370779997596
+    ],
+    [
+     -16.560467547236286,
+     -68.47,
+     -65.14370779997596
+    ]
+   ],
+   "path": "bearing"
+  },
+  {
+   "a": "Wheel_Hub_Shaft_Right",
+   "b": "Shin_Metal_Link_Right",
+   "gap_mm": 1.7763568394002505e-15,
+   "witness": [
+    [
+     -9.00226162115408,
+     -67.99,
+     -66.24466636840448
+    ],
+    [
+     -9.002261621154082,
+     -67.99,
+     -66.24466636840448
+    ]
+   ],
+   "path": "fork"
+  }
+ ],
+ "displaced_mm": 4.844605401234608
+}

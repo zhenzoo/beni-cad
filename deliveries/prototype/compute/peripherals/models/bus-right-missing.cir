@@ -1,0 +1,6 @@
+Differential test with ideal current, terminations only
+Ical 0 bus DC 1m
+Rcpu bus 0 120
+.save v(bus)
+.tran 1n 20n
+.end

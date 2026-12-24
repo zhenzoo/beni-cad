@@ -1,0 +1,816 @@
+cad,kicad,package,value,layer,u_mm,v_mm,angle_deg,candidate_sites,boundary_nodes,evidence
+CPU.U4,U4,HPU3501,HPU3501A,F.Cu,20.0,1.0,0,49,0,datasheet candidate
+CPU.L101,L101,L3225,1uH,F.Cu,14.54,-0.68,180,2,0,reconstruction
+CPU.C101,C101,0805,47u,F.Cu,11.02,-1.438,0,2,0,reconstruction
+CPU.C102,C102,0805,47u,F.Cu,11.02,0.085,0,2,0,reconstruction
+CPU.C103,C103,0805,47u,B.Cu,13.8,-0.24,0,2,0,reconstruction
+CPU.C104,C104,0805,47u,B.Cu,13.8,1.25,0,2,0,reconstruction
+CPU.C105,C105,0805,47u,B.Cu,13.8,2.74,0,2,0,reconstruction
+CPU.C106,C106,0603,22u,B.Cu,13.8,-3.44,0,2,0,reconstruction
+CPU.C107,C107,0603,100n,B.Cu,13.8,-2.26,0,2,0,reconstruction
+CPU.L102,L102,L3225,1uH,F.Cu,18.38,-4.38,270,2,0,reconstruction
+CPU.C108,C108,0805,47u,F.Cu,17.6,-7.94,90,2,0,reconstruction
+CPU.C109,C109,0805,47u,F.Cu,19.16,-7.94,90,2,0,reconstruction
+CPU.C110,C110,0805,47u,B.Cu,16.9,-0.24,0,2,0,reconstruction
+CPU.C111,C111,0805,47u,B.Cu,16.9,1.25,0,2,0,reconstruction
+CPU.C112,C112,0805,47u,B.Cu,16.9,2.74,0,2,0,reconstruction
+CPU.C113,C113,0603,22u,B.Cu,16.9,-3.44,0,2,0,reconstruction
+CPU.C114,C114,0603,100n,B.Cu,16.9,-2.26,0,2,0,reconstruction
+CPU.L103,L103,L3225,1uH,F.Cu,21.62,-4.38,270,2,0,reconstruction
+CPU.C115,C115,0805,47u,F.Cu,20.84,-7.94,90,2,0,reconstruction
+CPU.C116,C116,0805,47u,F.Cu,22.4,-7.94,90,2,0,reconstruction
+CPU.C117,C117,0805,47u,B.Cu,20.0,-0.24,0,2,0,reconstruction
+CPU.C118,C118,0805,47u,B.Cu,20.0,1.25,0,2,0,reconstruction
+CPU.C119,C119,0805,47u,B.Cu,20.0,2.74,0,2,0,reconstruction
+CPU.C120,C120,0603,22u,B.Cu,20.0,-3.44,0,2,0,reconstruction
+CPU.C121,C121,0603,100n,B.Cu,20.0,-2.26,0,2,0,reconstruction
+CPU.L104,L104,L3225,1uH,F.Cu,25.46,0.45,0,2,0,reconstruction
+CPU.C122,C122,0805,47u,F.Cu,28.98,-0.308,0,2,0,reconstruction
+CPU.C123,C123,0805,47u,F.Cu,28.98,1.215,0,2,0,reconstruction
+CPU.C124,C124,0805,47u,B.Cu,23.1,-0.24,0,2,0,reconstruction
+CPU.C125,C125,0805,47u,B.Cu,23.1,1.25,0,2,0,reconstruction
+CPU.C126,C126,0805,47u,B.Cu,23.1,2.74,0,2,0,reconstruction
+CPU.C127,C127,0603,22u,B.Cu,23.1,-3.44,0,2,0,reconstruction
+CPU.C128,C128,0603,100n,B.Cu,23.1,-2.26,0,2,0,reconstruction
+CPU.L105,L105,L3225,1uH,F.Cu,14.54,2.68,180,2,0,reconstruction
+CPU.C129,C129,0805,47u,F.Cu,11.02,1.922,0,2,0,reconstruction
+CPU.C130,C130,0805,47u,F.Cu,11.02,3.445,0,2,0,reconstruction
+CPU.C131,C131,0805,47u,B.Cu,26.2,-0.24,0,2,0,reconstruction
+CPU.C132,C132,0805,47u,B.Cu,26.2,1.25,0,2,0,reconstruction
+CPU.C133,C133,0805,47u,B.Cu,26.2,2.74,0,2,0,reconstruction
+CPU.C134,C134,0603,22u,B.Cu,26.2,-3.44,0,2,0,reconstruction
+CPU.C135,C135,0603,100n,B.Cu,26.2,-2.26,0,2,0,reconstruction
+CPU.C136,C136,0603,22u,B.Cu,13.75,4.79,0,2,0,reconstruction
+CPU.C137,C137,0603,22u,B.Cu,16.246,4.79,0,2,0,reconstruction
+CPU.C138,C138,0603,22u,B.Cu,18.742,4.79,0,2,0,reconstruction
+CPU.C139,C139,0603,22u,B.Cu,21.238,4.79,0,2,0,reconstruction
+CPU.C140,C140,0603,22u,B.Cu,23.734,4.79,0,2,0,reconstruction
+CPU.C141,C141,0603,22u,B.Cu,26.23,4.79,0,2,0,reconstruction
+CPU.C142,C142,0402,100n,B.Cu,14.5,6.024,0,2,0,reconstruction
+CPU.C143,C143,0402,100n,B.Cu,16.718,6.024,0,2,0,reconstruction
+CPU.C144,C144,0402,100n,B.Cu,18.936,6.024,0,2,0,reconstruction
+CPU.C145,C145,0402,100n,B.Cu,21.154,6.024,0,2,0,reconstruction
+CPU.C146,C146,0402,100n,B.Cu,23.372,6.024,0,2,0,reconstruction
+CPU.C147,C147,0402,100n,B.Cu,25.59,6.024,0,2,0,reconstruction
+CPU.Y4,Y4,XTAL,32K,F.Cu,22.11,6.07,0,4,0,reconstruction
+CPU.C148,C148,0402,12p,F.Cu,24.7,5.74,0,2,0,reconstruction
+CPU.C149,C149,0402,12p,F.Cu,24.7,6.59,0,2,0,reconstruction
+CPU.FB101,FB101,0603,120R,F.Cu,25.4,3.11,0,2,0,reconstruction
+CPU.C150,C150,0402,4u7,F.Cu,27.9,4.28,0,2,0,reconstruction
+CPU.FB102,FB102,0603,120R,F.Cu,27.98,3.11,0,2,0,reconstruction
+CPU.C151,C151,0402,4u7,F.Cu,27.9,5.13,0,2,0,reconstruction
+CPU.C152,C152,0402,4u7,B.Cu,14.5,7.05,0,2,0,reconstruction
+CPU.C153,C153,0402,100n,B.Cu,14.5,7.9,0,2,0,reconstruction
+CPU.C154,C154,0402,4u7,B.Cu,16.5,7.05,0,2,0,reconstruction
+CPU.C155,C155,0402,100n,B.Cu,16.5,7.9,0,2,0,reconstruction
+CPU.C156,C156,0402,4u7,B.Cu,18.5,7.05,0,2,0,reconstruction
+CPU.C157,C157,0402,100n,B.Cu,18.5,7.9,0,2,0,reconstruction
+CPU.C158,C158,0402,4u7,B.Cu,20.5,7.05,0,2,0,reconstruction
+CPU.C159,C159,0402,100n,B.Cu,20.5,7.9,0,2,0,reconstruction
+CPU.C160,C160,0402,4u7,B.Cu,22.5,7.05,0,2,0,reconstruction
+CPU.C161,C161,0402,100n,B.Cu,22.5,7.9,0,2,0,reconstruction
+CPU.R101,R101,0402,10k,F.Cu,19.18,5.2,0,2,0,reconstruction
+CPU.R102,R102,0402,10k,F.Cu,17.0,5.2,0,2,0,reconstruction
+CPU.U2,U2,LP4,LPDDR4,F.Cu,-15.5096,0.30559,180,200,0,datasheet candidate
+CPU.R103,R103,0402,240R,F.Cu,-14.4,-8.46,0,2,0,reconstruction
+CPU.U3,U3,EMMC,32 GB,F.Cu,3.54,17.7,0,153,0,datasheet candidate
+CPU.C162,C162,0402,100n,F.Cu,-0.92,25.52,0,2,0,reconstruction
+CPU.C163,C163,0402,1u,F.Cu,1.18,25.52,0,2,0,reconstruction
+CPU.C164,C164,0402,4u7,F.Cu,3.28,25.52,0,2,0,reconstruction
+CPU.C165,C165,0402,4u7,F.Cu,5.38,25.52,0,2,0,reconstruction
+CPU.C166,C166,0402,100n,F.Cu,7.48,25.52,0,2,0,reconstruction
+CPU.R104,R104,0402,47k,F.Cu,10.62,12.07,0,2,0,reconstruction
+CPU.R105,R105,0402,47k,F.Cu,10.62,13.351,0,2,0,reconstruction
+CPU.R106,R106,0402,47k,F.Cu,10.62,14.632,0,2,0,reconstruction
+CPU.R107,R107,0402,47k,F.Cu,10.62,15.913,0,2,0,reconstruction
+CPU.R108,R108,0402,47k,F.Cu,10.62,17.194,0,2,0,reconstruction
+CPU.R109,R109,0402,47k,F.Cu,10.62,18.475,0,2,0,reconstruction
+CPU.R110,R110,0402,47k,F.Cu,10.62,19.756,0,2,0,reconstruction
+CPU.R111,R111,0402,47k,F.Cu,10.62,21.037,0,2,0,reconstruction
+CPU.R112,R112,0402,47k,F.Cu,10.62,22.318,0,2,0,reconstruction
+CPU.R113,R113,0402,47k,F.Cu,10.62,23.599,0,2,0,reconstruction
+CPU.U5,U5,AIC,8800D40X2,F.Cu,-24.52,11.66,0,61,0,datasheet candidate
+CPU.Y5,Y5,XTAL,40M,F.Cu,-18.81,9.96,0,4,0,reconstruction
+CPU.R114,R114,0402,4k7,F.Cu,-18.95,12.06,0,2,0,reconstruction
+CPU.C167,C167,0402,1u,F.Cu,-18.98,12.98,0,2,0,reconstruction
+CPU.C168,C168,0402,1u,F.Cu,-18.98,13.83,0,2,0,reconstruction
+CPU.L106,L106,L2518,2u2,F.Cu,-26.92,6.79,0,2,0,reconstruction
+CPU.C169,C169,0603,10u,F.Cu,-26.92,4.78,0,2,0,reconstruction
+CPU.C170,C170,0603,4u7,F.Cu,-26.92,3.58,0,2,0,reconstruction
+CPU.L107,L107,L2518,2u2,F.Cu,-23.92,6.79,0,2,0,reconstruction
+CPU.C171,C171,0603,10u,F.Cu,-23.92,4.78,0,2,0,reconstruction
+CPU.C172,C172,0603,4u7,F.Cu,-23.92,3.58,0,2,0,reconstruction
+CPU.FL1,FL1,DIPLEX,,F.Cu,-27.14,17.79,0,6,0,reconstruction
+CPU.C173,C173,0201,2p,F.Cu,-27.94,15.94,90,2,0,reconstruction
+CPU.C174,C174,0201,2p,F.Cu,-26.39,15.94,90,2,0,reconstruction
+CPU.JRF0,JRF0,IPEX,RF,F.Cu,-27.14,20.59,0,3,0,reconstruction
+CPU.FL2,FL2,DIPLEX,,F.Cu,-22.0,17.79,0,6,0,reconstruction
+CPU.C175,C175,0201,2p,F.Cu,-22.8,15.94,90,2,0,reconstruction
+CPU.C176,C176,0201,2p,F.Cu,-21.25,15.94,90,2,0,reconstruction
+CPU.JRF1,JRF1,IPEX,RF,F.Cu,-22.0,20.59,0,3,0,reconstruction
+CPU.C177,C177,0201,1u,B.Cu,-27.22,14.07,0,2,0,reconstruction
+CPU.C178,C178,0201,100n,B.Cu,-27.22,14.695,0,2,0,reconstruction
+CPU.C179,C179,0201,1u,B.Cu,-25.86,14.07,0,2,0,reconstruction
+CPU.C180,C180,0201,100n,B.Cu,-25.86,14.695,0,2,0,reconstruction
+CPU.C181,C181,0201,1u,B.Cu,-24.5,14.07,0,2,0,reconstruction
+CPU.C182,C182,0201,100n,B.Cu,-24.5,14.695,0,2,0,reconstruction
+CPU.C183,C183,0201,1u,B.Cu,-23.14,14.07,0,2,0,reconstruction
+CPU.C184,C184,0201,100n,B.Cu,-23.14,14.695,0,2,0,reconstruction
+CPU.C185,C185,0201,1u,B.Cu,-21.78,14.07,0,2,0,reconstruction
+CPU.C186,C186,0201,100n,B.Cu,-21.78,14.695,0,2,0,reconstruction
+CPU.C187,C187,0402,1u,F.Cu,-30.07,12.17,0,2,0,reconstruction
+CPU.C188,C188,0402,1u,F.Cu,-30.07,13.02,0,2,0,reconstruction
+CPU.C189,C189,0402,1u,F.Cu,-30.07,13.87,0,2,0,reconstruction
+CPU.C190,C190,0402,4u7,F.Cu,-30.07,10.51,0,2,0,reconstruction
+CPU.C191,C191,0402,4u7,F.Cu,-30.07,11.36,0,2,0,reconstruction
+CPU.L108,L108,0402,3n,F.Cu,-29.07,15.31,0,2,0,reconstruction
+CPU.C192,C192,0402,10p,F.Cu,-30.95,15.31,0,2,0,reconstruction
+CPU.TPB1,TPB1,TP,W_TEST+,F.Cu,-30.42,9.22,0,1,0,reconstruction
+CPU.TPB2,TPB2,TP,W_TEST-,F.Cu,-29.37,9.22,0,1,0,reconstruction
+CPU.ANTB,ANTB1,IFA,,F.Cu,-9.84,24.14,0,2,0,reconstruction
+CPU.Y1,Y1,XTAL,24M,F.Cu,-8.52,8.28,0,4,0,reconstruction
+CPU.C193,C193,0402,12p,F.Cu,-11.13,8.26,0,2,0,reconstruction
+CPU.C194,C194,0402,12p,F.Cu,-11.13,9.11,0,2,0,reconstruction
+CPU.U6,U6,AW88166,DYNW,F.Cu,17.0,19.9,0,22,0,datasheet candidate
+CPU.L109,L109,L3225,1uH,F.Cu,16.72,16.62,0,2,0,reconstruction
+CPU.C195,C195,0603,10u,F.Cu,20.05,16.49,0,2,0,reconstruction
+CPU.C196,C196,0603,10u,F.Cu,20.05,17.75,0,2,0,reconstruction
+CPU.C197,C197,0402,1u,F.Cu,19.52,19.17,0,2,0,reconstruction
+CPU.C198,C198,0402,100n,F.Cu,19.52,20.02,0,2,0,reconstruction
+CPU.C199,C199,0402,1u,F.Cu,19.52,20.87,0,2,0,reconstruction
+CPU.C200,C200,0402,1u,F.Cu,14.39,19.17,0,2,0,reconstruction
+CPU.C201,C201,0402,10u,F.Cu,14.39,20.32,0,2,0,reconstruction
+CPU.R115,R115,0402,2k2,F.Cu,15.82,22.01,0,2,0,reconstruction
+CPU.R116,R116,0402,2k2,F.Cu,17.96,22.01,0,2,0,reconstruction
+CPU.JSP,JSP1,WIRE,2P,F.Cu,23.22,17.7,90,2,0,reconstruction
+CPU.JFAN,JFAN1,WIRE,4P,F.Cu,24.3,24.88,0,4,0,reconstruction
+CPU.U7L,U7L1,VSON,1450,F.Cu,-13.5,-15.1,0,9,0,reconstruction
+CPU.C202,C202,0402,100n,F.Cu,-13.5,-12.85,0,2,0,reconstruction
+CPU.R117,R117,0402,120R,F.Cu,-10.98,-15.1,90,2,0,reconstruction
+CPU.R118,R118,0402,10k,F.Cu,-16.02,-15.1,90,2,0,reconstruction
+CPU.U7R,U7R1,VSON,1450,F.Cu,-6.0,-15.1,0,9,0,reconstruction
+CPU.C203,C203,0402,100n,F.Cu,-6.0,-12.85,0,2,0,reconstruction
+CPU.R119,R119,0402,120R,F.Cu,-3.48,-15.1,90,2,0,reconstruction
+CPU.R120,R120,0402,10k,F.Cu,-8.52,-15.1,90,2,0,reconstruction
+CPU.U7H,U7H1,VSON,1450,F.Cu,1.5,-15.1,0,9,0,reconstruction
+CPU.C204,C204,0402,100n,F.Cu,1.5,-12.85,0,2,0,reconstruction
+CPU.R121,R121,0402,120R,F.Cu,4.02,-15.1,90,2,0,reconstruction
+CPU.R122,R122,0402,10k,F.Cu,-1.02,-15.1,90,2,0,reconstruction
+CPU.U8,U8,TPSM,53604,F.Cu,21.0,-16.23,0,15,0,datasheet candidate
+CPU.C205,C205,0805,10u,F.Cu,19.45,-11.86,90,2,0,reconstruction
+CPU.C206,C206,0805,10u,F.Cu,21.0,-11.86,90,2,0,reconstruction
+CPU.C207,C207,0805,100n,F.Cu,22.55,-11.86,90,2,0,reconstruction
+CPU.C208,C208,0805,22u,F.Cu,19.45,-20.6,90,2,0,reconstruction
+CPU.C209,C209,0805,22u,F.Cu,21.0,-20.6,90,2,0,reconstruction
+CPU.C210,C210,0805,22u,F.Cu,22.55,-20.6,90,2,0,reconstruction
+CPU.C211,C211,0402,1u,F.Cu,25.27,-14.81,0,2,0,reconstruction
+CPU.R123,R123,0402,10k,F.Cu,25.2,-15.74,0,2,0,reconstruction
+CPU.R124,R124,0402,2k49,F.Cu,25.2,-16.62,0,2,0,reconstruction
+CPU.R125,R125,0402,100k,F.Cu,25.2,-17.5,0,2,0,reconstruction
+CPU.TPU8,TPU8,TP,PG_H,F.Cu,16.8,-16.23,0,1,0,reconstruction
+CPU.U9,U9,TPSM,53604,B.Cu,21.0,-16.23,0,15,0,datasheet candidate
+CPU.C212,C212,0805,10u,B.Cu,19.45,-11.86,90,2,0,reconstruction
+CPU.C213,C213,0805,10u,B.Cu,21.0,-11.86,90,2,0,reconstruction
+CPU.C214,C214,0805,100n,B.Cu,22.55,-11.86,90,2,0,reconstruction
+CPU.C215,C215,0805,22u,B.Cu,19.45,-20.6,90,2,0,reconstruction
+CPU.C216,C216,0805,22u,B.Cu,21.0,-20.6,90,2,0,reconstruction
+CPU.C217,C217,0805,22u,B.Cu,22.55,-20.6,90,2,0,reconstruction
+CPU.C218,C218,0402,1u,B.Cu,16.73,-14.81,0,2,0,reconstruction
+CPU.R126,R126,0402,10k,B.Cu,16.8,-15.74,0,2,0,reconstruction
+CPU.R127,R127,0402,4k32,B.Cu,16.8,-16.62,0,2,0,reconstruction
+CPU.R128,R128,0402,100k,B.Cu,16.8,-17.5,0,2,0,reconstruction
+CPU.TPU9,TPU9,TP,PG_RF,B.Cu,25.2,-16.23,0,1,0,reconstruction
+CPU.JB,JB1,ZIF,60P,B.Cu,0.0,-24.12,180,62,0,reconstruction
+CPU.JI,JI1,ZIF,28P,B.Cu,5.47,22.57,0,30,0,reconstruction
+CPU.JU,JU1,ZIF,8P,F.Cu,0.0,-24.12,180,10,0,reconstruction
+CPU.JM0,JM0,ZIF,5P,B.Cu,-30.8,-14.0,90,7,0,reconstruction
+CPU.JM1,JM1,ZIF,5P,B.Cu,30.8,-14.0,270,7,0,reconstruction
+CPU.JM2,JM2,ZIF,5P,B.Cu,-30.8,1.9,90,7,0,reconstruction
+CPU.JER,JER1,ZIF,5P,F.Cu,-21.0,-25.05,180,7,0,reconstruction
+CPU.JEL,JEL1,ZIF,5P,F.Cu,21.0,-25.05,180,7,0,reconstruction
+CPU.JA,JA1,TAIL,5P,B.Cu,23.14,23.77,0,5,0,reconstruction
+CPU.JHV,JHV1,WIRE,2P,B.Cu,21.88,-24.45,180,2,0,reconstruction
+CPU.C219,C219,0603,1u,F.Cu,-25.46,-13.76,0,2,0,reconstruction
+CPU.C220,C220,0603,22u,F.Cu,-25.46,-12.35,0,2,0,reconstruction
+CPU.C221,C221,0603,100n,F.Cu,-25.46,-10.94,0,2,0,reconstruction
+CPU.TP1,TP1,TP,PACK,B.Cu,-18.67,16.1,0,1,0,reconstruction
+CPU.TP2,TP2,TP,V5,B.Cu,-16.3,16.1,0,1,0,reconstruction
+CPU.TP3,TP3,TP,3V3,B.Cu,-13.93,16.1,0,1,0,reconstruction
+CPU.TP4,TP4,TP,IO_1V8,B.Cu,-11.56,16.1,0,1,0,reconstruction
+CPU.TP5,TP5,TP,HEAD_3V3,B.Cu,-9.19,16.1,0,1,0,reconstruction
+CPU.TP6,TP6,TP,HEAD_5V,B.Cu,-6.82,16.1,0,1,0,reconstruction
+CPU.TP7,TP7,TP,GND,B.Cu,-4.45,16.1,0,1,0,reconstruction
+CPU.TP8,TP8,TP,V5_OK,B.Cu,-2.08,16.1,0,1,0,reconstruction
+CPU.TP9,TP9,TP,PG_H,B.Cu,0.29,16.1,0,1,0,reconstruction
+CPU.TP10,TP10,TP,PG_RF,B.Cu,2.66,16.1,0,1,0,reconstruction
+CPU.TP11,TP11,TP,PA_DI,B.Cu,5.03,16.1,0,1,0,reconstruction
+CPU.TP12,TP12,TP,PA_CLK,B.Cu,7.4,16.1,0,1,0,reconstruction
+CPU.TP13,TP13,TP,PDM0,B.Cu,9.77,16.1,0,1,0,reconstruction
+CPU.TP14,TP14,TP,PDM1,B.Cu,12.14,16.1,0,1,0,reconstruction
+CPU.C222,C222,0201,100n,B.Cu,5.02831,-2.89281,270,2,0,"reference STEP position, layout adapted"
+CPU.C224,C224,0201,100n,B.Cu,1.28181,-3.57861,90,2,0,"reference STEP position, layout adapted"
+CPU.C225,C225,0201,100n,B.Cu,-3.17691,-1.62941,270,2,0,"reference STEP position, layout adapted"
+CPU.C226,C226,0201,100n,B.Cu,-3.88941,-3.55679,270,2,0,"reference STEP position, layout adapted"
+CPU.C227,C227,0201,100n,B.Cu,-3.1761,3.56509,90,2,0,"reference STEP position, layout adapted"
+CPU.C228,C228,0201,100n,B.Cu,1.3354,-2.3114,90,2,0,"reference STEP position, layout adapted"
+CPU.C229,C229,0201,100n,B.Cu,5.16801,-4.23901,270,2,0,"reference STEP position, layout adapted"
+CPU.C230,C230,0201,100n,B.Cu,1.9544,-1.651,90,2,0,"reference STEP position, layout adapted"
+CPU.C231,C231,0201,100n,B.Cu,3.9262,2.26068,90,2,0,"reference STEP position, layout adapted"
+CPU.C232,C232,0201,100n,B.Cu,0.659,-1.65103,270,2,0,"reference STEP position, layout adapted"
+CPU.C233,C233,0201,100n,B.Cu,2.29781,1.93319,180,2,0,"reference STEP position, layout adapted"
+CPU.C234,C234,0201,100n,B.Cu,3.2925,2.25961,270,2,0,"reference STEP position, layout adapted"
+CPU.C235,C235,0201,100n,B.Cu,2.24701,2.61899,0,2,0,"reference STEP position, layout adapted"
+CPU.C236,C236,0201,100n,B.Cu,-0.0014,-1.651,90,2,0,"reference STEP position, layout adapted"
+CPU.C237,C237,0201,100n,B.Cu,2.29781,-3.88341,180,2,0,"reference STEP position, layout adapted"
+CPU.C238,C238,0201,100n,B.Cu,0.97701,3.88899,180,2,0,"reference STEP position, layout adapted"
+CPU.C239,C239,0201,100n,B.Cu,-2.92141,-3.23947,180,2,0,"reference STEP position, layout adapted"
+CPU.C240,C240,0201,100n,B.Cu,-1.9412,-3.58135,270,2,0,"reference STEP position, layout adapted"
+CPU.C241,C241,0201,100n,B.Cu,5.52643,0.635,0,2,0,"reference STEP position, layout adapted"
+CPU.C242,C242,0201,100n,B.Cu,3.2498,-2.26055,270,2,0,"reference STEP position, layout adapted"
+CPU.C243,C243,0201,100n,B.Cu,2.61299,-1.64191,90,2,0,"reference STEP position, layout adapted"
+CPU.C244,C244,0201,100n,B.Cu,3.2244,-0.99065,270,2,0,"reference STEP position, layout adapted"
+CPU.C245,C245,0201,100n,B.Cu,4.93811,-0.63731,0,2,0,"reference STEP position, layout adapted"
+CPU.C246,C246,0201,100n,B.Cu,0.31661,2.77139,180,2,0,"reference STEP position, layout adapted"
+CPU.C247,C247,0201,100n,B.Cu,2.23375,-0.6604,0,2,0,"reference STEP position, layout adapted"
+CPU.C248,C248,0201,100n,B.Cu,0.31661,1.29819,0,2,0,"reference STEP position, layout adapted"
+CPU.C249,C249,0201,100n,B.Cu,-1.51219,1.22199,180,2,0,"reference STEP position, layout adapted"
+CPU.C250,C250,0201,100n,B.Cu,-2.95999,-3.88341,0,2,0,"reference STEP position, layout adapted"
+CPU.C251,C251,0201,100n,B.Cu,-0.29299,3.91439,0,2,0,"reference STEP position, layout adapted"
+CPU.C252,C252,0201,100n,B.Cu,-1.30899,-4.18821,270,2,0,"reference STEP position, layout adapted"
+CPU.C253,C253,0201,100n,B.Cu,0.675,4.8514,90,2,0,"reference STEP position, layout adapted"
+CPU.C254,C254,0201,100n,B.Cu,-0.6204,-4.21645,270,2,0,"reference STEP position, layout adapted"
+CPU.C255,C255,0201,100n,B.Cu,-4.52689,-2.32489,90,2,0,"reference STEP position, layout adapted"
+CPU.C256,C256,0201,100n,B.Cu,-2.58049,-1.62179,270,2,0,"reference STEP position, layout adapted"
+CPU.C257,C257,0201,100n,B.Cu,1.97289,-2.97,90,2,0,"reference STEP position, layout adapted"
+CPU.C258,C258,0201,100n,B.Cu,0.92621,1.95859,0,2,0,"reference STEP position, layout adapted"
+CPU.C259,C259,0201,100n,B.Cu,-0.95339,3.25399,180,2,0,"reference STEP position, layout adapted"
+CPU.C260,C260,0201,100n,B.Cu,-10.70699,1.52679,90,2,0,"reference STEP position, layout adapted"
+CPU.C261,C261,0201,100n,B.Cu,-0.64049,-5.53621,270,2,0,"reference STEP position, layout adapted"
+CPU.C262,C262,0201,100n,B.Cu,-0.65108,-2.9401,270,2,0,"reference STEP position, layout adapted"
+CPU.C263,C263,0201,100n,B.Cu,0.31661,3.33019,0,2,0,"reference STEP position, layout adapted"
+CPU.C264,C264,0201,100n,B.Cu,1.18021,2.92379,270,2,0,"reference STEP position, layout adapted"
+CPU.C265,C265,0201,100n,B.Cu,-1.28131,-2.88971,270,2,0,"reference STEP position, layout adapted"
+CPU.C266,C266,0201,100n,B.Cu,2.60261,0.30759,270,2,0,"reference STEP position, layout adapted"
+CPU.C267,C267,0201,100n,B.Cu,0.28889,-5.21211,0,2,0,"reference STEP position, layout adapted"
+CPU.C268,C268,0201,100n,B.Cu,-4.51981,-4.90779,90,2,0,"reference STEP position, layout adapted"
+CPU.C269,C269,0201,100n,B.Cu,3.5752,-3.24,180,2,0,"reference STEP position, layout adapted"
+CPU.C270,C270,0201,100n,B.Cu,4.22821,3.25399,0,2,0,"reference STEP position, layout adapted"
+CPU.C271,C271,0201,100n,B.Cu,-20.20659,5.20979,90,2,0,"reference STEP position, layout adapted"
+CPU.C272,C272,0201,100n,B.Cu,-10.70699,5.79399,90,2,0,"reference STEP position, layout adapted"
+CPU.C273,C273,0201,100n,B.Cu,-14.54239,7.11479,90,2,0,"reference STEP position, layout adapted"
+CPU.C274,C274,0201,100n,B.Cu,-4.52359,0.2924,90,2,0,"reference STEP position, layout adapted"
+CPU.C275,C275,0201,100n,B.Cu,3.90761,-4.22481,270,2,0,"reference STEP position, layout adapted"
+CPU.C276,C276,0201,100n,B.Cu,-5.06819,5.53999,90,2,0,"reference STEP position, layout adapted"
+CPU.C277,C277,0201,100n,B.Cu,-12.38339,1.37439,90,2,0,"reference STEP position, layout adapted"
+CPU.C278,C278,0201,100n,B.Cu,-4.21811,-0.65049,180,2,0,"reference STEP position, layout adapted"
+CPU.C279,C279,0201,100n,B.Cu,-3.8716,1.60929,90,2,0,"reference STEP position, layout adapted"
+CPU.C280,C280,0201,100n,B.Cu,-0.95339,2.74599,0,2,0,"reference STEP position, layout adapted"
+CPU.C281,C281,0201,100n,B.Cu,-20.05419,-4.69621,0,2,0,"reference STEP position, layout adapted"
+CPU.C282,C282,0201,100n,B.Cu,-18.73339,7.08939,90,2,0,"reference STEP position, layout adapted"
+CPU.C283,C283,0201,100n,B.Cu,5.52361,-1.29261,0,2,0,"reference STEP position, layout adapted"
+CPU.C284,C284,0201,100n,B.Cu,-2.2539,-4.54149,180,2,0,"reference STEP position, layout adapted"
+CPU.C285,C285,0201,100n,B.Cu,-4.20871,-1.3015,0,2,0,"reference STEP position, layout adapted"
+CPU.C286,C286,0201,100n,B.Cu,-12.40879,6.58139,270,2,0,"reference STEP position, layout adapted"
+CPU.C287,C287,0201,100n,B.Cu,4.86321,3.88899,0,2,0,"reference STEP position, layout adapted"
+CPU.C288,C288,0201,100n,B.Cu,-2.88379,-5.17881,180,2,0,"reference STEP position, layout adapted"
+CPU.C289,C289,0201,100n,B.Cu,-3.8713,0.29741,270,2,0,"reference STEP position, layout adapted"
+CPU.C290,C290,0201,100n,B.Cu,0.01181,-2.94361,90,2,0,"reference STEP position, layout adapted"
+CPU.C291,C291,0201,100n,B.Cu,5.53252,1.32839,0,2,0,"reference STEP position, layout adapted"
+CPU.C292,C292,0201,100n,B.Cu,5.19341,2.89839,90,2,0,"reference STEP position, layout adapted"
+CPU.C293,C293,0201,100n,B.Cu,4.60921,2.26339,270,2,0,"reference STEP position, layout adapted"
+CPU.C294,C294,0201,100n,B.Cu,-0.9092,-1.3063,180,2,0,"reference STEP position, layout adapted"
+CPU.C295,C295,0201,100n,B.Cu,-0.93666,-1.9954,180,2,0,"reference STEP position, layout adapted"
+CPU.C296,C296,0201,100n,B.Cu,4.71081,0.91719,270,2,0,"reference STEP position, layout adapted"
+CPU.C297,C297,0201,100n,B.Cu,1.76441,3.63499,270,2,0,"reference STEP position, layout adapted"
+CPU.C298,C298,0201,100n,B.Cu,-2.9793,0.04089,0,2,0,"reference STEP position, layout adapted"
+CPU.C299,C299,0201,100n,B.Cu,-2.881,-0.6604,180,2,0,"reference STEP position, layout adapted"
+CPU.C300,C300,0201,100n,B.Cu,-3.19009,1.61211,90,2,0,"reference STEP position, layout adapted"
+CPU.C301,C301,0201,100n,B.Cu,-2.9478,0.635,0,2,0,"reference STEP position, layout adapted"
+CPU.C302,C302,0201,100n,B.Cu,-17.81899,3.91439,90,2,0,"reference STEP position, layout adapted"
+CPU.C303,C303,0201,100n,B.Cu,0.36969,-0.65019,0,2,0,"reference STEP position, layout adapted"
+CPU.C304,C304,0201,100n,B.Cu,-10.68159,4.24459,90,2,0,"reference STEP position, layout adapted"
+CPU.C305,C305,0201,100n,B.Cu,-20.28279,-3.29921,270,2,0,"reference STEP position, layout adapted"
+CPU.C306,C306,0201,100n,B.Cu,-0.92799,-0.75921,0,2,0,"reference STEP position, layout adapted"
+CPU.C307,C307,0201,100n,B.Cu,-1.58151,0.05509,180,2,0,"reference STEP position, layout adapted"
+CPU.C308,C308,0201,100n,B.Cu,-1.9415,-2.19959,270,2,0,"reference STEP position, layout adapted"
+CPU.C309,C309,0201,100n,B.Cu,1.63741,-4.54381,180,2,0,"reference STEP position, layout adapted"
+CPU.C310,C310,0201,100n,B.Cu,5.54489,-1.9431,180,2,0,"reference STEP position, layout adapted"
+CPU.C311,C311,0201,100n,B.Cu,-20.30819,1.90779,90,2,0,"reference STEP position, layout adapted"
+CPU.C312,C312,0201,100n,B.Cu,-13.09459,7.64819,0,2,0,"reference STEP position, layout adapted"
+CPU.C313,C313,0201,100n,B.Cu,-16.24419,7.16559,90,2,0,"reference STEP position, layout adapted"
+CPU.C314,C314,0201,100n,B.Cu,-20.28279,-0.70841,90,2,0,"reference STEP position, layout adapted"
+CPU.C315,C315,0201,100n,B.Cu,-12.43419,-6.60121,270,2,0,"reference STEP position, layout adapted"
+CPU.C316,C316,0201,100n,B.Cu,4.45681,-2.28321,270,2,0,"reference STEP position, layout adapted"
+CPU.C317,C317,0201,100n,B.Cu,3.6217,1.32611,0,2,0,"reference STEP position, layout adapted"
+CPU.C318,C318,0201,100n,B.Cu,1.3194,-1.016,270,2,0,"reference STEP position, layout adapted"
+CPU.C319,C319,0201,100n,B.Cu,-1.94981,-0.99469,270,2,0,"reference STEP position, layout adapted"
+CPU.C320,C320,0201,100n,B.Cu,-1.58151,0.635,180,2,0,"reference STEP position, layout adapted"
+CPU.C321,C321,0201,100n,B.Cu,0.59601,0.33299,270,2,0,"reference STEP position, layout adapted"
+CPU.C323,C323,0201,100n,B.Cu,-2.68059,1.60299,270,2,0,"reference STEP position, layout adapted"
+CPU.C324,C324,0201,100n,B.Cu,-1.9204,2.9116,90,2,0,"reference STEP position, layout adapted"
+CPU.C325,C325,0201,100n,B.Cu,-2.92141,-2.5974,180,2,0,"reference STEP position, layout adapted"
+CPU.C326,C326,0201,100n,B.Cu,-2.85839,2.59359,180,2,0,"reference STEP position, layout adapted"
+CPU.C327,C327,0201,100n,B.Cu,-0.62319,0.91719,90,2,0,"reference STEP position, layout adapted"
+CPU.C328,C328,0201,100n,B.Cu,-11.21499,-4.54381,180,2,0,"reference STEP position, layout adapted"
+CPU.C329,C329,0201,100n,B.Cu,-18.70799,-0.65761,270,2,0,"reference STEP position, layout adapted"
+CPU.C330,C330,0201,100n,B.Cu,-4.56019,3.58419,270,2,0,"reference STEP position, layout adapted"
+CPU.C331,C331,0201,100n,B.Cu,-20.28279,-2.00381,90,2,0,"reference STEP position, layout adapted"
+CPU.C332,C332,0201,100n,B.Cu,-14.54239,-1.95301,270,2,0,"reference STEP position, layout adapted"
+CPU.C333,C333,0201,100n,B.Cu,-3.89979,2.92379,90,2,0,"reference STEP position, layout adapted"
+CPU.C334,C334,0201,100n,B.Cu,-10.60539,-0.98781,270,2,0,"reference STEP position, layout adapted"
+CPU.C335,C335,0201,100n,B.Cu,-18.68259,-6.49961,270,2,0,"reference STEP position, layout adapted"
+CPU.C336,C336,0201,100n,B.Cu,-5.19519,0.94259,90,2,0,"reference STEP position, layout adapted"
+CPU.C337,C337,0201,100n,B.Cu,5.52643,1.9558,0,2,0,"reference STEP position, layout adapted"
+CPU.C338,C338,0201,100n,B.Cu,0.0146,-4.2164,270,2,0,"reference STEP position, layout adapted"
+CPU.C339,C339,0201,100n,B.Cu,0.67221,-2.89281,270,2,0,"reference STEP position, layout adapted"
+CPU.C340,C340,0201,100n,B.Cu,3.26301,-4.21361,270,2,0,"reference STEP position, layout adapted"
+CPU.C341,C341,0201,100n,B.Cu,4.20281,-1.29261,0,2,0,"reference STEP position, layout adapted"
+CPU.C342,C342,0201,100n,B.Cu,3.16141,0.35839,90,2,0,"reference STEP position, layout adapted"
+CPU.C343,C343,0201,100n,B.Cu,-4.56019,-3.55321,90,2,0,"reference STEP position, layout adapted"
+CPU.C344,C344,0201,100n,B.Cu,-5.19519,-5.50901,270,2,0,"reference STEP position, layout adapted"
+CPU.C345,C345,0201,100n,B.Cu,-18.30159,0.94259,0,2,0,"reference STEP position, layout adapted"
+CPU.C346,C346,0201,100n,B.Cu,-4.5317,1.64079,270,2,0,"reference STEP position, layout adapted"
+CPU.C347,C347,0201,100n,B.Cu,0.67221,-4.21361,270,2,0,"reference STEP position, layout adapted"
+CPU.C348,C348,0201,100n,B.Cu,-3.87439,4.21919,90,2,0,"reference STEP position, layout adapted"
+CPU.C349,C349,0201,100n,B.Cu,-12.35799,-0.75921,270,2,0,"reference STEP position, layout adapted"
+CPU.C350,C350,0201,100n,B.Cu,4.55841,-4.79781,270,2,0,"reference STEP position, layout adapted"
+CPU.C351,C351,0201,100n,B.Cu,-3.8856,-2.31981,270,2,0,"reference STEP position, layout adapted"
+CPU.C352,C352,0201,100n,B.Cu,1.76441,1.32359,0,2,0,"reference STEP position, layout adapted"
+CPU.C353,C353,0201,100n,B.Cu,1.58661,-5.17881,0,2,0,"reference STEP position, layout adapted"
+CPU.C354,C354,0201,100n,B.Cu,3.74561,4.57479,0,2,0,"reference STEP position, layout adapted"
+CPU.C355,C355,0201,100n,B.Cu,0.08801,0.33299,90,2,0,"reference STEP position, layout adapted"
+CPU.C356,C356,0201,100n,B.Cu,4.40601,-3.29921,270,2,0,"reference STEP position, layout adapted"
+CPU.C357,C357,0201,100n,B.Cu,1.96761,4.82879,90,2,0,"reference STEP position, layout adapted"
+CPU.C359,C359,0201,100n,B.Cu,-4.83959,2.61899,180,2,0,"reference STEP position, layout adapted"
+CPU.C360,C360,0201,100n,B.Cu,2.95821,3.25399,0,2,0,"reference STEP position, layout adapted"
+CPU.C361,C361,0201,100n,B.Cu,-0.31839,4.54939,0,2,0,"reference STEP position, layout adapted"
+CPU.C362,C362,0201,100n,B.Cu,-1.58839,4.40969,0,2,0,"reference STEP position, layout adapted"
+CPU.C363,C363,0201,100n,B.Cu,-1.58839,3.90169,0,2,0,"reference STEP position, layout adapted"
+CPU.C364,C364,0201,100n,B.Cu,-3.56959,-4.54381,180,2,0,"reference STEP position, layout adapted"
+CPU.C365,C365,0201,100n,B.Cu,-2.70599,7.31799,270,2,0,"reference STEP position, layout adapted"
+CPU.C366,C366,0201,100n,B.Cu,-3.59499,5.33679,180,2,0,"reference STEP position, layout adapted"
+CPU.C367,C367,0201,100n,B.Cu,0.01181,6.32739,270,2,0,"reference STEP position, layout adapted"
+CPU.C368,C368,0201,100n,B.Cu,-2.90919,6.50519,180,2,0,"reference STEP position, layout adapted"
+CPU.C369,C369,0201,100n,B.Cu,-2.42659,5.18439,180,2,0,"reference STEP position, layout adapted"
+CPU.C370,C370,0201,100n,B.Cu,-2.32499,5.84479,0,2,0,"reference STEP position, layout adapted"
+CPU.C371,C371,0201,100n,B.Cu,-2.55359,3.60959,90,2,0,"reference STEP position, layout adapted"
+CPU.C372,C372,0201,100n,B.Cu,-0.52159,5.51459,90,2,0,"reference STEP position, layout adapted"
+CPU.C373,C373,0201,100n,B.Cu,5.82841,2.87299,270,2,0,"reference STEP position, layout adapted"
+CPU.C374,C374,0201,100n,B.Cu,-2.88379,4.54939,180,2,0,"reference STEP position, layout adapted"
+CPU.C376,C376,0201,100n,B.Cu,6.51421,0.92941,270,2,0,"reference STEP position, layout adapted"
+CPU.C377,C377,0201,100n,B.Cu,6.51421,2.23799,90,2,0,"reference STEP position, layout adapted"
+CPU.C378,C378,0201,100n,B.Cu,4.93941,0.00279,180,2,0,"reference STEP position, layout adapted"
+CPU.C379,C379,0201,100n,B.Cu,6.16371,-2.58239,180,2,0,"reference STEP position, layout adapted"
+CPU.C380,C380,0201,100n,B.Cu,3.59321,3.91439,0,2,0,"reference STEP position, layout adapted"
+CPU.C381,C381,0201,100n,B.Cu,-6.46519,-1.01321,90,2,0,"reference STEP position, layout adapted"
+CPU.C383,C383,0201,100n,B.Cu,-13.72959,-7.97281,90,2,0,"reference STEP position, layout adapted"
+CPU.C384,C384,0402,1u,B.Cu,3.94881,-0.02261,270,2,0,"reference STEP position, layout adapted"
+CPU.C385,C385,0402,1u,B.Cu,-18.70799,-3.24841,90,2,0,"reference STEP position, layout adapted"
+CPU.C386,C386,0402,1u,B.Cu,-12.30719,-2.68961,90,2,0,"reference STEP position, layout adapted"
+CPU.C387,C387,0402,1u,B.Cu,-13.42479,-3.27381,270,2,0,"reference STEP position, layout adapted"
+CPU.C388,C388,0402,1u,B.Cu,-9.94499,-2.89281,90,2,0,"reference STEP position, layout adapted"
+CPU.C389,C389,0402,1u,B.Cu,-6.00799,-5.30581,270,2,0,"reference STEP position, layout adapted"
+CPU.C390,C390,0402,1u,B.Cu,-18.63179,3.88899,270,2,0,"reference STEP position, layout adapted"
+CPU.C391,C391,0402,1u,B.Cu,-11.77379,4.44779,90,2,0,"reference STEP position, layout adapted"
+CPU.C392,C392,0402,1u,B.Cu,-0.59779,2.00939,180,2,0,"reference STEP position, layout adapted"
+CPU.C393,C393,0402,1u,B.Cu,-2.15,10.63,0,2,0,reconstruction
+CPU.C394,C394,0402,1u,B.Cu,-2.15,11.48,0,2,0,reconstruction
+CPU.C395,C395,0402,100n,B.Cu,-2.15,12.33,0,2,0,reconstruction
+CPU.C396,C396,0402,100n,B.Cu,-2.15,13.18,0,2,0,reconstruction
+CPU.C397,C397,0402,1u,B.Cu,-0.369,10.63,0,2,0,reconstruction
+CPU.C398,C398,0402,1u,B.Cu,-0.369,11.48,0,2,0,reconstruction
+CPU.C399,C399,0402,100n,B.Cu,-0.369,12.33,0,2,0,reconstruction
+CPU.C400,C400,0402,100n,B.Cu,-0.369,13.18,0,2,0,reconstruction
+CPU.C401,C401,0402,1u,B.Cu,1.412,10.63,0,2,0,reconstruction
+CPU.C402,C402,0402,1u,B.Cu,1.412,11.48,0,2,0,reconstruction
+CPU.C403,C403,0402,100n,B.Cu,1.412,12.33,0,2,0,reconstruction
+CPU.C404,C404,0402,100n,B.Cu,1.412,13.18,0,2,0,reconstruction
+CPU.C405,C405,0402,1u,B.Cu,3.193,10.63,0,2,0,reconstruction
+CPU.C406,C406,0402,1u,B.Cu,3.193,11.48,0,2,0,reconstruction
+CPU.C407,C407,0402,100n,B.Cu,3.193,12.33,0,2,0,reconstruction
+CPU.C408,C408,0402,100n,B.Cu,3.193,13.18,0,2,0,reconstruction
+CPU.C409,C409,0402,1u,B.Cu,4.974,10.63,0,2,0,reconstruction
+CPU.C410,C410,0402,1u,B.Cu,4.974,11.48,0,2,0,reconstruction
+CPU.C411,C411,0402,100n,B.Cu,4.974,12.33,0,2,0,reconstruction
+CPU.C412,C412,0402,100n,B.Cu,4.974,13.18,0,2,0,reconstruction
+CPU.C413,C413,0402,1u,B.Cu,6.755,10.63,0,2,0,reconstruction
+CPU.C414,C414,0402,1u,B.Cu,6.755,11.48,0,2,0,reconstruction
+CPU.C415,C415,0402,100n,B.Cu,6.755,12.33,0,2,0,reconstruction
+CPU.C416,C416,0402,100n,B.Cu,6.755,13.18,0,2,0,reconstruction
+CPU.R129,R129,0402,4k7,F.Cu,5.58,-11.88,0,2,0,reconstruction
+CPU.R130,R130,0402,4k7,F.Cu,5.58,-12.92,0,2,0,reconstruction
+CPU.R131,R131,0402,4k7,F.Cu,5.58,-13.96,0,2,0,reconstruction
+CPU.R132,R132,0402,4k7,F.Cu,5.58,-15.0,0,2,0,reconstruction
+CPU.R133,R133,0402,4k7,F.Cu,5.58,-16.04,0,2,0,reconstruction
+CPU.R134,R134,0402,4k7,F.Cu,5.58,-17.08,0,2,0,reconstruction
+CPU.R135,R135,0402,4k7,F.Cu,5.58,-18.12,0,2,0,reconstruction
+CPU.R136,R136,0402,4k7,F.Cu,5.58,-19.16,0,2,0,reconstruction
+CPU.R137,R137,0402,22R,F.Cu,-21.75,-13.14,0,2,0,reconstruction
+CPU.R138,R138,0402,22R,F.Cu,-21.75,-14.31,0,2,0,reconstruction
+CPU.R139,R139,0402,22R,F.Cu,-21.75,-15.48,0,2,0,reconstruction
+CPU.R140,R140,0402,10k,F.Cu,-27.83,-1.3,0,2,0,reconstruction
+CPU.R141,R141,0402,10k,F.Cu,-27.83,-2.51,0,2,0,reconstruction
+CPU.R142,R142,0402,10k,F.Cu,-27.83,-3.72,0,2,0,reconstruction
+CPU.R143,R143,0402,10k,F.Cu,-27.83,-4.93,0,2,0,reconstruction
+CPU.R144,R144,0402,10k,F.Cu,-27.83,-6.14,0,2,0,reconstruction
+CPU.TPX,TPX1,TP,V5,F.Cu,-23.0,-5.2,0,1,0,reconstruction
+CPU.U11,U11,DBV,18,F.Cu,-24.33,-17.31,0,5,0,reconstruction
+CPU.C417,C417,0402,1u,F.Cu,-27.98,-17.26,0,2,0,reconstruction
+CPU.C418,C418,0402,1u,F.Cu,-20.55,-17.26,0,2,0,reconstruction
+CPU.R145,R145,0402,150k,F.Cu,-25.0,-20.28,0,2,0,reconstruction
+CPU.R146,R146,0402,15k,F.Cu,-25.0,-21.27,0,2,0,reconstruction
+CPU.C419,C419,0402,10n,F.Cu,-25.0,-22.37,0,2,0,reconstruction
+CPU.R147,R147,0402,150k,F.Cu,-22.0,-20.28,0,2,0,reconstruction
+CPU.R148,R148,0402,15k,F.Cu,-22.0,-21.27,0,2,0,reconstruction
+CPU.C420,C420,0402,10n,F.Cu,-22.0,-22.37,0,2,0,reconstruction
+CPU.C421,C421,0402,4u7,F.Cu,-21.74,-6.75,0,2,0,reconstruction
+CPU.C422,C422,0805,22u,F.Cu,-24.48,-7.3,0,2,0,reconstruction
+CPU.C423,C423,0402,4u7,F.Cu,-21.74,-7.77,0,2,0,reconstruction
+CPU.R149,R149,0402,10k,F.Cu,12.1,11.07,0,2,0,reconstruction
+CPU.R150,R150,0402,10k,F.Cu,16.1,11.07,0,2,0,reconstruction
+CPU.R151,R151,0402,10k,F.Cu,18.17,11.07,0,2,0,reconstruction
+CPU.R152,R152,0402,10k,F.Cu,20.24,11.07,0,2,0,reconstruction
+CPU.R153,R153,0402,10k,F.Cu,22.31,11.07,0,2,0,reconstruction
+CPU.R154,R154,0402,10k,F.Cu,24.38,11.07,0,2,0,reconstruction
+CPU.R155,R155,0402,100k,F.Cu,10.32,-13.18,0,2,0,reconstruction
+CPU.R156,R156,0402,100k,F.Cu,10.32,-14.3,0,2,0,reconstruction
+CPU.R157,R157,0402,100k,F.Cu,10.32,-15.42,0,2,0,reconstruction
+CPU.R158,R158,0402,100k,F.Cu,10.32,-16.54,0,2,0,reconstruction
+CPU.U1,U1,X5,X5,F.Cu,1.31,0.0,0,0,186,boundary only
+ISP.U4,U4,ACT88760,ACT88760,F.Cu,17.0,0.5,0,81,0,datasheet candidate
+ISP.L101,L101,L2518,1uH,F.Cu,12.9,1.89,180,2,0,reconstruction
+ISP.C101,C101,0603,22u,F.Cu,10.0,1.26,0,2,0,reconstruction
+ISP.C102,C102,0603,100n,F.Cu,10.0,2.495,0,2,0,reconstruction
+ISP.L102,L102,L2518,1uH,F.Cu,12.9,-0.85,180,2,0,reconstruction
+ISP.C103,C103,0603,22u,F.Cu,10.0,-1.48,0,2,0,reconstruction
+ISP.C104,C104,0603,100n,F.Cu,10.0,-0.245,0,2,0,reconstruction
+ISP.L103,L103,L2518,1uH,F.Cu,21.1,1.89,0,2,0,reconstruction
+ISP.C105,C105,0603,22u,F.Cu,24.0,1.26,0,2,0,reconstruction
+ISP.C106,C106,0603,100n,F.Cu,24.0,2.495,0,2,0,reconstruction
+ISP.L104,L104,L2518,1uH,F.Cu,21.1,-0.85,0,2,0,reconstruction
+ISP.C107,C107,0603,22u,F.Cu,24.0,-1.48,0,2,0,reconstruction
+ISP.C108,C108,0603,100n,F.Cu,24.0,-0.245,0,2,0,reconstruction
+ISP.L105,L105,L2518,1uH,F.Cu,14.417,-4.15,270,2,0,reconstruction
+ISP.C109,C109,0603,22u,F.Cu,14.417,-7.98,0,2,0,reconstruction
+ISP.C110,C110,0603,100n,F.Cu,14.417,-6.699,0,2,0,reconstruction
+ISP.L106,L106,L2518,1uH,F.Cu,19.583,-4.15,270,2,0,reconstruction
+ISP.C111,C111,0603,22u,F.Cu,19.583,-7.98,0,2,0,reconstruction
+ISP.C112,C112,0603,100n,F.Cu,19.583,-6.699,0,2,0,reconstruction
+ISP.L107,L107,L2518,1uH,F.Cu,17.0,-4.15,270,2,0,reconstruction
+ISP.C113,C113,0603,22u,F.Cu,17.0,-7.98,0,2,0,reconstruction
+ISP.C114,C114,0603,100n,F.Cu,17.0,-6.699,0,2,0,reconstruction
+ISP.C115,C115,0402,4u7,F.Cu,11.81,3.62,0,2,0,reconstruction
+ISP.C116,C116,0402,100n,F.Cu,11.81,4.47,0,2,0,reconstruction
+ISP.C117,C117,0402,4u7,F.Cu,13.88,3.62,0,2,0,reconstruction
+ISP.C118,C118,0402,100n,F.Cu,13.88,4.47,0,2,0,reconstruction
+ISP.C119,C119,0402,4u7,F.Cu,15.95,3.62,0,2,0,reconstruction
+ISP.C120,C120,0402,100n,F.Cu,15.95,4.47,0,2,0,reconstruction
+ISP.C121,C121,0402,4u7,F.Cu,18.02,3.62,0,2,0,reconstruction
+ISP.C122,C122,0402,100n,F.Cu,18.02,4.47,0,2,0,reconstruction
+ISP.C123,C123,0402,4u7,F.Cu,20.09,3.62,0,2,0,reconstruction
+ISP.C124,C124,0402,100n,F.Cu,20.09,4.47,0,2,0,reconstruction
+ISP.C125,C125,0402,4u7,F.Cu,22.16,3.62,0,2,0,reconstruction
+ISP.C126,C126,0402,100n,F.Cu,22.16,4.47,0,2,0,reconstruction
+ISP.C127,C127,0402,100n,F.Cu,24.0,3.62,0,2,0,reconstruction
+ISP.C128,C128,0402,1u,F.Cu,24.0,4.47,0,2,0,reconstruction
+ISP.C129,C129,0402,4u7,B.Cu,11.0,-1.85,0,2,0,reconstruction
+ISP.C130,C130,0402,100n,B.Cu,11.0,-0.85,0,2,0,reconstruction
+ISP.C131,C131,0402,10u,B.Cu,11.0,0.15,0,2,0,reconstruction
+ISP.C132,C132,0402,100n,B.Cu,11.0,1.15,0,2,0,reconstruction
+ISP.C133,C133,0402,4u7,B.Cu,13.0,-1.85,0,2,0,reconstruction
+ISP.C134,C134,0402,100n,B.Cu,13.0,-0.85,0,2,0,reconstruction
+ISP.C135,C135,0402,10u,B.Cu,13.0,0.15,0,2,0,reconstruction
+ISP.C136,C136,0402,100n,B.Cu,13.0,1.15,0,2,0,reconstruction
+ISP.C137,C137,0402,4u7,B.Cu,15.0,-1.85,0,2,0,reconstruction
+ISP.C138,C138,0402,100n,B.Cu,15.0,-0.85,0,2,0,reconstruction
+ISP.C139,C139,0402,10u,B.Cu,15.0,0.15,0,2,0,reconstruction
+ISP.C140,C140,0402,100n,B.Cu,15.0,1.15,0,2,0,reconstruction
+ISP.C141,C141,0402,4u7,B.Cu,17.0,-1.85,0,2,0,reconstruction
+ISP.C142,C142,0402,100n,B.Cu,17.0,-0.85,0,2,0,reconstruction
+ISP.C143,C143,0402,10u,B.Cu,17.0,0.15,0,2,0,reconstruction
+ISP.C144,C144,0402,100n,B.Cu,17.0,1.15,0,2,0,reconstruction
+ISP.C145,C145,0402,4u7,B.Cu,19.0,-1.85,0,2,0,reconstruction
+ISP.C146,C146,0402,100n,B.Cu,19.0,-0.85,0,2,0,reconstruction
+ISP.C147,C147,0402,10u,B.Cu,19.0,0.15,0,2,0,reconstruction
+ISP.C148,C148,0402,100n,B.Cu,19.0,1.15,0,2,0,reconstruction
+ISP.C149,C149,0402,4u7,B.Cu,21.0,-1.85,0,2,0,reconstruction
+ISP.C150,C150,0402,100n,B.Cu,21.0,-0.85,0,2,0,reconstruction
+ISP.C151,C151,0402,10u,B.Cu,21.0,0.15,0,2,0,reconstruction
+ISP.C152,C152,0402,100n,B.Cu,21.0,1.15,0,2,0,reconstruction
+ISP.C153,C153,0402,4u7,B.Cu,23.0,-1.85,0,2,0,reconstruction
+ISP.C154,C154,0402,100n,B.Cu,23.0,-0.85,0,2,0,reconstruction
+ISP.C155,C155,0402,10u,B.Cu,23.0,0.15,0,2,0,reconstruction
+ISP.C156,C156,0402,100n,B.Cu,23.0,1.15,0,2,0,reconstruction
+ISP.U2,U2,LP5,LPDDR5,F.Cu,-13.69,-1.95,0,315,0,datasheet candidate
+ISP.R101,R101,0402,240R,F.Cu,-21.56,2.39,0,2,0,reconstruction
+ISP.U3,U3,W25N,25N02,F.Cu,16.0,15.0,0,9,0,datasheet candidate
+ISP.C157,C157,0402,100n,F.Cu,22.14,16.97,0,2,0,reconstruction
+ISP.C158,C158,0402,1u,F.Cu,22.14,17.82,0,2,0,reconstruction
+ISP.R102,R102,0402,10k,F.Cu,13.3,10.94,0,2,0,reconstruction
+ISP.R103,R103,0402,10k,F.Cu,15.78,10.94,0,2,0,reconstruction
+ISP.R104,R104,0402,10k,F.Cu,18.26,10.94,0,2,0,reconstruction
+ISP.JF,JF1,ZIF,27P,F.Cu,0.0,-27.37,180,29,0,reconstruction
+ISP.JX,JX1,ZIF,28P,F.Cu,3.71,12.38,0,30,0,reconstruction
+ISP.U5,U5,ICM42670,42670,F.Cu,16.0,-18.67,0,14,0,datasheet candidate
+ISP.C159,C159,0402,100n,F.Cu,19.1,-19.1,0,2,0,reconstruction
+ISP.C160,C160,0402,2u2,F.Cu,19.1,-18.25,0,2,0,reconstruction
+ISP.C161,C161,0402,100n,F.Cu,12.82,-19.1,0,2,0,reconstruction
+ISP.C162,C162,0402,100n,F.Cu,12.82,-18.25,0,2,0,reconstruction
+ISP.R105,R105,0402,10k,F.Cu,16.0,-21.47,0,2,0,reconstruction
+ISP.Y1,Y1,XTAL,24M,F.Cu,7.62,-9.9,0,4,0,reconstruction
+ISP.C163,C163,0402,12p,F.Cu,10.25,-10.38,0,2,0,reconstruction
+ISP.C164,C164,0402,12p,F.Cu,10.25,-9.53,0,2,0,reconstruction
+ISP.C165,C165,0402,100n,F.Cu,-1.18,-11.44,0,2,0,reconstruction
+ISP.C166,C166,0402,100n,F.Cu,1.066,-11.44,0,2,0,reconstruction
+ISP.C167,C167,0402,100n,F.Cu,3.312,-11.44,0,2,0,reconstruction
+ISP.R106,R106,0402,2k2,F.Cu,6.75,-15.52,0,2,0,reconstruction
+ISP.R107,R107,0402,2k2,F.Cu,6.75,-16.63,0,2,0,reconstruction
+ISP.R108,R108,0402,2k2,F.Cu,6.75,-17.74,0,2,0,reconstruction
+ISP.R109,R109,0402,2k2,F.Cu,6.75,-18.85,0,2,0,reconstruction
+ISP.JS,JS1,SD,microSD,F.Cu,0.0,22.95,0,13,0,reconstruction
+ISP.R110,R110,0402,47k,F.Cu,9.02,18.2,0,2,0,reconstruction
+ISP.R111,R111,0402,47k,F.Cu,9.02,19.416,0,2,0,reconstruction
+ISP.R112,R112,0402,47k,F.Cu,9.02,20.632,0,2,0,reconstruction
+ISP.R113,R113,0402,33R,F.Cu,9.02,23.064,0,2,0,reconstruction
+ISP.R114,R114,0402,47k,F.Cu,9.02,25.496,0,2,0,reconstruction
+ISP.R115,R115,0402,47k,F.Cu,9.02,26.712,0,2,0,reconstruction
+ISP.C168,C168,0402,100n,F.Cu,11.24,23.11,0,2,0,reconstruction
+ISP.C169,C169,0402,10u,F.Cu,11.24,23.96,0,2,0,reconstruction
+ISP.TP1,TP1,TP,DV_1V2,B.Cu,-20.25,12.62,0,1,0,reconstruction
+ISP.TP2,TP2,TP,AV_2V8,B.Cu,-17.75,12.62,0,1,0,reconstruction
+ISP.TP3,TP3,TP,CAM_1V8,B.Cu,-15.25,12.62,0,1,0,reconstruction
+ISP.TP4,TP4,TP,ISP_IO,B.Cu,-12.75,12.62,0,1,0,reconstruction
+ISP.TP5,TP5,TP,HEAD_5V,B.Cu,-10.25,12.62,0,1,0,reconstruction
+ISP.TP6,TP6,TP,HEAD_3V3,B.Cu,-7.75,12.62,0,1,0,reconstruction
+ISP.TP7,TP7,TP,GND,B.Cu,-5.25,12.62,0,1,0,reconstruction
+ISP.TP8,TP8,TP,A3_EN,B.Cu,-2.75,12.62,0,1,0,reconstruction
+ISP.TP9,TP9,TP,ISP_OK,B.Cu,-0.25,12.62,0,1,0,reconstruction
+ISP.TP10,TP10,TP,IM_INT,B.Cu,2.25,12.62,0,1,0,reconstruction
+ISP.TP11,TP11,TP,A3_FSYNC,B.Cu,4.75,12.62,0,1,0,reconstruction
+ISP.TP12,TP12,TP,FCLK,B.Cu,7.25,12.62,0,1,0,reconstruction
+ISP.TP13,TP13,TP,CARD_DET,B.Cu,9.75,12.62,0,1,0,reconstruction
+ISP.TP14,TP14,TP,X_TX,B.Cu,12.25,12.62,0,1,0,reconstruction
+ISP.TP15,TP15,TP,X_RX,B.Cu,14.75,12.62,0,1,0,reconstruction
+ISP.TP16,TP16,TP,A3_NRST,B.Cu,17.25,12.62,0,1,0,reconstruction
+ISP.C170,C170,0201,100n,B.Cu,-15.69,5.05,0,2,0,reconstruction
+ISP.C171,C171,0201,100n,B.Cu,-11.69,5.05,180,2,0,reconstruction
+ISP.C172,C172,0201,100n,B.Cu,-19.29,1.9,90,2,0,reconstruction
+ISP.C173,C173,0201,100n,B.Cu,-17.69,1.9,90,2,0,reconstruction
+ISP.C174,C174,0201,100n,B.Cu,-9.69,1.9,90,2,0,reconstruction
+ISP.C175,C175,0201,100n,B.Cu,-8.09,1.9,90,2,0,reconstruction
+ISP.C176,C176,0201,100n,B.Cu,-18.49,1.2,90,2,0,reconstruction
+ISP.C177,C177,0201,100n,B.Cu,-8.89,1.2,90,2,0,reconstruction
+ISP.C178,C178,0201,100n,B.Cu,-18.09,0.15,180,2,0,reconstruction
+ISP.C179,C179,0201,100n,B.Cu,-18.09,-0.55,180,2,0,reconstruction
+ISP.C180,C180,0201,100n,B.Cu,-9.29,-0.55,0,2,0,reconstruction
+ISP.C181,C181,0201,100n,B.Cu,-18.09,-3.35,180,2,0,reconstruction
+ISP.C182,C182,0201,100n,B.Cu,-9.29,-3.35,0,2,0,reconstruction
+ISP.C183,C183,0201,100n,B.Cu,-9.29,-4.05,0,2,0,reconstruction
+ISP.C184,C184,0201,100n,B.Cu,-18.49,-5.1,270,2,0,reconstruction
+ISP.C185,C185,0201,100n,B.Cu,-8.89,-5.1,270,2,0,reconstruction
+ISP.C186,C186,0201,100n,B.Cu,-19.29,-5.8,270,2,0,reconstruction
+ISP.C187,C187,0201,100n,B.Cu,-17.69,-5.1,90,2,0,reconstruction
+ISP.C188,C188,0201,100n,B.Cu,-9.69,-5.1,90,2,0,reconstruction
+ISP.C189,C189,0201,100n,B.Cu,-8.09,-5.8,270,2,0,reconstruction
+ISP.C190,C190,0201,100n,B.Cu,-15.69,-8.95,0,2,0,reconstruction
+ISP.C191,C191,0201,100n,B.Cu,-11.69,-8.95,180,2,0,reconstruction
+ISP.C192,C192,0201,100n,B.Cu,-13.69,4.7,270,2,0,reconstruction
+ISP.C193,C193,0201,100n,B.Cu,-14.49,3.3,270,2,0,reconstruction
+ISP.C194,C194,0201,100n,B.Cu,-12.89,3.3,270,2,0,reconstruction
+ISP.C195,C195,0201,100n,B.Cu,-13.69,3.3,90,2,0,reconstruction
+ISP.C196,C196,0201,100n,B.Cu,-14.09,2.25,180,2,0,reconstruction
+ISP.C197,C197,0201,100n,B.Cu,-14.49,1.2,270,2,0,reconstruction
+ISP.C198,C198,0201,100n,B.Cu,-12.89,1.2,270,2,0,reconstruction
+ISP.C199,C199,0201,100n,B.Cu,-10.89,-0.55,180,2,0,reconstruction
+ISP.C200,C200,0201,100n,B.Cu,-19.29,-0.9,90,2,0,reconstruction
+ISP.C201,C201,0201,100n,B.Cu,-18.49,-1.6,270,2,0,reconstruction
+ISP.C202,C202,0201,100n,B.Cu,-17.69,-1.6,270,2,0,reconstruction
+ISP.C203,C203,0201,100n,B.Cu,-16.89,-1.6,270,2,0,reconstruction
+ISP.C204,C204,0201,100n,B.Cu,-16.09,-1.6,270,2,0,reconstruction
+ISP.C205,C205,0201,100n,B.Cu,-14.89,-1.25,180,2,0,reconstruction
+ISP.C206,C206,0201,100n,B.Cu,-12.09,-0.9,90,2,0,reconstruction
+ISP.C207,C207,0201,100n,B.Cu,-11.29,-1.6,270,2,0,reconstruction
+ISP.C208,C208,0201,100n,B.Cu,-10.49,-1.6,270,2,0,reconstruction
+ISP.C209,C209,0201,100n,B.Cu,-9.69,-1.6,270,2,0,reconstruction
+ISP.C210,C210,0201,100n,B.Cu,-8.89,-1.6,270,2,0,reconstruction
+ISP.C211,C211,0201,100n,B.Cu,-8.09,-0.9,90,2,0,reconstruction
+ISP.C212,C212,0201,100n,B.Cu,-14.49,-2.3,270,2,0,reconstruction
+ISP.C213,C213,0201,100n,B.Cu,-13.69,-1.6,90,2,0,reconstruction
+ISP.C214,C214,0201,100n,B.Cu,-12.89,-1.6,90,2,0,reconstruction
+ISP.C215,C215,0201,100n,B.Cu,-19.29,-2.3,90,2,0,reconstruction
+ISP.C216,C216,0201,100n,B.Cu,-16.89,-3.0,270,2,0,reconstruction
+ISP.C217,C217,0201,100n,B.Cu,-15.29,-3.0,270,2,0,reconstruction
+ISP.C218,C218,0201,100n,B.Cu,-12.09,-3.0,270,2,0,reconstruction
+ISP.C219,C219,0201,100n,B.Cu,-10.49,-3.0,270,2,0,reconstruction
+ISP.C220,C220,0201,100n,B.Cu,-8.09,-2.3,90,2,0,reconstruction
+ISP.C221,C221,0201,100n,B.Cu,-14.49,-5.1,90,2,0,reconstruction
+ISP.C222,C222,0201,100n,B.Cu,-12.89,-5.1,90,2,0,reconstruction
+ISP.C223,C223,0201,100n,B.Cu,-14.49,-6.5,270,2,0,reconstruction
+ISP.C224,C224,0201,100n,B.Cu,-12.89,-6.5,270,2,0,reconstruction
+ISP.C225,C225,0201,100n,B.Cu,-13.69,-6.5,90,2,0,reconstruction
+ISP.C226,C226,0201,100n,B.Cu,-14.09,-7.55,180,2,0,reconstruction
+ISP.C227,C227,0201,100n,B.Cu,-14.09,-8.25,180,2,0,reconstruction
+ISP.C228,C228,0201,100n,B.Cu,-4.77,-4.5,0,2,0,reconstruction
+ISP.C229,C229,0201,100n,B.Cu,-4.77,-3.869,0,2,0,reconstruction
+ISP.C230,C230,0201,100n,B.Cu,-4.77,-3.238,0,2,0,reconstruction
+ISP.C231,C231,0201,100n,B.Cu,-4.77,-2.607,0,2,0,reconstruction
+ISP.C232,C232,0201,100n,B.Cu,-4.77,-1.976,0,2,0,reconstruction
+ISP.C233,C233,0201,100n,B.Cu,-4.77,-1.345,0,2,0,reconstruction
+ISP.C234,C234,0201,100n,B.Cu,-4.77,-0.714,0,2,0,reconstruction
+ISP.C235,C235,0201,100n,B.Cu,-4.77,-0.083,0,2,0,reconstruction
+ISP.C236,C236,0201,100n,B.Cu,-4.77,0.548,0,2,0,reconstruction
+ISP.C237,C237,0201,100n,B.Cu,-4.77,1.179,0,2,0,reconstruction
+ISP.C238,C238,0201,100n,B.Cu,-4.77,1.81,0,2,0,reconstruction
+ISP.C239,C239,0201,100n,B.Cu,-4.77,2.441,0,2,0,reconstruction
+ISP.C240,C240,0201,100n,B.Cu,-4.77,3.072,0,2,0,reconstruction
+ISP.C241,C241,0201,100n,B.Cu,-4.77,3.703,0,2,0,reconstruction
+ISP.C242,C242,0201,100n,B.Cu,-3.43,-5.1,0,2,0,reconstruction
+ISP.C243,C243,0201,100n,B.Cu,-3.43,-4.47,0,2,0,reconstruction
+ISP.C244,C244,0201,100n,B.Cu,-3.43,-3.84,0,2,0,reconstruction
+ISP.C245,C245,0201,100n,B.Cu,-3.43,-3.21,0,2,0,reconstruction
+ISP.C246,C246,0201,100n,B.Cu,-3.43,-2.58,0,2,0,reconstruction
+ISP.C247,C247,0201,100n,B.Cu,-3.43,-1.95,0,2,0,reconstruction
+ISP.C248,C248,0201,100n,B.Cu,-3.43,-1.32,0,2,0,reconstruction
+ISP.C249,C249,0201,100n,B.Cu,-3.43,-0.69,0,2,0,reconstruction
+ISP.C250,C250,0201,100n,B.Cu,-3.43,-0.06,0,2,0,reconstruction
+ISP.C251,C251,0201,100n,B.Cu,-2.17,-4.42,90,2,0,reconstruction
+ISP.C252,C252,0201,100n,B.Cu,-1.5,-4.42,90,2,0,reconstruction
+ISP.C253,C253,0201,100n,B.Cu,-0.83,-4.42,90,2,0,reconstruction
+ISP.C254,C254,0201,100n,B.Cu,-0.16,-4.42,90,2,0,reconstruction
+ISP.C255,C255,0201,100n,B.Cu,0.51,-4.42,90,2,0,reconstruction
+ISP.C256,C256,0201,100n,B.Cu,1.18,-4.42,90,2,0,reconstruction
+ISP.C257,C257,0201,100n,B.Cu,1.85,-4.42,90,2,0,reconstruction
+ISP.C258,C258,0201,100n,B.Cu,2.52,-4.42,90,2,0,reconstruction
+ISP.C259,C259,0201,100n,B.Cu,3.19,-4.42,90,2,0,reconstruction
+ISP.C260,C260,0201,100n,B.Cu,3.86,-4.42,90,2,0,reconstruction
+ISP.C261,C261,0201,100n,B.Cu,-2.17,-3.01,90,2,0,reconstruction
+ISP.C262,C262,0201,100n,B.Cu,-1.5,-3.01,90,2,0,reconstruction
+ISP.C263,C263,0201,100n,B.Cu,-0.83,-3.01,90,2,0,reconstruction
+ISP.C264,C264,0201,100n,B.Cu,-0.16,-3.01,90,2,0,reconstruction
+ISP.C265,C265,0201,100n,B.Cu,0.51,-3.01,90,2,0,reconstruction
+ISP.C266,C266,0201,100n,B.Cu,1.18,-3.01,90,2,0,reconstruction
+ISP.C267,C267,0201,100n,B.Cu,1.85,-3.01,90,2,0,reconstruction
+ISP.C268,C268,0201,100n,B.Cu,2.52,-3.01,90,2,0,reconstruction
+ISP.C269,C269,0201,100n,B.Cu,3.19,-3.01,90,2,0,reconstruction
+ISP.C270,C270,0201,100n,B.Cu,3.86,-3.01,90,2,0,reconstruction
+ISP.C271,C271,0201,100n,B.Cu,-2.17,4.14,90,2,0,reconstruction
+ISP.C272,C272,0201,100n,B.Cu,-1.5,4.14,90,2,0,reconstruction
+ISP.C273,C273,0201,100n,B.Cu,-0.83,4.14,90,2,0,reconstruction
+ISP.C274,C274,0201,100n,B.Cu,-0.16,4.14,90,2,0,reconstruction
+ISP.C275,C275,0201,100n,B.Cu,0.51,4.14,90,2,0,reconstruction
+ISP.C276,C276,0201,100n,B.Cu,1.18,4.14,90,2,0,reconstruction
+ISP.C277,C277,0201,100n,B.Cu,1.85,4.14,90,2,0,reconstruction
+ISP.C278,C278,0201,100n,B.Cu,2.52,4.14,90,2,0,reconstruction
+ISP.C279,C279,0201,100n,B.Cu,3.19,4.14,90,2,0,reconstruction
+ISP.C280,C280,0201,100n,B.Cu,3.86,4.14,90,2,0,reconstruction
+ISP.C281,C281,0201,100n,B.Cu,-2.17,2.81,90,2,0,reconstruction
+ISP.C282,C282,0201,100n,B.Cu,-1.5,2.81,90,2,0,reconstruction
+ISP.C283,C283,0201,100n,B.Cu,-0.83,2.81,90,2,0,reconstruction
+ISP.C284,C284,0201,100n,B.Cu,-0.16,2.81,90,2,0,reconstruction
+ISP.C285,C285,0201,100n,B.Cu,0.51,2.81,90,2,0,reconstruction
+ISP.C286,C286,0201,100n,B.Cu,1.18,2.81,90,2,0,reconstruction
+ISP.C287,C287,0201,100n,B.Cu,1.85,2.81,90,2,0,reconstruction
+ISP.C288,C288,0201,100n,B.Cu,2.52,2.81,90,2,0,reconstruction
+ISP.C289,C289,0201,100n,B.Cu,3.19,2.81,90,2,0,reconstruction
+ISP.C290,C290,0201,100n,B.Cu,3.86,2.81,90,2,0,reconstruction
+ISP.C291,C291,0201,100n,B.Cu,4.11,-1.65,0,2,0,reconstruction
+ISP.C292,C292,0201,100n,B.Cu,4.11,-1.045,0,2,0,reconstruction
+ISP.C293,C293,0201,100n,B.Cu,4.11,-0.44,0,2,0,reconstruction
+ISP.C294,C294,0201,100n,B.Cu,4.11,0.165,0,2,0,reconstruction
+ISP.C295,C295,0201,100n,B.Cu,4.11,0.77,0,2,0,reconstruction
+ISP.C296,C296,0201,100n,B.Cu,4.11,1.375,0,2,0,reconstruction
+ISP.C297,C297,0201,100n,B.Cu,4.11,1.98,0,2,0,reconstruction
+ISP.C298,C298,0201,100n,B.Cu,2.65,-1.65,0,2,0,reconstruction
+ISP.C299,C299,0201,100n,B.Cu,2.65,-1.045,0,2,0,reconstruction
+ISP.C300,C300,0201,100n,B.Cu,2.65,-0.44,0,2,0,reconstruction
+ISP.C301,C301,0201,100n,B.Cu,2.65,0.165,0,2,0,reconstruction
+ISP.C302,C302,0201,100n,B.Cu,2.65,0.77,0,2,0,reconstruction
+ISP.C303,C303,0201,100n,B.Cu,2.65,1.375,0,2,0,reconstruction
+ISP.C304,C304,0201,100n,B.Cu,-1.09,-1.57,90,2,0,reconstruction
+ISP.C305,C305,0201,100n,B.Cu,-0.18,-1.57,90,2,0,reconstruction
+ISP.C306,C306,0201,100n,B.Cu,0.73,-1.57,90,2,0,reconstruction
+ISP.C307,C307,0201,100n,B.Cu,1.64,-1.57,90,2,0,reconstruction
+ISP.C308,C308,0201,100n,B.Cu,-1.09,0.02,90,2,0,reconstruction
+ISP.C309,C309,0201,100n,B.Cu,-0.18,0.02,90,2,0,reconstruction
+ISP.C310,C310,0201,100n,B.Cu,0.73,0.02,90,2,0,reconstruction
+ISP.C311,C311,0201,100n,B.Cu,1.64,0.02,90,2,0,reconstruction
+ISP.C312,C312,0201,100n,B.Cu,-1.09,1.58,90,2,0,reconstruction
+ISP.C313,C313,0201,100n,B.Cu,-0.18,1.58,90,2,0,reconstruction
+ISP.C314,C314,0201,100n,B.Cu,0.73,1.58,90,2,0,reconstruction
+ISP.C315,C315,0201,100n,B.Cu,1.64,1.58,90,2,0,reconstruction
+ISP.C316,C316,0603,4u7,F.Cu,-20.6,8.27,0,2,0,reconstruction
+ISP.C317,C317,0603,4u7,F.Cu,-20.6,9.5,0,2,0,reconstruction
+ISP.C318,C318,0603,4u7,F.Cu,-20.6,10.73,0,2,0,reconstruction
+ISP.C319,C319,0603,4u7,F.Cu,-18.084,8.27,0,2,0,reconstruction
+ISP.C320,C320,0603,4u7,F.Cu,-18.084,9.5,0,2,0,reconstruction
+ISP.C321,C321,0603,4u7,F.Cu,-18.084,10.73,0,2,0,reconstruction
+ISP.C322,C322,0603,4u7,F.Cu,-15.568,8.27,0,2,0,reconstruction
+ISP.C323,C323,0603,4u7,F.Cu,-15.568,9.5,0,2,0,reconstruction
+ISP.C324,C324,0603,4u7,F.Cu,-15.568,10.73,0,2,0,reconstruction
+ISP.C325,C325,0603,4u7,F.Cu,-13.052,8.27,0,2,0,reconstruction
+ISP.C326,C326,0603,4u7,F.Cu,-13.052,9.5,0,2,0,reconstruction
+ISP.C327,C327,0603,4u7,F.Cu,-13.052,10.73,0,2,0,reconstruction
+ISP.C328,C328,0603,4u7,F.Cu,-10.536,8.27,0,2,0,reconstruction
+ISP.C329,C329,0603,4u7,F.Cu,-10.536,9.5,0,2,0,reconstruction
+ISP.C330,C330,0603,4u7,F.Cu,-10.536,10.73,0,2,0,reconstruction
+ISP.C331,C331,0603,4u7,F.Cu,-8.02,8.27,0,2,0,reconstruction
+ISP.C332,C332,0603,4u7,F.Cu,-8.02,9.5,0,2,0,reconstruction
+ISP.C333,C333,0603,4u7,F.Cu,-8.02,10.73,0,2,0,reconstruction
+ISP.C334,C334,0805,10u,F.Cu,-25.23,-16.81,0,2,0,reconstruction
+ISP.C335,C335,0805,10u,F.Cu,-25.23,-15.19,0,2,0,reconstruction
+ISP.C336,C336,0805,10u,F.Cu,-25.23,-13.57,0,2,0,reconstruction
+ISP.C337,C337,0805,10u,F.Cu,-25.23,-11.95,0,2,0,reconstruction
+ISP.C338,C338,0805,10u,F.Cu,-22.36,-16.81,0,2,0,reconstruction
+ISP.C339,C339,0805,10u,F.Cu,-22.36,-15.19,0,2,0,reconstruction
+ISP.C340,C340,0805,10u,F.Cu,-22.36,-13.57,0,2,0,reconstruction
+ISP.C341,C341,0805,10u,F.Cu,-22.36,-11.95,0,2,0,reconstruction
+ISP.C342,C342,0805,10u,F.Cu,-19.49,-16.81,0,2,0,reconstruction
+ISP.C343,C343,0805,10u,F.Cu,-19.49,-15.19,0,2,0,reconstruction
+ISP.C344,C344,0805,10u,F.Cu,-19.49,-13.57,0,2,0,reconstruction
+ISP.C345,C345,0805,10u,F.Cu,-19.49,-11.95,0,2,0,reconstruction
+ISP.C346,C346,0805,10u,F.Cu,-16.62,-16.81,0,2,0,reconstruction
+ISP.C347,C347,0805,10u,F.Cu,-16.62,-15.19,0,2,0,reconstruction
+ISP.C348,C348,0805,10u,F.Cu,-16.62,-13.57,0,2,0,reconstruction
+ISP.C349,C349,0805,10u,F.Cu,-16.62,-11.95,0,2,0,reconstruction
+ISP.R116,R116,0402,22R,F.Cu,-7.9,-15.51,0,2,0,reconstruction
+ISP.R117,R117,0402,22R,F.Cu,-7.9,-17.02,0,2,0,reconstruction
+ISP.R118,R118,0402,22R,F.Cu,-7.9,-18.53,0,2,0,reconstruction
+ISP.R119,R119,0402,22R,F.Cu,-7.9,-20.04,0,2,0,reconstruction
+ISP.U1,U1,A350,A350,F.Cu,0.0,-0.3,0,0,138,boundary only
+Sensor.U1,U1,OV50H,OV50H,F.Cu,0.0,0.0,0,0,27,boundary only
+Sensor.JF,JF1,ZIF,27P,B.Cu,0.0,1.27,180,29,0,reconstruction
+Sensor.C101,C101,0402,1u,F.Cu,-5.84,-8.72,0,2,0,reconstruction
+Sensor.C102,C102,0402,1u,F.Cu,-3.9,-8.72,0,2,0,reconstruction
+Sensor.C103,C103,0402,1u,F.Cu,-1.96,-8.72,0,2,0,reconstruction
+Sensor.C104,C104,0402,1u,F.Cu,-0.02,-8.72,0,2,0,reconstruction
+Sensor.C105,C105,0402,1u,F.Cu,1.92,-8.72,0,2,0,reconstruction
+Sensor.C106,C106,0402,1u,F.Cu,3.86,-8.72,0,2,0,reconstruction
+Sensor.C107,C107,0402,1u,F.Cu,5.8,-8.72,0,2,0,reconstruction
+Sensor.C108,C108,0402,100n,B.Cu,-5.69,5.49,0,2,0,reconstruction
+Sensor.C109,C109,0402,100n,B.Cu,-3.763,5.49,0,2,0,reconstruction
+Sensor.C110,C110,0402,100n,B.Cu,-1.836,5.49,0,2,0,reconstruction
+Sensor.C111,C111,0402,100n,B.Cu,0.091,5.49,0,2,0,reconstruction
+Sensor.C112,C112,0402,100n,B.Cu,2.018,5.49,0,2,0,reconstruction
+Sensor.C113,C113,0402,100n,B.Cu,3.945,5.49,0,2,0,reconstruction
+Sensor.C114,C114,0402,100n,B.Cu,5.872,5.49,0,2,0,reconstruction
+Sensor.C115,C115,0402,100n,F.Cu,-5.84,-7.7,0,2,0,reconstruction
+Sensor.C116,C116,0402,100n,F.Cu,-3.9,-7.7,0,2,0,reconstruction
+Sensor.C117,C117,0402,100n,F.Cu,-1.96,-7.7,0,2,0,reconstruction
+Sensor.C118,C118,0402,100n,F.Cu,-0.02,-7.7,0,2,0,reconstruction
+Sensor.C119,C119,0402,100n,F.Cu,1.92,-7.7,0,2,0,reconstruction
+Sensor.C120,C120,0402,100n,F.Cu,3.86,-7.7,0,2,0,reconstruction
+Sensor.C121,C121,0402,100n,F.Cu,5.8,-7.7,0,2,0,reconstruction
+Sensor.C122,C122,0402,100n,B.Cu,-5.69,6.589,0,2,0,reconstruction
+Sensor.C123,C123,0402,100n,B.Cu,-3.763,6.589,0,2,0,reconstruction
+Sensor.C124,C124,0402,100n,B.Cu,-1.836,6.589,0,2,0,reconstruction
+Sensor.C125,C125,0402,100n,B.Cu,0.091,6.589,0,2,0,reconstruction
+Sensor.C126,C126,0402,100n,B.Cu,2.018,6.589,0,2,0,reconstruction
+Sensor.C127,C127,0402,100n,B.Cu,3.945,6.589,0,2,0,reconstruction
+Sensor.C128,C128,0402,100n,B.Cu,5.872,6.589,0,2,0,reconstruction
+Sensor.C129,C129,0402,1u,F.Cu,-5.84,-6.68,0,2,0,reconstruction
+Sensor.C130,C130,0402,1u,F.Cu,-3.9,-6.68,0,2,0,reconstruction
+Sensor.C131,C131,0402,1u,F.Cu,-1.96,-6.68,0,2,0,reconstruction
+Sensor.C132,C132,0402,1u,F.Cu,-0.02,-6.68,0,2,0,reconstruction
+Sensor.C133,C133,0402,1u,F.Cu,1.92,-6.68,0,2,0,reconstruction
+Sensor.C134,C134,0402,1u,F.Cu,3.86,-6.68,0,2,0,reconstruction
+Sensor.C135,C135,0402,1u,F.Cu,5.8,-6.68,0,2,0,reconstruction
+Sensor.C136,C136,0402,100n,B.Cu,-5.69,7.688,0,2,0,reconstruction
+Sensor.C137,C137,0402,100n,B.Cu,-3.763,7.688,0,2,0,reconstruction
+Sensor.C138,C138,0402,100n,B.Cu,-1.836,7.688,0,2,0,reconstruction
+Sensor.C139,C139,0402,100n,B.Cu,0.091,7.688,0,2,0,reconstruction
+Sensor.C140,C140,0402,100n,B.Cu,2.018,7.688,0,2,0,reconstruction
+Sensor.C141,C141,0402,100n,B.Cu,3.945,7.688,0,2,0,reconstruction
+Sensor.C142,C142,0402,100n,B.Cu,5.872,7.688,0,2,0,reconstruction
+Sensor.C143,C143,0402,100n,B.Cu,-8.88,-5.46,0,2,0,reconstruction
+Sensor.C144,C144,0402,100n,B.Cu,-8.88,-4.46,0,2,0,reconstruction
+Sensor.C145,C145,0402,100n,B.Cu,-8.88,-3.46,0,2,0,reconstruction
+Sensor.C146,C146,0402,100n,B.Cu,-8.88,-2.46,0,2,0,reconstruction
+Sensor.C147,C147,0402,100n,B.Cu,-8.88,-1.46,0,2,0,reconstruction
+Sensor.C148,C148,0402,100n,B.Cu,-8.88,-0.46,0,2,0,reconstruction
+Sensor.C149,C149,0402,100n,B.Cu,-8.88,0.54,0,2,0,reconstruction
+Sensor.C150,C150,0402,100n,B.Cu,-8.88,1.54,0,2,0,reconstruction
+Sensor.C151,C151,0402,100n,B.Cu,-8.88,2.54,0,2,0,reconstruction
+Sensor.C152,C152,0402,100n,B.Cu,-8.88,3.54,0,2,0,reconstruction
+Sensor.C153,C153,0402,100n,B.Cu,-8.88,4.54,0,2,0,reconstruction
+Sensor.C154,C154,0402,100n,B.Cu,-8.88,5.54,0,2,0,reconstruction
+Sensor.C155,C155,0402,100n,B.Cu,8.88,-5.46,0,2,0,reconstruction
+Sensor.C156,C156,0402,100n,B.Cu,8.88,-4.46,0,2,0,reconstruction
+Sensor.C157,C157,0402,100n,B.Cu,8.88,-3.46,0,2,0,reconstruction
+Sensor.C158,C158,0402,100n,B.Cu,8.88,-2.46,0,2,0,reconstruction
+Sensor.C159,C159,0402,100n,B.Cu,8.88,-1.46,0,2,0,reconstruction
+Sensor.C160,C160,0402,100n,B.Cu,8.88,-0.46,0,2,0,reconstruction
+Sensor.C161,C161,0402,100n,B.Cu,8.88,0.54,0,2,0,reconstruction
+Sensor.C162,C162,0402,100n,B.Cu,8.88,1.54,0,2,0,reconstruction
+Sensor.C163,C163,0402,100n,B.Cu,8.88,2.54,0,2,0,reconstruction
+Sensor.C164,C164,0402,100n,B.Cu,8.88,3.54,0,2,0,reconstruction
+Sensor.C165,C165,0402,100n,B.Cu,8.88,4.54,0,2,0,reconstruction
+Sensor.C166,C166,0402,100n,B.Cu,8.88,5.54,0,2,0,reconstruction
+Sensor.TP0,TP0,TP,CAM_1V8,B.Cu,-6.35,-7.21,0,1,0,reconstruction
+Sensor.TP1,TP1,TP,DV_1V2,B.Cu,-4.77,-7.21,0,1,0,reconstruction
+Sensor.TP2,TP2,TP,AV_2V8,B.Cu,-3.19,-7.21,0,1,0,reconstruction
+Sensor.TP3,TP3,TP,STROBE,B.Cu,-1.61,-7.21,0,1,0,reconstruction
+Sensor.TP4,TP4,TP,RST_N,B.Cu,-0.03,-7.21,0,1,0,reconstruction
+Sensor.TP5,TP5,TP,MCLK,B.Cu,1.55,-7.21,0,1,0,reconstruction
+Sensor.TP6,TP6,TP,GND,B.Cu,3.13,-7.21,0,1,0,reconstruction
+Sensor.TP7,TP7,TP,CAM_SCL,B.Cu,4.71,-7.21,0,1,0,reconstruction
+Sensor.TP8,TP8,TP,CAM_SDA,B.Cu,6.29,-7.21,0,1,0,reconstruction

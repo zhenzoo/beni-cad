@@ -1,0 +1,1765 @@
+{
+  "input": "b33ce3964f648b7882e5b8727ee09dcd5165d985128c944be6403ac54975043c",
+  "reference": "0b3aff466891c4a40ced5411cfcacd0ea3e565ace9fc34809110b8be509c8ce4",
+  "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+  "pose_rad": [
+    0.3,
+    0.5
+  ],
+  "entries": {
+    "BayRevision": {
+      "instance": "BayRevision",
+      "record": {
+        "family": "core",
+        "role": "fixed",
+        "job": "Service",
+        "side": 1,
+        "g": 27.216978403612163,
+        "cad_mm3": 23065.235935264547,
+        "raw_mm3": null,
+        "mid_mm": [
+          -50.39440289519099,
+          -0.06803932561412676,
+          -2.8910000993602916
+        ],
+        "rad2_mm2": 503.253006040067,
+        "bound": [
+          -73.41,
+          -31.12,
+          -39.09,
+          -35.14,
+          31.12,
+          35.13
+        ]
+      },
+      "replaced": [
+        "Battery_Bay_Housing"
+      ]
+    },
+    "BayGuard": {
+      "instance": "BayGuard",
+      "record": {
+        "family": "core",
+        "role": "guard",
+        "job": "Service",
+        "side": 1,
+        "g": 0.4121900462954584,
+        "cad_mm3": 152.66298010942901,
+        "raw_mm3": null,
+        "mid_mm": [
+          -41.47843302548427,
+          -2.9999999999999996,
+          19.196698138378103
+        ],
+        "rad2_mm2": 8.431755804952315,
+        "bound": [
+          -42.17,
+          -14.9,
+          13.78,
+          -40.74,
+          8.9,
+          22.89
+        ]
+      },
+      "replaced": []
+    },
+    "BayScrew1": {
+      "instance": "BayScrew1",
+      "record": {
+        "family": "core",
+        "role": "support_screws",
+        "job": "Service",
+        "side": 1,
+        "g": 0.1828261684756578,
+        "cad_mm3": 23.28995776759972,
+        "raw_mm3": null,
+        "mid_mm": [
+          -39.49934630467858,
+          -12.450000000000001,
+          15.100000000000005
+        ],
+        "rad2_mm2": 3.8935288010218296,
+        "bound": [
+          -41.993,
+          -14.35,
+          13.2,
+          -35.993,
+          -10.55,
+          17.0
+        ]
+      },
+      "replaced": []
+    },
+    "BayScrew2": {
+      "instance": "BayScrew2",
+      "record": {
+        "family": "core",
+        "role": "guard_screws",
+        "job": "Service",
+        "side": 1,
+        "g": 0.18282616847565775,
+        "cad_mm3": 23.289957767599713,
+        "raw_mm3": null,
+        "mid_mm": [
+          -39.62934630467858,
+          -12.449999999999998,
+          20.500000000000004
+        ],
+        "rad2_mm2": 3.893528801022768,
+        "bound": [
+          -42.123,
+          -14.35,
+          18.6,
+          -36.123,
+          -10.55,
+          22.4
+        ]
+      },
+      "replaced": []
+    },
+    "BayScrew3": {
+      "instance": "BayScrew3",
+      "record": {
+        "family": "core",
+        "role": "support_screws",
+        "job": "Service",
+        "side": 1,
+        "g": 0.18282616847565775,
+        "cad_mm3": 23.289957767599713,
+        "raw_mm3": null,
+        "mid_mm": [
+          -39.49934630467858,
+          6.449999999999999,
+          15.1
+        ],
+        "rad2_mm2": 3.8935288010218305,
+        "bound": [
+          -41.993,
+          4.55,
+          13.2,
+          -35.993,
+          8.35,
+          17.0
+        ]
+      },
+      "replaced": []
+    },
+    "BayScrew4": {
+      "instance": "BayScrew4",
+      "record": {
+        "family": "core",
+        "role": "guard_screws",
+        "job": "Service",
+        "side": 1,
+        "g": 0.18282616847565777,
+        "cad_mm3": 23.289957767599716,
+        "raw_mm3": null,
+        "mid_mm": [
+          -39.62934630467857,
+          6.45,
+          20.5
+        ],
+        "rad2_mm2": 3.893528801022767,
+        "bound": [
+          -42.123,
+          4.55,
+          18.6,
+          -36.123,
+          8.35,
+          22.4
+        ]
+      },
+      "replaced": []
+    },
+    "ServiceBoard": {
+      "instance": "ServiceBoard",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.3381793813554274,
+        "cad_mm3": 183.79314204099316,
+        "raw_mm3": null,
+        "mid_mm": [
+          -34.819999999999986,
+          0.4749204511143962,
+          17.8
+        ],
+        "rad2_mm2": 10.18732410096836,
+        "bound": [
+          -35.14,
+          -15.3,
+          12.35,
+          -34.5,
+          15.3,
+          23.25
+        ]
+      },
+      "replaced": []
+    },
+    "ShieldLands": {
+      "instance": "ShieldLands",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.0019316331361822483,
+        "cad_mm3": 0.21558405537748304,
+        "raw_mm3": null,
+        "mid_mm": [
+          -34.80958823529413,
+          -2.9999999999999973,
+          17.799999999999997
+        ],
+        "rad2_mm2": 4.848024918586675,
+        "bound": [
+          -35.173,
+          -6.075,
+          15.1,
+          -34.465,
+          0.075,
+          20.5
+        ]
+      },
+      "replaced": []
+    },
+    "ServiceLiner": {
+      "instance": "ServiceLiner",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.02273855156775426,
+        "cad_mm3": 16.47721128098135,
+        "raw_mm3": null,
+        "mid_mm": [
+          -34.47000000000001,
+          0.6323039050325,
+          17.8
+        ],
+        "rad2_mm2": 10.38196277672146,
+        "bound": [
+          -34.5,
+          -15.3,
+          12.35,
+          -34.44,
+          15.3,
+          23.25
+        ]
+      },
+      "replaced": []
+    },
+    "ServiceClamp": {
+      "instance": "ServiceClamp",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 1.7861699980076746,
+        "cad_mm3": 227.537579364035,
+        "raw_mm3": null,
+        "mid_mm": [
+          -36.22981737519818,
+          -1.9478619040031433,
+          17.799999999999986
+        ],
+        "rad2_mm2": 12.760876143641676,
+        "bound": [
+          -40.35,
+          -15.3,
+          12.35,
+          -34.2,
+          15.3,
+          23.25
+        ]
+      },
+      "replaced": []
+    },
+    "ServiceShell": {
+      "instance": "ServiceShell",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.21854451402864516,
+        "cad_mm3": 27.84006548135607,
+        "raw_mm3": null,
+        "mid_mm": [
+          -39.465,
+          -3.000000000000002,
+          17.80000000000001
+        ],
+        "rad2_mm2": 3.278233045629097,
+        "bound": [
+          -41.69,
+          -7.47,
+          16.22,
+          -37.24,
+          1.47,
+          19.38
+        ]
+      },
+      "replaced": []
+    },
+    "ServiceBody": {
+      "instance": "ServiceBody",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.3691608470661569,
+        "cad_mm3": 219.73859944414102,
+        "raw_mm3": null,
+        "mid_mm": [
+          -37.32320097012591,
+          -3.0000000000000013,
+          17.799999999999997
+        ],
+        "rad2_mm2": 4.921729583286851,
+        "bound": [
+          -41.13,
+          -8.7,
+          15.0,
+          -34.84,
+          2.7,
+          20.6
+        ]
+      },
+      "replaced": []
+    },
+    "ServiceAnchors": {
+      "instance": "ServiceAnchors",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.004215449999999997,
+        "cad_mm3": 0.5369999999999997,
+        "raw_mm3": null,
+        "mid_mm": [
+          -34.73750000000002,
+          -3.0000000000000018,
+          17.799999999999997
+        ],
+        "rad2_mm2": 4.69675208333327,
+        "bound": [
+          -35.185,
+          -5.65,
+          15.5,
+          -34.29,
+          -0.35,
+          20.1
+        ]
+      },
+      "replaced": []
+    },
+    "ServiceTongue": {
+      "instance": "ServiceTongue",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.005539430399999459,
+        "cad_mm3": 0.6182399999999395,
+        "raw_mm3": null,
+        "mid_mm": [
+          -39.07999999999996,
+          -2.999999999999996,
+          17.79999999999999
+        ],
+        "rad2_mm2": 1.2391916666663676,
+        "bound": [
+          -40.92,
+          -5.85,
+          17.45,
+          -37.24,
+          -0.15,
+          18.15
+        ]
+      },
+      "replaced": []
+    },
+    "ServiceFeet": {
+      "instance": "ServiceFeet",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.00030105600000015516,
+        "cad_mm3": 0.03360000000001731,
+        "raw_mm3": null,
+        "mid_mm": [
+          -35.17999999999997,
+          -2.9999999999999964,
+          17.8
+        ],
+        "rad2_mm2": 0.7633416666669249,
+        "bound": [
+          -35.185,
+          -5.85,
+          16.6,
+          -35.175,
+          -0.15,
+          19.0
+        ]
+      },
+      "replaced": []
+    },
+    "ServicePads": {
+      "instance": "ServicePads",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.002032127999999799,
+        "cad_mm3": 0.22679999999997752,
+        "raw_mm3": null,
+        "mid_mm": [
+          -35.157500000000034,
+          -3.0000000000000027,
+          17.800000000000015
+        ],
+        "rad2_mm2": 0.7901020833332464,
+        "bound": [
+          -35.175,
+          -5.9,
+          16.5,
+          -35.14,
+          -0.1,
+          19.1
+        ]
+      },
+      "replaced": []
+    },
+    "UpperTail": {
+      "instance": "UpperTail",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.013763903999999931,
+        "cad_mm3": 9.175935999999954,
+        "raw_mm3": null,
+        "mid_mm": [
+          -35.24000000000001,
+          13.921588921282801,
+          26.96
+        ],
+        "rad2_mm2": 15.68754166666626,
+        "bound": [
+          -35.295,
+          9.06,
+          20.1,
+          -35.185,
+          17.92,
+          33.82
+        ]
+      },
+      "replaced": []
+    },
+    "UpperTracks": {
+      "instance": "UpperTracks",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.00597445632000017,
+        "cad_mm3": 0.6667920000000189,
+        "raw_mm3": null,
+        "mid_mm": [
+          -35.176000000000016,
+          13.921588921282808,
+          26.96000000000002
+        ],
+        "rad2_mm2": 15.686560333333984,
+        "bound": [
+          -35.185,
+          9.475,
+          20.1,
+          -35.167,
+          17.505,
+          33.82
+        ]
+      },
+      "replaced": []
+    },
+    "UpperFeet": {
+      "instance": "UpperFeet",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.0012227604480000442,
+        "cad_mm3": 0.13646880000000491,
+        "raw_mm3": null,
+        "mid_mm": [
+          -35.149,
+          12.100000000000001,
+          21.22000000000001
+        ],
+        "rad2_mm2": 0.4563269999999945,
+        "bound": [
+          -35.158,
+          9.46,
+          20.05,
+          -35.14,
+          14.74,
+          22.39
+        ]
+      },
+      "replaced": []
+    },
+    "UpperWets": {
+      "instance": "UpperWets",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.0003665586960000156,
+        "cad_mm3": 0.04966920000000212,
+        "raw_mm3": null,
+        "mid_mm": [
+          -35.1625,
+          12.1,
+          21.224999999999987
+        ],
+        "rad2_mm2": 0.399681750000242,
+        "bound": [
+          -35.167,
+          9.48,
+          20.13,
+          -35.158,
+          14.72,
+          22.32
+        ]
+      },
+      "replaced": []
+    },
+    "UpperFilm": {
+      "instance": "UpperFilm",
+      "record": {
+        "family": "core",
+        "role": "tray",
+        "job": "Service",
+        "side": 1,
+        "g": 0.0021472128000000813,
+        "cad_mm3": 1.4314752000000543,
+        "raw_mm3": null,
+        "mid_mm": [
+          -35.15350000000001,
+          14.137178899082569,
+          26.86
+        ],
+        "rad2_mm2": 6.336594083333428,
+        "bound": [
+          -35.167,
+          9.06,
+          22.5,
+          -35.14,
+          17.92,
+          31.22
+        ]
+      },
+      "replaced": []
+    },
+    "SeatBond": {
+      "instance": "SeatBond",
+      "record": {
+        "family": "core",
+        "role": "fixed",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.0036990293036505426,
+        "cad_mm3": 3.0073408972768636,
+        "raw_mm3": null,
+        "mid_mm": [
+          54.97499999999993,
+          -3.4758332284006676e-16,
+          68.74999999999994
+        ],
+        "rad2_mm2": 26.819242715607377,
+        "bound": [
+          54.93,
+          -9.08,
+          61.97,
+          55.02,
+          9.08,
+          75.53
+        ]
+      },
+      "replaced": []
+    },
+    "GuardFrame": {
+      "instance": "GuardFrame",
+      "record": {
+        "family": "core",
+        "role": "fixed",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.0956334405334001,
+        "cad_mm3": 35.419792790148186,
+        "raw_mm3": null,
+        "mid_mm": [
+          55.550000000000054,
+          -1.6835643872171534e-15,
+          68.75000000000009
+        ],
+        "rad2_mm2": 26.912201048917556,
+        "bound": [
+          55.02,
+          -9.08,
+          61.97,
+          56.08,
+          9.08,
+          75.53
+        ]
+      },
+      "replaced": []
+    },
+    "ChangeSeal": {
+      "instance": "ChangeSeal",
+      "record": {
+        "family": "core",
+        "role": "lift",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.004110032559611618,
+        "cad_mm3": 3.341489885863104,
+        "raw_mm3": null,
+        "mid_mm": [
+          56.129999999999946,
+          -1.5067802401165648e-15,
+          68.74999999999993
+        ],
+        "rad2_mm2": 26.819401048940378,
+        "bound": [
+          56.08,
+          -9.08,
+          61.97,
+          56.18,
+          9.08,
+          75.53
+        ]
+      },
+      "replaced": []
+    },
+    "ChangeGlass": {
+      "instance": "ChangeGlass",
+      "record": {
+        "family": "core",
+        "role": "lift",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.18382089530600115,
+        "cad_mm3": 73.52835812240046,
+        "raw_mm3": null,
+        "mid_mm": [
+          56.33,
+          1.8787172326319812e-16,
+          68.74999999999999
+        ],
+        "rad2_mm2": 15.201893375545644,
+        "bound": [
+          56.18,
+          -9.08,
+          61.97,
+          56.48,
+          9.08,
+          75.53
+        ]
+      },
+      "replaced": []
+    },
+    "PrimeTie1": {
+      "instance": "PrimeTie1",
+      "record": {
+        "family": "core",
+        "role": "screw",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.13954175729098173,
+        "cad_mm3": 17.776020037067738,
+        "raw_mm3": null,
+        "mid_mm": [
+          42.71877282225047,
+          -10.20373027259684,
+          68.89921090387375
+        ],
+        "rad2_mm2": 3.9559935685401366,
+        "bound": [
+          40.26,
+          -11.658730273,
+          67.444210904,
+          46.57,
+          -8.748730273,
+          70.354210904
+        ]
+      },
+      "replaced": []
+    },
+    "PrimeTie2": {
+      "instance": "PrimeTie2",
+      "record": {
+        "family": "core",
+        "role": "screw",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.13954175729098173,
+        "cad_mm3": 17.776020037067738,
+        "raw_mm3": null,
+        "mid_mm": [
+          42.71877282225044,
+          9.721664275466276,
+          68.76147776183642
+        ],
+        "rad2_mm2": 3.9559935685458667,
+        "bound": [
+          40.26,
+          8.266664275,
+          67.306477762,
+          46.57,
+          11.176664275,
+          70.216477762
+        ]
+      },
+      "replaced": []
+    },
+    "CameraSeatFilm": {
+      "instance": "CameraSeatFilm",
+      "record": {
+        "family": "core",
+        "role": "fixed",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.002856671072432043,
+        "cad_mm3": 2.3224968068553196,
+        "raw_mm3": null,
+        "mid_mm": [
+          50.88000000000001,
+          2.2945437438152427e-15,
+          68.75
+        ],
+        "rad2_mm2": 8.503769138029021,
+        "bound": [
+          50.83,
+          -8.955,
+          63.65,
+          50.93,
+          8.955,
+          73.85
+        ]
+      },
+      "replaced": []
+    },
+    "CameraLug": {
+      "instance": "CameraLug",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 1.2886778387368611,
+        "cad_mm3": 477.2880884210596,
+        "raw_mm3": null,
+        "mid_mm": [
+          42.80999999999999,
+          -0.2842732573678226,
+          68.71944710047963
+        ],
+        "rad2_mm2": 26.410537210482495,
+        "bound": [
+          41.57,
+          -12.086083214,
+          60.841822095,
+          44.05,
+          11.581061693,
+          76.658177905
+        ]
+      },
+      "replaced": [
+        "Head_Prime_Carrier",
+        "Head_Prime_M14_1",
+        "Head_Prime_M14_2",
+        "Head_Prime_M14_3",
+        "Head_Prime_M14_4"
+      ]
+    },
+    "CameraRegister": {
+      "instance": "CameraRegister",
+      "record": {
+        "family": "core",
+        "role": "fixed",
+        "job": "Camera",
+        "side": 1,
+        "g": 2.2082361534491763,
+        "cad_mm3": 817.8652420182135,
+        "raw_mm3": null,
+        "mid_mm": [
+          45.88930874927804,
+          0.0023218050889730166,
+          68.74930886097016
+        ],
+        "rad2_mm2": 26.547565886219203,
+        "bound": [
+          41.92,
+          -12.128,
+          60.841822095,
+          50.83,
+          12.128,
+          76.658177905
+        ]
+      },
+      "replaced": []
+    },
+    "CameraCore": {
+      "instance": "CameraCore",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.32585047717470583,
+        "cad_mm3": 177.09265063842707,
+        "raw_mm3": null,
+        "mid_mm": [
+          39.88000000000002,
+          -5.977894605749549e-17,
+          68.75000000000001
+        ],
+        "rad2_mm2": 20.875652272575213,
+        "bound": [
+          39.53,
+          -8.0,
+          60.841822095,
+          40.23,
+          8.0,
+          76.658177905
+        ]
+      },
+      "replaced": [
+        "PCB_Sensor_Core",
+        "PCB_Sensor_Vias",
+        "PCB_Sensor_Copper_01",
+        "PCB_Sensor_Copper_02",
+        "PCB_Sensor_Copper_03",
+        "PCB_Sensor_Copper_04",
+        "PCB_Sensor_Copper_05",
+        "PCB_Sensor_Copper_06",
+        "PCB_Sensor_Copper_07",
+        "PCB_Sensor_Copper_08",
+        "PCB_Sensor_Mask_F",
+        "PCB_Sensor_Mask_B",
+        "PCB_Sensor_Lands_F",
+        "PCB_Sensor_Lands_B",
+        "PCB_Sensor_Set_B_joint_Wet",
+        "PCB_Sensor_Set_B_term_Term",
+        "PCB_Sensor_Set_F_joint_Wet",
+        "PCB_Sensor_Set_F_C_Case",
+        "PCB_Sensor_Set_F_C_Cap",
+        "PCB_Sensor_Set_B_C_Case",
+        "PCB_Sensor_Set_B_C_Cap",
+        "PCB_Sensor_JF_Case",
+        "PCB_Sensor_JF_Latch",
+        "PCB_Sensor_JF_Fingers"
+      ]
+    },
+    "MinusSeat": {
+      "instance": "MinusSeat",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.03706559999999992,
+        "cad_mm3": 13.72799999999997,
+        "raw_mm3": null,
+        "mid_mm": [
+          40.92000000000001,
+          -7.520000000000001,
+          68.75000000000001
+        ],
+        "rad2_mm2": 10.22416666666523,
+        "bound": [
+          40.27,
+          -8.0,
+          63.25,
+          41.57,
+          -7.04,
+          74.25
+        ]
+      },
+      "replaced": []
+    },
+    "MinusTape": {
+      "instance": "MinusTape",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.0005195519999999888,
+        "cad_mm3": 0.4223999999999909,
+        "raw_mm3": null,
+        "mid_mm": [
+          40.25000000000001,
+          -7.5200000000000005,
+          68.75000000000003
+        ],
+        "rad2_mm2": 10.08346666666276,
+        "bound": [
+          40.23,
+          -8.0,
+          63.25,
+          40.27,
+          -7.04,
+          74.25
+        ]
+      },
+      "replaced": []
+    },
+    "PlusSeat": {
+      "instance": "PlusSeat",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.03706559999999992,
+        "cad_mm3": 13.72799999999997,
+        "raw_mm3": null,
+        "mid_mm": [
+          40.92000000000001,
+          7.520000000000001,
+          68.75000000000001
+        ],
+        "rad2_mm2": 10.22416666666523,
+        "bound": [
+          40.27,
+          7.04,
+          63.25,
+          41.57,
+          8.0,
+          74.25
+        ]
+      },
+      "replaced": []
+    },
+    "PlusTape": {
+      "instance": "PlusTape",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.0005195519999999888,
+        "cad_mm3": 0.4223999999999909,
+        "raw_mm3": null,
+        "mid_mm": [
+          40.25000000000001,
+          7.5200000000000005,
+          68.75000000000003
+        ],
+        "rad2_mm2": 10.08346666666276,
+        "bound": [
+          40.23,
+          7.04,
+          63.25,
+          40.27,
+          8.0,
+          74.25
+        ]
+      },
+      "replaced": []
+    },
+    "CamAttach": {
+      "instance": "CamAttach",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.02624877542151285,
+        "cad_mm3": 3.556744637061362,
+        "raw_mm3": null,
+        "mid_mm": [
+          40.25000000000001,
+          -4.43982068524572e-17,
+          68.75
+        ],
+        "rad2_mm2": 5.712248017911797,
+        "bound": [
+          40.23,
+          -5.37,
+          64.61,
+          40.27,
+          5.37,
+          72.89
+        ]
+      },
+      "replaced": []
+    },
+    "CamDieFoot": {
+      "instance": "CamDieFoot",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.033461853545469614,
+        "cad_mm3": 3.7345818689140193,
+        "raw_mm3": null,
+        "mid_mm": [
+          40.29099999999999,
+          -2.976637083671429e-17,
+          68.75
+        ],
+        "rad2_mm2": 5.712261684580815,
+        "bound": [
+          40.27,
+          -5.37,
+          64.61,
+          40.312,
+          5.37,
+          72.89
+        ]
+      },
+      "replaced": [
+        "PCB_Sensor_U1_DiePad"
+      ]
+    },
+    "CamPackage": {
+      "instance": "CamPackage",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.022129449655434855,
+        "cad_mm3": 13.172291461568367,
+        "raw_mm3": null,
+        "mid_mm": [
+          40.38300000000001,
+          -1.6012976258711327e-17,
+          68.75000000000001
+        ],
+        "rad2_mm2": 5.9931220412100705,
+        "bound": [
+          40.312,
+          -5.47,
+          64.51,
+          40.454,
+          5.47,
+          72.99
+        ]
+      },
+      "replaced": [
+        "PCB_Sensor_U1_Case"
+      ]
+    },
+    "CamPixel": {
+      "instance": "CamPixel",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.0011410257749554615,
+        "cad_mm3": 0.5851414230540829,
+        "raw_mm3": null,
+        "mid_mm": [
+          40.458,
+          7.794067302126986e-17,
+          68.75
+        ],
+        "rad2_mm2": 4.600541830586446,
+        "bound": [
+          40.454,
+          -4.92206,
+          65.03452,
+          40.462,
+          4.92206,
+          72.46548
+        ]
+      },
+      "replaced": [
+        "PCB_Sensor_U1_Pixel"
+      ]
+    },
+    "CameraTail": {
+      "instance": "CameraTail",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.0515452057465925,
+        "cad_mm3": 34.363470497728336,
+        "raw_mm3": null,
+        "mid_mm": [
+          28.032433526544917,
+          -1.1546319456101628e-14,
+          67.54490531529694
+        ],
+        "rad2_mm2": 74.15479337204235,
+        "bound": [
+          13.58,
+          -4.775,
+          63.5575,
+          39.43,
+          4.775,
+          72.4325
+        ]
+      },
+      "replaced": [
+        "Head_Flex_Image",
+        "Head_Flex_Image_Lanes",
+        "Head_Flex_Image_Seal"
+      ]
+    },
+    "CameraBond": {
+      "instance": "CameraBond",
+      "record": {
+        "family": "core",
+        "role": "camera",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.0026282025000000397,
+        "cad_mm3": 2.136750000000032,
+        "raw_mm3": null,
+        "mid_mm": [
+          39.480000000000004,
+          1.8774063592822302e-17,
+          67.74500000000002
+        ],
+        "rad2_mm2": 0.4455083333317683,
+        "bound": [
+          39.43,
+          -4.625,
+          66.59,
+          39.53,
+          4.625,
+          68.9
+        ]
+      },
+      "replaced": []
+    },
+    "CameraBTB": {
+      "instance": "CameraBTB",
+      "record": {
+        "family": "core",
+        "role": "fixed",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.02224901280000001,
+        "cad_mm3": 13.243460000000006,
+        "raw_mm3": null,
+        "mid_mm": [
+          15.479999999999993,
+          1.3931095346001748e-16,
+          71.70374999999997
+        ],
+        "rad2_mm2": 0.6683952652426284,
+        "bound": [
+          14.31,
+          -3.955,
+          71.08,
+          16.65,
+          3.955,
+          72.3275
+        ]
+      },
+      "replaced": [
+        "PCB_ISP_JF_Case",
+        "PCB_ISP_JF_Fingers",
+        "PCB_ISP_JF_Latch"
+      ]
+    },
+    "CameraContacts": {
+      "instance": "CameraContacts",
+      "record": {
+        "family": "core",
+        "role": "fixed",
+        "job": "Camera",
+        "side": 1,
+        "g": 0.01654284800000002,
+        "cad_mm3": 1.8463000000000023,
+        "raw_mm3": null,
+        "mid_mm": [
+          15.480000000000008,
+          1.503308000629848e-17,
+          71.70375
+        ],
+        "rad2_mm2": 0.41579635416716804,
+        "bound": [
+          14.825,
+          -2.924,
+          71.08,
+          16.135,
+          2.924,
+          72.3275
+        ]
+      },
+      "replaced": []
+    },
+    "Knee_Sun_Left": {
+      "instance": "RevSun_Left",
+      "record": {
+        "family": "sun",
+        "role": "knee_motor",
+        "job": "Reducer",
+        "side": 1,
+        "g": 1.0043688973656606,
+        "cad_mm3": 127.94508246696314,
+        "raw_mm3": null,
+        "mid_mm": [
+          -4.3839656616219537e-08,
+          37.959999999999916,
+          -1.3561194390593948e-08
+        ],
+        "rad2_mm2": 9.353359046194324,
+        "bound": [
+          -3.8500001,
+          34.5099999,
+          -3.8500001,
+          3.8500001,
+          41.4100001,
+          3.8500001
+        ]
+      },
+      "replaced": [
+        "Knee_Sun_Left"
+      ]
+    },
+    "Knee_Sun_Right": {
+      "instance": "RevSun_Right",
+      "record": {
+        "family": "sun",
+        "role": "knee_motor",
+        "job": "Reducer",
+        "side": -1,
+        "g": 1.0043688973656606,
+        "cad_mm3": 127.94508246696316,
+        "raw_mm3": null,
+        "mid_mm": [
+          -4.383965658617424e-08,
+          -37.95999999999991,
+          -1.3561194389834679e-08
+        ],
+        "rad2_mm2": 9.353359046194322,
+        "bound": [
+          -3.8500001,
+          -41.4100001,
+          -3.8500001,
+          3.8500001,
+          -34.5099999,
+          3.8500001
+        ]
+      },
+      "replaced": [
+        "Knee_Sun_Right"
+      ]
+    },
+    "Knee_Annulus_Left": {
+      "instance": "RevAnnulus_Left",
+      "record": {
+        "family": "arm",
+        "role": "thigh",
+        "job": "Reducer",
+        "side": 1,
+        "g": 14.938494687116648,
+        "cad_mm3": 1902.9929537728215,
+        "raw_mm3": null,
+        "mid_mm": [
+          5.12831783448719e-10,
+          39.668966696349074,
+          -5.778868529038799e-10
+        ],
+        "rad2_mm2": 199.80272121187315,
+        "bound": [
+          -15.3620001,
+          33.62,
+          -15.3620001,
+          15.3620001,
+          43.7200001,
+          15.3620001
+        ]
+      },
+      "replaced": [
+        "Knee_Annulus_Left"
+      ]
+    },
+    "Knee_Annulus_Right": {
+      "instance": "RevAnnulus_Right",
+      "record": {
+        "family": "arm",
+        "role": "thigh",
+        "job": "Reducer",
+        "side": -1,
+        "g": 14.938494687116648,
+        "cad_mm3": 1902.9929537728215,
+        "raw_mm3": null,
+        "mid_mm": [
+          5.128318730603259e-10,
+          -39.668966696349074,
+          -5.778868529038799e-10
+        ],
+        "rad2_mm2": 199.80272121187315,
+        "bound": [
+          -15.3620001,
+          -43.7200001,
+          -15.3620001,
+          15.3620001,
+          -33.62,
+          15.3620001
+        ]
+      },
+      "replaced": [
+        "Knee_Annulus_Right"
+      ]
+    },
+    "Knee_Planet1_Left": {
+      "instance": "RevPlanet1_Left",
+      "record": {
+        "family": "planet1",
+        "role": "planet1",
+        "job": "Reducer",
+        "side": 1,
+        "g": 2.542444956598436,
+        "cad_mm3": 323.87833842018296,
+        "raw_mm3": null,
+        "mid_mm": [
+          8.359194282977402,
+          37.277095412940135,
+          2.585801792471082
+        ],
+        "rad2_mm2": 12.32473603494454,
+        "bound": [
+          2.75919418,
+          34.5099999,
+          -3.000728035,
+          13.95919438,
+          41.4100001,
+          8.172331652
+        ]
+      },
+      "replaced": [
+        "Knee_Planet1_Left"
+      ]
+    },
+    "Knee_Planet1_Right": {
+      "instance": "RevPlanet1_Right",
+      "record": {
+        "family": "planet1",
+        "role": "planet1",
+        "job": "Reducer",
+        "side": -1,
+        "g": 2.542444956598435,
+        "cad_mm3": 323.87833842018284,
+        "raw_mm3": null,
+        "mid_mm": [
+          8.359194282977402,
+          -37.277095412940156,
+          2.585801792471082
+        ],
+        "rad2_mm2": 12.324736034944536,
+        "bound": [
+          2.75919418,
+          -41.4100001,
+          -3.000728035,
+          13.95919438,
+          -34.5099999,
+          8.172331652
+        ]
+      },
+      "replaced": [
+        "Knee_Planet1_Right"
+      ]
+    },
+    "Knee_Planet2_Left": {
+      "instance": "RevPlanet2_Left",
+      "record": {
+        "family": "planet2",
+        "role": "planet2",
+        "job": "Reducer",
+        "side": 1,
+        "g": 2.5424449565984357,
+        "cad_mm3": 323.8783384201829,
+        "raw_mm3": null,
+        "mid_mm": [
+          -2.585801803088131,
+          37.27709541294015,
+          8.359194295109972
+        ],
+        "rad2_mm2": 12.32473603494455,
+        "bound": [
+          -8.172331652,
+          34.5099999,
+          2.75919418,
+          3.000728035,
+          41.4100001,
+          13.95919438
+        ]
+      },
+      "replaced": [
+        "Knee_Planet2_Left"
+      ]
+    },
+    "Knee_Planet2_Right": {
+      "instance": "RevPlanet2_Right",
+      "record": {
+        "family": "planet2",
+        "role": "planet2",
+        "job": "Reducer",
+        "side": -1,
+        "g": 2.5424449565984357,
+        "cad_mm3": 323.8783384201829,
+        "raw_mm3": null,
+        "mid_mm": [
+          -2.585801803088131,
+          -37.27709541294015,
+          8.359194295109972
+        ],
+        "rad2_mm2": 12.32473603494455,
+        "bound": [
+          -8.172331652,
+          -41.4100001,
+          2.75919418,
+          3.000728035,
+          -34.5099999,
+          13.95919438
+        ]
+      },
+      "replaced": [
+        "Knee_Planet2_Right"
+      ]
+    },
+    "Knee_Planet3_Left": {
+      "instance": "RevPlanet3_Left",
+      "record": {
+        "family": "planet3",
+        "role": "planet3",
+        "job": "Reducer",
+        "side": 1,
+        "g": 2.542444956598436,
+        "cad_mm3": 323.87833842018296,
+        "raw_mm3": null,
+        "mid_mm": [
+          -8.359194291981623,
+          37.27709541294015,
+          -2.585801818903768
+        ],
+        "rad2_mm2": 12.32473603494454,
+        "bound": [
+          -13.95919438,
+          34.5099999,
+          -8.172331652,
+          -2.75919418,
+          41.4100001,
+          3.000728035
+        ]
+      },
+      "replaced": [
+        "Knee_Planet3_Left"
+      ]
+    },
+    "Knee_Planet3_Right": {
+      "instance": "RevPlanet3_Right",
+      "record": {
+        "family": "planet3",
+        "role": "planet3",
+        "job": "Reducer",
+        "side": -1,
+        "g": 2.542444956598436,
+        "cad_mm3": 323.87833842018296,
+        "raw_mm3": null,
+        "mid_mm": [
+          -8.359194291981623,
+          -37.27709541294015,
+          -2.585801818903768
+        ],
+        "rad2_mm2": 12.32473603494454,
+        "bound": [
+          -13.95919438,
+          -41.4100001,
+          -8.172331652,
+          -2.75919418,
+          -34.5099999,
+          3.000728035
+        ]
+      },
+      "replaced": [
+        "Knee_Planet3_Right"
+      ]
+    },
+    "Knee_Planet4_Left": {
+      "instance": "RevPlanet4_Left",
+      "record": {
+        "family": "planet4",
+        "role": "planet4",
+        "job": "Reducer",
+        "side": 1,
+        "g": 2.5424449565984375,
+        "cad_mm3": 323.8783384201831,
+        "raw_mm3": null,
+        "mid_mm": [
+          2.585801824102357,
+          37.27709541294017,
+          -8.359194276720705
+        ],
+        "rad2_mm2": 12.324736034944543,
+        "bound": [
+          -3.000728035,
+          34.5099999,
+          -13.95919438,
+          8.172331652,
+          41.4100001,
+          -2.75919418
+        ]
+      },
+      "replaced": [
+        "Knee_Planet4_Left"
+      ]
+    },
+    "Knee_Planet4_Right": {
+      "instance": "RevPlanet4_Right",
+      "record": {
+        "family": "planet4",
+        "role": "planet4",
+        "job": "Reducer",
+        "side": -1,
+        "g": 2.5424449565984375,
+        "cad_mm3": 323.8783384201831,
+        "raw_mm3": null,
+        "mid_mm": [
+          2.585801824102357,
+          -37.27709541294017,
+          -8.359194276720705
+        ],
+        "rad2_mm2": 12.324736034944543,
+        "bound": [
+          -3.000728035,
+          -41.4100001,
+          -13.95919438,
+          8.172331652,
+          -34.5099999,
+          -2.75919418
+        ]
+      },
+      "replaced": [
+        "Knee_Planet4_Right"
+      ]
+    },
+    "RevCowl_Left": {
+      "instance": "RevCowl_Left",
+      "record": {
+        "family": "core",
+        "role": "base",
+        "job": "HipLimit",
+        "side": 1,
+        "g": 3.612205200688875,
+        "cad_mm3": 3061.19084804142,
+        "raw_mm3": null,
+        "mid_mm": [
+          0.04241694513175277,
+          44.30524979889474,
+          6.6007184952568e-16
+        ],
+        "rad2_mm2": 671.6642034520889,
+        "bound": [
+          -29.47,
+          43.05,
+          -29.47,
+          29.47,
+          45.56,
+          29.4700001
+        ]
+      },
+      "replaced": [
+        "Hip_Dust_Cowl_Left"
+      ]
+    },
+    "RevCowl_Right": {
+      "instance": "RevCowl_Right",
+      "record": {
+        "family": "core",
+        "role": "base",
+        "job": "HipLimit",
+        "side": -1,
+        "g": 3.612205200688875,
+        "cad_mm3": 3061.19084804142,
+        "raw_mm3": null,
+        "mid_mm": [
+          0.04241694513175277,
+          -44.30524979889474,
+          6.6007184952568e-16
+        ],
+        "rad2_mm2": 671.6642034520889,
+        "bound": [
+          -29.47,
+          -45.56,
+          -29.47,
+          29.47,
+          -43.05,
+          29.4700001
+        ]
+      },
+      "replaced": [
+        "Hip_Dust_Cowl_Right"
+      ]
+    },
+    "RevDriver_Left": {
+      "instance": "RevDriver_Left",
+      "record": {
+        "family": "arm",
+        "role": "thigh",
+        "job": "HipLimit",
+        "side": 1,
+        "g": 18.435990643339053,
+        "cad_mm3": 6828.144682718168,
+        "raw_mm3": null,
+        "mid_mm": [
+          -0.008350207209563316,
+          50.06616317738531,
+          -0.02599132315992864
+        ],
+        "rad2_mm2": 245.6940367799955,
+        "bound": [
+          -21.8000001,
+          46.12,
+          -21.8,
+          21.8,
+          53.4200001,
+          21.8000001
+        ]
+      },
+      "replaced": [
+        "Hip_Flange_Left"
+      ]
+    },
+    "RevDriver_Right": {
+      "instance": "RevDriver_Right",
+      "record": {
+        "family": "arm",
+        "role": "thigh",
+        "job": "HipLimit",
+        "side": -1,
+        "g": 18.435990643339053,
+        "cad_mm3": 6828.144682718168,
+        "raw_mm3": null,
+        "mid_mm": [
+          -0.008350207209563249,
+          -50.06616317738531,
+          -0.025991323159928668
+        ],
+        "rad2_mm2": 245.6940367799955,
+        "bound": [
+          -21.8,
+          -53.4200001,
+          -21.8000001,
+          21.8000001,
+          -46.12,
+          21.8000001
+        ]
+      },
+      "replaced": [
+        "Hip_Flange_Right"
+      ]
+    },
+    "TravelRing_Left": {
+      "instance": "TravelRing_Left",
+      "record": {
+        "family": "core",
+        "role": "floating",
+        "job": "HipLimit",
+        "side": 1,
+        "g": 0.38440683222088046,
+        "cad_mm3": 272.62895902190104,
+        "raw_mm3": null,
+        "mid_mm": [
+          -6.903132487134234,
+          45.767114392614836,
+          -9.512859509968728e-15
+        ],
+        "rad2_mm2": 394.93788043741125,
+        "bound": [
+          -21.82,
+          43.77,
+          -21.82,
+          21.82,
+          48.36,
+          21.82
+        ]
+      },
+      "replaced": []
+    },
+    "TravelRing_Right": {
+      "instance": "TravelRing_Right",
+      "record": {
+        "family": "core",
+        "role": "floating",
+        "job": "HipLimit",
+        "side": -1,
+        "g": 0.38440683222088046,
+        "cad_mm3": 272.62895902190104,
+        "raw_mm3": null,
+        "mid_mm": [
+          -6.903132487134234,
+          -45.767114392614836,
+          -9.512859509968728e-15
+        ],
+        "rad2_mm2": 394.93788043741125,
+        "bound": [
+          -21.82,
+          -48.36,
+          -21.82,
+          21.82,
+          -43.77,
+          21.82
+        ]
+      },
+      "replaced": []
+    }
+  },
+  "delta_g": 10.513929232047573,
+  "mass_g": {
+    "legacy": 1906.3142450400014,
+    "proposed": 1916.8281742720544,
+    "changes": {
+      "Service": {
+        "before_g": 27.361105961,
+        "after_g": 31.132761005636098,
+        "delta_g": 3.7716550446360984
+      },
+      "Camera": {
+        "before_g": 3.720773537000001,
+        "after_g": 4.6430847301617675,
+        "delta_g": 0.9223111931617667
+      },
+      "Reducer": {
+        "before_g": 48.54391261400001,
+        "after_g": 52.225286821752114,
+        "delta_g": 3.681374207752107
+      },
+      "HipLimit": {
+        "before_g": 42.726616566000004,
+        "after_g": 44.865205352497625,
+        "delta_g": 2.138588786497621
+      }
+    }
+  },
+  "limitation": "Sagittal motion. Core includes the floating ring at its initial position. Inertial coupling at the hard stop and head yaw excluded."
+}

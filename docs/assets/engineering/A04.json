@@ -1,0 +1,539 @@
+{
+  "code": "A04",
+  "name": "A04-wheel-and-flex.mp4",
+  "bytes": 116499022,
+  "sha256": "05dfafa69b9d73d7437135fa0c0dc09655f9e78db995f93e0b25a0f02555f59f",
+  "input": "2d81e79567bac25a3896648e99bec2f59b4a6f1a511e69ad754c0556ea93bdf8",
+  "seconds": 217.5,
+  "fps": 24,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "intro": 132,
+  "outro": 5076,
+  "motion": {
+    "stages": {
+      "cover": 132,
+      "index": 264,
+      "prior": 288,
+      "stuck": 312,
+      "open": 312,
+      "plate": 288,
+      "twist": 312,
+      "seat": 288,
+      "route": 360,
+      "slack": 408,
+      "copper": 312,
+      "rigid": 360,
+      "fit": 360,
+      "bend": 360,
+      "test": 384,
+      "life": 336,
+      "closing": 144
+    },
+    "camera": {
+      "az": [
+        1.925328,
+        0.08693
+      ],
+      "el": [
+        0.629883,
+        0.026056
+      ],
+      "log_span": [
+        0.0191971,
+        0.0006364
+      ],
+      "cx": [
+        0.000487,
+        0.000015
+      ],
+      "cy": [
+        0.000148,
+        0.000006
+      ]
+    }
+  },
+  "negative": {
+    "overlap": 0,
+    "crop": 0,
+    "brand": 0,
+    "duration": -1,
+    "camera": 145,
+    "picture": 0,
+    "mark-pixels": 0,
+    "dark": 0,
+    "cut": 3,
+    "abrupt": 3
+  },
+  "picture": {
+    "decoded": 5220,
+    "max_color_error": 3.024,
+    "logo_min": 134,
+    "scene_peak_min": 122,
+    "change_p50_p95_p99_peak": [
+      0.73,
+      3.5352,
+      4.8951,
+      7.7433
+    ],
+    "busiest_frame": 2362,
+    "isolated_max": 1.504,
+    "isolated_frame": 4758
+  },
+  "sound": {
+    "rate": 48000,
+    "padding_samples": 0,
+    "rms_db": -25,
+    "peak_db": -9.81
+  },
+  "content": {
+    "release_sweep": 348,
+    "verified_controls": [
+      [
+        6.629144,
+        46.725453
+      ],
+      [
+        6.629144,
+        46.725453
+      ],
+      [
+        6.629144,
+        46.725453
+      ],
+      [
+        6.629144,
+        46.725453
+      ]
+    ],
+    "feed_samples": 23,
+    "vm_min_max_mm": [
+      -11.346022065194148,
+      17.988512959994125
+    ],
+    "reference_deg": 28.64788975654116,
+    "scan_samples": 112,
+    "arc_mm": 120.4,
+    "worst_length_error_mm": 3.723243935382925e-11,
+    "gap_sample_floor_mm": 0.3930692488424357,
+    "radius_mm": 9.317420978728984,
+    "pin_mm": 1.7268162095994538e-14,
+    "injected_pin_mm": 0.49999999999998374,
+    "fixed_fit_mm": [
+      106.13739851986092,
+      127.44099460212304
+    ],
+    "strip_reference": {
+      "Knee_Spool_Inner_Right": {
+        "vertices": 110124,
+        "detail": {
+          "knee_rad": 0.577078999648219,
+          "neutral_length_mm": 120.4,
+          "r_inner_mm": 9.34,
+          "r_outer_mm": 13.34,
+          "stack_mm": [
+            0.0125,
+            0.035,
+            0.0125
+          ],
+          "layer": [
+            -0.030000000000000002,
+            -0.0175
+          ],
+          "bands": [
+            [
+              7.12,
+              10.943999999999999
+            ]
+          ]
+        },
+        "offsets": [
+          -0.03000373059483603,
+          -0.01749640907262039
+        ],
+        "ends": [
+          0,
+          120.39999999996665
+        ]
+      },
+      "Knee_Spool_Outer_Right": {
+        "vertices": 110118,
+        "detail": {
+          "knee_rad": 0.577078999648219,
+          "neutral_length_mm": 120.4,
+          "r_inner_mm": 9.34,
+          "r_outer_mm": 13.34,
+          "stack_mm": [
+            0.0125,
+            0.035,
+            0.0125
+          ],
+          "layer": [
+            0.0175,
+            0.030000000000000002
+          ],
+          "bands": [
+            [
+              7.12,
+              10.943999999999999
+            ]
+          ]
+        },
+        "offsets": [
+          0.01749606821349074,
+          0.030004409395887957
+        ],
+        "ends": [
+          0,
+          120.39999999996665
+        ]
+      },
+      "Knee_Spool_VM_Right": {
+        "vertices": 108510,
+        "detail": {
+          "knee_rad": 0.577078999648219,
+          "neutral_length_mm": 120.4,
+          "r_inner_mm": 9.34,
+          "r_outer_mm": 13.34,
+          "stack_mm": [
+            0.0125,
+            0.035,
+            0.0125
+          ],
+          "layer": [
+            -0.0175,
+            0.0175
+          ],
+          "bands": [
+            [
+              7.2700000000000005,
+              8.620000000000001
+            ]
+          ],
+          "net": "VM"
+        },
+        "offsets": [
+          -0.017503684888352637,
+          0.01750414987311755
+        ],
+        "ends": [
+          0,
+          120.39999999996665
+        ]
+      },
+      "Knee_Spool_B_Right": {
+        "vertices": 32988,
+        "detail": {
+          "knee_rad": 0.577078999648219,
+          "neutral_length_mm": 120.4,
+          "r_inner_mm": 9.34,
+          "r_outer_mm": 13.34,
+          "stack_mm": [
+            0.0125,
+            0.035,
+            0.0125
+          ],
+          "layer": [
+            -0.0175,
+            0.0175
+          ],
+          "bands": [
+            [
+              8.748000000000001,
+              8.968000000000002
+            ]
+          ],
+          "net": "B"
+        },
+        "offsets": [
+          -0.017503684888352637,
+          0.01750414987311755
+        ],
+        "ends": [
+          0,
+          120.39999999996665
+        ]
+      },
+      "Knee_Spool_A_Right": {
+        "vertices": 32988,
+        "detail": {
+          "knee_rad": 0.577078999648219,
+          "neutral_length_mm": 120.4,
+          "r_inner_mm": 9.34,
+          "r_outer_mm": 13.34,
+          "stack_mm": [
+            0.0125,
+            0.035,
+            0.0125
+          ],
+          "layer": [
+            -0.0175,
+            0.0175
+          ],
+          "bands": [
+            [
+              9.096000000000002,
+              9.316000000000003
+            ]
+          ],
+          "net": "A"
+        },
+        "offsets": [
+          -0.017503684888352637,
+          0.01750414987311755
+        ],
+        "ends": [
+          0,
+          120.39999999996665
+        ]
+      },
+      "Knee_Spool_GND_Right": {
+        "vertices": 108510,
+        "detail": {
+          "knee_rad": 0.577078999648219,
+          "neutral_length_mm": 120.4,
+          "r_inner_mm": 9.34,
+          "r_outer_mm": 13.34,
+          "stack_mm": [
+            0.0125,
+            0.035,
+            0.0125
+          ],
+          "layer": [
+            -0.0175,
+            0.0175
+          ],
+          "bands": [
+            [
+              9.444000000000003,
+              10.794000000000002
+            ]
+          ],
+          "net": "GND"
+        },
+        "offsets": [
+          -0.017503684888352637,
+          0.01750414987311755
+        ],
+        "ends": [
+          0,
+          120.39999999996665
+        ]
+      }
+    },
+    "release": {
+      "Left": {
+        "cad_sha256": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+        "installed_mass_g": {
+          "Wheel_Standard_": 46.14,
+          "Wheel_OffRoad_": 66.73
+        },
+        "geometry": {
+          "Wheel_Standard_Tread_Left": {
+            "radius_mm": 40.00324630737305,
+            "axial_mm": [
+              6.633602142333984,
+              26.56639862060547
+            ],
+            "count": 493,
+            "rows": [
+              54,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              54
+            ]
+          },
+          "Wheel_OffRoad_Tread_Left": {
+            "radius_mm": 50.01710510253906,
+            "axial_mm": [
+              6.515926361083984,
+              31.484073638916016
+            ],
+            "count": 183,
+            "rows": [
+              36,
+              37,
+              37,
+              37,
+              36
+            ]
+          }
+        },
+        "reference_g_offroad": 72,
+        "release_deg_each": 20.5,
+        "configuration": "left",
+        "cases": {
+          "Wheel_Standard_": {
+            "samples": 87,
+            "overlap": []
+          },
+          "Wheel_OffRoad_": {
+            "samples": 87,
+            "overlap": []
+          }
+        },
+        "tests": {
+          "Wheel_Standard_": {
+            "locked_axial_1p06_mm": {
+              "Wheel_Standard_Grip_A_Left/Wheel_Quick_Plate_Left": 3.314572,
+              "Wheel_Standard_Grip_B_Left/Wheel_Quick_Plate_Left": 3.314572
+            },
+            "rotated_9deg": {
+              "Wheel_Standard_Hub_Left/Wheel_Quick_Plate_Left": 46.725453
+            }
+          },
+          "Wheel_OffRoad_": {
+            "locked_axial_1p06_mm": {
+              "Wheel_OffRoad_Grip_A_Left/Wheel_Quick_Plate_Left": 3.314572,
+              "Wheel_OffRoad_Grip_B_Left/Wheel_Quick_Plate_Left": 3.314572
+            },
+            "rotated_9deg": {
+              "Wheel_OffRoad_Hub_Left/Wheel_Quick_Plate_Left": 46.725453
+            }
+          }
+        }
+      },
+      "Right": {
+        "cad_sha256": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+        "installed_mass_g": {
+          "Wheel_Standard_": 46.14,
+          "Wheel_OffRoad_": 66.73
+        },
+        "geometry": {
+          "Wheel_Standard_Tread_Right": {
+            "radius_mm": 40.00324630737305,
+            "axial_mm": [
+              -26.56639862060547,
+              -6.633602142333984
+            ],
+            "count": 493,
+            "rows": [
+              54,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              54
+            ]
+          },
+          "Wheel_OffRoad_Tread_Right": {
+            "radius_mm": 50.01710510253906,
+            "axial_mm": [
+              -31.484073638916016,
+              -6.515926361083984
+            ],
+            "count": 183,
+            "rows": [
+              36,
+              37,
+              37,
+              37,
+              36
+            ]
+          }
+        },
+        "reference_g_offroad": 72,
+        "release_deg_each": 20.5,
+        "configuration": "right",
+        "cases": {
+          "Wheel_Standard_": {
+            "samples": 87,
+            "overlap": []
+          },
+          "Wheel_OffRoad_": {
+            "samples": 87,
+            "overlap": []
+          }
+        },
+        "tests": {
+          "Wheel_Standard_": {
+            "locked_axial_1p06_mm": {
+              "Wheel_Standard_Grip_A_Right/Wheel_Quick_Plate_Right": 3.314572,
+              "Wheel_Standard_Grip_B_Right/Wheel_Quick_Plate_Right": 3.314572
+            },
+            "rotated_9deg": {
+              "Wheel_Standard_Hub_Right/Wheel_Quick_Plate_Right": 46.725453
+            }
+          },
+          "Wheel_OffRoad_": {
+            "locked_axial_1p06_mm": {
+              "Wheel_OffRoad_Grip_A_Right/Wheel_Quick_Plate_Right": 3.314572,
+              "Wheel_OffRoad_Grip_B_Right/Wheel_Quick_Plate_Right": 3.314572
+            },
+            "rotated_9deg": {
+              "Wheel_OffRoad_Hub_Right/Wheel_Quick_Plate_Right": 46.725453
+            }
+          }
+        }
+      }
+    },
+    "ep10": [
+      {
+        "t": 77.4,
+        "crop": [
+          421,
+          149,
+          1413,
+          928
+        ],
+        "shot": "latched"
+      },
+      {
+        "t": 88,
+        "crop": [
+          606,
+          248,
+          1340,
+          824
+        ],
+        "shot": "plate"
+      },
+      {
+        "t": 85.9,
+        "crop": [
+          120,
+          177,
+          1075,
+          927
+        ],
+        "shot": "release"
+      }
+    ],
+    "ep10_hash": "23391a1e4f7b786818f631e848e03a183537541abbacd8d7e25b0981b5ab64b6",
+    "wrong_sign": [
+      {
+        "job": "wheel02",
+        "angles": [
+          20.5,
+          -20.5
+        ],
+        "volume": 3.724231801416577,
+        "digest": "4ec07d6f5bd47669f5058878fcf60e8ed1e803973772a02d2fdf7f821e361b27"
+      },
+      {
+        "job": "wheel03",
+        "angles": [
+          -20.5,
+          20.5
+        ],
+        "volume": 0,
+        "digest": "13d1faef78c8aca6ba5aadb722662787b5d396a20a573867e3ce90f4b93ff622"
+      }
+    ]
+  },
+  "checks": {
+    "review.py": "5b8a971d4f484eb469ab53dc74278f9615c664b991dad4d86774a4557345b3e6",
+    "encode.py": "929a3c494bca75a428fdfd05e142c99cab9182b358abd2342195b409753844cc",
+    "score.py": "9036a17c4514894cd776b265c5fa7d86a94dc7df40967eccb140c4bc0d55992c"
+  }
+}

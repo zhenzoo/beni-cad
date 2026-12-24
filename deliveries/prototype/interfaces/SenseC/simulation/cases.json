@@ -1,0 +1,7302 @@
+[
+  {
+    "test": "negative-open",
+    "circuit": "1458b4c2ca05b5a4ff64367546f971bced827328dda032210899e2ce4af7a7d5",
+    "vectors": [
+      "v(cc2)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc2)": 0.0
+    },
+    "vectors_sha": "981a3242d3c9d0d21aa033c6479eeafba2d26a829111f651411a909221da4632"
+  },
+  {
+    "test": "negative-low",
+    "circuit": "02aef67de5b04a4d6bb5a89a82666868850a08010c94cb5df2f6834e5f06162b",
+    "vectors": [
+      "v(cc2)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc2)": 6.938893903907228e-18
+    },
+    "vectors_sha": "49fb8206bd6a100c2f3fbe412c488dd7d55eb6d396167858f553f9126cd2af9a"
+  },
+  {
+    "test": "negative-restored",
+    "circuit": "1be61b932414510cc5a8ae912ac0a72d339d05cd2679989c68f0662eb8a98015",
+    "vectors": [
+      "v(cc2)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc2)": 5.551115123125783e-17
+    },
+    "vectors_sha": "9a3eded12e54a46a417d5ab5a4997e7fb19d2561fb8e6d381f396473ae392353"
+  },
+  {
+    "test": "nominal-cc1-56000-ideal",
+    "circuit": "69d0ef97bc9c22a571a8e915d921ee7409c3326fb74ac3416acc297ec274a9a3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3246014b55c1b600955953cdec92ab9e7f79a8df1f8e60f736307b63810e9edf"
+  },
+  {
+    "test": "nominal-cc1-56000-DPY",
+    "circuit": "2df247b814241e8a1ec8154274908d8e72d0adf3e65791921dffec2365a22413",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.473822126268817e-48,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "bf2abe5bb13c95c46380c532c178fa7a35e8295d9c36ce8c5e7c9207c67b40a0"
+  },
+  {
+    "test": "nominal-cc1-22000-ideal",
+    "circuit": "8bec41e38c352e49703f1e7fc5a898272398489a9c1f8264039b8c97256a760b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "99a3bcd2ca23e85a4b3c38d28a3040192d6a8d230669537e8df383d42b6261ec"
+  },
+  {
+    "test": "nominal-cc1-22000-DPY",
+    "circuit": "154bf7432a41d3b0eee015306a93115360b7a15c03961c5535b826185c633344",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.473822126268817e-48,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1327069e6572800099cb25b30d51364dc967abca5db8cd95a7275957fc2e86ef"
+  },
+  {
+    "test": "nominal-cc1-10000-ideal",
+    "circuit": "bc5a327e76eede51823c25734fdb6d90fc22005b023cf03556727d60975cf03a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "00d7a1c8aedfb8ea2c0aa161adc917ff06cd31aa0af7d3a1dc9276730e161107"
+  },
+  {
+    "test": "nominal-cc1-10000-DPY",
+    "circuit": "10538f6cad1c7157bbba5cfce4aa0eeb677052ba7037bd4b76949a078f3f8f84",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.473822126268817e-48,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5adbfebac86418340a4691e9ff86edc08cf3cc772b2d73613dd74d0668cfa751"
+  },
+  {
+    "test": "nominal-cc2-56000-ideal",
+    "circuit": "1be61b932414510cc5a8ae912ac0a72d339d05cd2679989c68f0662eb8a98015",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "45a5d4ac8ef1ee08104555fe39339a432234c647b75c91fbf6c65871320307b7"
+  },
+  {
+    "test": "nominal-cc2-56000-DPY",
+    "circuit": "ab63a64dc4be12a98ac0ca84e8e2f2ba50135772f57a2bec09de352e5118095c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6e1eeb17c0582834b1c199c2ab1f9ef11afb0f48010c4b018f1d6f8d9019fe7e"
+  },
+  {
+    "test": "nominal-cc2-22000-ideal",
+    "circuit": "641adb6f5aa796bb01974ae6ca7be33f0a455d8e0d862a6d78447bb3770bdabd",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "888d7c756604e8beb027d09b4c690d6a6f4b44cdc150aebbb93e345f08b7d90e"
+  },
+  {
+    "test": "nominal-cc2-22000-DPY",
+    "circuit": "57dd78ea5ff63262acd68e8269b052a229df6f20abb53bea8f58f61d98b9ba0a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f76c230572fb2c868a986978c374ffab5c4800b4f4cf11f75b6638f7d718f927"
+  },
+  {
+    "test": "nominal-cc2-10000-ideal",
+    "circuit": "43a0638443ce622f62007368e4f3e44dd034c83ae6af3ee5d096ff104393cb7e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "04ff220a80fba912e202e7349b01b241f3259a541ab9a0e532699b17a0ea72c6"
+  },
+  {
+    "test": "nominal-cc2-10000-DPY",
+    "circuit": "faad2514aee63e110c2415723e88706cd991afd004896d119e0cb70e88c99849",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "70ba9027d6ed1f429930a735742669fa62b4c27db08792685b39cf19ef861868"
+  },
+  {
+    "test": "slew-100",
+    "circuit": "29df7996d22408f468ab99a2e878d7e488e73e19b9bd78d36a4a0b15052013d7",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 1768,
+    "differences": {
+      "time": 5.421010862427522e-20,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "b2ff65fbca0fc0d0cd55c3d7089d92b016c9670fe11d3fb4ec5c5e8e8cb6e660"
+  },
+  {
+    "test": "slew-1000",
+    "circuit": "3b63ad81025edcf4e42792cbbc63d4883c542a194478775f63ef42c24ac089fe",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 14862,
+    "differences": {
+      "time": 4.336808689942018e-19,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "99a2381294ac7c2436bef73ae98d8c72b3627594e3076f78ac79e7c818034ec2"
+  },
+  {
+    "test": "ramp-0",
+    "circuit": "6523c7f3ae76159cdaee3bbfd7047b96c76cf08e26a70a34070fe743af2cfb1e",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 16478,
+    "differences": {
+      "time": 4.336808689942018e-19,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "e7f2dc475adfb77404a7302ebb9dcef7ded1ff3a0e7156e2d59f997e15e20c43"
+  },
+  {
+    "test": "ramp-1",
+    "circuit": "b55c34763535bde0214717491c3dc09c0e53655e4c31ab5435e8d68daba9bc66",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 16478,
+    "differences": {
+      "time": 4.336808689942018e-19,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "504f13dd281757c6b7e56a55080e011c1bcfd9efa3d43233c0ecb094e1cb1643"
+  },
+  {
+    "test": "ramp-2",
+    "circuit": "bbdbdc962a4abb77974e34e255e77a0e2794a1e2c2b84bf159c3f81740237f83",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 16478,
+    "differences": {
+      "time": 4.336808689942018e-19,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "808a2a48f3475e002e5ad41923038e02c1f5194d2ad67bc67bf1f5ab029244b8"
+  },
+  {
+    "test": "ramp-3",
+    "circuit": "16f22523f92a7d6ba97e1b28978f75608e721dcc8a9bb63587c0df33bce924ba",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 16478,
+    "differences": {
+      "time": 4.336808689942018e-19,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "049dcf11ed467397f35a58404809b2656ef24f9ee3fa1a9002fdf8b873ffdca9"
+  },
+  {
+    "test": "ramp-4",
+    "circuit": "309e2fe5e47745c5d67e6d0066aa5bccff6989833d2614b283f906a5662a0cfb",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 13539,
+    "differences": {
+      "time": 4.336808689942018e-19,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "800f617bf8b1e1e2da3820fdaa234b70f2fd3274aed1be09b2c64cda82bdd2e3"
+  },
+  {
+    "test": "ramp-5",
+    "circuit": "dc1bb35e7d221d4280b362450e53642d599e72f1054238ac55dbb2f79af64917",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 13539,
+    "differences": {
+      "time": 4.336808689942018e-19,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "17f155b755b293b377eeea0baf9103bdd15001bb432606a20e5c5ba33279cf27"
+  },
+  {
+    "test": "ramp-6",
+    "circuit": "6900757b0344071ffa9911b92774633f2d56be8cf6094902a8b96ce3ede4e8d0",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 13539,
+    "differences": {
+      "time": 4.336808689942018e-19,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "ca83519b7fdafcfb36320feefaf6493e3b1f759fc5624a799e2a88453ece3d1f"
+  },
+  {
+    "test": "ramp-7",
+    "circuit": "01d1dc175625ca1b7b96233ee0f1458ccccb4ed5ec9638b4661ad47a36e521c6",
+    "vectors": [
+      "time",
+      "v(src)",
+      "v(vbus)"
+    ],
+    "points": 13539,
+    "differences": {
+      "time": 4.336808689942018e-19,
+      "v(src)": 8.881784197001252e-16,
+      "v(vbus)": 8.881784197001252e-16
+    },
+    "vectors_sha": "9c9af473ac52f8bc7122acf39e8060337d983e6085e90cae8fd6ebad35bfb66c"
+  },
+  {
+    "test": "cc1-USB-5V-0000",
+    "circuit": "14147d90550fbac332f54582319340ffef7fc6e6f6269e07c70e78e91c7f270a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5ccaabf4d976599fc5ce836d659983605bd70dc1417813059a5d48b780232c5f"
+  },
+  {
+    "test": "cc1-USB-5V-0001",
+    "circuit": "71ab490f9972782406009f3125175385993709393972d6f294f7de1104871eb5",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a0960f78b43432cf3669d9e1431762f49e9f9c4cf7853679d80241d6fb37f9a6"
+  },
+  {
+    "test": "cc1-USB-5V-0002",
+    "circuit": "8aea0aaefce65ff5c2c3e8ce0a107acfdb3fdfbb7f937db4c151c9356bea988a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "71ee1a0945e2f34e7f7ca77934df0741eb9c1377dceab572af143b76835d05df"
+  },
+  {
+    "test": "cc1-USB-5V-0003",
+    "circuit": "e64afcbf1ea76fda3f32b4c9cab0c9da18fbb79ee0bc0a45fed5875e5776b278",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "40dccf0021fe814aacbf6b93a3e73c9b10f00c8799490bd467a6e21ca2265517"
+  },
+  {
+    "test": "cc1-USB-5V-0004",
+    "circuit": "1f56ce2bccdd4453360f6aa5a04ca2aa3ad83090d6c344e8e4ab9d991ca99010",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6cc948eb5b7e89d66a1696adc085b17279e49ce270f251e12e29ac427a7e0185"
+  },
+  {
+    "test": "cc1-USB-5V-0005",
+    "circuit": "88a8414b80c24e6011b4cd302a9eb51f403e8c226e9a076f31159237879d9d51",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ffe60005e4b500815c6e4fa00a6394ae05a022c2dacd6c396f260882d01cf8cc"
+  },
+  {
+    "test": "cc1-USB-5V-0006",
+    "circuit": "ab221a8b85bdb4154e02ebc4493356f32ecb7e7b15808073298f62a7943e92cf",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "06360e53ea2c2c03278ed5aa67c7f2ce92ed5bce1f5c5c8797d7358e94df3967"
+  },
+  {
+    "test": "cc1-USB-5V-0007",
+    "circuit": "e8757bcec5ade24166bf0fa40239bd399b284f56e3b95eb0f675690184126444",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7093b25084278d8105815b8bb861df32de42bc4fde2f2ba392c5be6cf744b310"
+  },
+  {
+    "test": "cc1-USB-5V-0008",
+    "circuit": "6776cf5cbb71f3ef2d8e9698f08e1402ff43c93dabc43543df12514062fb7d1f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8591ee476be6b52ff280edd33baa050d2984278f00629c406c17b50aa7b5da57"
+  },
+  {
+    "test": "cc1-USB-5V-0009",
+    "circuit": "ae265d4262b4034814561bd474f75ca2c09a41a874207eac4731fab4cfa0825b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "85bff65ecad74372b05fbe508cb8ed85b5b328712cde36ea4d5eced4806fb54c"
+  },
+  {
+    "test": "cc1-USB-5V-0010",
+    "circuit": "28ecbd8dafadcaa748fb792111377e443452f1f0a8e9c875a9c1ee857981aa65",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b5729e8cab16abf2102a7ebabe83d390323c6bf56cff96ca878f68e444b9ee37"
+  },
+  {
+    "test": "cc1-USB-5V-0011",
+    "circuit": "9c1b3fcde27a3de6cfff4c743ecd53d5ebe251c5138be4b6800f9d5b07156adc",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "309b6c5bf901a138333653b2945c6c2b1a9ab19cbc8407f0bef61f4b0356916f"
+  },
+  {
+    "test": "cc1-USB-5V-0012",
+    "circuit": "0a12f924e94cafd77f6b442341b7f1fc4ad820c0fea7aa06c1da28be33d141e8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0d2ac0c27cf556afbfcbeea9b00d325eb9b7952e8219009f129eb8f672ec12a7"
+  },
+  {
+    "test": "cc1-USB-5V-0013",
+    "circuit": "6c556ed0a4cff0e7c3d061a4e18c253a6b216ebb42852c125f23e226e7a32bb8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c63134a5e93d1c51982ed6fa45396e5e83dde6ae6bc9c7fd42a9dc01fad9a35c"
+  },
+  {
+    "test": "cc1-USB-5V-0014",
+    "circuit": "56d1d9bc4886c3a601aef3b3fd59ddf03aa73fbe1ddefdef282d993cc4d9054c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1a879bf98337bedccc19aa0cd7891f7f61862561fa152f6b9911f9a94bb1cd1e"
+  },
+  {
+    "test": "cc1-USB-5V-0015",
+    "circuit": "50da3e397bd0cabba3721f1f4d40c90a3f1d415ff63df19bb2af9ed86c6b8f34",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6e89de6a4d69227409185b484636acce73393f3928c358fffa0156bbfadfcb03"
+  },
+  {
+    "test": "cc1-USB-5V-0016",
+    "circuit": "3aee0ba2570625607b1c3a67b0df7299185d6dd1e2c4a114909cee869c6a0b79",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "36ce84d65b0c664e9374e082d4ca31637346efc0f79bb9e1c3ffdaa1c4a3dd33"
+  },
+  {
+    "test": "cc1-USB-5V-0017",
+    "circuit": "91d817892666a063e78ce06079349c8841e4ae010b610acfab903ab5a42d47e3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "534bfb705d3a4b8c0a8cc7531b590d27a7cd3e30b2d4ad0d940ad1dddbae9271"
+  },
+  {
+    "test": "cc1-USB-5V-0018",
+    "circuit": "e9d06c3207f816c3dd0e77191aa7ae909cc3f09a570f8ab4014a486c63c5d96d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ca60722f0679619ef6ea86231b7633ba4c767b8c14b43b5078cfbb7b86c6f308"
+  },
+  {
+    "test": "cc1-USB-5V-0019",
+    "circuit": "89ddb684f9997d062a521d137ec99c4d71833ada3bd34330b218233561d70ed2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a011cbb3036e2131f5f11273ca6c814e6e11262aeb83f98f06c5ab75e83d1153"
+  },
+  {
+    "test": "cc1-USB-5V-0020",
+    "circuit": "87ec1ed1d1f5b4dc68b328aedaa5a01512942d388a2d3702c9b521d5ecdcd0b4",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "70727b757b0774fd45c724b0169b815d493d9666f2404e3de27bec82be86186c"
+  },
+  {
+    "test": "cc1-USB-5V-0021",
+    "circuit": "a6afb7287be5bd97141d9e58588d553d0134c35210ac97f15c520e17214de50e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "080a1dca77b8f068611e337e6f19129523c74c9d5b5d7ca66326c577e2500bef"
+  },
+  {
+    "test": "cc1-USB-5V-0022",
+    "circuit": "311202600d2e228f14004929af449399e62fa15c6093c97a3d70345924ecfd3a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3264babf255a18f103003c9d57ed6a04ae84d4226dc9953640c8858810af80d6"
+  },
+  {
+    "test": "cc1-USB-5V-0023",
+    "circuit": "f26f34e22daf3a3db5570426a719bd74375fdc0e61e1c2ff72bbb3e7c9b435fa",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "be79ee8f2f8a2702799d41a73e779439eac029470b66785ca296c92350c918d0"
+  },
+  {
+    "test": "cc1-USB-5V-0024",
+    "circuit": "2a1d1539742c37ae4e4806198a42b3ce23a14a830f72096a632d210c87348a32",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "377e273d677be755cb20cb05ffaa2d2c52323a1a96abf5eed26b22b4335b0a6b"
+  },
+  {
+    "test": "cc1-USB-5V-0025",
+    "circuit": "c31f693e0d3f2a57b7a479ac9a7a00b6b85e1c27fdca93f8d38d4a15af0b8a98",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "83c490fb72ba0cb7ab406a1c8a91620bffdbcfe831c5065ede359528171b568e"
+  },
+  {
+    "test": "cc1-USB-5V-0026",
+    "circuit": "48459a0a7cf11ba8c2459195412d8553e1e675d994e31244e4a2a05a14c18889",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6e6d3397a816f3a2e379d1a3c934fd5d0f270486adb8b091778dbfc00627727b"
+  },
+  {
+    "test": "cc1-USB-5V-0027",
+    "circuit": "bc2b959ccfbb08b3e782e41a9de27f9511dc933b6687f0d083a00ac04a90dad9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "eac5902966868a6f5e3b250ca61f5ff31a530927762a286417f4f521aa49ff89"
+  },
+  {
+    "test": "cc1-USB-5V-0028",
+    "circuit": "526dd7612e082c6aeee6749081229cbb030706e13f9437dae3ae5cba4920fa66",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c09e99ada56c257985129ab9380ee5548fafc682c41bbeb608cebf7dca795e66"
+  },
+  {
+    "test": "cc1-USB-5V-0029",
+    "circuit": "c040c93389cab147f8756c162e707e0f22af8b930930e2be43ac587a85d42616",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "95f22dc6e34d72cabad17436994f164d264df226e528b93a3fa85704ee985b4f"
+  },
+  {
+    "test": "cc1-USB-5V-0030",
+    "circuit": "f8eccb37d09f7bb8d223ead06e1dbf2106a239c9e4a1aca962c14f4c16c09afb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f9d0b40c51b61f7a124fca55c2ed233dd7eb33bb5ad0556e1d33bc8500f03986"
+  },
+  {
+    "test": "cc1-USB-5V-0031",
+    "circuit": "81e55b4a271636d2d490a00aa31659bf78deaaa7e58276f5d42b83ee0da56f38",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0eb35529e0c5d8e2c7555c22f38ce55d30645b4bf1967dbc45b55cecb1d6c775"
+  },
+  {
+    "test": "cc1-USB-3V3-0032",
+    "circuit": "6bc205b630a1075dedac0413d2225a602ee7aece672bee0f158a40250d8c8899",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9e1b7dd095fee4d4479777b99b194dfe9013bf8d019e7aa71124d099a27a36b7"
+  },
+  {
+    "test": "cc1-USB-3V3-0033",
+    "circuit": "135ba59dd9b671e880f0ae70d6470c1737816ad79144ef93ba871632bbdbf466",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a003e98f39d7584a1f5efa47be1151becdd9b67f3414d3cfa71b49788d47c8d5"
+  },
+  {
+    "test": "cc1-USB-3V3-0034",
+    "circuit": "3c91178c1ba2949fb69e2c38ffbbbf79806ecf25c95485f99ecb363a27576cb3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4d8bbb361dfa0a9e082a4187c19cb0d3a78f6fbb52441e1ac479e073ac1c41a9"
+  },
+  {
+    "test": "cc1-USB-3V3-0035",
+    "circuit": "19b9c4b3fec8052f109314c60647f9c59e148a740e414b3b66357b1afff5a519",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "bc43be21374fcab94c7e1bd79d2f0e8d04a8148321f549402eeb1ad4b2643723"
+  },
+  {
+    "test": "cc1-USB-3V3-0036",
+    "circuit": "c068362b05da07b032785ca7405990532dceb8924159c58c10c4d430cb853329",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4e566192a35a3787f779fc1352475b69efab4938b767fe2c3e681ec3a3d8b14a"
+  },
+  {
+    "test": "cc1-USB-3V3-0037",
+    "circuit": "cb45f4111627c7cb68bc420af0efb9a5ed229a493726de5ae6306502374659af",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c187d5437c46db49089eafd3006a3588107fa4d0ed586206b77e082de6e7ab27"
+  },
+  {
+    "test": "cc1-USB-3V3-0038",
+    "circuit": "19a5ad2fed06b6c363ccbe82bc9e6bcdc8855cb988de0d3e33d56a35b568a090",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3c559ab06a890603b2ccc7f3291c85bda23dea6f20b08e6d3cf4e3e73670ca3a"
+  },
+  {
+    "test": "cc1-USB-3V3-0039",
+    "circuit": "ee2ddec0dbb486ab61ccf06c6b645da4fffe1092a431501a8ed2eacff33b49ba",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1d4b800df931abf5c38a3978eba024da42d8b48207a7cb4e1f69ea20713cf201"
+  },
+  {
+    "test": "cc1-USB-3V3-0040",
+    "circuit": "dc99910f26a1cc98c18d36076c8cfa5d15ca7f90d41dffa17175615440a4ac32",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "33ef7c07def461ab70aa301992826b7e1beeb8ae0dda2e0d12e38a225ad318ed"
+  },
+  {
+    "test": "cc1-USB-3V3-0041",
+    "circuit": "0243d3bccdfe8356b02107906c6663b6a490e1e68f77157242b45e0858792976",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6beb7d40aa9eb808bc14759da6221bf6d84a17ad86b1787322b92cbcdc73568e"
+  },
+  {
+    "test": "cc1-USB-3V3-0042",
+    "circuit": "563a487bae523d74392d4c79bb8312cb9ef283cd128b6454f68c615a03beb539",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "dcdebff9402444a5712575a208fb87fa106a7783cacf1bee401154e3c5319d03"
+  },
+  {
+    "test": "cc1-USB-3V3-0043",
+    "circuit": "7f6f7183642acbc09c5fc3c59f643fec86dda5d0f0a32395d8aec4c5c50e4dae",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b885d697468c5973773d18b3671345eab5c6c1f61a357b2d3d6fd7f86f8ec720"
+  },
+  {
+    "test": "cc1-USB-3V3-0044",
+    "circuit": "afb2fc0f966715f3adb97103c2a368dae4ccd242bce1f5017e2656867ddc41c6",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6f5c68b2777393ca024872c4dbecd5b626a780c7ce119cfd33f75d027a2f8b7e"
+  },
+  {
+    "test": "cc1-USB-3V3-0045",
+    "circuit": "d80cbce570c946469c36a1d66264ad1cbb5520d2c73eda3dcfb3f476847cd69d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8e9226196262d56a3f1f16bcee2ae7f5483d32f02bc9675eb2816310ba243d40"
+  },
+  {
+    "test": "cc1-USB-3V3-0046",
+    "circuit": "d2caa8d8d67d2c435f881cc99797ce27876bddf405e5d7782e881b2e3c0dc92b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "43abbbf20b02af914cc1444c530e7bccf511bcba5af100d4457030d97a3d8b9e"
+  },
+  {
+    "test": "cc1-USB-3V3-0047",
+    "circuit": "eb4ae2764d5f0b2ef84f2d8d4f16621e3f4c26dc75bb1a4203576cd44e2567a2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "05a7e8a6806d10bd714884362e1b086e6530ab1d3bb9d0904694067a2fa3b643"
+  },
+  {
+    "test": "cc1-USB-3V3-0048",
+    "circuit": "3bc8c64080bcf32059b5d5e623d928df070d8a77c0bf0f7e3ac027bc40ff3a66",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c819a8062be36839b8cf15b8f1d146e8e655e49679129fd5d4c1748a68489a24"
+  },
+  {
+    "test": "cc1-USB-3V3-0049",
+    "circuit": "13d312090085d16619c0c46e2168806e603fac4c8e2f8a7e55b11e0dedc1a79e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a372e9ea00981901909ebffb5820d139103d5f96e70bc06b5e1cecb7adbab486"
+  },
+  {
+    "test": "cc1-USB-3V3-0050",
+    "circuit": "8de7690af7e917d3afd1a9e2751d4aef54ec187d666127358fa2c26806337f47",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "89f7442285e05f1f1291734080dbb25649d878a896805f647422f1dd0bbf0a4e"
+  },
+  {
+    "test": "cc1-USB-3V3-0051",
+    "circuit": "95697b6b1876ade44154e3a3f1d8eb781d18bd91d3e31b00aac631a3241bb046",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "de2ab8ceaa25d1ace67419b2b6eb7843be7a12ec1aa8a2ce2db56d9df0f88436"
+  },
+  {
+    "test": "cc1-USB-3V3-0052",
+    "circuit": "910136d56779394b3147ec0284fb5af4d80042f861d984f56cb641e4f960fbc7",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5e21693cac1eefa437ee1321fec618a300bf6e6a5cb583c27535fe9aa2fbdaeb"
+  },
+  {
+    "test": "cc1-USB-3V3-0053",
+    "circuit": "7a3b7f0d479219baa6721869bd67c89e57949471823f4f75caa67647e6045320",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "64cf38cba27a99de33bf183c4a19194040845b2dd35c5c3ca20073d04f12dc75"
+  },
+  {
+    "test": "cc1-USB-3V3-0054",
+    "circuit": "7be6327b28aec94347f09ccc379173fc1beccf51104a417198c9006bf2275c04",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3c0c9ac60990470e9550a175d5d7639fad90c03d40b0afafd51369f02109d0a3"
+  },
+  {
+    "test": "cc1-USB-3V3-0055",
+    "circuit": "b698a6d552f32ce51bf203345ce96c9a3e662a77ad95d0667c63948d0a6817b9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6e1e5f826b2612f524d0d4e19b06d987c5b632e287a730e46a49d5487e73844e"
+  },
+  {
+    "test": "cc1-USB-3V3-0056",
+    "circuit": "38923e90dbeb08467a99c8cb0844bda0d70eb989b211ea505ec22d946e0b014f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "33963d4f715457c348fdcfa54ba46c024a7f89732d4bb8b74d32b0579167925e"
+  },
+  {
+    "test": "cc1-USB-3V3-0057",
+    "circuit": "3c3e34c9fc3c1005b73ead52f6f12045ef5d46468f1ff04903fc5ad78a1ebc73",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c4895dae02bfa2602855139e7860bb5e982e7df71aa9b8609db48570a30b8c8f"
+  },
+  {
+    "test": "cc1-USB-3V3-0058",
+    "circuit": "202df92b9dd60868a19d98187022ab858f28589acb4fcfb387b418465c1e857e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b16a6c8d7087e0e161bcaadd6220307cdafe1bc88a3460e9b10f743ee5d4b2b1"
+  },
+  {
+    "test": "cc1-USB-3V3-0059",
+    "circuit": "295ea14c69e52194e0f2eadeb81013c9b17731ad2e978b3a1478b4c42a37e8e0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "00817312c4210eb211b2d031296d6a66b9e9c92f3f84cbb8dfc3c76cc8f1096b"
+  },
+  {
+    "test": "cc1-USB-3V3-0060",
+    "circuit": "32e0628c1dee5741bc38fc0363ae68a4e67eb33bfecca26a308ef7fdd46d23ea",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6cd09c1bb9ff430fd4b0620c323b3064b9e19c8a5b3a76caa7ee9f413db36ec4"
+  },
+  {
+    "test": "cc1-USB-3V3-0061",
+    "circuit": "4e36a6c27b65108f315e1b97bd9244d8fccb0e739af2bca4ea71dbd3431cb6f1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "13b5e1e74de7df619a96dfa934e6caf70aaefac10feed415676b233c55175ce5"
+  },
+  {
+    "test": "cc1-USB-3V3-0062",
+    "circuit": "d43b8adfe6f11db821a7dac4e546b6fd040a2305f2687ae5fb911b6ecdc328f9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b1d1d4055292a057bbbc11aa58b73761dbc53fe2d88576fa90ca88d3ede9570d"
+  },
+  {
+    "test": "cc1-USB-3V3-0063",
+    "circuit": "327b952d317c6cc1782ca61c72bb04924c7d0d8f385df091692e4dfd6671bab1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "57cb3c517c62c638d6bbd96b007015a0e05a491b7ebef7e1202c8889e86d5bf1"
+  },
+  {
+    "test": "cc1-USB-I-0064",
+    "circuit": "9b713ed9dfef5af45c8a03e1fcd2203041fba11fb5b15e2414cef1912194e1f9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4fef082e751e92622e98286535356b3ba545260ecb0cf88b3d3609d510015349"
+  },
+  {
+    "test": "cc1-USB-I-0065",
+    "circuit": "69aab4fdc1c3c1048f13336547e9b92a1b48a36e6b44e0656b99456b6617f814",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "80fde4dde44fd3560c44d00f7c68b5d2e579ad9661d8e63509319719dd030e5f"
+  },
+  {
+    "test": "cc1-USB-I-0066",
+    "circuit": "dbed38312243ca2bb15e94a39cba11ab0c26ef2902d73a967639f3a55be02096",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f9d0e4d1951500f46dc1fca03b9f74747a6509af2a01358633a3e31407e60e52"
+  },
+  {
+    "test": "cc1-USB-I-0067",
+    "circuit": "7238756b23445df2ee9b36ea6644932d25231cf9de8906dde28c38efac47d087",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "61fee656c82897470ce012681518ecf884ed5def6dac81c00ea791eb90f8140e"
+  },
+  {
+    "test": "cc1-USB-I-0068",
+    "circuit": "324405b0dac200e3e8f67b9580e2d71b57dc2c4a6ed47f258907e9182ffc989e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "761aee3555f922711a175306d51c140572756e153a3221ef46eb0ee3527395e2"
+  },
+  {
+    "test": "cc1-USB-I-0069",
+    "circuit": "f2e09651726a7806a45e6d504c448ce1ea3bd1314fafb04ff79553b102ff28e2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 5.551115123125783e-17,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ccfdd84bf752ab827573e81bc226baf013c4aa74062626c5d9e155d73a29ad1d"
+  },
+  {
+    "test": "cc1-USB-I-0070",
+    "circuit": "fd17db306178145ee42f95544a34e6f6dd9d97728d95a286134178a768e71e4b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6032d82bca60899adf0fc6ab6e52320a25e7c6e09ece0a1abed62ca8473918ad"
+  },
+  {
+    "test": "cc1-USB-I-0071",
+    "circuit": "847510b933a3b96ce89a4e20855c5015309f2df76819aeee46cc0647e970ab9b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3b71d269525068deaddbb51492616340d4c057fc8230b04234b267a58505062a"
+  },
+  {
+    "test": "cc1-1A5-5V-0072",
+    "circuit": "60ceb6572e3225da34ec0f6e1fe4b540775d3da2630c50aa8e0bda7d499dd4c7",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "da9293398cf70229c4345d614f146dd45a3c4cc6140ace2993d681d8142654c7"
+  },
+  {
+    "test": "cc1-1A5-5V-0073",
+    "circuit": "68a5775931d66b0ac6251f8311f62d68af378fc3e5e573151447d18517399c93",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "68b0ef8047fe9cc654cc60aaed527e9b047900a5ce8907eb0a1758045febb042"
+  },
+  {
+    "test": "cc1-1A5-5V-0074",
+    "circuit": "b1095d2aae392c7f10ca1657a805066dcac79a914f90240bd0b1135818da4ed3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f7901142c9322fada99019d29dbfebee9fc25ccd8b1576a68ebd29c0b66ece88"
+  },
+  {
+    "test": "cc1-1A5-5V-0075",
+    "circuit": "3eacd0acade1058fc710b42ecef73296093575582e1d8873aec0ba5fe1f07c3a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "744c7e38783f628e453960cbffed076e6497f8882f554fc74d802d60e8efd331"
+  },
+  {
+    "test": "cc1-1A5-5V-0076",
+    "circuit": "023120c6bd66d83260ad9766672af017eb816118bac92ab42a4494d6d60a5b1e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "43e6f52054abc8dfa98ccf0526e8351276b644c96813e048270f019c6296c4a3"
+  },
+  {
+    "test": "cc1-1A5-5V-0077",
+    "circuit": "ba43dc0bf4c1d5025ba767cd0a5a11f47043486d092c38fdf533df4448cb6531",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "752160a67b7e74a555cce00c88f75c15d7eccd73619cd35b3840b9f20b8a9dbc"
+  },
+  {
+    "test": "cc1-1A5-5V-0078",
+    "circuit": "dbc574f2936ef84b178290ca18bd5f5e357d68545cf4ef1e5116755302064868",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ba2b4a816515829838b055d6eb31c25d2e59118648c73bd97d0929467100738c"
+  },
+  {
+    "test": "cc1-1A5-5V-0079",
+    "circuit": "1959681351182c457bae1070130f70d20be8d87cf2fcbe77b06b605853ea61e7",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "46aa3553edc2b07d2f6bbc49f310730682747b87b54da1c36d98cd2cf4f621e3"
+  },
+  {
+    "test": "cc1-1A5-5V-0080",
+    "circuit": "c6a027946294175fbcbdbcc607b1f035d4d5b08bb6f9662a97686276375e92db",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "2875654f0ca26beb3a733e2ea1987f3e3f0465133347afb38eabf36f1be2856c"
+  },
+  {
+    "test": "cc1-1A5-5V-0081",
+    "circuit": "913185722ec356440616bdddcccce7be58a161d33ac003e20e5da63d77ab121f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ba6dcba9f8083239fb87a9dd8574b35a8a46a0151ca978eecef5e5342b1d5f70"
+  },
+  {
+    "test": "cc1-1A5-5V-0082",
+    "circuit": "f80c2592e88ce18a637f3af45fc4d476d53924262fb3b23c4492a4e56e5ff5cb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "073b98f502a46f70ca9c6111d3978311c30b8b4388c8a0e8be595bcb2ab57164"
+  },
+  {
+    "test": "cc1-1A5-5V-0083",
+    "circuit": "c7335ee1686ccaf7517a20cc507a3fda18b6877652dbe52c948b629927b438b9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1e594e6468558ac6b8a7c54363589f14f0f73381225e8d59245849e7d706587d"
+  },
+  {
+    "test": "cc1-1A5-5V-0084",
+    "circuit": "a4390156d3b378c453c17ebc462ab8d0ba709cd403345ffa7860629f6f2e22b5",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "518ba41177333cf3439831fb7cd9c36896d8193e2606f955b24c27cea8a6d6dc"
+  },
+  {
+    "test": "cc1-1A5-5V-0085",
+    "circuit": "f0c6c779533d8f06e373f8c31cd42c126105129d130f3a087fbd79ba2ea3e180",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fbe053c5fa96b9079d4fd5c4b1b0eae21ee3564187f5f61278365cf27ea4b4de"
+  },
+  {
+    "test": "cc1-1A5-5V-0086",
+    "circuit": "14f31bc2516b27d4a899c3143d9d8307e49f06214d7693489a9f85a5e5b89074",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e749423429a0a89d30c48e8dfadf838619c95eac1be57d50048082eeec51edf2"
+  },
+  {
+    "test": "cc1-1A5-5V-0087",
+    "circuit": "c3395a652aa72f2ff1a5c92874465c1180f1d7cdd095d73c298391b0dfec95b5",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a61e9148f319e68d208e25405c02332221af6c61f57cb6a86298a9add0636d8f"
+  },
+  {
+    "test": "cc1-1A5-5V-0088",
+    "circuit": "49564dce86e3672e6388816402fe98e4b453e15b2c2149c54396d18bae99851a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "32ec2d40c1c772593d4da5da2f46021bd86627abd9c5ca8781f619742d917ed3"
+  },
+  {
+    "test": "cc1-1A5-5V-0089",
+    "circuit": "55518c8893869ad5db2786356277ac0abc36bc3bcfea8c99eef6c435185676a2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a395599567f788193872f5b8c0493d8e8f9dc52b5ce6197bbfc6a15301ca0976"
+  },
+  {
+    "test": "cc1-1A5-5V-0090",
+    "circuit": "25fc653718bb4077b6439bffc93bf5e2914d9efebb99e399c55b30d1f36deded",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "768ff65b4d2656b48c488037f4258ab76c25264aebd16242c31c7828c31ee0d2"
+  },
+  {
+    "test": "cc1-1A5-5V-0091",
+    "circuit": "7bc02c51289566be160211e953f69d8cea7a1ee830f9e55f755b71fcf16e65bb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a3d68059cf6382f3089eaebed49f8e26e6a4118466f74b5cdf56f9a87a4445a8"
+  },
+  {
+    "test": "cc1-1A5-5V-0092",
+    "circuit": "355dd78314bcc59bb4208631e476b716db1d06bf3de53d7e28843fb259cda109",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3d56e8b2bde8c01ce7f44e40813f05f6f8627f96086f1ad18ebec85409cc4163"
+  },
+  {
+    "test": "cc1-1A5-5V-0093",
+    "circuit": "d7b68eb0e066aa6ec0aa252548293958d386c565cc6427f0efb003d2ad65bb14",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ca3ad0c6c5029e05dcafcba50828403b7e27d6300caeae533c59c39afb15d19b"
+  },
+  {
+    "test": "cc1-1A5-5V-0094",
+    "circuit": "0f574171bb2781d6bb52bd881cb4efef72a5b016b29264b2c1e8cabebe084c98",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "65e1d6e00359069ad870b926a7bee35972cc719ecce1c4264a11d1124a42be6b"
+  },
+  {
+    "test": "cc1-1A5-5V-0095",
+    "circuit": "e2ebea17c68ec87d8c137dd786c70e4b676fb74169186a8d72445d1580726527",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "20a061b00a77c903ad4b1168c02e76b7cb7d25372794deb9cf7540980afbb99f"
+  },
+  {
+    "test": "cc1-1A5-5V-0096",
+    "circuit": "9ee90d5c0c7313c4dfbb7721e7388849c80f431b0435fad470e0598343c7c717",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d950daac4b6e0917d481f5aa1fd8300217dba563ed3edd4695a4e274668d7c1f"
+  },
+  {
+    "test": "cc1-1A5-5V-0097",
+    "circuit": "a16b9009e44b68fa866810f5d4573d4b9941af8a56aba50eabab81501d52bd6f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "72bfb617554c8c10d87bbb65e3e5e257ce4248c85be3312635801715a595d17f"
+  },
+  {
+    "test": "cc1-1A5-5V-0098",
+    "circuit": "0b98183813dc2478a62fb69880602e229f38a20d3a2c9a414b1351931e204d42",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "96c0d6f11a169aeb6b0204ef7a0d3273f7f131d13845aa223b91a461195423c5"
+  },
+  {
+    "test": "cc1-1A5-5V-0099",
+    "circuit": "674db70d2723ce4f8e348ab161d00b4ca4d641ad6c52c1e4761ca05b50ceb22f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6bb73585062c0c2d26812bd4e4d0e710c62f8101f1e3b975b2fba3fc9491f7b6"
+  },
+  {
+    "test": "cc1-1A5-5V-0100",
+    "circuit": "fb393c600cfa5deec74d2beba57bdba4fa92d4b4bb48cbfa9524fee645fe7c08",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "11e39354bd7c9d4370410039e32317f410ea0374afc559912dca9ccde02d2c95"
+  },
+  {
+    "test": "cc1-1A5-5V-0101",
+    "circuit": "58c2f652d6da63c80b4cca3c7dcf7506d7143aec23ad0d7114bca148b6fbc091",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a29a19566198405686f5c4c72f93cda937dd30840056dd611b8e7266898aad1f"
+  },
+  {
+    "test": "cc1-1A5-5V-0102",
+    "circuit": "fb457c91a5ff23222cfe610d07057fdaed56659fd20d5d16cdc74d5375a48635",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "833be2fc0785f8a02d6fe81caecf627ceea36b975ec2e1fc7fe5265b77af70d6"
+  },
+  {
+    "test": "cc1-1A5-5V-0103",
+    "circuit": "244bbb273264c583e7c07fdcdb95e9a7c3f7b4d7126fa0b070f968341013b499",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "44a7ac26b9f45c8b2133a80d23096215a1673fd87cf622c648770331a9bc68a7"
+  },
+  {
+    "test": "cc1-1A5-3V3-0104",
+    "circuit": "5ab8a8ab8761b3a5c43ffb9dcd784e9c4c8950fa1ed58f8282a247d8f6ef73e9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0dcdfedbfedea3669851e7716e4672f6a3995dfadc893db80a125e78ab1542f7"
+  },
+  {
+    "test": "cc1-1A5-3V3-0105",
+    "circuit": "ba67473615ca4f1000c8f85c6751f1aca3fee4c866e2ae37b9ca52b252ec0f85",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b4c08231425967e51cc09c5b0d2eee985b471de858c177df6b7ebb518bc4c97f"
+  },
+  {
+    "test": "cc1-1A5-3V3-0106",
+    "circuit": "0f73f9969b2dae2b5e20855d0c8b1450686aeb9a40e7bf5432c50fdf87788c9d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "347b05b8a53a64619fc914eb1f57e7b0ae2bd805c417f714dfa81081d50822f9"
+  },
+  {
+    "test": "cc1-1A5-3V3-0107",
+    "circuit": "fca5e9f886a7908cad23404942ccd644dc611ab02cd92a747c607180866a2398",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "49f7c09fec9f9c27281bc653db017be7d81fe477bb6113acc18ee219529a9235"
+  },
+  {
+    "test": "cc1-1A5-3V3-0108",
+    "circuit": "3bd05eeca6b9f91117c8059a98f68007908f4ca1564701aefda9c1258c5bd7e4",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8f77a6ba4b0f202f8495043a39704c9075df83353b1adc10ebe6bbc901501c3a"
+  },
+  {
+    "test": "cc1-1A5-3V3-0109",
+    "circuit": "5696e2c2e8da703184f343c112405d97aacc1bfaf0cc3b523fe1f22c8abe0d66",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8a26c0cb3908a93507532ed1cbd20dc8d489fa67bf5477d7987ab607a747510d"
+  },
+  {
+    "test": "cc1-1A5-3V3-0110",
+    "circuit": "817dc7297d0a128cc0635c54caa18dce0934cc07879b37f40daddd1d9a15bd5a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "baba027697b9d27225aeb552f8af8df2ff65f7b629e10439c0d34935209db208"
+  },
+  {
+    "test": "cc1-1A5-3V3-0111",
+    "circuit": "2934a8c72058c9654012354acf9bd7f53eeb2ae7314caf5eada20aa83e1e482c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3c6fe411a0ddcbbf7071ea7021f680abfefc1169274aba7fa570966ff81676b5"
+  },
+  {
+    "test": "cc1-1A5-3V3-0112",
+    "circuit": "a322719beb4fc0235bf1eadefb2e5d92cda59643400637259c5fb770ead77589",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "da2fded47d328e63b2c49ac791336ecade691782569c57ab17a8be8b3c15e704"
+  },
+  {
+    "test": "cc1-1A5-3V3-0113",
+    "circuit": "0a689425e8cda71986d5c63b70e330f15a15d5bc15caf739efe7cbc134b1ce10",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fb48a43f7acbcffa1f47a54f1c746ab200b5edef36c34bc1c6b9a74b377abe3b"
+  },
+  {
+    "test": "cc1-1A5-3V3-0114",
+    "circuit": "945e3a0160868084703828152b69397ebb6bedc0d2bf1188903e34950f784007",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "dd899b7f439f7264ae5a41ff2211081d69a08c98e8928262108b91b5ef0a5312"
+  },
+  {
+    "test": "cc1-1A5-3V3-0115",
+    "circuit": "73318613a9f9a5d6b73067fe8558442a915b179028afc956eb83d4332e50a134",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "48fde669d8c7e9858a9e71682b7b1fe85c6b19bfc221b7c73922e9b003f730a7"
+  },
+  {
+    "test": "cc1-1A5-3V3-0116",
+    "circuit": "ede7aad26a8348a4b85ef56bcbff100f245704c76847399fd04e5770c22fd6f1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "00da8547cb40ed2b40a8688d288811a51a4bc5e615fb9f8ba50ffd4a2c1e33df"
+  },
+  {
+    "test": "cc1-1A5-3V3-0117",
+    "circuit": "013dd827d7464c9873039229a544349599eb454a1653067c4de73a59e5cec8b1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "01de55a886f997dc83bceaebeb0a8a511539570f6d127232e95aafe26d77acb5"
+  },
+  {
+    "test": "cc1-1A5-3V3-0118",
+    "circuit": "96e3611bd38bcd0ba91513f9a4dbf84171e12e8eacc9728fa541ff6b68b3abd2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "afefbc2c7b5fbfe0fc1e76d22f6c9639b062424bad85696f229d0690b9ee7e18"
+  },
+  {
+    "test": "cc1-1A5-3V3-0119",
+    "circuit": "27d95cd4a63ccbd5893d43bec2bd62474e9657a2567d03f762ad8beccbaae54c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7995f1c351ed0270ca6a498053d9c5c71d0d2417f342b8129088920fcc5dacbe"
+  },
+  {
+    "test": "cc1-1A5-3V3-0120",
+    "circuit": "593b6f33d67a2b36a12f5b40d52c74690cb0795e05853bab6361137ee4ff2048",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e2ce7c78b43386ed14d94b861769ccab12b20e28ed6922735b9b5ed1f881fc36"
+  },
+  {
+    "test": "cc1-1A5-3V3-0121",
+    "circuit": "b7b7536dc45b51ba2e196005b23423b4c3ac9d2198d0c385c3c7755ebcd829ba",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c99f48e3072bb3c4cfe9bb0c51965883ff15477881efa93daac16168d277fa72"
+  },
+  {
+    "test": "cc1-1A5-3V3-0122",
+    "circuit": "61444d602887f4dbdb96d82c6e505f3860c7dfc963047cd10a2dbb7f59b7a381",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3e92fb92495ffbc46cb3e9a117b940f7a473d085e83ac5ebd707df298ab07aba"
+  },
+  {
+    "test": "cc1-1A5-3V3-0123",
+    "circuit": "ed0ec23fe2014180034b13b858b40add6ebababf140462a6554299d2069f5bab",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "38df222a632f9a894c9a0f194b0a1fa92591856a1510db9f62d947ca1d2f7b04"
+  },
+  {
+    "test": "cc1-1A5-3V3-0124",
+    "circuit": "f6e80e5d804c4c5163c8f88ff68b5862dc6edcfd99b9194e5db76973fe2a44c0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "41e3eff0106b7539dcc8f501c43625eeb8d5615652fa4b4d7b82c8a30a3e39ef"
+  },
+  {
+    "test": "cc1-1A5-3V3-0125",
+    "circuit": "261de5017d898ec933cbc10ffb47587cdb165da6a43d83dd332067e230eeb2ce",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ce688ec60070016b20a0d3a6933dee71b1e13494ba739e1526f8130d9fae795d"
+  },
+  {
+    "test": "cc1-1A5-3V3-0126",
+    "circuit": "db7c73350dd6619d32372570bf2b164a2172688f44e64b727180ae632b44ff60",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "dcdb9fa5cf41a6016d7aa13545311a548eb464e5fce115093f7e646d33108b05"
+  },
+  {
+    "test": "cc1-1A5-3V3-0127",
+    "circuit": "3ac9776b765d997b14c0e26741d75127fee2e2729a1b255f9ccfc759aa0c3411",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "00a44cf53e3a8163310479a893839fc1167a550bdae5c0ec03e4e6698532dcf0"
+  },
+  {
+    "test": "cc1-1A5-3V3-0128",
+    "circuit": "8279b7b07bfb3a52f6652170e7a8f7aa7c52def99f4e503a92b9b993fe55989a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "61cb5efa64129a3fede0e4177a99f387c952f5ddd6ea13244090e0a211cd6065"
+  },
+  {
+    "test": "cc1-1A5-3V3-0129",
+    "circuit": "3783b698d3b034aa733308241f72aac954d42157b451ed68a09a0f93bd5e7774",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3f0c2fc28c39c8eab12908e70c1916eaa1070f482452667034db5073426d54bf"
+  },
+  {
+    "test": "cc1-1A5-3V3-0130",
+    "circuit": "631740f31ba78796002bae5a1f696e701b11b556250b85e06eb4b4889ca06fdf",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c8488a7b653fadf914fa66e2b58ad7d3bd3cc0c5605fbc0b83844cbd788e4c8b"
+  },
+  {
+    "test": "cc1-1A5-3V3-0131",
+    "circuit": "ccee1f58cd9cc9d0d26ae7067b19d05c49b3a87b208e06368ce6ab3a0a5338b0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1e98aa54ba7c882252fd54f0a01ef3c1a8d6d3f8a42338f71429348d9cb15aaf"
+  },
+  {
+    "test": "cc1-1A5-3V3-0132",
+    "circuit": "11b4fc4c519769218ed4c0401fa554e7baedc37b70fc8300924523e623f31f31",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9db7fb6c12266d6ffb59e9b3fb8db0e82bee142680fb8b17f473a85de3bd6444"
+  },
+  {
+    "test": "cc1-1A5-3V3-0133",
+    "circuit": "52b0d4fc6157e1a46aa87ad734ecb24c5c271910bf9e600f652992f12a362bff",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0c90b9575d3ad9a6f1d88a295a2a04df1f68156ad6e75e116a6c5883a8ac0f0e"
+  },
+  {
+    "test": "cc1-1A5-3V3-0134",
+    "circuit": "b7780d0bc1525835159466eb90801819b3b9cf708e731c94a2de2943db231acc",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "21ed3b4f96025cf7c8d9dd97d62ae0ab38b1d3be0301ca50aaeb5c007e942583"
+  },
+  {
+    "test": "cc1-1A5-3V3-0135",
+    "circuit": "d93c8e6545d6c1a1b4bb42392f734b14eb5d38ecd73e5eaf96f096e38df81b7a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b776e9f20ce382e9f7f43068f4eff8d8ca8b1aa243d067eb90323de0c55ea250"
+  },
+  {
+    "test": "cc1-1A5-I-0136",
+    "circuit": "0c3dc6bab10b4c77663c48cb8484e44d1dc3a62e6e315794bf1de55e1660e432",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8f6f063cefd624625313efc386843841ede1a26ab0653259bc6faa37723ece5c"
+  },
+  {
+    "test": "cc1-1A5-I-0137",
+    "circuit": "82b34ed94ef3ad9e63e16e35ae54b3f681426ffa7217303dd7ba7971e58a835c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "404b5c5d1fd3afd650bc06b814c6aa3ec33972815029848df8608d0a97fde3fa"
+  },
+  {
+    "test": "cc1-1A5-I-0138",
+    "circuit": "56608757aeed54363bf84f34672aeb80e6c740415718de81e1ea6c90fd9ed35d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7520af59bbf5039373a5f0ce98e870676f197bd409898cc98777eed9f1c64305"
+  },
+  {
+    "test": "cc1-1A5-I-0139",
+    "circuit": "990dec5ebc21a6306e9ae07a99a9c5c31c5ad3cd35ff1629f2adefd605bae365",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "af8df9e9b6d9e1aaf7fac74eebe86100a0b4adfc2cf7c5990790b5f70f366dcf"
+  },
+  {
+    "test": "cc1-1A5-I-0140",
+    "circuit": "a62ac00605dd3f977f732aa053699dadc6cdd577f7e4a3a9b09f13e68701c1e8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "99f87fdb66503e38215afa445df10d7138290c04a5676c95bf83adc721575040"
+  },
+  {
+    "test": "cc1-1A5-I-0141",
+    "circuit": "5ec2f4ee0c509ad24dabf5b185909b34cfd3d0b6fb92f56848f76a40c6718599",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "371c8dc2cbeeec4ae3543de7a7d3cfc7ac155bec5822988a09f9981ae06df4ee"
+  },
+  {
+    "test": "cc1-1A5-I-0142",
+    "circuit": "ecd305f9d8dd742d06ffb20c55625dfd93106e2828c6cbaa03e9e16b44ce74e5",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "50ec4819aee561862462f14675a1dc01a3069e95d5b38a83853d41dcc5c698d3"
+  },
+  {
+    "test": "cc1-1A5-I-0143",
+    "circuit": "da7b5b12baaa3b88f83b05679db056cf182bb3ef1037b78fc9cde90e08ed2467",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8c3826f39d495e71c66f5b4a373856897df73bcdbfb16e2ab801212d7acdae81"
+  },
+  {
+    "test": "cc1-3A-5V-0144",
+    "circuit": "3a5273efa0900541a08f0d09cb7ea5f9915a0139abfec9c15f154ffab0483a56",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "eac4b503083f8be636c2d24d89c5dfd5809552a46795fe3138ef5a43c085b89b"
+  },
+  {
+    "test": "cc1-3A-5V-0145",
+    "circuit": "5e8e15db32ad7680b1efac80207540dc82373885bdad3cf3df52951382ebbb11",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "636553404e917ab86555e521780bc2a1ffd366ce3409f0e171d32ca5ad668468"
+  },
+  {
+    "test": "cc1-3A-5V-0146",
+    "circuit": "b0c8acd77567c6469554c0123e4080ca38801ab52a9beb7572f68f2d35f71403",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ce423c96a05f7983bf2828d5775838cc25c16f1ecec2fc4abc3dd6b9f1c7fa87"
+  },
+  {
+    "test": "cc1-3A-5V-0147",
+    "circuit": "7d34f0f1f1299321bd123f6b14dabc0fa2ba753dcde771d115e3d0b0d97b4d67",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "81754dd0c034731625170f1dfa632cc1cef2654c39a499e7c7c4869e9d0a0e23"
+  },
+  {
+    "test": "cc1-3A-5V-0148",
+    "circuit": "c1fe474e6ab9b61286def21959c8b9c3638f27fed680590739ed32ef92262571",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d749ec7872c0033373088e39a34dc6c8b1699625e1422783b4f5a0cc11c410ef"
+  },
+  {
+    "test": "cc1-3A-5V-0149",
+    "circuit": "c38d13ba74a7209c7a277861ef01626589a79320f0db2d9c8b86208444a5ecfe",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "de8f743864faa2a9cbd8ecaea3659d024fe8b215291ea25e0628aab7b55099f3"
+  },
+  {
+    "test": "cc1-3A-5V-0150",
+    "circuit": "df5707c07270efd0702722100d3682966091b86550c033bafa4a844b72212133",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f03944ba14f4e2d5ede612295a3259c73b9614c974ec67a5d1ceca93871b6abb"
+  },
+  {
+    "test": "cc1-3A-5V-0151",
+    "circuit": "2aea3638965ee796cff2dd0c1f173d1e7321146a31b6fe7a3fd792198cb1a4ca",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "60004a91b44e7bac1168c772dc8b287e56b4dcfa5aaa25c3366d32edfb0050e3"
+  },
+  {
+    "test": "cc1-3A-5V-0152",
+    "circuit": "166d61f787ccc1b6ea2a377fa091145a20c27d3c6c0a2de02bbac2006293a79e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "cbc711410c655338fd6899462cc2df8aeee835394a27c6ff3baac41c5caee7a2"
+  },
+  {
+    "test": "cc1-3A-5V-0153",
+    "circuit": "04e7835568077e34981aee524d48f66637399eb5508b63f6293cf44c52daf849",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3e8c3b5c3639a56ccd2c4ce3962923c4a8c688c015feaf496155240a5dfd80b8"
+  },
+  {
+    "test": "cc1-3A-5V-0154",
+    "circuit": "c28cd0e98d7df8c04823445358cd493eecd1d4ffeb2a78442d22d4d1f437ba83",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "2c3f7ff8d60e74e5d0186764e5a8564d6a16ea6ecdfa91c12f6a07e4ec234626"
+  },
+  {
+    "test": "cc1-3A-5V-0155",
+    "circuit": "f438915f071719a8b2e39ad86d8aaab0cc5a3cd63f602ed02073d00191ebe486",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "20b627aa668b29d0357e4db51ab49a0fec4322d1215394ea4f0394f83cfafb6e"
+  },
+  {
+    "test": "cc1-3A-5V-0156",
+    "circuit": "df0ae968bb6fe75fe3ecd2ecf91cf8099ba12ce1767913f08d37f5401f7d9584",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8e7aeb254432ad9c4f029206f8964c3d7d031f9e937ed26b3c264be72da43af2"
+  },
+  {
+    "test": "cc1-3A-5V-0157",
+    "circuit": "94fa20ceee5dbb087cd7b3b004097cda7e2e759d4739dfd21f44fc5314f1fddc",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fe51b747bdc3ddb24944820d4ce26a6ac5bc25faa7604022a49a0c03c240d697"
+  },
+  {
+    "test": "cc1-3A-5V-0158",
+    "circuit": "5e4589186afefb2e351f5ce959c23959ea76f792973c4a6fbbf4628169019d9f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "156b771ef3932bc528f63d4f92ea2bc827d4b9f777ceedb7b5c1fdf4d980f467"
+  },
+  {
+    "test": "cc1-3A-5V-0159",
+    "circuit": "8e818e964f1be7a93f6a5a2c5a83a74ac0195b83bc0228a555bac3d1a4c0a1eb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9656f5dae24283610fdc4ab88bcf5d1b5016b699b1732693df7293b3439bfc51"
+  },
+  {
+    "test": "cc1-3A-5V-0160",
+    "circuit": "93662193994efb72a1f693afe09263a771492f9ca9f59d258eff8837cdd7447c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "57f2bf5b2b79b9072529bc6b548c06140ff1a3e804273ee9d9971cc77b583b8a"
+  },
+  {
+    "test": "cc1-3A-5V-0161",
+    "circuit": "75ffe2ddc442397a209a4cdacf7eb6c3be2c3a4ae8451985e1e53233fbce97fb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1ec8b19f17c178d6e24096a78b36cb6850e0b094400d1ca1e77aa23e516f80d5"
+  },
+  {
+    "test": "cc1-3A-5V-0162",
+    "circuit": "356fd84fe359aba2812470d2f02107e636e0c1967a0ace3386117bd7e9c59f59",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7b1e03ba7ffb148f276261b0b3a3adcd9c119d041ff251229943023fd8f6a092"
+  },
+  {
+    "test": "cc1-3A-5V-0163",
+    "circuit": "d060d63904dc77234afab0fa6f21be40b12d6fdfecb1290e70062fdaf032c2ed",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "2d40a772f7798cfcc74909c7ec0f1ed570b70a9d01517881dd90d1ed170f12f6"
+  },
+  {
+    "test": "cc1-3A-5V-0164",
+    "circuit": "75b8414051e62e2a580209b2e1755742c629409d38b390eded437fc52a1ae197",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4745c6a33cf5961326d4bdf90e96f9b8dff917c81c00cd6f1ab1ab8c7427b151"
+  },
+  {
+    "test": "cc1-3A-5V-0165",
+    "circuit": "d5d7289267c3c758210c376d75d58752063008435d8ee78b20f75298d15c3732",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0b906cde14c1172d84963e84ca8bdb9631fff9f17b50d0ec61a5de7cce5b8a98"
+  },
+  {
+    "test": "cc1-3A-5V-0166",
+    "circuit": "a6cded85e981353c1e9d3d5d22d1eb12fa7c9cdcbade64f332c0f083b7938b2d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1a3911d34bf6bcb916844e8ddf31ae88b67b8d2a9147f1cef54a60386bd83201"
+  },
+  {
+    "test": "cc1-3A-5V-0167",
+    "circuit": "dd089b39d9117161f4907808015a692f2ccbe018ee419c499ea87c03011104fe",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "535017eff35bf3a26e92254d20da432ef90a5d4231685864e6744eb727283834"
+  },
+  {
+    "test": "cc1-3A-5V-0168",
+    "circuit": "879f118b77a61eb918d0d9ea8d691d1271e29b1be1865f54d6b9f939378ca327",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c7cfa37fe898374538e3522e83951630adf1fbdc0f0a049ae5a0899c803e638f"
+  },
+  {
+    "test": "cc1-3A-5V-0169",
+    "circuit": "10277eb8f2f45591231095259174d2cdbeab26c707854d52f47dc70028d17f8e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a3922bcfdc9a5eeffcf5bb549fa58c4a19344fd3203726f293455e58837dc996"
+  },
+  {
+    "test": "cc1-3A-5V-0170",
+    "circuit": "14efd461213b288ec16c0fe2171b2e0ca2673a6f0a6a9509359b0747deafe39d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d98feebb701b7a30ca5cecc16ab6eae1b3e43bd21f735afd86168132be9a1184"
+  },
+  {
+    "test": "cc1-3A-5V-0171",
+    "circuit": "b252c7021e6e586a225c27ca13933019fcce803b80d4b4c0232ccc6e85b0aab1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c5b8ce3b54e91f90cc5f84d00875c800cac608294d7bbf8766a8338f14ae03ef"
+  },
+  {
+    "test": "cc1-3A-5V-0172",
+    "circuit": "db25b5d0e644d91bf58a72ddb39631ee509db53139bb3e075f037e5fd929dca1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "514da7a4b2eb7e5b908452182ab8211fd63b97c5b5dc3cdc63b7f2fc93192910"
+  },
+  {
+    "test": "cc1-3A-5V-0173",
+    "circuit": "fba867a9cb74d8cf6246e25c8cdf2b637693c59bbf91dfe42724f91dfed08442",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "96a457a8794b2ec247ded3e52f1474580fdc235fa6d1afc4821d4409fe86617b"
+  },
+  {
+    "test": "cc1-3A-5V-0174",
+    "circuit": "c4ff760b4709e0b8f5b8c72b6c22ba3c27c422af351e400076dddccc1469b989",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ea1f51fa44b6289d09acc644fe3d85e1579eb9f96e160b43318b41789979a9f2"
+  },
+  {
+    "test": "cc1-3A-5V-0175",
+    "circuit": "906fe47c2e74512118a547179223910e3d88afbf62dac05aa64735961bd0547a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "65ce61fa718036b6893877954674f4a2361a7a694aef92e8c0d95ae47747b4e5"
+  },
+  {
+    "test": "cc1-3A-3V3-0176",
+    "circuit": "3d3830afedd461f77db183d603784bd2c37307ff5e24277ef33d61f4ae313231",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fa2661fe314dca55b9d58318bf2562766b5b67b681cf8829d6c588cf12131ce2"
+  },
+  {
+    "test": "cc1-3A-3V3-0177",
+    "circuit": "1713bc042e2d447a5e83b4c6031a4ea43487d5c4da8c301e95c337d720011dca",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "22fd3dd9c081addfe51f17c6a8a0bb7d1f800ca2e1fc0398d99a4f7a51cd0458"
+  },
+  {
+    "test": "cc1-3A-3V3-0178",
+    "circuit": "da5d9b2c8c64b1ba106c3765aa2329cf0a5a91b6cdcdce2e4d5df4d45e20f802",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "37cc63ce7114e31b0bef4ed4f1bdc2832cb4146a4c6f07437a8c76270a1c1950"
+  },
+  {
+    "test": "cc1-3A-3V3-0179",
+    "circuit": "b90be48d4c49e93ffb3ac7a4b297eeae9a5bf1f81be4e2b9061ac31c91b70b99",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8612d2bc5f86dde5c293aa3f2de91e178cc5b6560af79b08a43167584f300f1a"
+  },
+  {
+    "test": "cc1-3A-3V3-0180",
+    "circuit": "fd3a864447f5a6b9aa8506642d3e299c2b911583d8601dbcfc4a9cead8f0604c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "380319c15f04aa47ccedeaa031eb5aa1abc4390066afe6b0a24c905cc6e9dc95"
+  },
+  {
+    "test": "cc1-3A-3V3-0181",
+    "circuit": "0ec15569334a6d7bd08ae0555b380d8fc5feed7340299d84bddf34125cd831a5",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c9f3a1e523b8559ab95ad424bef55765815c0fd40e7f62d4f2531981d8af9cd7"
+  },
+  {
+    "test": "cc1-3A-3V3-0182",
+    "circuit": "73d5471552a18830da22a11eb86683254d562ede81e0ad7671022b08ff0bebaa",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3f1674a73f067e9a8d96d3690819b4b1b9f91b71de45d0cfc7891066b1026741"
+  },
+  {
+    "test": "cc1-3A-3V3-0183",
+    "circuit": "d2637526218b94ff79a4efcbaa9ebeb5eca8550af2a9d3be4f6f92072f7288fd",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "aa711d4259e7a26240125c1e334780e96242f9ec87a1e83ce5848cd89a727aea"
+  },
+  {
+    "test": "cc1-3A-3V3-0184",
+    "circuit": "84f1abdd7f86ee30b565691c79966565902a13996433619c0cf5b49dba8e9713",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "622a115031053f51e5ab2c7e2e4ce2bf0d6300633414498de451baae43755138"
+  },
+  {
+    "test": "cc1-3A-3V3-0185",
+    "circuit": "2d286f9ded3b83bf2d630d6451abe25f053c82a22f0408c14ae2fa1a9b235b55",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7c4c255d1f5c0082aee1641cab1eaf35ce3a706925fd4ad1c89d2b48cbafb7be"
+  },
+  {
+    "test": "cc1-3A-3V3-0186",
+    "circuit": "87d95f7ce41c1bf6e529beca6c9a6fcbabc97f82200974a64a54c607aa66fe61",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7b82edf40aa011667e2eb8b4be844ea934c9196ce765287bd272fd9d8718eedc"
+  },
+  {
+    "test": "cc1-3A-3V3-0187",
+    "circuit": "1add4c8a8ffcff70338fe015c57bf27548ce253595707d97c5794cce045dd235",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9fa5706c76902ebaf8d60c38bc455fc6c734dba0b8da97dc890c143507926067"
+  },
+  {
+    "test": "cc1-3A-3V3-0188",
+    "circuit": "02a794bef15ee2dbb31ac4cf123308b0daf7b87aa215622569c37d95bcc5011f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4065bfa982ca322c26bf857cabc41d900e76d31ed840f4084aa581b935b3a13d"
+  },
+  {
+    "test": "cc1-3A-3V3-0189",
+    "circuit": "61f380c9450c7e332aa85a3320aef10209c18873ecc54dd83b7c18a8ffbcfb1b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a61a1b52af878b92cea2a9616d5696344251a10b39258996668b51f55afe7603"
+  },
+  {
+    "test": "cc1-3A-3V3-0190",
+    "circuit": "37e9b8f5bc7742e8b02e81a577b2d859b6931db922105e472706bed2347bf157",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9b4b5896252e4e74fe3b27ed9783e9211e2139e12a8ff5262b108f38563051bf"
+  },
+  {
+    "test": "cc1-3A-3V3-0191",
+    "circuit": "a53b5b9e891c95a9f5498e26084fe6f0495b089940e261807286ce0bd0bd5705",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b1c04deec0131b757a70c24129b796b69d5b02f166a1cad1b6c9d7378fba5bd8"
+  },
+  {
+    "test": "cc1-3A-3V3-0192",
+    "circuit": "81f8d2d66963137890881adf190ab0f5f96a2c41f692a8cd08690fe95ee3f162",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "88aca4beb79d8aa0a9f0cd04f1f5a70dea8c76c6d31aa0918def448343749cb6"
+  },
+  {
+    "test": "cc1-3A-3V3-0193",
+    "circuit": "e837b452432822efb74cecd6a3b844c0aaeab3803628ba337fa90fa22deebfbb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "20600078fae3bff495dd5529b5287964c2b34b8b9ebb4b85a6dcbf531e9df7eb"
+  },
+  {
+    "test": "cc1-3A-3V3-0194",
+    "circuit": "f6741bd7b551270d3ca7af8b2384cbdc20e1a552b2e7456752556cdbef1e4d8b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "bdc3d88e7c3628be157a53ce719e1e712559e932da7df834f43ed57d0de55d5d"
+  },
+  {
+    "test": "cc1-3A-3V3-0195",
+    "circuit": "2fa9997b217de447ecc546b32e23712b6d29561c829ecbe565fef47df5ecd2c3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "03f9bf030e8f8efdacc1368f8dd9c5d00cf4dc92a5044d07d13368fa03729150"
+  },
+  {
+    "test": "cc1-3A-3V3-0196",
+    "circuit": "ed0d67c9f440932c0752120dd7fe0a21feb133e16f6a71c4c77ae9e0c7eb7ab4",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5b3b3504fa0226da6f96cf6f491a986cce556a4cb2cd62d02d771d5283e001dc"
+  },
+  {
+    "test": "cc1-3A-3V3-0197",
+    "circuit": "affde56ad589f6c955594ba36083b03296ccf3ed9667b6708d2b4e0ce83cde74",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "cb0db40ecb1d932bc40ef5fb4b6e7d0eba515c80c47844bebdc8b19890f86da7"
+  },
+  {
+    "test": "cc1-3A-3V3-0198",
+    "circuit": "83d1b81220d2d4b9a45e9dc4becf00eb1c42061d1159ece3e75890f070ae6f8a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a8f898c8268e2fb4d68102103c42111520fb5bf96f16d8bc22d99b8d07c46d6d"
+  },
+  {
+    "test": "cc1-3A-3V3-0199",
+    "circuit": "ad00ee5ca280497d2405b45b3881372000739f9a56e3ce424a30dd0e89d4d42b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "26d57fd675bea1c8d5c5a71fe2b075560c670ae9fdda07e1003b58e9aa9e3837"
+  },
+  {
+    "test": "cc1-3A-3V3-0200",
+    "circuit": "e0fd85a1a359f984969dd967db24563447e7f5946a4ed963e86e778fd3e65f23",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "154efe1b1a0873af549f39f0e9772170bc2190372b2b37c57e340073dd19e4bb"
+  },
+  {
+    "test": "cc1-3A-3V3-0201",
+    "circuit": "ca13b4db759df7f11a10c98e6f86802e89f410eeb9dcb31f29e815e30dd3a2bd",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a77162c815a193f84a4407cde5bccf772b73291d3d95a00633eec2586ab7c2c4"
+  },
+  {
+    "test": "cc1-3A-3V3-0202",
+    "circuit": "2200cdc39cafe213e7df262bffe040d974f1021bc509d030bf101dac129de01e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "847416acce539b6e5345613961fb45595e0c133ae21f914da51fd48921f36c46"
+  },
+  {
+    "test": "cc1-3A-3V3-0203",
+    "circuit": "88c7471a1dfceed2a30f897c203affbeac3c8ae1c1e1d9f9a3fccfd61f432dae",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "92172f75aea79b23ff650f3b811698361dc3ee123da8c9b80422482ca93603e9"
+  },
+  {
+    "test": "cc1-3A-3V3-0204",
+    "circuit": "3c69276bdbdc3f3b45504f74ee9acfd8a05496826fd2d2ca2d117bc835bc44a0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fd80231c99f6d91c5096936ce6dbc22c78f8834d8154b0d9e4e723909a4eb160"
+  },
+  {
+    "test": "cc1-3A-3V3-0205",
+    "circuit": "090977f94a890315444a2ef646e8052318dbbb352fa1505df5455934f06c12bd",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e539e5f9d79e9c76574fc872db51fb74c9c1e58f7e71f231694bef9bff2fb449"
+  },
+  {
+    "test": "cc1-3A-3V3-0206",
+    "circuit": "cc6fab8adc7a78aa9d86627a137f4e71df26e2a3a857bf8b21de2ef2841cbd5d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3f04fbb3a214bda9e3f9bdf6a969a9992a1435557fb4df6823965fd6f21fb87b"
+  },
+  {
+    "test": "cc1-3A-3V3-0207",
+    "circuit": "a44228919f69def07bc8f2a00c027eeb37e97505e5d8c9136969a1ee22084de0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 4.440892098500626e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "50e51eb3ab0ac0976cf89d346dfb36f18bd42433cb06b75cc7f8675859ad21dc"
+  },
+  {
+    "test": "cc1-3A-I-0208",
+    "circuit": "a90c163ab7564fd1a574845dcc55902605305618d87b19ab28f2d4ca3efc7b9b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "54e001ead76188fe2d35ae9733a8a75fdca20a4af2f9d3e89fca194a2c4bffcf"
+  },
+  {
+    "test": "cc1-3A-I-0209",
+    "circuit": "0674e429cd0310343616ef061b34d1c9af6e38e9d2bab723a26477674b76f52e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f3d494b6b5ef42075a4b9b9bb4561429525c74c11d3fc09cee3500c807542c77"
+  },
+  {
+    "test": "cc1-3A-I-0210",
+    "circuit": "3143facae270469d373bf59daf02efa471ce36c18dc85387463e560776c0c4f2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1f7d09a527ba188a03e0f355de41f06f624abe5082ea85fe4702745ce5df0383"
+  },
+  {
+    "test": "cc1-3A-I-0211",
+    "circuit": "5e6b5ef8fb0e4a847db9d9e25a7e26bce268054cf9f7ce1dd371de9ccd73813d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f866ae9be72c57c821112f4be39049e4537eba28efe5b489a18c1992cc2dc806"
+  },
+  {
+    "test": "cc1-3A-I-0212",
+    "circuit": "15ce5dcdd971293797da9ded15f2ebdf5ec7ec1e0a63d8d96c0a56cac1e483d4",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "95fd845d0ecf7e75ffe59b0aff842ce21becdb0482f82f908910ec084d88bc51"
+  },
+  {
+    "test": "cc1-3A-I-0213",
+    "circuit": "cb8822fa75597a2dc0609625b9e6f0835479de0e5f7ad45e209e9c327157c8ec",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 2.220446049250313e-16,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3d39920a72fde8c9e1f711785f0cc1cc2c10294980cc4f9082c429bce973b7e2"
+  },
+  {
+    "test": "cc1-3A-I-0214",
+    "circuit": "cd5c09424d31f52fda4b1352dad7e3b0945b349503832418ff9a3f259de18c67",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "62c68f44e2318d381e5c031df3c501be1b20371460894fe969429773910a04a7"
+  },
+  {
+    "test": "cc1-3A-I-0215",
+    "circuit": "21e0cb25004b18bc81975860a7a3ab9a47f8c4412a77415ab93a5eaba2052c1e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b16edf00f1c7c9355330bcba6807ec24246c6863b71fc9f6dec6acb186a355d2"
+  },
+  {
+    "test": "cc2-USB-5V-0216",
+    "circuit": "4ab90a310e001417710c2c986efc6a30b7c9806e09e14f053141300b4e6fa20c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7604d59ca24a1924cc5d902032d60b72f4c92422cf65a35d9e3bbcf292d75577"
+  },
+  {
+    "test": "cc2-USB-5V-0217",
+    "circuit": "82835d3d93298864f77f8086d614ebb052ab915a7e57e2ae4698e543b8664f82",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ba66cae016668bbee388850b9af0a03dca2e5d2c9da1c87ab83609b3405f8a61"
+  },
+  {
+    "test": "cc2-USB-5V-0218",
+    "circuit": "7adb3ef03e93e194d43d86e7c7797757c102d9b67ab767ebdd379974b964a71d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9c60cb63136b1efcb333a00cad08059549cbfcd6b258926131dd3373b19359fa"
+  },
+  {
+    "test": "cc2-USB-5V-0219",
+    "circuit": "e50409fb431468afb7aa739b3fed0494d37d4f62ea43fbec80e71d3e9ebe0168",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b558e23ee12262e99f332443a4277bf313a107a768033440371f213086397a66"
+  },
+  {
+    "test": "cc2-USB-5V-0220",
+    "circuit": "3af41ab65b6ed503a05008197d309ec5bd063f0aed132f821aa4572d457023b1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "dba6c52945064fff5bec323e6dc4355357f819781c426ecf5966a4b736d0089f"
+  },
+  {
+    "test": "cc2-USB-5V-0221",
+    "circuit": "40e92fbc07de255e7cd5f18fefa16f9fc706aad5a1c6da1318eb46bdbd71b5d3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ea5f393a28fce70f7368c826ebaaa816715443ec69109f1858c580ad382df353"
+  },
+  {
+    "test": "cc2-USB-5V-0222",
+    "circuit": "4324c3f7e8af0266cdf1b4c06293bf16a9755a20f764ff4aba52fcfef4653a9d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "41dd3fd873bc2738f6371ca5258f2d3c7e5902b9a00cd45535c9561deab4c191"
+  },
+  {
+    "test": "cc2-USB-5V-0223",
+    "circuit": "ca34b0ff4d209a1d4bf9f9eeca9184be4301dc57e387c1fcc0fe6ae5993038ec",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "78271e8984c655bfe5fa30fa02a57a4b49533d67dfcc81e171a5f4998d668367"
+  },
+  {
+    "test": "cc2-USB-5V-0224",
+    "circuit": "a9ed1f177351fef5375d3d0514d83daa4490c5f794382dffe87954ee88cb3ffd",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6c1b1fb30ea50ae70ff8d758e21fa954220d93330e920715e4a35d0650d1e579"
+  },
+  {
+    "test": "cc2-USB-5V-0225",
+    "circuit": "f74389d0c51255e1bb82cd7beb02a6120a1f675e27d814adb618af34138cf4ab",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fa0c9adea41b97af62fd3d2a5a4a7e616f5960e0a9fb569ed2d1876cb0680761"
+  },
+  {
+    "test": "cc2-USB-5V-0226",
+    "circuit": "bacdf95db92e1a826bf864a68652b28982698849fa3e4d1ef81ad1ad3db3200a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "04d8e6d7741b390b3083c3d03f69ea74efe05fe7eeec3d05a14ae24c54a11b74"
+  },
+  {
+    "test": "cc2-USB-5V-0227",
+    "circuit": "721f55341ed9a99851e71b554dc13ea9f822c06584934d0eb99157d2ca9fad31",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5831ab208c1f328cf21dbbbce30d0f8743dec294558738f1f1328c6e2c5b7db9"
+  },
+  {
+    "test": "cc2-USB-5V-0228",
+    "circuit": "21ef8dee19047a1d44ad59e9d135087fba1475a2009e4730dad2126ac1da5716",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d9fe8e63fd6ec7b583a690b18d9f1500eb4201b3e3e7418212a3b20534c9f98b"
+  },
+  {
+    "test": "cc2-USB-5V-0229",
+    "circuit": "c897db3f1d6d8fd7a8132c57071ac7e33953178283a605df5d913760b2fdcf05",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6ebcf679f1987236ae552b5ea904a4a19ed26528b060139439256adbfd42f91c"
+  },
+  {
+    "test": "cc2-USB-5V-0230",
+    "circuit": "9b647d1711a7a0305afa3cf3784d6e277c09b3ac2d07b6110ec1e44a608180d1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "65d2866acc94720f707ef2d5ab6d367b6258a35af1eee9fd43670cc18139b48f"
+  },
+  {
+    "test": "cc2-USB-5V-0231",
+    "circuit": "1a1b9fdeff578430591df357703d30791f1e793ff44fe68f121fded341133e08",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a22f01852d473acb67003b04791f234222383c21d548857011e809a1f6d3dfd9"
+  },
+  {
+    "test": "cc2-USB-5V-0232",
+    "circuit": "e04123ae6eb267d33c4165af7d73de879d1c38b6e663fd77a245c5a5c173ea78",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "286a948c16f3092d70bcbc89368484e2b4e84fbe73b8b84df6d239fa16637dbf"
+  },
+  {
+    "test": "cc2-USB-5V-0233",
+    "circuit": "f04cb2fd4b9d215e325b959bdacd3188e04e37983478619d091d6861289220b8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "edb473276c0cc1fa2d8adde42e7dd7f28ab31c35035e22bac94c5d583288640a"
+  },
+  {
+    "test": "cc2-USB-5V-0234",
+    "circuit": "429a00a6c22d06f9dd5eaddc449af8eadb867e22b6b55bbaa93a025bf7718d87",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a64d7637b336ff8cf002b164b8603a0bc964292f6ec6a5c8fb4786dbee40ac7f"
+  },
+  {
+    "test": "cc2-USB-5V-0235",
+    "circuit": "352a2f6acba1346391a5234e6362320767dd652735318c8dad96ec35ff0beb44",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a1383dbedec2479b379d11af76b0ab03f7b12c953577f1d219c520ecb2a6f537"
+  },
+  {
+    "test": "cc2-USB-5V-0236",
+    "circuit": "43ce6988d58ac45b1da090b351b379eb3a96670f5a7c21a87ce6c638182179eb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "73939e17addd325a0fff31c81dc1e073d0c030feabea39752d1afb3897fe70a1"
+  },
+  {
+    "test": "cc2-USB-5V-0237",
+    "circuit": "1f35e780e59524667f9115d817aad9cc678de376722457f141b80e19785dd5f0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "def04cd4643d65783037d5a048669fb32feb03e63f0f6ed0fffd049fa41ef06d"
+  },
+  {
+    "test": "cc2-USB-5V-0238",
+    "circuit": "31b3e70a264e6645cbb165bcd319bef57e9397dae921e31839b6085c01db9d7e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3fbb290afaefdd3612148cd4af3be0b66115898f0f7fbb0a78f986a3c76497e4"
+  },
+  {
+    "test": "cc2-USB-5V-0239",
+    "circuit": "bfeb121980071395b7d531c8fb36e8a42e583c05c984b650232e2b3b4c7f74d5",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "83ec5ddfb0b625d237f362bff12585455506a7e190e2b3935772a886ad7c19f7"
+  },
+  {
+    "test": "cc2-USB-5V-0240",
+    "circuit": "c79e56be7737574c6af05022dbe336f491e6944cf65b7bc59778ac1e128d75cb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e6d734532c11cccf428b4c6a4e88697d55721675639d24d882261569d78b5ee9"
+  },
+  {
+    "test": "cc2-USB-5V-0241",
+    "circuit": "9f062f68156812141f8640ea8cb0cf6b7e5d7d3c2c896b4dc929fa36da64ff10",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b91a09ce1e9e124249d40467f0eb32cf8f6981fadc3d2a08ef423685162b0c96"
+  },
+  {
+    "test": "cc2-USB-5V-0242",
+    "circuit": "732e12a2f6231b354e7b0302e721f22427a60473ae63e8635b539b4001701358",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fe580cfc2247fd637854dd5d1bb543e2def673b3a12a22c60b0575df9f479795"
+  },
+  {
+    "test": "cc2-USB-5V-0243",
+    "circuit": "158f6c75d7a6a2d7727ae1593131392956584c0261b3e9e143a2f84de62a9e70",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ec50cf9296bb349d7cde6c04fbb6c688a4f58eb20fb9314de5235a4a05e791f2"
+  },
+  {
+    "test": "cc2-USB-5V-0244",
+    "circuit": "a9de23fab958c62d24dc99e0dde500adac3ad33457d315cded4767a6ed47efdf",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "233f8d0ec004b2e6c8dee77b44898bf80ab23ecf51c0bd5ddea8be669a3ecbb5"
+  },
+  {
+    "test": "cc2-USB-5V-0245",
+    "circuit": "35cb268a4e0774960f625862bf36ca6d2176ec98af4e76a5ef905e01f4217d44",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3a3a3dec5d9eb2b0c352230582837d77d3a49ccb820ef7d7b2f5f736bf244fba"
+  },
+  {
+    "test": "cc2-USB-5V-0246",
+    "circuit": "a3eaa4b50312affad2cc716522923456ec2ab81a497add6456c9843edc8d2942",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4575a99475ee0d9ed8afab6971c2ab8d01dead5db0430f2a46f9e383585a1e93"
+  },
+  {
+    "test": "cc2-USB-5V-0247",
+    "circuit": "918b098147997c821e8fa87be7971bd9f13619aa8c8e9a993339421d40e078b9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b2506bf175cc07bef573160e8b72afdb42d9d8bed67b87baaabeeb7a64ff97cb"
+  },
+  {
+    "test": "cc2-USB-3V3-0248",
+    "circuit": "f8b92fa5d1402dfa81facabbe2b1d39030defad93b2f38e7253c6b011962f9b4",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6fec9c7045aa6e01ca93778492b34efc74e7b5c9335994bd9c1f1f57b0e2b792"
+  },
+  {
+    "test": "cc2-USB-3V3-0249",
+    "circuit": "9c4e37e9c96845c79401d5654785a246840a9bad47c3dc6ecb715cacb776051e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0c8ff298803948a1475b2a59aa17b411ffb927084e8a52e7fb0e56334f0774c7"
+  },
+  {
+    "test": "cc2-USB-3V3-0250",
+    "circuit": "ad4399a7afd406a89b830924ec5326a182517cbaa9ba81b5a34b03da0d19061c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5d18247a89ed5bcf6a06e8231d4900dae7a5303ce6480236a362d7687dd499e3"
+  },
+  {
+    "test": "cc2-USB-3V3-0251",
+    "circuit": "0563ac8dd63a181ed5b1b3eff799df9f5e6922e3bb1472ffd6c325f816f4ecf8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7fc37e831b52e18f641c8326474daab0624c15e3648c32c3f10bb18c0e456865"
+  },
+  {
+    "test": "cc2-USB-3V3-0252",
+    "circuit": "1202eea4db5bfa12b7f20baa74d9313be70f99636d965d97705aaa29e3f98297",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e6b46926c39c1860b04ec743ca1f5cd35d7bc4e76272d466050b9256f1f12af8"
+  },
+  {
+    "test": "cc2-USB-3V3-0253",
+    "circuit": "4d711f3eb68e971e7010485ccd3d52bd88fb99715f89b8647fd73e6ea0340296",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5400142283f620d8ff807488564ddbac133bc09e11eaa7b90d39d218e679a6b5"
+  },
+  {
+    "test": "cc2-USB-3V3-0254",
+    "circuit": "df9f5528bd4754a1a22018f5bc6a8e187dcdf153f416437eb2d3ebf95e17fef8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "75daa974321f863cd28155663715a8bc59b84570fb2daf5663d9ee4504f64f22"
+  },
+  {
+    "test": "cc2-USB-3V3-0255",
+    "circuit": "98375a870f16a7681eddc00a1091922f251d6c269cfd522f83f9af7aa028ee3f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7d5617e154696b60927b587079c0fb2b110ef3945e8fc175e6601ba57f28a3d1"
+  },
+  {
+    "test": "cc2-USB-3V3-0256",
+    "circuit": "f38d58f2bd9d07eee74b284b3ad9480fbc5af772689c4b0d966b45bc571909c0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "36a9a03c7a8591ad8e78289936f4c75955422181c226e23f13e5c6fa891e6391"
+  },
+  {
+    "test": "cc2-USB-3V3-0257",
+    "circuit": "0edbddc10ada05cecc69c8ce1edad8159593cfb902aa686731aa13b22833e4e8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5de031725d1282bec3430ce414a1fd1999378f7ee0a665b368b3bf5c8bb9614a"
+  },
+  {
+    "test": "cc2-USB-3V3-0258",
+    "circuit": "edb1ed328560ea80ba2fae1484b141a6e3e297ec80a2d738ac2f1c171a2bd0a9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e1d70d7ea4901ca2caeade1f9eb7917890a9c1b376391aa38a044953ab3a23b2"
+  },
+  {
+    "test": "cc2-USB-3V3-0259",
+    "circuit": "3d1f6b8de83900be7153ce47b834b966757de2bd39f796b54f60d5c4b6eadc97",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0b84c72b2475df70df7172db38c120687cfaf7e665f14d8cd357849d71e8d04d"
+  },
+  {
+    "test": "cc2-USB-3V3-0260",
+    "circuit": "b30a5105bd746b12b39804bab7b6e5664eb0d12460b23dfd56bd3f0df0c7f355",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "36b286c12fda32b0dc5c88ad1e8a88759d2eb13d4c5c4b9fe7c1b4e137f4fece"
+  },
+  {
+    "test": "cc2-USB-3V3-0261",
+    "circuit": "3e833c542c8acbb53644733614085c98da2076cd561552b372c62915f688da87",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "221d61e75b1c610cf2050118b4bd9d54da051dc0b86f5a6e4c75871f3a3bd3a8"
+  },
+  {
+    "test": "cc2-USB-3V3-0262",
+    "circuit": "0b817421611740c13a165000a4b1314eb27e57a4315550ec8195a860fcf5caef",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9880a62f1bd2df43b573e93b29366717b45d63431037f6541d1368f8b64e37a8"
+  },
+  {
+    "test": "cc2-USB-3V3-0263",
+    "circuit": "f46f8e4e73eb4fbd33f62cc2a4b56345b4ca24e40eb95d4bb3f8701738712b73",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "2789df0c70f8639edd53b017d310d64a263abfb7960c3f378b0dcb1f94008cb7"
+  },
+  {
+    "test": "cc2-USB-3V3-0264",
+    "circuit": "e8bcc6d68f19155214c92ea4900d22b53eca56aa795a43450ae41125eb3d0d49",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d574d12937fc8870d5dcf444ee9aa821f2a7c1e02b73e660128d6efc58b08264"
+  },
+  {
+    "test": "cc2-USB-3V3-0265",
+    "circuit": "4834b4073d4c63c994c2b93f4007054f85ad78b882a8ee2b19faaf77e05f749b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9435608f9b512fe4557b44c1582b1007d2683df612ae3bc0604ebc1fd8836daf"
+  },
+  {
+    "test": "cc2-USB-3V3-0266",
+    "circuit": "df0526c1c706ef23b09ba9ea67f984e60e5ec92fc8ecaf8bf10c7fda60514518",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a54368731bce3b0852a78cd1c44088c4f23a4d4a00e7288eaa87e46a373c8f0f"
+  },
+  {
+    "test": "cc2-USB-3V3-0267",
+    "circuit": "a415454705dca9a5d24cae7246f11717776ae53b2118e31f88bc1d707c5a0574",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1cb28c1d1beab141ae3fcc0593a7ddff1149be8fcf2a91fc4b7c5ab6445c72a9"
+  },
+  {
+    "test": "cc2-USB-3V3-0268",
+    "circuit": "20e240663639183eafb742877856f50bc3920ce77678c9ff3e03064c9146ffea",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "eec358986dfa5d8457c14ce09cd522d4e65d7195e69ddb551becfbe796f3d192"
+  },
+  {
+    "test": "cc2-USB-3V3-0269",
+    "circuit": "7482d04e9b00e2faa469891669089ef8c0727dbb23755c7e174816a19a7aee4b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9712ae1fbf7b5ee82e250b5c446f3787aeb7f29aa11edcfe3a6ac24f548e0ee3"
+  },
+  {
+    "test": "cc2-USB-3V3-0270",
+    "circuit": "12764a1f450d475a619a38a5215f71cb75c0eae1396b231ac5dc8ad9a7a9eb5f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fa80c2cfddd9996cb8c1fee877b6e44e1e802d205dacb55f0978d5191ac987c8"
+  },
+  {
+    "test": "cc2-USB-3V3-0271",
+    "circuit": "fd237874c92e7e6efa5d064b52056151b6c089a5d790396c62eac29cc4603937",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "697c87508a8489cfd956fcbfca79f22a005379f0ad7a679b06b819ae7f910f9c"
+  },
+  {
+    "test": "cc2-USB-3V3-0272",
+    "circuit": "fccba1de72ebd0b9ade3af2c469ea591cf6499314eb118c260af442fec034c7e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b7b3a6a8ef4814ac2660ee21f6d0178edd8c1e890f0b6e450e5cc9f22a3bf745"
+  },
+  {
+    "test": "cc2-USB-3V3-0273",
+    "circuit": "1c497ff55bf96dfff5b8aafaecc0f4f9d9b20a7b306e538471668e2ffb355558",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "af05b5943ce8afac276c9e8fba117a967aa992d848f677b1b2ef34b1a783ae2a"
+  },
+  {
+    "test": "cc2-USB-3V3-0274",
+    "circuit": "3b8f3f542722debd4a62ecfee1411656220f7f1823c593aa82069e5f8a4fa8b0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b3db10224da865f4e0553832175b4a10a2f553f7e1279298cb17819c897de2d6"
+  },
+  {
+    "test": "cc2-USB-3V3-0275",
+    "circuit": "42fec206e87086e0a1d812f57a28db61885d8f57856c02cab7988fa11e64c8c4",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "49f46b0f2f0161dcfe079520c2c9b086d151c491816974e5190ed0a70cda880b"
+  },
+  {
+    "test": "cc2-USB-3V3-0276",
+    "circuit": "a84974fcc020c4e29506b15c8ae8c509f7a695faa5ffbe73f45409a17c24fe27",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "76dd624650bd91068dd05fef837aafd3786b7e399ab21809231c521ee37a2708"
+  },
+  {
+    "test": "cc2-USB-3V3-0277",
+    "circuit": "1f1388b23f8b86667723c0e86b47509d86440e9470ceaefda2ad0b68b614d301",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "dd705d7ec0015b09274eb2c5faade0d1b9feea160b81cffcd8d1178583db0cb9"
+  },
+  {
+    "test": "cc2-USB-3V3-0278",
+    "circuit": "0902da717c458beec70c992201db8b7471b01208520784a8b3515e1a4311c733",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "917dc3d97e5aa82176ebd33f49c20a773a70234bd2921a4b1ef6a5a24b5c1281"
+  },
+  {
+    "test": "cc2-USB-3V3-0279",
+    "circuit": "e0f981e32e5bc87aac07a6e1e0080bec7a3d5581029934662c4d3458f9c3f263",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "401d3068d50f85a0dbffd8d57a464e4160ca9c79566c36229fd920abfc6b2ed0"
+  },
+  {
+    "test": "cc2-USB-I-0280",
+    "circuit": "6f34df9b4e31041612546049ab50ca08fb844dd743a5add1720eed8977923483",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c1819cc7ae96dd6b46eca5536b0c8e13e78df19054408b5feafd904eb64985a8"
+  },
+  {
+    "test": "cc2-USB-I-0281",
+    "circuit": "73512c9c879dd8446a01cdd6c8208b1b003c3eb59c7b7970ea52063b9b1cdb13",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6d20cd0299637292165a78a6a66b18422cbf2da53071f4091ecc2c6ef1ac3194"
+  },
+  {
+    "test": "cc2-USB-I-0282",
+    "circuit": "1f3638fd487c64623a22c4bbc960deb9c1dfdee9c7ff62df1e193fc7b7008fcb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5bdc9a0be0543d5467b8ae878e0b9f87e2e6f638367ef11e203e128807edb695"
+  },
+  {
+    "test": "cc2-USB-I-0283",
+    "circuit": "bb0f55b8170d31aab52a73635210e5eceb08e0d8e3c99d6be25f8fac432d71ef",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c0b1c33fb506037801d3be3c93bf03b26c7db970a2e29f114ed53a26382d0ae3"
+  },
+  {
+    "test": "cc2-USB-I-0284",
+    "circuit": "8a50a9d4c1be5204c49a39b91840557d3bb8e423854c1e46452b88fca490b0e3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3d770bc6c4b30a24ca2edc5588661305d08337c5a1b62170d434d59719afc04c"
+  },
+  {
+    "test": "cc2-USB-I-0285",
+    "circuit": "5e117a6efb26e5f414e0f042bc0951a4bd2b412d38a759928de6ff5c11d1ed75",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 5.551115123125783e-17,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "106ae340ebc3034dd7c47b32e6e6f5a5fe637260af20ddd7ae472d01bcb3f92b"
+  },
+  {
+    "test": "cc2-USB-I-0286",
+    "circuit": "ae970e496de8cdbda9ae82152d9d435924957af5ecaf9522db5119080a197d5e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0718cc7c678407992b5a7a32816f6c5cc140744faf51bf98ec8959f0c220005c"
+  },
+  {
+    "test": "cc2-USB-I-0287",
+    "circuit": "17fb6adb482f3f134d34a333fa506fc32fdcb5af39c72fad3520eef3f2f212dc",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9af246669ee23f4a029b70361788282eb8677ef3c4b95a1b3febae4fec4fc932"
+  },
+  {
+    "test": "cc2-1A5-5V-0288",
+    "circuit": "c4de22e76e702bcaf9f9f8fbdf86ad732a37addf94d077c0627a39e77f252cb7",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e9d3d321cc9ccd76a96f6414d9cfd4cde2e51c004aab11197a3efba234262f39"
+  },
+  {
+    "test": "cc2-1A5-5V-0289",
+    "circuit": "3eb866f1ab9792800f61cf53c523d5fe5358e0f34309dff113f93268616ddfef",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "034755cb53cad278de01dc9db742a82eb49905696fcfce3de278f5052081fcfc"
+  },
+  {
+    "test": "cc2-1A5-5V-0290",
+    "circuit": "9b6204a230b8f4d66f2516a5893872f5c796f2a031517bce0f4f8b0417bcc1bc",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "93485baf2b5d8668334be2060bc7b4c382f39a0ced90cbbba9202cd6315eb140"
+  },
+  {
+    "test": "cc2-1A5-5V-0291",
+    "circuit": "a7aae918e33134942d61dc8a646308bb58c2a43b8b46c2d8cabe592bb90e87e3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7f4c6087ca6d9cc7863650e3ec4d1f3b47608a1c0f6fa627c2e38aaefa436785"
+  },
+  {
+    "test": "cc2-1A5-5V-0292",
+    "circuit": "d7c03cf695b59d27911dae5986de1187e7ea9a802b7b3677601ad703ee5fe972",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4829db34fa13a59ba1b3a85eac073006ad63fd91ad4f3b89cf57a0459cf4464d"
+  },
+  {
+    "test": "cc2-1A5-5V-0293",
+    "circuit": "f0cbeff12096beb7e901743fa8aff513db73fc33141e83d3f31f7021cd261aff",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0f28cc2d81a29cc382e9b43f9fe7fa0ae0f1a43bae672e27e873083eac1164c8"
+  },
+  {
+    "test": "cc2-1A5-5V-0294",
+    "circuit": "8206c179f46cad8cdbf731a0d4ec92fdf70839ea89245e89a2931b1c63f9b161",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5bc6fab94fd5c75495137401ba00fc5f579ad0fb14a725da6a3d01e913a25845"
+  },
+  {
+    "test": "cc2-1A5-5V-0295",
+    "circuit": "34b3ebd55724be32a4ad32e7fca71e816bf6299cf91c225a366630204398daa8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4316316e11c110a901d15bc42ac68b5eb2601c77c6fd8b8ab75c787839a0cbbe"
+  },
+  {
+    "test": "cc2-1A5-5V-0296",
+    "circuit": "dc48050603bccd832643c702bbcdb87b420a506bb79a6610d0f127b20dcb318e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fa26b64f8855e67fdc68ad43c48bdb5f2239ce25cb2940b0736c5a44e1355d07"
+  },
+  {
+    "test": "cc2-1A5-5V-0297",
+    "circuit": "25f1393343fbda9e77558d0108da4e551a88bbe421391d7009cb10b726d20a60",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "2de17f0eb0244039f6ade5f10b73b8160c95a137f30bb0554d5ed2af939c3410"
+  },
+  {
+    "test": "cc2-1A5-5V-0298",
+    "circuit": "4a41668ffc11e361428163fca977c27102e79a392aa643055dbb57f560514d58",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f1e95a8f7740edea97f80e7755b68375567590a9eb2320254efbd5f54308ca52"
+  },
+  {
+    "test": "cc2-1A5-5V-0299",
+    "circuit": "7a2d61876dc05b1938ee55a75701d580a6416de3ca6797d4bc3d2ad5d109fdbe",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "639c3198f1b2ec41f22e887554cffd8bd9b380157bb4dd953a4158444a52c251"
+  },
+  {
+    "test": "cc2-1A5-5V-0300",
+    "circuit": "559c869a933eca8b1f120d1accf8cada70ebf644f953582554933e31c5c35f8f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1cce1805a21f73c723fc553b2367490fe15da1a14721aa6e24adfc41dee0c2a0"
+  },
+  {
+    "test": "cc2-1A5-5V-0301",
+    "circuit": "64669a98fc7b4dbf2f273651511dd17e61b1a81f5e6628255fc21ebc8f33dee5",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "bbfe755cd4978ae75bf0003439a1925f44fc57f7e49e864ae88701308f994414"
+  },
+  {
+    "test": "cc2-1A5-5V-0302",
+    "circuit": "6287a63e20470fb412a792c494080a3efb4d5feb6755415526dc9968d58321cd",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f7bb7e1da02df16e01053b6698ed9dfc67acd42d38e749b128c4b179cb6701bb"
+  },
+  {
+    "test": "cc2-1A5-5V-0303",
+    "circuit": "1287b008df1f18702aa797051cb117a28238838facc7846376d826c2f42a9dd7",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c5bfe96e4f83e12f827ccdaf0f455034e0705d4a774ee97264fcbf50766d3a09"
+  },
+  {
+    "test": "cc2-1A5-5V-0304",
+    "circuit": "4e326d2a23181e2a2f5a7bb3401634d4cccb2da8d122e2ce1731ad96c4983e20",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "91d04cbf92e79f6b696ef3bbb2e379655378e49301b99574015225127abb9a36"
+  },
+  {
+    "test": "cc2-1A5-5V-0305",
+    "circuit": "d27e1553b2c00b10b3c3e78a05374ee3cd3062eb3c07892710e8c6531bce7e29",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "49e714fc5bdca8db68a725079a952978229329f6054cbe3a9eadc6695ce010d2"
+  },
+  {
+    "test": "cc2-1A5-5V-0306",
+    "circuit": "165229cffdb399e67bbac487bca33b47809efd60c71e85eb281824de161bc9c3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "04991ce8c5f32f18cbf44451a1ef1ff6645ebf7aec8a166c1b83afed61c04e98"
+  },
+  {
+    "test": "cc2-1A5-5V-0307",
+    "circuit": "1c60ebe2fdff80b0070bb55df793a99e9d79d605fd87a61b4599128409fecce0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d8b5abf09dd5d11dbe4044d9cfc9034075fd3e79706c40af28f77df0c4adfecf"
+  },
+  {
+    "test": "cc2-1A5-5V-0308",
+    "circuit": "0740a0a5ea11d827ac37f88258053e91b73169fd94c00b6c55a0e710cb3c76a2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "763273f4f7e059560e7a2743e8f3dcbc618f061602a6662abb0edaa35d1fe67e"
+  },
+  {
+    "test": "cc2-1A5-5V-0309",
+    "circuit": "53cb89d258ce55be36dbe76c8cdd927725ee4ae3c141d31b1f14be25ad62cec8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6ecfbbb341e4637ad391736eed6aa2496d1a15c183452b2b6b18add165801b07"
+  },
+  {
+    "test": "cc2-1A5-5V-0310",
+    "circuit": "ee3bedc81554464166c52f0ce9887c12008e390132f545a5bb342e14c27f2b13",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "78f105039bfd8f4d3e9f5a600dd86bb21c77de72b0a37e5118856bfc3f5dd6dc"
+  },
+  {
+    "test": "cc2-1A5-5V-0311",
+    "circuit": "e4e34d44102ab1903e6b2d374926c9c464c2e2a6771e455dbbd4b7b6febda6f9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6595a4f2867c3e73a57b1c551ca9efb4d33c0e4ad25e00f0d3ec4fde10fe838a"
+  },
+  {
+    "test": "cc2-1A5-5V-0312",
+    "circuit": "a1dcb7403a69c351d0622a07e49a200387a3d7400029e20728dde2c49661305a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0b89b67d6e6a9062da7a22d7d9ef4fd70f6e047f097946e14865772c9111633b"
+  },
+  {
+    "test": "cc2-1A5-5V-0313",
+    "circuit": "9472067de8534af521686f89781f7564041a0b88a5c66c26cc90ee459b0360b2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "37385b7f1af7d8bad7765b6596d9fa12ec7d64b1d99f0049a8df2a9d5003f5ca"
+  },
+  {
+    "test": "cc2-1A5-5V-0314",
+    "circuit": "43ca26f162ef31ffd6816fea787b3f2d541144715a0975de156b62daf7152512",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "41dee13863d5df62c6d6c4a8bc43a0223d90e5734034cbed4c906fc933b0c55f"
+  },
+  {
+    "test": "cc2-1A5-5V-0315",
+    "circuit": "707024afd17ff15e52880ed26d103477310a17f5524ebbb80778ee2a53ca49df",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7242cd71988eadb51aee549f832304e23f23afd4cf84db16bc9f8abae91d18f3"
+  },
+  {
+    "test": "cc2-1A5-5V-0316",
+    "circuit": "1a937186dc33d7f81ceecc4f0d2366933aeb4fa98794180ae925f7f7d24db61b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5eef8713f5251a53d1597df08120ac75891e889d3ad2c18340b5c7407484eade"
+  },
+  {
+    "test": "cc2-1A5-5V-0317",
+    "circuit": "1446c8c75bacc19030e116f78979e4ae7be262d67dd4a28394a738bb2a062a9f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9f01c346489c103d6df9e4ffdfc875ad553c1bc6682f61450ff5af61bdbe3dbe"
+  },
+  {
+    "test": "cc2-1A5-5V-0318",
+    "circuit": "8e951799793d871d9a91ff88a341dd62c9ce38934cf4c99b5619ccee106f2362",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "eeba4f0f78010d91be2a9a13e4ed667b82edfa4d154e31937d0b4a78163ffe78"
+  },
+  {
+    "test": "cc2-1A5-5V-0319",
+    "circuit": "410f69e3ba11831309d54065e7f14d588d373397d630893f0dc8b1c4a0da259e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "80ea7951e59f771494fb077546c8e5e0940713c69387f7fbf7b9e18bb317cc0e"
+  },
+  {
+    "test": "cc2-1A5-3V3-0320",
+    "circuit": "9587e61a74f0215b6b106ce09e846bf58f2ef82ac938d929f59f8f63889c4345",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b3634eec2171e3ec76c9e81a52fee384efc9424b289ab3a5026f98d97ffb0059"
+  },
+  {
+    "test": "cc2-1A5-3V3-0321",
+    "circuit": "539a297985c4db70756f600a92e1e24390290493d3c5e18197154ae60b614848",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6ec6ec39120ff86e5e831e5587820f27a89af0710b0eb89588c05c2769f1cd48"
+  },
+  {
+    "test": "cc2-1A5-3V3-0322",
+    "circuit": "4f8cf6050009fd52b6e3bced6a09eaf20a3304fb564dc88d3d0f7a63a3e5471b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "977ce4d96f0de95f652b00caf26fd0e0ed810f8625cf70dea58f3fe708165d21"
+  },
+  {
+    "test": "cc2-1A5-3V3-0323",
+    "circuit": "799815eba3f818a808576e4dbeddefed7a377835b37545e93d0e83b9895a0de4",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "cb8e86b6d53e5e1115e3c9f33bb021b963d1b0a0d48e5ec6a7c0871fcf56a866"
+  },
+  {
+    "test": "cc2-1A5-3V3-0324",
+    "circuit": "e111d7dfa8b580f1eef91eea35a653a4316a50bf46789360967f98dc5e1b502b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "bc255f0aa4797a10ab8d16d242c1f76faba8cb6b39ee99865efbe1e53a65dbd2"
+  },
+  {
+    "test": "cc2-1A5-3V3-0325",
+    "circuit": "960f00f0b59a5504320d65960ca2c0c357bc300bd27370afa47fabec3c49ee25",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3e31dbb0a3e3dbd55af02a4c8168742e2561eac5cba9000f92431b76348ae139"
+  },
+  {
+    "test": "cc2-1A5-3V3-0326",
+    "circuit": "edc66d0b4df290a206aa5023376bb9647a950fe67e48234eb720cb6877713912",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "cba870598eec7dac72fc67c99a87c1128fb95b86b4e00347878bcb0838b912ad"
+  },
+  {
+    "test": "cc2-1A5-3V3-0327",
+    "circuit": "cde2190d9bb5f84a79f73c243a49d9700ffd67721587130441c0b70892bb4755",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "60a83ae7a08a7583a99395d688161fb64ce6fdc0ec3a527026ed550794be3798"
+  },
+  {
+    "test": "cc2-1A5-3V3-0328",
+    "circuit": "2fbae31831dbe122faad97edb058ac64707d7f761b41976fa270eb79472018e4",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "95aedb2c122824698448c5698d2509dc32efac3abe2123420d52cd4928c8b204"
+  },
+  {
+    "test": "cc2-1A5-3V3-0329",
+    "circuit": "de83e7b190ed41bb2c33b5b3385184155138d44ceebcab3ab68d6a505e54b434",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "29ec602e98dffdb6efedb878bd8d66ba365d630745301e82e4cc52f23fa79a70"
+  },
+  {
+    "test": "cc2-1A5-3V3-0330",
+    "circuit": "df8f5eb171991d1f271557a39c0462b84fcd952ef43d213744b26340b256c6e1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "dd16531b5e6c8a7e1682a0e4611c5bcf23ac2698df115bc41c1d3f0c4a9181da"
+  },
+  {
+    "test": "cc2-1A5-3V3-0331",
+    "circuit": "431d75782c8e7e07b0f29eb8b155b17c93b84f18f7f19d85cd3d3f036557b7a1",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "06cb2f302ed2f05525a70087b9b956a65f7c3e1abd9dcfe6da4d29c55254c01f"
+  },
+  {
+    "test": "cc2-1A5-3V3-0332",
+    "circuit": "7c73785e5dd7cae6d51ac3bba9c24006df2f56905ac5205acc456b8bdb81acc5",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "07d84daae55589e859e5570f849a0b8a424b385daab620d73da680fa1e5ad1cd"
+  },
+  {
+    "test": "cc2-1A5-3V3-0333",
+    "circuit": "65bef00239b51b08bb527680a170572a464ac5cafd26947b0ec14022a26d0d50",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "778bfce93dd0c090736de6c866374e4bdaed1c1b5ceb32849f42889bd341e5a7"
+  },
+  {
+    "test": "cc2-1A5-3V3-0334",
+    "circuit": "e16309856736bd93942684ce3a504d8a19b3703b9cdbf29c2b78dd9e37c76e89",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "461bc2ce0cfe39c78a42ce977b0775d334a53bfa34ef3aaa2f07a7e623441cf6"
+  },
+  {
+    "test": "cc2-1A5-3V3-0335",
+    "circuit": "111538eded08361d9c5623d54b60f0b960117777e787a3051689a13924515a20",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4f6b0bc5929cc6931adc7657adc4627440a37a650dc7fe8a70f4add5dcb2167e"
+  },
+  {
+    "test": "cc2-1A5-3V3-0336",
+    "circuit": "340759e41b65f71414bf97d021312c5e3732eab4bb30156ba06ab32ccaf7c407",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b5c0a1a7e8540f0cba6b6f6bedfb413dec8c04624707e544dd6aac2ede27f0aa"
+  },
+  {
+    "test": "cc2-1A5-3V3-0337",
+    "circuit": "bb09118b7a13e119aa7b3eb90351ed9cc02f2b3316e042314dee50bcc439f6a3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "da4bb4d2667fba65d45ebe3fe74b81f80427a93ac222ca77181e79e5caf79f5c"
+  },
+  {
+    "test": "cc2-1A5-3V3-0338",
+    "circuit": "96e05dba9e55974509abaa66eeae451e114a36009b2d27e99e593f383be094b3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d199169f476b41d01bb9f88df19b88eea3a9215a1b3218301c5b280513e4432e"
+  },
+  {
+    "test": "cc2-1A5-3V3-0339",
+    "circuit": "eea69669ad18de157264fa6a4a535c8aca77c3971760d7a7253418c2c4fbc55a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6187a1047a334dc2ace2cf51705c762d507e19e36ffbdadf86cdd30452223e34"
+  },
+  {
+    "test": "cc2-1A5-3V3-0340",
+    "circuit": "136548485eeb68df2ca66d362e010e492f4936a9031f3f06186c390e75f52038",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "889faac01ce925e50584afede83062a15cd40d9c9dc1db54cdfd2ced184fd261"
+  },
+  {
+    "test": "cc2-1A5-3V3-0341",
+    "circuit": "f3d8eaef9505e6ad1445de82e4223e040cb79a0841faff4c2154ed192f92c937",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e6cc2bbdc82b847d467cbc37da6a029158874336e8c981a1538a4116684cbb05"
+  },
+  {
+    "test": "cc2-1A5-3V3-0342",
+    "circuit": "b6b71cf9cbcf5e05030405afa4b5a9559d841ef3b91fdea586744b260d60caba",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4503791220c357762c818b2d52408f9e8e40e85f82a6dc84a3700a1a8f1811a1"
+  },
+  {
+    "test": "cc2-1A5-3V3-0343",
+    "circuit": "7d0e33dc5956df3ca5b298e3f23ca5b3fa4f64c8f7cbb152e463d82852d14bf8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c42126fe0793401b51c47c499de01ff7d7dcd2b014b15175da353b142183183e"
+  },
+  {
+    "test": "cc2-1A5-3V3-0344",
+    "circuit": "bc98a21c23fb29061065024ef301f7a3958a8a1faba7a01d018d2bb6e53ebfa9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e4c1cdd603a0b62767d27a3f1f3d6fd22d35704eca50a656a7b91faa8e05f283"
+  },
+  {
+    "test": "cc2-1A5-3V3-0345",
+    "circuit": "870579079f8623da06615a84b4c8b2eefd368aaa568f81b9d907b6347bbe4d40",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "416f4e97d8bbf93d818cd509776038e17efd8022e2f0857c9d60dfab63ece0f1"
+  },
+  {
+    "test": "cc2-1A5-3V3-0346",
+    "circuit": "1d5badc3756b766b4403a6c1f512c0b353cceba5bdc936b4bd145da0de2a587b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7f454a6564bf090da07f7198adca5995355fca2cd3b68aad89fc33dc9b4fafa2"
+  },
+  {
+    "test": "cc2-1A5-3V3-0347",
+    "circuit": "e538fc6821db493dad0c8ceb81b4a0a163d16d187b641c31c63ae246eb1749a0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "78f582c27e60019c94df823663f88348688b938177ce0a6a9c08659cd0259064"
+  },
+  {
+    "test": "cc2-1A5-3V3-0348",
+    "circuit": "b35b088dbe9c0220b86d7971814507606f227efd40082a16dcb5ba90db6bb5ec",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0d4b5ec2bd6d56bccf26ce270549b2768ae7e5e9590112c926bed9aebdcfa416"
+  },
+  {
+    "test": "cc2-1A5-3V3-0349",
+    "circuit": "cde010c2703b9e3519603c6faa1dd37dc23ef24c5d253c8251ffe9566fffa777",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "39ae0ddd2c65c7e24f78e637a970e9613543a30cc8da02c2f54c45f5735a96e9"
+  },
+  {
+    "test": "cc2-1A5-3V3-0350",
+    "circuit": "d65c65ddc416687a1e3cd64f18d83bfb3f6250eba94a689d50d640eb1dc540dc",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0f2b3b3ccec171fbc735c54e527ff33c98d4d1d490fb7e2f1552f5d221078384"
+  },
+  {
+    "test": "cc2-1A5-3V3-0351",
+    "circuit": "bbf142b7740bd240724aef85650e32ef92e36b06940879ad648319e3db6613c9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c4a78c1e6f4a9b52abb9ba6d3ef727e9095c8a8d55f1981b9a737dca63ed1880"
+  },
+  {
+    "test": "cc2-1A5-I-0352",
+    "circuit": "06fd34ee3887cff72195e2e3fb36f0b01ecd537a011f962fb401ddafead52f80",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "40394b123abc182b43ac8d46ddd52c4bbd2bc90ca2923bd5f745befee905e6f0"
+  },
+  {
+    "test": "cc2-1A5-I-0353",
+    "circuit": "94790b77e074d6238c599bbecb95adf5038cf5a35b0e8b6fbf1cb9d679fe9852",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b78cfccd276ccfbcc6aaacf30cfe29c0c695988967e35c5fabfbc163743baa52"
+  },
+  {
+    "test": "cc2-1A5-I-0354",
+    "circuit": "b26ad61362807070b826a58623917c0431921113171010640217010ef9822a7e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a75f9d535027e9d6eceb23dfd98cf58e59868aef51a300cf8dcfaa10a09e3f15"
+  },
+  {
+    "test": "cc2-1A5-I-0355",
+    "circuit": "7b995e8f2aec790dd42f35788be20ecd961d7ea00aeabd6f405aefca98338468",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "702b07b77993d541a893b0a5b3ffbc57aba9a6c2f8bb015107042240af4b8a17"
+  },
+  {
+    "test": "cc2-1A5-I-0356",
+    "circuit": "44c36496e6c4d575c7d249ff393743b037dbf39d98b748d7063b7df9567f360b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "2cb2795c2ef5ea521b388e0253bdbd255cf43c2b81da90150932cf92e2394159"
+  },
+  {
+    "test": "cc2-1A5-I-0357",
+    "circuit": "37efbea9d18d73f639e8449ca0bfcfb4478ccf338e22c76368f7c90f6add5a00",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "e5cf47aa5ee6855a93174407154cd81b72450d5a4c9c1433519cfc33f87389ce"
+  },
+  {
+    "test": "cc2-1A5-I-0358",
+    "circuit": "29a7042f17ab7978c207db5817e5070b17ebcbf71db05555bd1ad40a86dbb57d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "85c01f4bdd532687bce73933c20e0a8bedbd4a10bdbde7d866f30d61487ad75f"
+  },
+  {
+    "test": "cc2-1A5-I-0359",
+    "circuit": "811dc865a835d94a2a4f67322c427ee803618e49c2accb02c2028ac5c518e524",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "2ac15872081297ee0f6bdbe67bc21e726212969e3b720616e03544a822851412"
+  },
+  {
+    "test": "cc2-3A-5V-0360",
+    "circuit": "350bbc65c34e056c17f32bb35cd4af4b8d0fd3f0de747cb81aa5b62e275be4a4",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "76094361dae3d1864a3bc401cb50de71c806ccaac9a100ea8e0947d3fa76c721"
+  },
+  {
+    "test": "cc2-3A-5V-0361",
+    "circuit": "f0bae2a828f40f6fae61dc957a582d4dd81345d63fa8a7d493b8b24850e8a606",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c87ccbe5fbb6f980f013986e3424f1c722a049af046fbe185628ed8b6927d8b6"
+  },
+  {
+    "test": "cc2-3A-5V-0362",
+    "circuit": "0643e1bd776a3f5c6372af165eae606e11b84221846d9e4ec3d70ef5b7094c19",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "096ae2ce5ad49b2e92711a937c72c4dde9e3176c3cebdebc31090969d497ca85"
+  },
+  {
+    "test": "cc2-3A-5V-0363",
+    "circuit": "49ecdaaa32f5cccf8feaf4a61b08ccb59364e3093689ce379be4cc8c0b60561f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "106755e5ca671ac1f7a8524fc955e9a80178c5e09ddb0dbce051bcbeab7ac4a0"
+  },
+  {
+    "test": "cc2-3A-5V-0364",
+    "circuit": "1cea4576b7ccfeb1c7da22f23995244763c5853e25673c38030a61f821a1e1ce",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3c2f8f04b99a3d70ac7c3c7198722acfb7601c3708e76339cd599eb802b819d4"
+  },
+  {
+    "test": "cc2-3A-5V-0365",
+    "circuit": "361669919833a0379845c85ce044e52078dc80bad7cb0565f73c39401f1fa8b3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7a00e3d23b8870c0359b5eee63bb1a0e6b2e025154aadcb98bc57d94b61ef20b"
+  },
+  {
+    "test": "cc2-3A-5V-0366",
+    "circuit": "65e5e9fce91b42e1ce35a2aa809c1ba520366ffd4902576653ed50ec6a4dc977",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5ca050f772e281b62233e4b2a1b602eddd7a4f13056f256273b18ecea5c617bc"
+  },
+  {
+    "test": "cc2-3A-5V-0367",
+    "circuit": "2e304db2f4ffad1d6b103cec6fc795b71dffc6d941376267795129b2c6d11c57",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "13fa1d886ec530f0be6d91850938dc1d87c7fc8b94b4eba8ee51a33298327fbc"
+  },
+  {
+    "test": "cc2-3A-5V-0368",
+    "circuit": "40f7e69c1a3334d8c926ed23254b8806375bdf1add856c13b1db64ab3ba47b86",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "506c6f4b120edaa51d39d3bf8ab2c6b34e803fa7445eaf126db80321780c4a54"
+  },
+  {
+    "test": "cc2-3A-5V-0369",
+    "circuit": "cfdc394dd6f60e99919fc94085f5afee83219b2b216b9ad7c300827e1d41f77a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "19f891a3067f6dd086e4fdba046faa21f5ab4c1161af1db0a9b3f2fb3184f2e4"
+  },
+  {
+    "test": "cc2-3A-5V-0370",
+    "circuit": "3c62f31a4b3394d1fbbcd196857de041fa5482f4fa090a4f3ec60bb45ea85786",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "19fc5403418f242dae5099f611d3ca2a5eff5ef985e278d3c0446a89cb67399e"
+  },
+  {
+    "test": "cc2-3A-5V-0371",
+    "circuit": "0088830a90a534a09603738fc82bc01164c1a9d996fdd7aad81e73e6eb621cd3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5aa7877483d1ee6bc818531156b49e8e5a1566ace7171bb63a742a8ccdd2de92"
+  },
+  {
+    "test": "cc2-3A-5V-0372",
+    "circuit": "92b4998668def8221c2b03eae239cca585eb9e43118c388636c1ab357741b5bc",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6f9fe931e9d740c513deee1eccc17cdc7acffe9679746a1a8ffa88b551751f75"
+  },
+  {
+    "test": "cc2-3A-5V-0373",
+    "circuit": "c70e05ab4e98598acd16b21b830fd74cce370f23038fc641622ad8cd095c1452",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "046c4db2429a58eb288d3a31bde574c79c9c05c1f1c782c15d51c88c06e0ca62"
+  },
+  {
+    "test": "cc2-3A-5V-0374",
+    "circuit": "145db0082afbb55421893027873fdd375dfaa43b5b839c21f788dd7e3fbbad7d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b06c782eabe9cbe61ac0b21ea275c67d7b34393376e4ea487c9badc64390188b"
+  },
+  {
+    "test": "cc2-3A-5V-0375",
+    "circuit": "b67626346309da538a9b1d1e0780d6530ef3f52c6653a8b6d2f67cb5cb03de75",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1e09e347caff8bb474e8866049f54d14b9e051eda4881ad4bf9a28232dff2634"
+  },
+  {
+    "test": "cc2-3A-5V-0376",
+    "circuit": "ab16cf4067d57ae8390767d70d729931fc6299900ce630e677c1cf49f97beeed",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "bd27dcd10ccf1dba794079efd65c815e79e06629cc207572f19ef8593eab32ad"
+  },
+  {
+    "test": "cc2-3A-5V-0377",
+    "circuit": "a96e9ecc617a318f3f1921395434fe34587b1305c5b8f1c7a4fb4aa96fac1ee2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "22b4cf3dbceb5811103fa83eb03f13140966123a457659d8def82cd814c79511"
+  },
+  {
+    "test": "cc2-3A-5V-0378",
+    "circuit": "dfe66607cd32f67b75c73ca6df6b7a12b8c9cb5c7c406185c688dfbdee4157a0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "408916bee8bcb57584dd33e16167684e33991a97365d42b68bc84e3271d14c03"
+  },
+  {
+    "test": "cc2-3A-5V-0379",
+    "circuit": "4e1e600c9e6e2166d4bdc5502cdf1197286eaf3629720813d963f035f6c5b13f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7de1a22f341745350785a6cce734d9f2038d9c314ec0db4e46d30b3306b8bc01"
+  },
+  {
+    "test": "cc2-3A-5V-0380",
+    "circuit": "565ec3a5f9f01d0703335625ba4072774cb7b73e7ec5b4b45048df210aa92ced",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a8b6b5272a9503c44af82f0650b559f713c8503ca8a269d21763cb46794bc2ee"
+  },
+  {
+    "test": "cc2-3A-5V-0381",
+    "circuit": "061b2695f73bf3841e80312b7bb1c296162c4f26dbf9dda85db6d046166d3ca0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7ccfefc7dd3319943c135998acbda4fa2be0adac8bd64b80a680456c785086a7"
+  },
+  {
+    "test": "cc2-3A-5V-0382",
+    "circuit": "5aea5773d8cc45cb13d87f6787f516c6e676bea0c31a49ec93a9b0cbb6311606",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c34c3dd7898a3c4b3b792cf0227adbfbdbf94385b09c281cc31e5ca32333f68b"
+  },
+  {
+    "test": "cc2-3A-5V-0383",
+    "circuit": "f1cf57ad0ed11807e14dfb3836a29e0f82aa3c7dd01ff738d5a65b46f0c3957b",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f8230d1dabfd8be0565204966f7f3274e56d5b6e4b90a1da9cd52e07401a688d"
+  },
+  {
+    "test": "cc2-3A-5V-0384",
+    "circuit": "31372e44f113a016300c37dde5eafcc59b3e34f376f166be5ad7f0e6da56d80f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6f9fbaf20ed3528b31af3b20908b0836b344f208ea686078acf89cb2bffb8504"
+  },
+  {
+    "test": "cc2-3A-5V-0385",
+    "circuit": "f3a82ca6392754e0411790e2cbdf505b80dc6c646a7bb923861dee9ee000e1a8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6130fd1b9de1baedfedca7cc77a563f8df872ed7d8ef6c71aef4a10619672fdf"
+  },
+  {
+    "test": "cc2-3A-5V-0386",
+    "circuit": "022b3ec64e230af0e8a40b60410f8ead68f130ed9a7d66fa3af89fcbc4fdf876",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f524562792627d9543d89b050162cf3c573e320ec0ec8ec4b46addabaf5793ac"
+  },
+  {
+    "test": "cc2-3A-5V-0387",
+    "circuit": "e54f40980d1ed61b1979d54bc422d5c2d6d4bd86dfd71d448646eeef0f4cb819",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8fdef9ed713b92d7d576c8c8b8f39ac72af49267ff3b59e497aacae5476aef72"
+  },
+  {
+    "test": "cc2-3A-5V-0388",
+    "circuit": "5c30d0e8fd0a4761b0ea801d3199f54690936565fcafa91dc55f6cb253cb8d75",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "63b6c95f6e388d238f25f8000bb89286e8f76aa31216ce19c10164e55355566f"
+  },
+  {
+    "test": "cc2-3A-5V-0389",
+    "circuit": "121346173b4292b533a75aa684c8f5ac7c764d2579eb3d5c7cf7d9b54af8c06f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6ce74fb1ea5eb4e2f7466f2f000e98ad0686e36446c45252a4c8d30d109c356b"
+  },
+  {
+    "test": "cc2-3A-5V-0390",
+    "circuit": "b2f08154c24a8a531f6e86f4bdb15d642f358764df6cf773153f7914a12733cb",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b0d4c99eeea3f13c12bf342a5cdefbb1fdd2349b3286108835d5432dbd325d2f"
+  },
+  {
+    "test": "cc2-3A-5V-0391",
+    "circuit": "eda592f65c17c162265add53cfff0a9edad55a7d553badbac5225d1f5b91cd5d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "66c5d6f48351bead461710a90f25e717ec906362d841c9ce1aa1ed8bd947433f"
+  },
+  {
+    "test": "cc2-3A-3V3-0392",
+    "circuit": "269eb6bafd9841e28b5a8debe94b9f31ceedfae68648d1230a851af00aea9e18",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "6ffe03a8f48f35fc549420bd38fbe0a48a8756ec21d394f1589d606a92b68c38"
+  },
+  {
+    "test": "cc2-3A-3V3-0393",
+    "circuit": "f9426d1fcb1e837b81d05768de45ee0353d08299023b8ea390d04e06353b4a5e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "25c06db2224c2d61f253614898a001936affb19e48d82e80009fa5281d23f790"
+  },
+  {
+    "test": "cc2-3A-3V3-0394",
+    "circuit": "f2719d4ed9da7b9cbc9239730f6d652078ee19dcb23c040d0d9bef276274f7cf",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "2eab6859ae7a3e892bba5cc0a3e92378c5a99efcf136e003f592949bfe995a5b"
+  },
+  {
+    "test": "cc2-3A-3V3-0395",
+    "circuit": "5728f4db215de3a08e33425280ffe42eaced94432a185bbbc2c3452a50a7189a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1aa7d70555fd013469504e3772e0c6ed06abb78cb5d8000b5054cf28cfc577ed"
+  },
+  {
+    "test": "cc2-3A-3V3-0396",
+    "circuit": "e6371ea8bc45e3332b4656476e5029f1e1a174aa3139bc10415f29d4c95564ac",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "73aaf5b8582dda2956ee1e2d6f4738724049c4cc077c7c5994897f385235d478"
+  },
+  {
+    "test": "cc2-3A-3V3-0397",
+    "circuit": "6271df524f7d0f301ba5f631dd6b3673af4b33284030d47899d1f6b5cf98872d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d612ef5db7a1ff57529752f536cfd6d0bef48b462644f1fefd2198b78687cefa"
+  },
+  {
+    "test": "cc2-3A-3V3-0398",
+    "circuit": "7a94cda55ae6b5ff256868e186b07e315c72491386e8252d1b52ca3181575bcc",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a684b60fd2d5f409a3b6c9594ba3699f57ab86fc215cf39cfa420962dfff678e"
+  },
+  {
+    "test": "cc2-3A-3V3-0399",
+    "circuit": "772b68770f7a9fec1693cd1ec9a045e41b5139c982c7ad7355f189d4c931de69",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "4ff51c1437494523ea23f104aaaa2fa649b01fd792473b0f1b28e01d9a849ca2"
+  },
+  {
+    "test": "cc2-3A-3V3-0400",
+    "circuit": "9aac0d32a51f0a69a9d61bf677d34a233d4c28d1abbb09d17d5e26f04ccfc36c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "eff23fbaf8fc48a794a773d4ab8942f84e3fac2b47dcb50a4be4aa228efcfac9"
+  },
+  {
+    "test": "cc2-3A-3V3-0401",
+    "circuit": "41e6ac05c54166856b9f8ce4bcb600bfe4a722c8a781ec36da358a547375255f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "22e023b21bac0e777138dbbced120393f7410bdd6b8660062327b06bad05e468"
+  },
+  {
+    "test": "cc2-3A-3V3-0402",
+    "circuit": "1142319fc37fb080492193bb15797b8445280a7ecfa9df4053a4d0a9d9d1e363",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ad05cc1ee6f0f595b97875f372e245872e61204a12795d87845de8bfeb87ec92"
+  },
+  {
+    "test": "cc2-3A-3V3-0403",
+    "circuit": "2ce2edbc797997d4223db38778233e24e8f9e9dcb13aff0be0084db9a1d7989c",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "554d3aa5844b87b90f84adbf17f9a8c1baf8ff291c33d2c1e052578d83cae8d7"
+  },
+  {
+    "test": "cc2-3A-3V3-0404",
+    "circuit": "a7e40f76ef5d8e61f6fc2bf473868364b4e107571cb8fef17dff7e831b443fa0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "454a821195cef6229a7a643e3f7ecbad0a49249afb37f5f9f97f6d6919bb73d2"
+  },
+  {
+    "test": "cc2-3A-3V3-0405",
+    "circuit": "6aaabef59c36ee2850d471a3aa865611ba3310fff5025f6095cfeffd9ca1d330",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "7b4bbc2c4bd6a50ee56a5e56fb9408f437053503f95870a896ea215cb6ade527"
+  },
+  {
+    "test": "cc2-3A-3V3-0406",
+    "circuit": "5f3ee9c8b3ce2cdf39d4b5c433ac31e061db008b0ae14493ad7e0fe8bc0b1967",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "bb73da00a0e99a2fa37e86ecdd43e1948cb7d3d21f5c68603b3dcb7677f46349"
+  },
+  {
+    "test": "cc2-3A-3V3-0407",
+    "circuit": "26811726408d84a0744717f36df2866f603b145969f4b2ae13622293834a01ed",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1883818fc4ecdf6a5d1b6cec5c3f9c4827175a46cccfd20d1bc5e2ae9586c0bf"
+  },
+  {
+    "test": "cc2-3A-3V3-0408",
+    "circuit": "598d0a2e40ddb7293e215a33b109a419343bb086e09d869eb16a95a2d4edf4da",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "fdb1b77e186e21533de8a03b2918ba944f6d6d15e7963c9e06f9a56c5b888bae"
+  },
+  {
+    "test": "cc2-3A-3V3-0409",
+    "circuit": "04a0e3147ddbc4b8aba2b89b519ce3323db7e75e878a468fd5d46e71d043f2cc",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0e9110be8d85d2eca155aac814b53c389b8efbabb5eb6be6bc76d24d833feafc"
+  },
+  {
+    "test": "cc2-3A-3V3-0410",
+    "circuit": "5a04d53e00625f6c3a79f83d8a7553d2b937e0379bfb483586e52c67b94f18b3",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "44058721e331c2ad894b60739631554e10e682f05b945b0951b7fed39a864cf8"
+  },
+  {
+    "test": "cc2-3A-3V3-0411",
+    "circuit": "fa6392cb61ec0fdfb405e1ee73e1309650d682e72b2d762afebf59f955594caa",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "5940b5effb16955384b8207d86b00aa0553b8cec5c7aaba5bc37e044f777e189"
+  },
+  {
+    "test": "cc2-3A-3V3-0412",
+    "circuit": "77716f1f1cf133837903dbbbcdf7a79a98fd096658b561bb09a3b3b6c22bde31",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1b4d789e5ba0a1e2af7caed6508847c24c590c5daca3b5212c0d4adcc29d8c7f"
+  },
+  {
+    "test": "cc2-3A-3V3-0413",
+    "circuit": "bea7aa4a305a163be18affedc69896d244ceb255d13d7e86aee5577bc9d3b947",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "47b23af4fd7a84fd49834f0bfbf2d13b3ca9be70a3757fb580ac202c67405422"
+  },
+  {
+    "test": "cc2-3A-3V3-0414",
+    "circuit": "9713c0c57819dc9750ea1b81a4ebec99b253779e6f907a4109aa470e02d23476",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "0ec3d07eb31e195d18d6d0acf7b75bdef10e822d8604ab1744e2b6b5128cf657"
+  },
+  {
+    "test": "cc2-3A-3V3-0415",
+    "circuit": "a8cff3c1de215f12737bc3d84ed535b35263d3bc1de9eee580d33243848edfa2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "9672ac6ea1908cd4dceb2a585fd6aba806e88dec96d490249e9828695f1715cf"
+  },
+  {
+    "test": "cc2-3A-3V3-0416",
+    "circuit": "f0c9583b790fa28930753dbf24566f978c7f8912f92f52200b377aff62f31e8f",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "3e3be15e79cab8506c0c7cbb2d2da8dc1feac100a313d17b1e39afc4027afcad"
+  },
+  {
+    "test": "cc2-3A-3V3-0417",
+    "circuit": "a4d7138090c8eae95ba9e554b3067981c74f7fd9232875d74bcdf1d6727dead5",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "c2aa1d076af8b3e139ba7f1dde9c58d5396cff337a04f9dacbb9aaac12e89d16"
+  },
+  {
+    "test": "cc2-3A-3V3-0418",
+    "circuit": "8cf4abf7ed0583451b0feec6b01c0801a5b505c0911a45681fe8ff9e560cb0a2",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d5119f7b3cc8301842f39fcc1c2420cc7db7f0292a99ea710310da2a8c86a273"
+  },
+  {
+    "test": "cc2-3A-3V3-0419",
+    "circuit": "13ad4759d72b1cce19fc00e058afb8a1ea7f99b8940e48d8b456049b95f44913",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8d27f352f01756f621ca7f76f6c2f8bfdb9f60e6397b1c2e397df7862d0e46b7"
+  },
+  {
+    "test": "cc2-3A-3V3-0420",
+    "circuit": "bca4610aad6a052be301b6aeb6e8f2e93c8663f1497cb566097d8da8569808a9",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "8f9c37c7917d14063b2a674b4fd8f0f49cae4d26ba3ee133e99b01aa127e8bb6"
+  },
+  {
+    "test": "cc2-3A-3V3-0421",
+    "circuit": "6816c61e919bb2cd492edcaea5b53e124bc7d2bf86bfbbe77a326ae151cfc1b0",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "514162674ace4a048b887e64a80e2d499b376e1f825f15379270811b35646189"
+  },
+  {
+    "test": "cc2-3A-3V3-0422",
+    "circuit": "1c0515040f44d05613615b9fb2111e935c20b4988a5dcbc890c8cbe943982d59",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f2cc6964d83f31baf1dbafbee5df867630bc73ec8e030d258b19c517f839f4cd"
+  },
+  {
+    "test": "cc2-3A-3V3-0423",
+    "circuit": "6fcc2964f9fcdceccf5cb364bfbf49c35a2d5a8117307c5fc42475992c457899",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 4.440892098500626e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "d2c0d14557718575efcb82a1ac216e02425dcef876bdf376377bca5eeccee11e"
+  },
+  {
+    "test": "cc2-3A-I-0424",
+    "circuit": "fa991d5ff3bef38c3e0727f8c69d5ef960f6ad123b7cc8192fb3891c0143867a",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "f1b4621cd23164e9fb433b4bce93f248465a13456d94dbf69d3e557cd1955bda"
+  },
+  {
+    "test": "cc2-3A-I-0425",
+    "circuit": "fdb8e29889ea2b6d4571e635ab47b0d9f468fe21d29e544a4b4801960b7ed758",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "ac0ae5c34cb773bff5cd9f0863f2ffe361bb947f9f5530d5838437670b86919f"
+  },
+  {
+    "test": "cc2-3A-I-0426",
+    "circuit": "93dd0351afdf8aba8cb7459b9da1f91d5215524d73d51d87d61bc1e24f8471f8",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "1f639c22f55b8c11c0f68c2cf2c688cdbdbfb7f5dccee773c8e4bb2bba0ca53a"
+  },
+  {
+    "test": "cc2-3A-I-0427",
+    "circuit": "6067396d41598613b2de5809ea86250abf3ca0999153fee19c5f378808bd0952",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "cb1cf182af30e75dffa2e2596ac38bcf73937f7d9fd6a8462ca1d5a2dc84892d"
+  },
+  {
+    "test": "cc2-3A-I-0428",
+    "circuit": "2ae08c4c822a0a22e65dc66593ea8809bfc431bfe71bd817b35b00807532e7f6",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "b0147983ee677148e0e53dd2896cd2ea17df9976c19e2c67498358066df62fe2"
+  },
+  {
+    "test": "cc2-3A-I-0429",
+    "circuit": "9221eabd4e34336878c1f385f551c3c432280eeb4efdcd130aa891d6339edb0e",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 2.220446049250313e-16,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "945ab8335803e15042d8d888d2ea12e471ae429a491584e093a955c3ae960798"
+  },
+  {
+    "test": "cc2-3A-I-0430",
+    "circuit": "383997e21fd2cbf57cb6f7ec466aa2ac86d4ac5de4cec7e0fa54cadd5d024e78",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "2f034e2b9079cadb38e2261ac9f69f17e7b5aaee826c92a26835b85405284d0b"
+  },
+  {
+    "test": "cc2-3A-I-0431",
+    "circuit": "f74ee1f0db361705037bb8beb942d2ad00056e4b9a68f34f022cf793a357ae9d",
+    "vectors": [
+      "v(cc1)",
+      "v(cc2)",
+      "v(vbus)"
+    ],
+    "points": 1,
+    "differences": {
+      "v(cc1)": 0.0,
+      "v(cc2)": 0.0,
+      "v(vbus)": 0.0
+    },
+    "vectors_sha": "a166a7e680f6fcaf15fb8064021800b2b2bf52ed2eef95043ec09024c3dd5bbe"
+  }
+]

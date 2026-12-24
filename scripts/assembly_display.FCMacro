@@ -1,0 +1,34 @@
+import FreeCAD as App,FreeCADGui as Gui
+from pathlib import Path
+from PySide import QtCore
+import time,os,json,traceback
+location=Path(os.environ["BENI_WORKSPACE"]).resolve()
+report=location/"deliveries/video1_frames/engineering/assembly02/delivery02"
+stamp=report/"workbench.json"
+moment=time.monotonic()
+
+def observe():
+    try:
+        if App.ActiveDocument is not current or Path(current.FileName).resolve()!=file:return
+        view=Gui.activeDocument().activeView()
+        Gui.activeDocument().activeView().redraw()
+        win=Gui.getMainWindow()
+        saved=win.grab().save(str(report/"FreeCAD.png"))
+        record=dict(pid=os.getpid(),file=file.name,seconds=time.monotonic()-moment,ui=bool(saved),title=win.windowTitle(),objects=len(current.Objects),h=win.height(),w=win.width(),visible=sum(o.Visibility for o in current.Objects if hasattr(o,"Visibility")))
+        stamp.write_text(json.dumps(record),encoding="utf-8")
+    except Exception:
+        stamp.write_text(traceback.format_exc(),encoding="utf-8")
+
+try:
+    file=location/"cad/beni_assembly.FCStd"
+    stamp.write_text(json.dumps(dict(pid=os.getpid(),load=file.name)),encoding="utf-8")
+    current=App.openDocument(str(file))
+    view=Gui.activeDocument().activeView()
+    view.setCameraOrientation(App.Rotation(App.Vector(.49,.87,0.),App.Vector(0.,0.,1.),App.Vector(.87,-.49,.233),"ZYX"))
+    view.fitAll()
+    Gui.getMainWindow().showMaximized()
+    Gui.updateGui()
+    view.fitAll()
+    QtCore.QTimer.singleShot(6000,observe)
+except Exception:
+    stamp.write_text(traceback.format_exc(),encoding="utf-8")

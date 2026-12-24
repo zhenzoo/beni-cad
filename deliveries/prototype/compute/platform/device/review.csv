@@ -1,0 +1,35 @@
+﻿row,group,state,review
+2,Design,review,原理、层叠及接口按 V1P1 比对，量产前补原厂设计复核
+3,Power,bench,按 5 V 等级与 3 A 供电能力设计，实测逐针电流、压降和负载跃迁前禁止上电
+4,Power,wired,78 接 84 和 86，默认 3.3 V
+5,Power,unused,未装主动外设电源
+6,Power,wired,仅作参考或信号分压与上拉
+7,Power,wired,231 只用于 93 的上拉
+8,Power,wired,无 RTC 电池，76 保持悬空
+9,System Control,wired,160 通过 4.7 kΩ 下拉，需配带 eMMC 的模组
+10,System Control,bench,92 使用内部上拉，调试跳帽默认断开，需验证复位宽度
+11,System Control,bench,99 仅测点，核工作期间高电平
+12,GPIO,bench,93 属常开电源域，未验证系统休眠
+13,GPIO,unused,未用 97
+14,GPIO,wired,111 悬空
+15,Function Interface,unused,未引出网口
+16,Function Interface,wired,101 悬空使用内部上拉，限定设备端
+17,Function Interface,unused,未用 USB 3.0
+18,Function Interface,unused,未引出 SD 卡或复用引脚
+19,Function Interface,wired,未增加 SPI1 外部上下拉
+20,Function Interface,unused,未使用从模式
+21,Low Speed Interface,unused,未装 I²C 0、1、3、5、7 外部上拉
+22,Low Speed Interface,wired,225、227、241、243 单独上拉到 MD 1.8 V
+23,Low Speed Interface,unused,未接高速 I²C 负载
+24,Low Speed Interface,unused,未用 I²C7 外设
+25,Low Speed Interface,bench,64 和 68 引出 1.8 V 原生串口并设保护器件，台架需测波形和静电抗扰
+26,Low Speed Interface,unused,未加电平转换，外接主机须原生兼容 1.8 V
+27,Low Speed Interface,unused,未接入外同步
+28,Low Speed Interface,unused,摄像头时序不在本载板上
+29,Low Speed Interface,bench,216 设计约 0.9 V，自定义板号须核系统识别
+30,Low Speed Interface,wired,216 电阻总和 20 kΩ
+31,Other,bench,插线前实测主机电平、空载输出和断电隔离
+32,Other,bench,核复位、烧录选择、存储启动和设备模式的上拉与采样
+33,Other,bench,USB 与串口端设保护器件，尚缺 ESD 实测
+34,Other,unused,未用电平转换芯片
+35,PCB,imported,按模组针号和信号名核对 Pin Delay，仅将已布 USB 2.0 计入本板时延

@@ -1,0 +1,800 @@
+{
+ "free_duct": {
+  "error": 1.7763568394002505e-14,
+  "perturbed": 5.078822843175288
+ },
+ "ports": [
+  {
+   "board": "Mic1",
+   "channels": [
+    [
+     0.31250085449218545,
+     0.23549999999999993,
+     "PCB_Mic1_U1_Sensor"
+    ],
+    [
+     0.23532500000000312,
+     0.18710000000000002,
+     "PCB_Mic1_U1_Carrier"
+    ],
+    [
+     0.049925000000001774,
+     0.5114,
+     "PCB_Mic1_Set_B_U1_Term"
+    ],
+    [
+     0.05149999999999011,
+     0.5338,
+     "PCB_Mic1_Set_B_U1_Wet"
+    ],
+    [
+     0.41200000000000614,
+     0.3496000000000001,
+     "PCB_Mic1_Core"
+    ],
+    [
+     0.03925000000000978,
+     0.3492,
+     "Head_Mic1_Prepreg"
+    ],
+    [
+     0.10358999999999696,
+     0.429,
+     "Head_Mic1_Seat"
+    ],
+    [
+     0.7689100000000053,
+     0.42899999999999994,
+     "Head_Mic1_Seal"
+    ],
+    [
+     0.13700000000000045,
+     0.42900000000000005,
+     "Head_Mic1_TubeBond"
+    ],
+    [
+     1.6093549999999937,
+     0.4001537886296061,
+     "Head_Mic1_Sleeve"
+    ],
+    [
+     1.4669150000000002,
+     0.38942668457272583,
+     "Head_Mic1_Sleeve"
+    ],
+    [
+     0.09829999999999472,
+     0.3652,
+     "Head_Mic1_ScreenPad"
+    ],
+    [
+     0.09830499999999631,
+     0.365998724131215,
+     "acoustic_web"
+    ],
+    [
+     0.019124572753909774,
+     0.3652,
+     "Head_Mic1_VentPad"
+    ],
+    [
+     0.0,
+     0.365998724131215,
+     "membrane"
+    ],
+    [
+     0.17748042724609547,
+     0.3652,
+     "Head_Mic1_VentPad"
+    ],
+    [
+     0.3932099999999963,
+     0.3891499949136593,
+     "Head_Mic1_Inlet"
+    ],
+    [
+     1.4840831605901457,
+     0.36290000000000006,
+     "Head_Cowl_Dorsal"
+    ]
+   ],
+   "sweep": [
+    {
+     "membrane_specific_R": 520.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": -0.058412124670169985,
+     "max_band_db": 0.09539594802991733,
+     "min_band_db": -0.058710295720899405,
+     "peak_Hz": 4510.0,
+     "peak_db": 0.09539594802991733,
+     "delay_1k_us": 24.328739039130934
+    },
+    {
+     "membrane_specific_R": 397.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": 0.005889624793723596,
+     "max_band_db": 1.4680783513434157,
+     "min_band_db": -0.027106264045934192,
+     "peak_Hz": 7180.0,
+     "peak_db": 1.6239568382708884,
+     "delay_1k_us": 19.021795659963978
+    },
+    {
+     "membrane_specific_R": 644.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": -0.1336122154963504,
+     "max_band_db": -0.021756334693136186,
+     "min_band_db": -1.3529490232783177,
+     "peak_Hz": 40.0,
+     "peak_db": -0.005208766719064247,
+     "delay_1k_us": 29.45783340777356
+    },
+    {
+     "membrane_specific_R": 260.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": 0.0648584177464794,
+     "max_band_db": 3.21526464783012,
+     "min_band_db": -0.01201871331434608,
+     "peak_Hz": 8420.0,
+     "peak_db": 4.670099467427602,
+     "delay_1k_us": 12.894305214075056
+    },
+    {
+     "membrane_specific_R": 1800.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": -1.2255257732730964,
+     "max_band_db": -0.07450235463636803,
+     "min_band_db": -9.186047863796224,
+     "peak_Hz": 40.0,
+     "peak_db": -0.017036530082754624,
+     "delay_1k_us": 63.5553840739143
+    },
+    {
+     "membrane_specific_R": 520.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": -0.058432364507037364,
+     "max_band_db": 0.10644626952160532,
+     "min_band_db": -0.05873706418285929,
+     "peak_Hz": 4620.0,
+     "peak_db": 0.10644626952160532,
+     "delay_1k_us": 23.918819478051617
+    },
+    {
+     "membrane_specific_R": 397.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": 0.004502342040605841,
+     "max_band_db": 1.4618987641584171,
+     "min_band_db": -0.02733717615354505,
+     "peak_Hz": 7270.0,
+     "peak_db": 1.638501004210884,
+     "delay_1k_us": 18.69454939015933
+    },
+    {
+     "membrane_specific_R": 644.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": -0.1319423221803676,
+     "max_band_db": -0.021733335656337026,
+     "min_band_db": -1.3048409641504253,
+     "peak_Hz": 40.0,
+     "peak_db": -0.005204473432205035,
+     "delay_1k_us": 28.973572347350462
+    },
+    {
+     "membrane_specific_R": 260.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": 0.0623414153160726,
+     "max_band_db": 3.1545944826432932,
+     "min_band_db": -0.012163024156603704,
+     "peak_Hz": 8510.0,
+     "peak_db": 4.680304448734948,
+     "delay_1k_us": 12.667881929820462
+    },
+    {
+     "membrane_specific_R": 1800.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": -1.1985589722077794,
+     "max_band_db": -0.07407988417044914,
+     "min_band_db": -9.085772468907527,
+     "peak_Hz": 40.0,
+     "peak_db": -0.016963271144042422,
+     "delay_1k_us": 62.87929202124275
+    },
+    {
+     "membrane_specific_R": 520.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": -0.05872767111099057,
+     "max_band_db": 0.058251599048691344,
+     "min_band_db": -0.1048421092051423,
+     "peak_Hz": 4140.0,
+     "peak_db": 0.058251599048691344,
+     "delay_1k_us": 25.64941036758019
+    },
+    {
+     "membrane_specific_R": 397.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": 0.010128973312197666,
+     "max_band_db": 1.4718658161165432,
+     "min_band_db": -0.026439770847354462,
+     "peak_Hz": 6900.0,
+     "peak_db": 1.5671439302136445,
+     "delay_1k_us": 20.07818189455773
+    },
+    {
+     "membrane_specific_R": 644.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": -0.1395500708151292,
+     "max_band_db": -0.021836132988391033,
+     "min_band_db": -1.5173074453891506,
+     "peak_Hz": 40.0,
+     "peak_db": -0.005223514208013215,
+     "delay_1k_us": 31.01418156546731
+    },
+    {
+     "membrane_specific_R": 260.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": 0.07286725159140502,
+     "max_band_db": 3.3969618357570157,
+     "min_band_db": -0.011576664968810529,
+     "peak_Hz": 8120.0,
+     "peak_db": 4.621731913178558,
+     "delay_1k_us": 13.626389824387617
+    },
+    {
+     "membrane_specific_R": 1800.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": -1.3144855350108806,
+     "max_band_db": -0.07590624868951487,
+     "min_band_db": -9.504108221108675,
+     "peak_Hz": 40.0,
+     "peak_db": -0.017279531976038952,
+     "delay_1k_us": 65.63549883551156
+    }
+   ],
+   "cropped": {
+    "membrane_specific_R": 520.0,
+    "compliance_eq_mm3": 0.075,
+    "gain_1k_dB": -0.0120391714266954,
+    "max_band_db": 0.8417695748465125,
+    "min_band_db": -0.021724863601841816,
+    "peak_Hz": 11110.0,
+    "peak_db": 1.795541182868135,
+    "delay_1k_us": 12.767981872040314
+   }
+  },
+  {
+   "board": "Mic2",
+   "channels": [
+    [
+     0.31250085449218545,
+     0.23549999999999993,
+     "PCB_Mic2_U1_Sensor"
+    ],
+    [
+     0.23532500000000312,
+     0.18710000000000002,
+     "PCB_Mic2_U1_Carrier"
+    ],
+    [
+     0.049925000000001774,
+     0.5114,
+     "PCB_Mic2_Set_B_U1_Term"
+    ],
+    [
+     0.05149999999999011,
+     0.5338,
+     "PCB_Mic2_Set_B_U1_Wet"
+    ],
+    [
+     0.41200000000000614,
+     0.3496000000000001,
+     "PCB_Mic2_Core"
+    ],
+    [
+     0.03925000000000978,
+     0.3492,
+     "Head_Mic2_Prepreg"
+    ],
+    [
+     0.10358999999999696,
+     0.429,
+     "Head_Mic2_Seat"
+    ],
+    [
+     0.7689100000000053,
+     0.42899999999999994,
+     "Head_Mic2_Seal"
+    ],
+    [
+     0.13700000000000045,
+     0.42900000000000005,
+     "Head_Mic2_TubeBond"
+    ],
+    [
+     1.6093549999999937,
+     0.4001537886296061,
+     "Head_Mic2_Sleeve"
+    ],
+    [
+     1.4669150000000002,
+     0.38942668457272583,
+     "Head_Mic2_Sleeve"
+    ],
+    [
+     0.09829999999999472,
+     0.3652,
+     "Head_Mic2_ScreenPad"
+    ],
+    [
+     0.09830499999999631,
+     0.365998724131215,
+     "acoustic_web"
+    ],
+    [
+     0.019124572753909774,
+     0.3652,
+     "Head_Mic2_VentPad"
+    ],
+    [
+     0.0,
+     0.365998724131215,
+     "membrane"
+    ],
+    [
+     0.17748042724609547,
+     0.3652,
+     "Head_Mic2_VentPad"
+    ],
+    [
+     0.3932099999999963,
+     0.3891499949136593,
+     "Head_Mic2_Inlet"
+    ],
+    [
+     1.4840831326004462,
+     0.3629,
+     "Head_Cowl_Dorsal"
+    ]
+   ],
+   "sweep": [
+    {
+     "membrane_specific_R": 520.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": -0.0584121254943938,
+     "max_band_db": 0.09539593633302612,
+     "min_band_db": -0.05871029641175332,
+     "peak_Hz": 4510.0,
+     "peak_db": 0.09539593633302612,
+     "delay_1k_us": 24.328739027854045
+    },
+    {
+     "membrane_specific_R": 397.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": 0.005889623955369783,
+     "max_band_db": 1.468078331397837,
+     "min_band_db": -0.02710626418739822,
+     "peak_Hz": 7180.0,
+     "peak_db": 1.6239568169522194,
+     "delay_1k_us": 19.021795649685842
+    },
+    {
+     "membrane_specific_R": 644.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": -0.13361221630520306,
+     "max_band_db": -0.02175633470315554,
+     "min_band_db": -1.3529490365802812,
+     "peak_Hz": 40.0,
+     "peak_db": -0.005208766720691078,
+     "delay_1k_us": 29.45783339559027
+    },
+    {
+     "membrane_specific_R": 260.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": 0.06485841689389678,
+     "max_band_db": 3.2152646207282753,
+     "min_band_db": -0.012018713366105604,
+     "peak_Hz": 8420.0,
+     "peak_db": 4.6700994439669765,
+     "delay_1k_us": 12.894305205014755
+    },
+    {
+     "membrane_specific_R": 1800.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": -1.225525773914718,
+     "max_band_db": -0.07450235464590473,
+     "min_band_db": -9.18604787150793,
+     "peak_Hz": 40.0,
+     "peak_db": -0.017036530084309272,
+     "delay_1k_us": 63.55538405807724
+    },
+    {
+     "membrane_specific_R": 520.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": -0.058432365322077046,
+     "max_band_db": 0.10644625743658834,
+     "min_band_db": -0.05873706486596682,
+     "peak_Hz": 4620.0,
+     "peak_db": 0.10644625743658834,
+     "delay_1k_us": 23.91881946699118
+    },
+    {
+     "membrane_specific_R": 397.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": 0.004502341211924102,
+     "max_band_db": 1.4618987440874434,
+     "min_band_db": -0.027337176293376057,
+     "peak_Hz": 7270.0,
+     "peak_db": 1.6385009824714245,
+     "delay_1k_us": 18.694549380068523
+    },
+    {
+     "membrane_specific_R": 644.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": -0.13194232298057806,
+     "max_band_db": -0.021733335666248077,
+     "min_band_db": -1.3048409776105352,
+     "peak_Hz": 40.0,
+     "peak_db": -0.005204473433815462,
+     "delay_1k_us": 28.973572335407095
+    },
+    {
+     "membrane_specific_R": 260.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": 0.062341414473638675,
+     "max_band_db": 3.1545944556268033,
+     "min_band_db": -0.012163024207767298,
+     "peak_Hz": 8510.0,
+     "peak_db": 4.680304424679908,
+     "delay_1k_us": 12.667881920909526
+    },
+    {
+     "membrane_specific_R": 1800.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": -1.1985589728462356,
+     "max_band_db": -0.07407988417988907,
+     "min_band_db": -9.085772476659075,
+     "peak_Hz": 40.0,
+     "peak_db": -0.016963271145577736,
+     "delay_1k_us": 62.87929200565416
+    },
+    {
+     "membrane_specific_R": 520.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": -0.05872767196461896,
+     "max_band_db": 0.0582515886366341,
+     "min_band_db": -0.10484212452276055,
+     "peak_Hz": 4140.0,
+     "peak_db": 0.0582515886366341,
+     "delay_1k_us": 25.649410355592373
+    },
+    {
+     "membrane_specific_R": 397.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": 0.010128972442785072,
+     "max_band_db": 1.4718657966795792,
+     "min_band_db": -0.026439770980075147,
+     "peak_Hz": 6900.0,
+     "peak_db": 1.5671439101638303,
+     "delay_1k_us": 20.07818188366254
+    },
+    {
+     "membrane_specific_R": 644.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": -0.13955007165155994,
+     "max_band_db": -0.02183613299876818,
+     "min_band_db": -1.517307458158331,
+     "peak_Hz": 40.0,
+     "peak_db": -0.005223514209697943,
+     "delay_1k_us": 31.014181552494684
+    },
+    {
+     "membrane_specific_R": 260.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": 0.07286725070615015,
+     "max_band_db": 3.3969618085403326,
+     "min_band_db": -0.011576665018065512,
+     "peak_Hz": 8120.0,
+     "peak_db": 4.621731891236697,
+     "delay_1k_us": 13.626389814835186
+    },
+    {
+     "membrane_specific_R": 1800.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": -1.3144855356618954,
+     "max_band_db": -0.07590624869936632,
+     "min_band_db": -9.504108228696893,
+     "peak_Hz": 40.0,
+     "peak_db": -0.01727953197764582,
+     "delay_1k_us": 65.63549881889813
+    }
+   ],
+   "cropped": {
+    "membrane_specific_R": 520.0,
+    "compliance_eq_mm3": 0.075,
+    "gain_1k_dB": -0.01203917197559581,
+    "max_band_db": 0.841769558171991,
+    "min_band_db": -0.021724863760985987,
+    "peak_Hz": 11110.0,
+    "peak_db": 1.7955411448830771,
+    "delay_1k_us": 12.767981866582847
+   }
+  },
+  {
+   "board": "Mic3",
+   "channels": [
+    [
+     0.31250085449218545,
+     0.23549999999999993,
+     "PCB_Mic3_U1_Sensor"
+    ],
+    [
+     0.23532500000000312,
+     0.18710000000000002,
+     "PCB_Mic3_U1_Carrier"
+    ],
+    [
+     0.049925000000001774,
+     0.5114,
+     "PCB_Mic3_Set_B_U1_Term"
+    ],
+    [
+     0.05149999999999011,
+     0.5338,
+     "PCB_Mic3_Set_B_U1_Wet"
+    ],
+    [
+     0.41200000000000614,
+     0.3496000000000001,
+     "PCB_Mic3_Core"
+    ],
+    [
+     0.03925000000000978,
+     0.3492,
+     "Head_Mic3_Prepreg"
+    ],
+    [
+     0.10358999999999696,
+     0.429,
+     "Head_Mic3_Seat"
+    ],
+    [
+     0.7689100000000053,
+     0.42899999999999994,
+     "Head_Mic3_Seal"
+    ],
+    [
+     0.13700000000000045,
+     0.42900000000000005,
+     "Head_Mic3_TubeBond"
+    ],
+    [
+     0.6129299999999773,
+     0.4011611081200135,
+     "Head_Mic3_Sleeve"
+    ],
+    [
+     0.7750000000000057,
+     0.39031426645161293,
+     "Head_Mic3_Sleeve"
+    ],
+    [
+     0.11071499999999901,
+     0.3652,
+     "Head_Mic3_ScreenPad"
+    ],
+    [
+     0.06635719726563138,
+     0.36599844551905275,
+     "acoustic_web"
+    ],
+    [
+     0.0,
+     0.36599844551905275,
+     "membrane"
+    ],
+    [
+     0.04435280273438025,
+     0.36599844551905275,
+     "acoustic_web"
+    ],
+    [
+     0.11071499999999901,
+     0.3652,
+     "Head_Mic3_VentPad"
+    ],
+    [
+     0.44285999999999603,
+     0.38792499999999996,
+     "Head_Mic3_Inlet"
+    ],
+    [
+     0.407740000000004,
+     0.37918773728356303,
+     "Head_Mic3_Inlet"
+    ],
+    [
+     1.4183281689453082,
+     0.3629,
+     "Head_Cowl_Dorsal"
+    ]
+   ],
+   "sweep": [
+    {
+     "membrane_specific_R": 520.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": -0.01605769699459991,
+     "max_band_db": 0.9227887897021291,
+     "min_band_db": -0.028245214085629244,
+     "peak_Hz": 8670.0,
+     "peak_db": 1.2924087242052582,
+     "delay_1k_us": 16.506321037985536
+    },
+    {
+     "membrane_specific_R": 397.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": 0.01791309376480013,
+     "max_band_db": 1.743997079095489,
+     "min_band_db": -0.016045604604923352,
+     "peak_Hz": 10010.0,
+     "peak_db": 3.236817048860439,
+     "delay_1k_us": 12.821181758032518
+    },
+    {
+     "membrane_specific_R": 644.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": -0.05529052350972171,
+     "max_band_db": 0.07527526605282692,
+     "min_band_db": -0.055829932918181856,
+     "peak_Hz": 5560.0,
+     "peak_db": 0.07527526605282692,
+     "delay_1k_us": 20.14459789993256
+    },
+    {
+     "membrane_specific_R": 260.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": 0.04980673009710793,
+     "max_band_db": 2.560667082230852,
+     "min_band_db": -0.007507153758080571,
+     "peak_Hz": 10780.0,
+     "peak_db": 6.439640666013383,
+     "delay_1k_us": 8.641632696610579
+    },
+    {
+     "membrane_specific_R": 1800.0,
+     "compliance_eq_mm3": 0.075,
+     "gain_1k_dB": -0.6328435270221096,
+     "max_band_db": -0.0457046770991642,
+     "min_band_db": -6.33161405658131,
+     "peak_Hz": 40.0,
+     "peak_db": -0.01073331157039907,
+     "delay_1k_us": 48.76322501051836
+    },
+    {
+     "membrane_specific_R": 520.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": -0.01676103220853466,
+     "max_band_db": 0.9241445624749317,
+     "min_band_db": -0.028459439369100236,
+     "peak_Hz": 8860.0,
+     "peak_db": 1.3405022965608884,
+     "delay_1k_us": 16.09375059433914
+    },
+    {
+     "membrane_specific_R": 397.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": 0.016279289161572764,
+     "max_band_db": 1.7092272217859126,
+     "min_band_db": -0.01623737154533405,
+     "peak_Hz": 10190.0,
+     "peak_db": 3.2873811666505475,
+     "delay_1k_us": 12.497598290724683
+    },
+    {
+     "membrane_specific_R": 644.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": -0.05482639339293159,
+     "max_band_db": 0.10428973007138018,
+     "min_band_db": -0.05521201437361811,
+     "peak_Hz": 5860.0,
+     "peak_db": 0.10428973007138018,
+     "delay_1k_us": 19.646793973774386
+    },
+    {
+     "membrane_specific_R": 260.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": 0.04741390586603142,
+     "max_band_db": 2.483678336459837,
+     "min_band_db": -0.007631702723267432,
+     "peak_Hz": 10950.0,
+     "peak_db": 6.486798591342495,
+     "delay_1k_us": 8.421395390523813
+    },
+    {
+     "membrane_specific_R": 1800.0,
+     "compliance_eq_mm3": 0.03,
+     "gain_1k_dB": -0.6125909833916953,
+     "max_band_db": -0.04542714637204663,
+     "min_band_db": -6.181152389983623,
+     "peak_Hz": 40.0,
+     "peak_db": -0.010685370019621833,
+     "delay_1k_us": 47.777500389692534
+    },
+    {
+     "membrane_specific_R": 520.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": -0.014173305454885446,
+     "max_band_db": 0.898974152149209,
+     "min_band_db": -0.027688506409411156,
+     "peak_Hz": 8060.0,
+     "peak_db": 1.1315292788099787,
+     "delay_1k_us": 17.83684620210422
+    },
+    {
+     "membrane_specific_R": 397.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": 0.022949819618099825,
+     "max_band_db": 1.8397527665185562,
+     "min_band_db": -0.01548501172675383,
+     "peak_Hz": 9480.0,
+     "peak_db": 3.060121159633278,
+     "delay_1k_us": 13.866139730942397
+    },
+    {
+     "membrane_specific_R": 644.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": -0.057356744737103144,
+     "max_band_db": -0.006335557019339194,
+     "min_band_db": -0.059013883475489005,
+     "peak_Hz": 40.0,
+     "peak_db": -0.0034076759862108354,
+     "delay_1k_us": 21.74725270697027
+    },
+    {
+     "membrane_specific_R": 260.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": 0.05741767170793115,
+     "max_band_db": 2.8018300734490484,
+     "min_band_db": -0.007130411224814418,
+     "peak_Hz": 10260.0,
+     "peak_db": 6.2675075021394075,
+     "delay_1k_us": 9.353626717994333
+    },
+    {
+     "membrane_specific_R": 1800.0,
+     "compliance_eq_mm3": 0.22,
+     "gain_1k_dB": -0.7011575896784917,
+     "max_band_db": -0.04664194302245307,
+     "min_band_db": -6.80737961467117,
+     "peak_Hz": 40.0,
+     "peak_db": -0.010894742166240416,
+     "delay_1k_us": 51.839427708303376
+    }
+   ],
+   "cropped": {
+    "membrane_specific_R": 520.0,
+    "compliance_eq_mm3": 0.075,
+    "gain_1k_dB": -0.012373976660257921,
+    "max_band_db": 0.6077011198019799,
+    "min_band_db": -0.017804395706746173,
+    "peak_Hz": 13890.0,
+    "peak_db": 2.000063218631759,
+    "delay_1k_us": 9.970232905141593
+   }
+  }
+ ],
+ "sha256": "64827802395ab83f54a114971af534f592e1e114fdbfd9b5853c0b6da099afeb",
+ "sources": [
+  "https://doi.org/10.1051/aacus/2020005",
+  "https://www.gore.com/sites/default/files/resources/pdf/2025-08/gore-acoustic-design-guide-tech-en.pdf",
+  "https://d17t6iyxenbwp1.cloudfront.net/s3fs-public/2026-01/DS-000383-T5838-Datasheet-v1.2.pdf"
+ ],
+ "scope": "Linear circular duct chain using minimum sampled radii. Pressure relative to the aperture, 20 C air. Fabric 260 Pa s/m plus a candidate ePTFE layer. Combined 520 Pa s/m, effective air mass and equivalent load are sensitivity trials, not vendor data. No shell diffraction, leakage, or powered microphone response.",
+ "membrane_R_unit": "Pa s/m",
+ "face_mass_kg_m2": 0.00186,
+ "air": {
+  "speed_m_s": 343.0,
+  "density_kg_m3": 1.204,
+  "viscosity_m2_s": 1.5033222591362126e-05,
+  "Pr": 0.71,
+  "gamma": 1.4
+ }
+}

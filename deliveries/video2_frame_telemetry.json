@@ -1,0 +1,98 @@
+{
+  "shot_01_hero_reveal": {
+    "beni_cx": 0.6634,
+    "beni_cy": 0.5067,
+    "beni_w": 0.2065,
+    "beni_h": 0.4369
+  },
+  "78": {
+    "beni_cx": 0.6634,
+    "beni_cy": 0.5067,
+    "beni_w": 0.2065,
+    "beni_h": 0.4369
+  },
+  "shot_02_high_speed_follow": {
+    "beni_cx": 0.5134,
+    "beni_cy": 0.502,
+    "beni_w": 0.2449,
+    "beni_h": 0.5077
+  },
+  "168": {
+    "beni_cx": 0.5134,
+    "beni_cy": 0.502,
+    "beni_w": 0.2449,
+    "beni_h": 0.5077
+  },
+  "shot_03_jump_25cm_step": {
+    "beni_cx": 0.5745,
+    "beni_cy": 0.5911,
+    "beni_w": 0.1653,
+    "beni_h": 0.395
+  },
+  "294": {
+    "beni_cx": 0.5745,
+    "beni_cy": 0.5911,
+    "beni_w": 0.1653,
+    "beni_h": 0.395
+  },
+  "shot_04_obstacle_dodge": {
+    "beni_cx": 0.5242,
+    "beni_cy": 0.6506,
+    "beni_w": 0.1106,
+    "beni_h": 0.2161
+  },
+  "408": {
+    "beni_cx": 0.5242,
+    "beni_cy": 0.6506,
+    "beni_w": 0.1106,
+    "beni_h": 0.2161
+  },
+  "shot_05_self_recovery": {
+    "beni_cx": 0.5544,
+    "beni_cy": 0.602,
+    "beni_w": 0.2701,
+    "beni_h": 0.3836
+  },
+  "516": {
+    "beni_cx": 0.5544,
+    "beni_cy": 0.602,
+    "beni_w": 0.2701,
+    "beni_h": 0.3836
+  },
+  "shot_06_dance_orbit": {
+    "beni_cx": 0.3272,
+    "beni_cy": 0.6998,
+    "beni_w": 0.12,
+    "beni_h": 0.2522
+  },
+  "648": {
+    "beni_cx": 0.3272,
+    "beni_cy": 0.6998,
+    "beni_w": 0.12,
+    "beni_h": 0.2522
+  },
+  "shot_07_all_terrain_4axis": {
+    "beni_cx": 0.5454,
+    "beni_cy": 0.5557,
+    "beni_w": 0.2195,
+    "beni_h": 0.485
+  },
+  "768": {
+    "beni_cx": 0.5454,
+    "beni_cy": 0.5557,
+    "beni_w": 0.2195,
+    "beni_h": 0.485
+  },
+  "shot_08_studio_endcard": {
+    "beni_cx": 0.5477,
+    "beni_cy": 0.5373,
+    "beni_w": 0.1433,
+    "beni_h": 0.2957
+  },
+  "882": {
+    "beni_cx": 0.5477,
+    "beni_cy": 0.5373,
+    "beni_w": 0.1433,
+    "beni_h": 0.2957
+  }
+}

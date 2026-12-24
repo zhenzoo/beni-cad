@@ -1,0 +1,72 @@
+cad/beni_assembly.FCStd filter=lfs diff=lfs merge=lfs -text
+cad/modules/*.FCStd filter=lfs diff=lfs merge=lfs -text
+blender/beni_video1_teardown.blend filter=lfs diff=lfs merge=lfs -text
+blender/modules/*.blend filter=lfs diff=lfs merge=lfs -text
+sources/*.csv text eol=lf
+deliveries/modules/beni_video1_teardown.mp4 filter=lfs diff=lfs merge=lfs -text
+deliveries/modules/A[0-9][0-9]-*.mp4 filter=lfs diff=lfs merge=lfs -text
+blender/fonts/mondo-robotics.svg -text
+web/assets/models/models_bundle.js -text -diff
+web/assets/models/scenes_bundle.js -text -diff
+web/assets/models/checks/*.json -text whitespace=cr-at-eol
+web/assets/models/parts_manifest.json -text whitespace=cr-at-eol
+web/assets/models/pcb_layers.json -text whitespace=cr-at-eol
+web/assets/models/jump_power.json -text whitespace=cr-at-eol
+blender/*.py text eol=lf
+scripts/*.py text eol=lf
+scripts/requirements-windows.lock text eol=lf
+scripts/series/requirements-windows.lock text eol=lf
+scripts/engineering_windows.json text eol=lf
+scripts/engineering_setup.ps1 text eol=lf
+scripts/head_escape.cpp text eol=lf
+cad/*.py text eol=lf
+cad/mfg_parts/head_packages.json text eol=lf
+web/assets/assembly.js text eol=lf
+web/index.html text eol=crlf
+reference/engineering/*.json -text
+reference/engineering/*.inp binary
+reference/engineering/*.brep binary
+reference/engineering/*.npz binary
+deliveries/prototype/bench/** -text
+deliveries/prototype/bench/**/*.bene binary
+deliveries/prototype/interfaces/** -text whitespace=cr-at-eol
+deliveries/prototype/interfaces/**/*.step binary
+deliveries/prototype/interfaces/**/*.d356 binary
+deliveries/prototype/interfaces/**/*.FCStd binary
+docs/assets/engineering/interfaces/*.js text eol=lf
+docs/assets/engineering/interfaces/*.css text eol=lf
+deliveries/prototype/compute/** -text whitespace=cr-at-eol
+deliveries/prototype/compute/**/*.step binary
+deliveries/prototype/compute/**/*.d356 binary
+deliveries/prototype/compute/**/*.FCStd binary
+docs/assets/engineering/compute/*.js text eol=lf
+docs/assets/engineering/compute/*.css text eol=lf
+scripts/eda/*.py text eol=lf
+scripts/eda/*.lp text eol=lf
+scripts/series/*.py text eol=lf
+scripts/series/unpack.cjs text eol=lf
+docs/assets/engineering/replay.json text eol=lf
+docs/assets/engineering/A13/*.json text eol=lf
+docs/assets/engineering/A[0-9][0-9].json text eol=lf
+docs/assets/engineering/replay-bench.json text eol=lf
+docs/assets/engineering/rebuild-head.json text eol=lf
+docs/SPEC-002-*.html text eol=lf
+docs/assets/engineering/jf27/*.js text eol=lf
+docs/assets/engineering/jf27/*.json text eol=lf
+deliveries/prototype/first-article.csv text eol=lf
+deliveries/prototype/board-record.csv text eol=lf
+deliveries/prototype/map18-record.csv text eol=lf
+deliveries/prototype/x5-contacts.csv text eol=lf
+docs/assets/beni-evidence/*.js text eol=lf
+docs/assets/beni-evidence/fixtures.js text eol=crlf
+docs/assets/beni-evidence/*.css text eol=lf
+deliveries/prototype/mechanics/** -text whitespace=cr-at-eol
+deliveries/prototype/mechanics/**/*.step binary
+deliveries/prototype/mechanics/**/*.FCStd binary
+deliveries/prototype/mechanics/**/*.npz binary
+deliveries/prototype/mechanics/**/*.dxf binary
+deliveries/prototype/mechanics/**/*.pdf binary
+deliveries/prototype/handoff/** -text whitespace=cr-at-eol
+deliveries/prototype/handoff/*.zip binary
+docs/assets/beni-evidence/sheet-*.svg -text
+deliveries/prototype/mechanics/BeniStudy.FCStd filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,107 @@
+{
+ "cad": "0b3aff466891c4a40ced5411cfcacd0ea3e565ace9fc34809110b8be509c8ce4",
+ "study": "1316c0192993fb00d3c89bc1bdc36a694e15743c70bd88f4557d3f93bbb852eb",
+ "profiles": {
+  "eco05_trace": {
+   "samples": 2017,
+   "hz": 1800,
+   "digest": "1cf68e64883f91dc44efd5da24ff5f48685ba12886295ccc542e9be66bebb8d4",
+   "points": [
+    {
+     "condition": "recorded",
+     "ocv": 15.95,
+     "coil_C": 45.0,
+     "cell_mohm": 17.0,
+     "aux_W": 10.0,
+     "field_T": 0.82,
+     "peak_A": 13.380714731526242,
+     "over15_ms": 0.0,
+     "issues": []
+    },
+    {
+     "condition": "both",
+     "ocv": 15.95,
+     "coil_C": 65.0,
+     "cell_mohm": 21.0,
+     "aux_W": 10.0,
+     "field_T": 0.82,
+     "peak_A": 15.219543875587012,
+     "over15_ms": 5.5405405405405395,
+     "issues": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    },
+    {
+     "condition": "reduced_ocv",
+     "ocv": 14.4,
+     "coil_C": 65.0,
+     "cell_mohm": 21.0,
+     "aux_W": 10.0,
+     "field_T": 0.82,
+     "peak_A": 18.17580956247064,
+     "over15_ms": 128.66089276996806,
+     "issues": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    }
+   ]
+  },
+  "take20_trace": {
+   "samples": 2123,
+   "hz": 1800,
+   "digest": "3f06e76b52cd0f7b3be6d2301985248bbd5da19412f634a4871fe53bdaad3078",
+   "points": [
+    {
+     "condition": "recorded",
+     "ocv": 16.22,
+     "coil_C": 35.0,
+     "cell_mohm": 17.0,
+     "aux_W": 10.0,
+     "field_T": 0.85,
+     "peak_A": 25.77514544701609,
+     "over15_ms": 99.82136327433,
+     "issues": [
+      "bus",
+      "channels"
+     ]
+    },
+    {
+     "condition": "both",
+     "ocv": 16.22,
+     "coil_C": 65.0,
+     "cell_mohm": 21.0,
+     "aux_W": 10.0,
+     "field_T": 0.85,
+     "peak_A": 30.363968772182954,
+     "over15_ms": 109.24502926497628,
+     "issues": [
+      "bus",
+      "trial_cap",
+      "margin",
+      "channels"
+     ]
+    },
+    {
+     "condition": "reduced_ocv",
+     "ocv": 14.4,
+     "coil_C": 65.0,
+     "cell_mohm": 21.0,
+     "aux_W": 10.0,
+     "field_T": 0.85,
+     "peak_A": 39.8225668669437,
+     "over15_ms": 121.44303292386368,
+     "issues": [
+      "bus",
+      "trial_cap",
+      "margin",
+      "channels"
+     ]
+    }
+   ]
+  }
+ }
+}

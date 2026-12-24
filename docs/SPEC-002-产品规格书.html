@@ -1,0 +1,1739 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beni 智能跟拍机器人 · 产品规格书</title>
+<script type="application/json" id="document-metadata">
+{
+  "doc_type": "SPEC",
+  "doc_id": "SPEC-002",
+  "title": "Beni 智能跟拍机器人 · 产品规格书",
+  "status": "active",
+  "url": "",
+  "purpose": "列明妙动 Beni 4K 整机与模组规格，区分产品参数、固件资料与工程复原选型。",
+  "owns": [
+    "整机机械与运动性能规格",
+    "头部计算与影像模组芯片级规格",
+    "无线通信、音频交互、电源快充、电池包、传感器与关节电驱规格",
+    "腕带运动追踪遥控器规格"
+  ],
+  "does_not_own": [
+    "CAD 装配脚本与渲染工程",
+    "项目执行计划"
+  ],
+  "read_when": [
+    "评审 Beni 4K 硬件架构、器件选型、功耗预算与模组接口定义时"
+  ],
+  "last_reviewed": "2026-12-24"
+}
+</script>
+<style>
+  :root{--ink:#20242b;--soft:#555f6d;--link:#2656ad;--rule:#d2d6dc;--rail:202px}
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);background:white;font:15px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+  a{color:var(--link);text-decoration:none}
+  a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+  :focus-visible{outline:2px solid var(--link);outline-offset:2px}
+  .toc{position:fixed;inset:0 auto 0 0;width:var(--rail);background:#f7f8fa;border-right:1px solid var(--rule);padding:26px 16px;overflow-y:auto}
+  .toc-title{display:block;color:var(--ink);font-weight:650;font-size:16px;margin:0 8px 16px;line-height:1.5}
+  .toc h2{font-size:13px;font-weight:400;color:var(--soft);margin:0 8px 10px}
+  .toc ol{list-style:none;padding:0;margin:0}
+  .toc li a{display:block;font-size:14px;padding:5px 9px;color:#394350}
+  .toc li a:hover,.toc li a[aria-current]{background:#e9eef7;color:#194caa}
+  .jump{display:none}
+  main{margin-left:var(--rail);padding:32px clamp(22px,2.5vw,42px) 48px;max-width:1700px}
+  .doc-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+  h1{margin:0;font-size:clamp(23px,2vw,32px);font-weight:700;line-height:1.4}
+  .references{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;font-size:14px}
+  table{width:100%;border-spacing:0;border-collapse:separate;table-layout:fixed;border:1px solid var(--rule);border-width:0 1px 1px 0}
+  .group-col{width:11%}.item-col{width:14%}.spec-col{width:23%}.model-col{width:19%}.power-col{width:12%}.art-col{width:21%}
+  th,td{padding:9px 13px;text-align:left;font-weight:400;vertical-align:middle;border:0 solid var(--rule);border-width:1px 0 0 1px;overflow-wrap:anywhere}
+  thead th{position:sticky;top:0;z-index:2;background:#f2f3f5;color:#1f2329;font-weight:650;text-align:center;padding:11px 6px;box-shadow:0 1px #c7cdd5}
+  tbody{scroll-margin-top:48px}
+  tbody+tbody tr:first-child>*{border-top-color:#a5adb8}
+  .module{font-weight:650;background:#f7f8fa;text-align:center;line-height:1.7}
+  .item{background:#fafbfc;font-weight:500}
+  .item a{color:inherit}
+  .item a:hover,.item a:focus-visible{color:var(--link)}
+  tbody[data-active] .module{color:#184b9d;background:#eef3fc}
+  .model,.typical{color:#394350}
+  .model small,.module small,.item small{display:block;font-size:.88em;color:var(--soft);font-weight:400}
+  .typical span+span,.unit{font-size:.91em;color:var(--soft)}
+  .lines>span{display:block}
+  .lines>span+span{margin-top:2px}
+  .illustration{text-align:center;padding:12px}
+  figure{margin:0}
+  figure>a{display:block}
+  img{display:block;margin:0 auto;width:100%;height:auto;max-width:300px;max-height:247px;object-fit:contain}
+  .accessory img{width:auto;max-width:100%;max-height:208px}
+  .poster{display:none}
+  figcaption{color:var(--soft);font-size:13px;margin-top:9px;line-height:1.45}
+  button{border:0;background:transparent;color:var(--link);padding:0 3px 0 9px;font:inherit;cursor:pointer}
+  .paused .poster{display:block}
+  .paused .animation{display:none}
+  .doc-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--soft);font-size:13px;margin-top:20px}
+  @media(max-width:1320px){
+    :root{--rail:164px}
+    .toc{padding:22px 9px}
+    .toc-title{font-size:14px;margin-left:6px;margin-right:0;white-space:nowrap}
+    main{padding:25px 19px 40px}
+    body{font-size:14px}
+    th,td{padding:8px 9px}
+    .illustration{padding:8px}
+    .references{font-size:13px;gap:8px 12px}
+  }
+  @media screen and (max-width:1110px){
+    .toc{display:none}
+    main{margin-left:0;padding:20px 17px 36px}
+    .jump{display:flex;align-items:center;margin-bottom:14px;gap:10px;color:var(--soft)}
+    .jump select{background:#fff;color:var(--ink);border:1px solid var(--rule);font:inherit;font-size:16px;padding:6px 9px;min-width:166px}
+  }
+  @media screen and (min-width:861px) and (max-width:1110px){
+    .jump{position:sticky;top:0;z-index:4;background:white;height:52px;margin:0}
+    thead th{top:52px}
+    tbody{scroll-margin-top:99px}
+  }
+  @media screen and (max-width:860px){
+    main{padding:20px 14px 28px}
+    h1{font-size:clamp(19px,5vw,24px)}
+    .doc-header{display:block;margin-bottom:17px}
+    .references{margin-top:11px;gap:7px 15px}
+    .jump{position:sticky;top:0;background:white;z-index:4;padding:6px 0 10px;margin-bottom:0}
+    .jump select{flex:1;min-height:36px}
+    .jump a{padding:7px}
+    .jump label{font-size:13px}
+    table,tbody{display:block}
+    table{border-width:0 1px 1px 1px}
+    colgroup,thead{display:none}
+    tbody{scroll-margin-top:53px}
+    tr{display:grid;grid-template-columns:minmax(92px,33%) 1fr;grid-auto-flow:row;border-top:1px solid var(--rule)}
+    td,th{display:block;padding:8px 10px;border:0}
+    .module,.illustration{grid-column:1/-1}
+    .module{text-align:left;order:-2;font-size:16px;padding:9px 10px}
+    .module small{display:inline;margin-left:10px}
+    .item{grid-column:1;grid-row:span 3;border-right:1px solid var(--rule)}
+    .lines{grid-column:2}
+    .lines:empty{display:none}
+    .model,.typical{font-size:13px;display:flex;flex-wrap:wrap;gap:1px 9px;padding-top:0;color:var(--soft)}
+    .model small{display:inline;font-size:inherit}
+    .model>span+span,.typical>span+span{margin:0;font-size:inherit}
+    .typical:before{content:"典型功耗";color:#475569}
+    .illustration{order:-1;padding:12px 10px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+    img,.accessory img{max-height:207px;max-width:100%}
+    figcaption{margin-top:6px}
+    .doc-footer{display:block}
+    .doc-footer span{display:block;margin-bottom:5px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    figure:not(.playing) .poster{display:block}
+    figure:not(.playing) .animation{display:none}
+  }
+  @page{size:A4 portrait;margin:10mm}
+  @media print{
+    *{print-color-adjust:exact}
+    .toc,.jump,button,.animation{display:none!important}
+    .poster{display:block!important}
+    body{font-size:9.5px;line-height:1.42}
+    main{margin:0;padding:0;max-width:none}
+    .doc-header{margin-bottom:12px}
+    h1{font-size:19px}
+    .references,.doc-footer{font-size:9px}
+    .references a{color:var(--ink)}
+    th,td,thead th{padding:4px 6px}
+    thead{display:table-header-group}
+    thead th{position:static;box-shadow:none}
+    tbody[data-active] .module{color:inherit;background:#f7f8fa}
+    tbody,tr,figure{break-inside:avoid}
+    img,.accessory img{max-height:104px}
+    .illustration{padding:4px}
+    figcaption{font-size:8.5px;margin-top:4px}
+  }
+</style>
+</head>
+<body>
+<div class="page" id="top">
+
+<nav class="toc" aria-label="模组目录">
+  <a class="toc-title" href="#top">Beni<br>产品规格书</a>
+  <h2>模组目录</h2>
+  <ol>
+    <li><a href="#m1">整机核心</a></li>
+    <li><a href="#motion">运动能力</a></li>
+    <li><a href="#structure">机身结构</a></li>
+    <li><a href="#m2">主控板</a></li>
+    <li><a href="#imaging">影像板</a></li>
+    <li><a href="#camera">主摄模组</a></li>
+    <li><a href="#record">录像与存储</a></li>
+    <li><a href="#thermal">散热与防护</a></li>
+    <li><a href="#m3">无线连接</a></li>
+    <li><a href="#uwb">超宽带定位</a></li>
+    <li><a href="#m4">拾音与录制</a></li>
+    <li><a href="#playback">扬声器</a></li>
+    <li><a href="#interaction">灯光与交互</a></li>
+    <li><a href="#m5">机身配电</a></li>
+    <li><a href="#bus">电源与通信</a></li>
+    <li><a href="#m6">电池包</a></li>
+    <li><a href="#bms">电池管理</a></li>
+    <li><a href="#m7">双目感知</a></li>
+    <li><a href="#pose">姿态感知</a></li>
+    <li><a href="#m8">运动驱动器</a></li>
+    <li><a href="#controller">轮腿电调</a></li>
+    <li><a href="#hip">髋关节</a></li>
+    <li><a href="#knee">膝关节</a></li>
+    <li><a href="#wheels">快拆轮组</a></li>
+    <li><a href="#rotor">轮毂电机</a></li>
+    <li><a href="#gimbal">水平云台</a></li>
+    <li><a href="#m9">体感追踪器</a></li>
+    <li><a href="#m10">续航与充电</a></li>
+    <li><a href="#m11">装配验证</a></li>
+  </ol>
+</nav>
+
+<main>
+<header class="doc-header">
+  <h1>Beni 智能跟拍机器人 · 产品规格书</h1>
+  <div class="references"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">用户手册 V1.1</a><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">固件资料</a><a href="../web/index.html" target="_blank" rel="noopener">首轮模型</a><a href="../deliveries/prototype/mechanics/BeniStudy.FCStd">换件装配 · FreeCAD</a><a href="RESEARCH-030-beni-evidence.html#assembly">实机对照</a></div>
+</header>
+
+<div class="jump">
+  <label for="module-choice">模组目录</label>
+  <select id="module-choice">
+    <option value="m1">整机核心</option>
+    <option value="motion">运动能力</option>
+    <option value="structure">机身结构</option>
+    <option value="m2">主控板</option>
+    <option value="imaging">影像板</option>
+    <option value="camera">主摄模组</option>
+    <option value="record">录像与存储</option>
+    <option value="thermal">散热与防护</option>
+    <option value="m3">无线连接</option>
+    <option value="uwb">超宽带定位</option>
+    <option value="m4">拾音与录制</option>
+    <option value="playback">扬声器</option>
+    <option value="interaction">灯光与交互</option>
+    <option value="m5">机身配电</option>
+    <option value="bus">电源与通信</option>
+    <option value="m6">电池包</option>
+    <option value="bms">电池管理</option>
+    <option value="m7">双目感知</option>
+    <option value="pose">姿态感知</option>
+    <option value="m8">运动驱动器</option>
+    <option value="controller">轮腿电调</option>
+    <option value="hip">髋关节</option>
+    <option value="knee">膝关节</option>
+    <option value="wheels">快拆轮组</option>
+    <option value="rotor">轮毂电机</option>
+    <option value="gimbal">水平云台</option>
+    <option value="m9">体感追踪器</option>
+    <option value="m10">续航与充电</option>
+    <option value="m11">装配验证</option>
+  </select>
+  <a href="#top">顶部</a>
+</div>
+
+<table aria-label="Beni 4K 整机与模组规格">
+  <colgroup>
+    <col class="group-col"><col class="item-col"><col class="spec-col"><col class="model-col"><col class="power-col"><col class="art-col">
+  </colgroup>
+  <thead>
+    <tr><th scope="col">模块</th><th scope="col">参数</th><th scope="col">参数值</th><th scope="col">型号与供应商</th><th scope="col">典型功耗</th><th scope="col">示意</th></tr>
+  </thead>
+
+  <tbody id="m1">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="13">整机核心</th>
+      <th class="item" scope="row"><a href="https://www.mondorobotics.com/zh-cn/products/beni-camera-robot" target="_blank" rel="noopener">产品型号</a></th>
+      <td class="lines value"><span>Beni 智能跟拍机器人</span></td>
+      <td class="lines model"><span>LZA5211</span><span>妙动科技</span><span>MONDO Robotics</span></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="6">
+        <figure>
+          <a href="assets/spec-002/standing.png" target="_blank" rel="noopener" aria-label="放大站立姿态"><img src="assets/spec-002/standing.png" alt="站立姿态" width="900" height="708"></a>
+          <figcaption>站立姿态</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://fccid.io/2BXIE-LZA5211" target="_blank" rel="noopener">无线认证</a></th>
+      <td class="lines value"><span>FCC ID 2BXIE-LZA5211</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">站立尺寸</a></th>
+      <td class="lines value"><span>166 × 215 × 218 mm</span><span>长 × 宽 × 高</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">整机重量</a></th>
+      <td class="lines value"><span>1.8 kg</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">AI 算力</a></th>
+      <td class="lines value"><span>10 TOPS</span></td>
+      <td class="lines model"><span>旭日 X5</span><span>地平线 / 地瓜机器人</span><small>固件资料</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">主摄影像</a></th>
+      <td class="lines value"><span>50 MP · 1/1.3 英寸 CMOS</span></td>
+      <td class="lines model"><span>OV50H · 豪威</span><small>固件资料</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.21ic.com/a/1018387.html" target="_blank" rel="noopener">录像</a></th>
+      <td class="lines value"><span>4K 60 fps · 10 bit</span></td>
+      <td class="lines model"><span>A350 · 影微创新</span></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="7">
+        <figure>
+          <a href="assets/spec-002/pack.png" target="_blank" rel="noopener" aria-label="放大电池包与后舱"><img src="assets/spec-002/pack.png" alt="电池包与后舱" width="900" height="708"></a>
+          <figcaption>电池包与后舱</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">最高车速</a></th>
+      <td class="lines value"><span>8 m/s · 铺装水泥路</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">最大跳高</a></th>
+      <td class="lines value"><span>25 cm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">自主跳台阶</a></th>
+      <td class="lines value"><span>10–20 cm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">单电池续航</a></th>
+      <td class="lines value"><span>约 90 分钟</span><span>25 ℃ · 3 m/s 录像</span></td>
+      <td class="lines model"><span>I0982A · 妙动</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">快充</a></th>
+      <td class="lines value"><span>USB-C PD 3.0 · 45 W</span><span>25 ℃ 约 60 分钟</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">无线与定位</a></th>
+      <td class="lines value"><span>Wi-Fi 6 · BLE 5.4</span><span>UWB 测距测向</span></td>
+      <td class="lines model"><span>MTA9100 体感追踪器</span></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="motion">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="7">运动能力</th>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/Mondo-Robotics/Open-Beni/4545b86a131d05519050df11a424368ef9f06b4f/assets/beni_base/mjcf/beni.xml" target="_blank" rel="noopener">驱动自由度</a></th>
+      <td class="lines value"><span>双髋、双膝、双轮</span><span>含水平云台共 7 轴</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="7">
+        <figure id="leg-demo">
+          <a href="assets/spec-002/unfold.gif" target="_blank" rel="noopener" aria-label="放大轮腿展开与收拢"><img class="animation" src="assets/spec-002/unfold.gif" alt="轮腿展开与收拢" width="560" height="440"><img class="poster" src="assets/spec-002/unfold.png" alt="轮腿展开姿态" width="560" height="440"></a>
+          <figcaption>轮腿展开与收拢<button type="button">看静图</button></figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=30" target="_blank" rel="noopener">速度解锁</a></th>
+      <td class="lines value"><span>累计 3 km 可设 8 m/s</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">铺装路面跟随</a></th>
+      <td class="lines value"><span>最高 6 m/s</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">草地行驶与跟随</a></th>
+      <td class="lines value"><span>最高 5 m/s</span><span>3 cm 平整草地 · 越野轮</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">自动避障</a></th>
+      <td class="lines value"><span>限速须设为低于 5 m/s</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">机身姿态</a></th>
+      <td class="lines value"><span>俯仰 ±20°</span><span>横滚 ±17°</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">水平转速</a></th>
+      <td class="lines value"><span>机身与云台各 5 rad/s</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="structure">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="6">机身结构</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">收纳尺寸</a></th>
+      <td class="lines value"><span>166 × 215 × 165 mm</span><span>长 × 宽 × 高</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="6">
+        <figure>
+          <a href="assets/spec-002/frame.png" target="_blank" rel="noopener" aria-label="放大主框架与电池仓"><img src="assets/spec-002/frame.png" alt="主框架与电池仓" width="900" height="708"></a>
+          <figcaption>主框架与电池仓</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">最大外挂负载</a></th>
+      <td class="lines value"><span>300 g</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">工作温度</a></th>
+      <td class="lines value"><span>0–40 ℃</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">外壳材料</a><small>工程复原</small></th>
+      <td class="lines value"><span>PC+ABS · 注塑</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">主框架</a><small>工程复原</small></th>
+      <td class="lines value"><span>6061-T6 铝合金</span><span>铣削 · 阳极氧化</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">小腿梁</a><small>工程复原</small></th>
+      <td class="lines value"><span>6061-T6 铝合金</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m2">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="7">主控板<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="https://developer.d-robotics.cc/en/rdkx5" target="_blank" rel="noopener">处理器</a></th>
+      <td class="lines value"><span>8 核 Cortex-A55</span><span>1.5 GHz</span></td>
+      <td class="lines model"><span>旭日 X5</span><span>地平线 / 地瓜机器人</span><small>固件资料</small></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="7">
+        <figure>
+          <a href="assets/spec-002/cpu.png" target="_blank" rel="noopener" aria-label="放大X5 主控板"><img src="assets/spec-002/cpu.png" alt="X5 主控板" width="900" height="708"></a>
+          <figcaption>X5 主控板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://developer.d-robotics.cc/en/rdkx5" target="_blank" rel="noopener">推理单元</a></th>
+      <td class="lines value"><span>BPU · 10 TOPS</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../cad/mfg_parts/head_packages.json" target="_blank" rel="noopener">运行内存</a></th>
+      <td class="lines value"><span>32 位总线</span></td>
+      <td class="lines model"><span>LPDDR4 · 美光</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.uugear.com/doc/datasheet/KLMAG1JETD-B041.pdf#page=4" target="_blank" rel="noopener">机身存储</a></th>
+      <td class="lines value"><span>32 GB · eMMC 5.1</span></td>
+      <td class="lines model"><span>KLMBG2JETD-B041</span><span>三星</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../cad/mfg_parts/head_packages.json" target="_blank" rel="noopener">电源管理</a></th>
+      <td class="lines value"><span>多路供电时序</span></td>
+      <td class="lines model"><span>HPU3501A</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/tpsm53604.pdf" target="_blank" rel="noopener">降压模块</a></th>
+      <td class="lines value"><span>双路 · 每路 4 A</span></td>
+      <td class="lines model"><span>TPSM53604 · TI</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">主板与锁固</a></th>
+      <td class="lines value"><span>55 × 67 mm · 12 层</span><span>4 颗 M2 螺钉</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="imaging">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="5">影像板<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="https://www.21ic.com/a/1018387.html" target="_blank" rel="noopener">影像处理</a></th>
+      <td class="lines value"><span>4K 60 fps · 电子防抖</span></td>
+      <td class="lines model"><span>A350 · 影微创新</span></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="5">
+        <figure>
+          <a href="assets/spec-002/isp.png" target="_blank" rel="noopener" aria-label="放大A350 影像板"><img src="assets/spec-002/isp.png" alt="A350 影像板" width="900" height="708"></a>
+          <figcaption>A350 影像板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../cad/mfg_parts/head_packages.json" target="_blank" rel="noopener">运行内存</a></th>
+      <td class="lines value"><span>32 位总线</span></td>
+      <td class="lines model"><span>LPDDR5 · 美光</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../cad/mfg_parts/head_packages.json" target="_blank" rel="noopener">启动存储</a></th>
+      <td class="lines value"><span>2 Gbit · SPI NAND</span></td>
+      <td class="lines model"><span>W25N02KVZE</span><span>华邦电子</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.qorvo.com/products/p/ACT88760" target="_blank" rel="noopener">电源管理</a></th>
+      <td class="lines value"><span>7 路降压</span><span>6 路线性稳压</span></td>
+      <td class="lines model"><span>ACT88760 · Qorvo</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">板层</a></th>
+      <td class="lines value"><span>60.6 × 67 mm · 12 层</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="camera">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="9">主摄模组</th>
+      <th class="item" scope="row"><a href="https://www.ovt.com/wp-content/uploads/2023/09/OV50H-PB-v1.1-WEB.pdf#page=2" target="_blank" rel="noopener">主摄芯片</a></th>
+      <td class="lines value"><span>50 MP · 1.2 μm 像元</span><span>1/1.3 英寸 CMOS</span></td>
+      <td class="lines model"><span>OV50H · 豪威</span><small>固件资料</small></td>
+      <td class="lines typical"><span>1.395 W</span><span>50 MP · 30 fps</span></td>
+      <td class="illustration" rowspan="9">
+        <figure>
+          <a href="assets/spec-002/optics.png" target="_blank" rel="noopener" aria-label="放大镜头与感光板"><img src="assets/spec-002/optics.png" alt="镜头与感光板" width="900" height="708"></a>
+          <figcaption>镜头与感光板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">镜头</a></th>
+      <td class="lines value"><span>155° · f/2.8</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">变焦</a></th>
+      <td class="lines value"><span>1–2 倍</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">感光度</a></th>
+      <td class="lines value"><span>ISO 100–25600</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">快门</a></th>
+      <td class="lines value"><span>1/8000 秒至一帧时长</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">感光板</a><small>首轮复原</small></th>
+      <td class="lines value"><span>22.8 × 22.6 mm · 8 层</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../deliveries/prototype/mechanics/Camera/Camera.FCStd" target="_blank" rel="noopener">相机座</a><small>设计候选</small></th>
+      <td class="lines value"><span>单圆孔与斜槽定位</span><span>板宽假设 16 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#top" target="_blank" rel="noopener">主摄排线</a><small>拆机图 28</small></th>
+      <td class="lines value"><span>2 排 × 20 列接触位</span><span>针序待测</span></td>
+      <td class="lines model"><span>PF00024-02</span><span>LT2634</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#assembly" target="_blank" rel="noopener">可换保护片</a><small>设计候选</small></th>
+      <td class="lines value"><span>厚 0.30 mm</span><span>通光口 16.72 × 12.68 mm</span></td>
+      <td class="lines model"><span>D 263 T eco</span><span>肖特</span></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="record">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="7">录像与存储</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">横屏 4K</a></th>
+      <td class="lines value"><span>3840 × 2160</span><span>30 或 60 fps</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="7">
+        <figure>
+          <a href="assets/spec-002/stack.png" target="_blank" rel="noopener" aria-label="放大主控板、影像板与感光板"><img src="assets/spec-002/stack.png" alt="主控板、影像板与感光板" width="900" height="708"></a>
+          <figcaption>主控板、影像板与感光板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">横屏 3K</a></th>
+      <td class="lines value"><span>3072 × 1728</span><span>30 或 60 fps</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">竖屏 3K</a></th>
+      <td class="lines value"><span>1728 × 3072</span><span>30 或 60 fps</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">横屏 1080p</a></th>
+      <td class="lines value"><span>1920 × 1080</span><span>30、60 或 120 fps</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">视频编码</a></th>
+      <td class="lines value"><span>HEVC · 10 bit · MP4</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">预录</a></th>
+      <td class="lines value"><span>5、10、15、30 秒</span><span>1、2、5 分钟</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">扩展存储</a></th>
+      <td class="lines value"><span>microSD · 最大 1 TB</span><span>exFAT</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="thermal">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="5">散热与防护<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">主控散热</a></th>
+      <td class="lines value"><span>导热垫与均热板</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="5">
+        <figure>
+          <a href="assets/spec-002/cooling.png" target="_blank" rel="noopener" aria-label="放大均热板与离心风机"><img src="assets/spec-002/cooling.png" alt="均热板与离心风机" width="900" height="708"></a>
+          <figcaption>均热板与离心风机</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">主动散热</a></th>
+      <td class="lines value"><span>5 V 离心风机</span><span>调速与转速反馈</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">换相板</a></th>
+      <td class="lines value"><span>4 层 · 四极绕组</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">排风口</a></th>
+      <td class="lines value"><span>背胶固定防尘网</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">卡槽密封</a></th>
+      <td class="lines value"><span>硅橡胶包胶唇口</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m3">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="8">无线连接</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">无线局域网</a></th>
+      <td class="lines value"><span>2.4 GHz 与 5 GHz</span><span>Wi-Fi 6 · 802.11ax</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="8">
+        <figure>
+          <a href="assets/spec-002/radio.png" target="_blank" rel="noopener" aria-label="放大双侧天线与定位板"><img src="assets/spec-002/radio.png" alt="双侧天线与定位板" width="900" height="708"></a>
+          <figcaption>双侧天线与定位板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">蓝牙</a></th>
+      <td class="lines value"><span>BLE 5.4</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.skmatesynx.com/upload/pdf/AIC8800D40X2_Datasheet_v1.0.1.pdf#page=4" target="_blank" rel="noopener">无线组合芯片</a></th>
+      <td class="lines value"><span>双发双收 · Wi-Fi 6</span></td>
+      <td class="lines model"><span>AIC8800D40X2 · 爱科微</span><small>工程复原</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/evidence/fcc/ant_gain_bt_wifi_p1.png" target="_blank" rel="noopener">Wi-Fi 天线</a></th>
+      <td class="lines value"><span>30.1 × 10.1 mm · FPC</span></td>
+      <td class="lines model"><span>WA-F-LB-02-403</span><span>INPAQ</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/evidence/fcc/ant_gain_1_p1.png" target="_blank" rel="noopener">蓝牙天线</a></th>
+      <td class="lines value"><span>14.40 × 5.21 mm</span><span>板载走线</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">实时图传</a></th>
+      <td class="lines value"><span>1080p 60 fps</span><span>最低延迟 120 ms</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">图传距离</a></th>
+      <td class="lines value"><span>最远 200 m · FCC</span><span>空旷无干扰 · iPhone 17 Pro</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">素材下载</a></th>
+      <td class="lines value"><span>最高 20 MB/s</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="uwb">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="5">超宽带定位</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">定位协议</a></th>
+      <td class="lines value"><span>UWB · IEEE 802.15.4z</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="5">
+        <figure>
+          <a href="assets/spec-002/uwb.png" target="_blank" rel="noopener" aria-label="放大UWB 芯片与天线"><img src="assets/spec-002/uwb.png" alt="UWB 芯片与天线" width="900" height="708"></a>
+          <figcaption>UWB 芯片与天线</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">定位方式</a></th>
+      <td class="lines value"><span>追踪器直连机身</span><span>测距与测角融合</span></td>
+      <td class="lines model"><span>MKSemi</span><small>固件资料</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">信号距离</a></th>
+      <td class="lines value"><span>最远 30 m</span><span>无遮挡 · 无干扰</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">定位板</a></th>
+      <td class="lines value"><span>19.42 × 38.6 mm · 6 层</span></td>
+      <td class="lines model"><span>MK8000 · MKSemi</span><small>工程复原</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/evidence/fcc/ant_gain_wbt_p1.png" target="_blank" rel="noopener">机身天线</a></th>
+      <td class="lines value"><span>黄铜柱 · Ø2.5 × 7 mm</span></td>
+      <td class="lines model"><span>WAG-M-UWB-00-001</span><span>INPAQ</span></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m4">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="5">拾音与录制</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">麦克风</a></th>
+      <td class="lines value"><span>三麦克风空间阵列</span></td>
+      <td class="lines model"><span>原机料号待核</span></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="5">
+        <figure>
+          <a href="assets/spec-002/audio.png" target="_blank" rel="noopener" aria-label="放大顶盖三路拾音"><img src="assets/spec-002/audio.png" alt="顶盖三路拾音" width="900" height="708"></a>
+          <figcaption>顶盖三路拾音</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=92" target="_blank" rel="noopener">录音</a></th>
+      <td class="lines value"><span>48 kHz · 16 bit · AAC</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://d17t6iyxenbwp1.cloudfront.net/s3fs-public/2026-01/DS-000383-T5838-Datasheet-v1.2.pdf#page=5" target="_blank" rel="noopener">数字麦克风</a></th>
+      <td class="lines value"><span>PDM · 3 颗</span><span>高音质模式</span></td>
+      <td class="lines model"><span>TDK InvenSense</span><span>T5838</span><small>工程复原</small></td>
+      <td class="lines typical"><span>0.558 mW</span><span>单颗 · 1.8 V</span><span>2.4 MHz · 空载</span></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">拾音小板</a><small>工程复原</small></th>
+      <td class="lines value"><span>7.4 × 8.9 mm · 4 层</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">声孔防护</a><small>工程复原</small></th>
+      <td class="lines value"><span>ePTFE 膜与声学织网</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="playback">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="4">扬声器</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">扬声器输出</a></th>
+      <td class="lines value"><span>1 W</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="4">
+        <figure>
+          <a href="assets/spec-002/sound.png" target="_blank" rel="noopener" aria-label="放大头部扬声器与声腔"><img src="assets/spec-002/sound.png" alt="头部扬声器与声腔" width="900" height="708"></a>
+          <figcaption>头部扬声器与声腔</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">音频功放</a></th>
+      <td class="lines value"><span>数字输入 · I²S 或 TDM</span></td>
+      <td class="lines model"><span>AW88166 · 艾为电子</span><small>固件资料</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">扬声器阻抗</a></th>
+      <td class="lines value"><span>8 Ω</span></td>
+      <td class="lines model"><span>MD20N</span><span>供应商待核</span><small>固件资料</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/checks/electroacoustics.json" target="_blank" rel="noopener">声腔复原</a></th>
+      <td class="lines value"><span>8 Ω · 1 W</span></td>
+      <td class="lines model"><span>CMS-151125-18SP-X8</span><span>Same Sky</span></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="interaction">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="4">灯光与交互</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">灯光</a></th>
+      <td class="lines value"><span>RGBW LED 阵列</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="4">
+        <figure>
+          <a href="assets/spec-002/lights.png" target="_blank" rel="noopener" aria-label="放大双眼灯板"><img src="assets/spec-002/lights.png" alt="双眼灯板" width="900" height="708"></a>
+          <figcaption>双眼灯板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">灯板</a><small>工程复原</small></th>
+      <td class="lines value"><span>左右各 7 颗发光器件</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/lp5009.pdf" target="_blank" rel="noopener">恒流驱动</a></th>
+      <td class="lines value"><span>9 路 · 12 bit PWM</span></td>
+      <td class="lines model"><span>LP5009 · TI</span><small>工程复原</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">灯罩</a><small>工程复原</small></th>
+      <td class="lines value"><span>混光杯与扩散罩</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m5">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="6">机身配电<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">配电板</a></th>
+      <td class="lines value"><span>61.58 × 62.74 mm</span><span>6 层 · 三点锁固</span></td>
+      <td class="lines model"><span>BC-2</span></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="6">
+        <figure>
+          <a href="assets/spec-002/board.png" target="_blank" rel="noopener" aria-label="放大配电板与九位电池接口"><img src="assets/spec-002/board.png" alt="配电板与九位电池接口" width="900" height="708"></a>
+          <figcaption>配电板与九位电池接口</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">电源控制</a></th>
+      <td class="lines value"><span>上下电管理 · QFN32</span></td>
+      <td class="lines model"><span>CMS32C030 · 中微半导</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">升降压充电</a></th>
+      <td class="lines value"><span>4 串电池 · USB-C</span></td>
+      <td class="lines model"><span>IP2369 · 英集芯</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/tpsm63603.pdf" target="_blank" rel="noopener">主降压</a></th>
+      <td class="lines value"><span>5 V · 3 A</span></td>
+      <td class="lines model"><span>TPSM63603V5 · TI</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/tlv755p.pdf" target="_blank" rel="noopener">线性稳压</a></th>
+      <td class="lines value"><span>3.3 V · 500 mA</span></td>
+      <td class="lines model"><span>TLV75533P · TI</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">控制链路</a></th>
+      <td class="lines value"><span>UART · 460.8 kbit/s</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="bus">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="6">电源与通信<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">电池连接</a></th>
+      <td class="lines value"><span>9 位插接</span><span>4 片先接触 · 5 片后接触</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="6">
+        <figure>
+          <a href="assets/spec-002/distribution.png" target="_blank" rel="noopener" aria-label="放大电机线束与底部排线"><img src="assets/spec-002/distribution.png" alt="电机线束与底部排线" width="900" height="708"></a>
+          <figcaption>电机线束与底部排线</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">电机线束</a></th>
+      <td class="lines value"><span>左右髋膝与云台</span><span>5 组分支</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">运动控制</a></th>
+      <td class="lines value"><span>左腿、右腿、云台</span><span>3 路 · 各 3 Mbit/s</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">双目排线</a></th>
+      <td class="lines value"><span>20 位 · 0.5 mm 间距</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">惯性排线</a></th>
+      <td class="lines value"><span>12 位 · 0.5 mm 间距</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../deliveries/prototype/mechanics/Service/Service.FCStd" target="_blank" rel="noopener">电池仓隐藏口</a><small>设计候选</small></th>
+      <td class="lines value"><span>独立立式 USB-C</span><span>上行线 18 路待测</span></td>
+      <td class="lines model"><span>USB4725-03-C</span><span>GCT</span></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m6">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="7">电池包</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">电池</a></th>
+      <td class="lines value"><span>4 串锂离子电池</span></td>
+      <td class="lines model"><span>I0982A · 妙动</span></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="7">
+        <figure>
+          <a href="assets/spec-002/cells.png" target="_blank" rel="noopener" aria-label="放大四节电芯与连接片"><img src="assets/spec-002/cells.png" alt="四节电芯与连接片" width="900" height="708"></a>
+          <figcaption>四节电芯与连接片</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">额定容量</a></th>
+      <td class="lines value"><span>2210 mAh · 31.83 Wh</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">标称电压</a></th>
+      <td class="lines value"><span>14.4 V</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">充电限制电压</a></th>
+      <td class="lines value"><span>16.8 V</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">尺寸与重量</a></th>
+      <td class="lines value"><span>63 × 51 × 75 mm</span><span>约 267 g</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">锁止</a></th>
+      <td class="lines value"><span>双侧按压快拆</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">电芯排列</a><small>工程复原</small></th>
+      <td class="lines value"><span>4 节 18650 · 4 串 1 并</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="bms">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="5">电池管理</th>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">管理模块</a></th>
+      <td class="lines value"><span>4 串 · 智能电池管理</span></td>
+      <td class="lines model"><span>NB401 · 固件标识</span></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="5">
+        <figure>
+          <a href="assets/spec-002/bms.png" target="_blank" rel="noopener" aria-label="放大保护板与采样电路"><img src="assets/spec-002/bms.png" alt="保护板与采样电路" width="900" height="708"></a>
+          <figcaption>保护板与采样电路</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">保护板</a><small>工程复原</small></th>
+      <td class="lines value"><span>37.8 × 59.2 mm · 6 层</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/bq40z50-r2.pdf" target="_blank" rel="noopener">电量管理</a></th>
+      <td class="lines value"><span>电量计与充放电控制</span></td>
+      <td class="lines model"><span>BQ40Z50-R2 · TI</span><small>工程复原</small></td>
+      <td class="lines typical"><span>4.84 mW</span><span>14.4 V · 正常</span><span>无闪存写入</span></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/bq2961.pdf" target="_blank" rel="noopener">过压保护</a></th>
+      <td class="lines value"><span>独立电芯电压监测</span></td>
+      <td class="lines model"><span>BQ296100 · TI</span><small>工程复原</small></td>
+      <td class="lines typical"><span>57.6 μW</span><span>14.4 V · 稳压开启</span><span>空载</span></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">温度检测</a><small>工程复原</small></th>
+      <td class="lines value"><span>NTC 热敏电阻</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m7">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="6">双目感知</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">感知距离</a></th>
+      <td class="lines value"><span>0.2–6.5 m</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="6">
+        <figure>
+          <a href="assets/spec-002/stereo.png" target="_blank" rel="noopener" aria-label="放大双目镜头与桥接板"><img src="assets/spec-002/stereo.png" alt="双目镜头与桥接板" width="900" height="708"></a>
+          <figcaption>双目镜头与桥接板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">对角视角</a></th>
+      <td class="lines value"><span>149°</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=93" target="_blank" rel="noopener">感知条件</a></th>
+      <td class="lines value"><span>日间或室内照明</span><span>表面纹理丰富</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">双目传感器</a></th>
+      <td class="lines value"><span>2 × 640 × 480</span><span>全局快门</span></td>
+      <td class="lines model"><span>SC035HGS · 思特威</span><small>固件资料</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">标定基线</a><small>固件标定</small></th>
+      <td class="lines value"><span>60.07 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">桥接板</a><small>工程复原</small></th>
+      <td class="lines value"><span>57.02 × 10.09 mm · 8 层</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="pose">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="5">姿态感知<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="https://cdn-shop.adafruit.com/product-files/5787/DS-000451-ICM-42670-P-v1.0.pdf#page=12" target="_blank" rel="noopener">头部惯性单元</a></th>
+      <td class="lines value"><span>六轴 · 电子防抖</span></td>
+      <td class="lines model"><span>ICM-42670-P · TDK</span></td>
+      <td class="lines typical"><span>0.99 mW</span><span>1.8 V · 低噪声</span></td>
+      <td class="illustration" rowspan="5">
+        <figure>
+          <a href="assets/spec-002/inertia.png" target="_blank" rel="noopener" aria-label="放大机身惯性板与排线"><img src="assets/spec-002/inertia.png" alt="机身惯性板与排线" width="900" height="708"></a>
+          <figcaption>机身惯性板与排线</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn-shop.adafruit.com/product-files/5787/DS-000451-ICM-42670-P-v1.0.pdf#page=12" target="_blank" rel="noopener">陀螺仪量程</a></th>
+      <td class="lines value"><span>最高 ±2000 °/s</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn-shop.adafruit.com/product-files/5787/DS-000451-ICM-42670-P-v1.0.pdf#page=12" target="_blank" rel="noopener">加速度量程</a></th>
+      <td class="lines value"><span>最高 ±16 g</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmi270-ds000.pdf#page=11" target="_blank" rel="noopener">机身惯性单元</a></th>
+      <td class="lines value"><span>六轴 · 平衡姿态</span></td>
+      <td class="lines model"><span>BMI270 · Bosch</span></td>
+      <td class="lines typical"><span>1.23 mW</span><span>1.8 V · 全速采样</span></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">机身惯性板</a></th>
+      <td class="lines value"><span>20.27 × 12.33 mm · 4 层</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m8">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="5">运动驱动器<small>Open-Beni 仿真</small></th>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/Mondo-Robotics/Open-Beni/4545b86a131d05519050df11a424368ef9f06b4f/assets/beni_base/mjcf/beni.xml" target="_blank" rel="noopener">驱动配置</a></th>
+      <td class="lines value"><span>两侧各 3 轴</span><span>云台 1 轴</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="5">
+        <figure>
+          <a href="assets/spec-002/drive.png" target="_blank" rel="noopener" aria-label="放大单侧髋、膝与轮端驱动板"><img src="assets/spec-002/drive.png" alt="单侧髋、膝与轮端驱动板" width="900" height="708"></a>
+          <figcaption>单侧髋、膝与轮端驱动板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/Mondo-Robotics/Open-Beni/4545b86a131d05519050df11a424368ef9f06b4f/assets/beni_base/mjcf/beni.xml" target="_blank" rel="noopener">髋输出力矩</a></th>
+      <td class="lines value"><span>±1.375 N·m</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/Mondo-Robotics/Open-Beni/4545b86a131d05519050df11a424368ef9f06b4f/assets/beni_base/mjcf/beni.xml" target="_blank" rel="noopener">膝输出力矩</a></th>
+      <td class="lines value"><span>±3.60 N·m</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/Mondo-Robotics/Open-Beni/4545b86a131d05519050df11a424368ef9f06b4f/assets/beni_base/mjcf/beni.xml" target="_blank" rel="noopener">轮端输出力矩</a></th>
+      <td class="lines value"><span>±0.60 N·m</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/Mondo-Robotics/Open-Beni/4545b86a131d05519050df11a424368ef9f06b4f/assets/beni_base/mjcf/beni.xml" target="_blank" rel="noopener">云台输出力矩</a></th>
+      <td class="lines value"><span>±0.10 N·m</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="controller">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="4">轮腿电调<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="https://estore.st.com/en/stm32g431kbu6-cpn.html" target="_blank" rel="noopener">控制器</a></th>
+      <td class="lines value"><span>Cortex-M4 · 最高 170 MHz</span></td>
+      <td class="lines model"><span>STM32G431KBU</span><span>ST</span></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="4">
+        <figure>
+          <a href="assets/spec-002/esc.png" target="_blank" rel="noopener" aria-label="放大髋部驱动板"><img src="assets/spec-002/esc.png" alt="髋部驱动板" width="900" height="708"></a>
+          <figcaption>髋部驱动板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/drv8323r.pdf" target="_blank" rel="noopener">栅极驱动</a></th>
+      <td class="lines value"><span>三相桥 · 电流采样</span></td>
+      <td class="lines model"><span>DRV8323RS · TI</span></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/thvd1450.pdf" target="_blank" rel="noopener">总线收发</a></th>
+      <td class="lines value"><span>半双工 RS-485</span></td>
+      <td class="lines model"><span>THVD1450 · TI</span></td>
+      <td class="lines typical"><span>2.31 mW</span><span>3.3 V · 仅接收</span><span>空载</span></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">电调板</a></th>
+      <td class="lines value"><span>每侧 3 块 · 各 6 层</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="hip">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="6">髋关节<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">传动比</a></th>
+      <td class="lines value"><span>5.5 ∶ 1</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="6">
+        <figure>
+          <a href="assets/spec-002/belt.png" target="_blank" rel="noopener" aria-label="放大主动轮与同步带"><img src="assets/spec-002/belt.png" alt="主动轮与同步带" width="900" height="708"></a>
+          <figcaption>主动轮与同步带</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">带轮齿数</a></th>
+      <td class="lines value"><span>主动 16 齿</span><span>从动 88 齿</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">同步带</a></th>
+      <td class="lines value"><span>节距 2 mm · 宽 6 mm</span><span>节线长 210 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">转子</a></th>
+      <td class="lines value"><span>12 片磁钢</span><span>径向气隙 0.38 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">大腿轴距</a></th>
+      <td class="lines value"><span>70 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../deliveries/prototype/mechanics/HipLimit/HipLimit.FCStd" target="_blank" rel="noopener">活动限位环</a><small>设计候选</small></th>
+      <td class="lines value"><span>双面挡块 · 总行程 544°</span><span>轴向间隙 0.10 mm</span></td>
+      <td class="lines model"><span>聚甲醛</span></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="knee">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="6">膝关节<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/Mondo-Robotics/Open-Beni/4545b86a131d05519050df11a424368ef9f06b4f/assets/beni_base/mjcf/beni.xml" target="_blank" rel="noopener">膝关节行程</a><small>Open-Beni 仿真</small></th>
+      <td class="lines value"><span>−45° 至 +65°</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="6">
+        <figure>
+          <a href="assets/spec-002/knee.png" target="_blank" rel="noopener" aria-label="放大曲柄、连杆与弹簧剖面"><img src="assets/spec-002/knee.png" alt="曲柄、连杆与弹簧剖面" width="900" height="708"></a>
+          <figcaption>曲柄、连杆与弹簧剖面</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">同轴减速</a><small>首轮复原</small></th>
+      <td class="lines value"><span>四行星轮 · 5 ∶ 1</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">传力机构</a></th>
+      <td class="lines value"><span>曲柄连杆与双端摇臂</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">弹簧</a></th>
+      <td class="lines value"><span>单簧 · 线径 0.92 mm</span><span>有效圈数 27 圈</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">小腿轴距</a></th>
+      <td class="lines value"><span>75 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../deliveries/prototype/mechanics/Reducer/Reducer.FCStd" target="_blank" rel="noopener">双联行星</a><small>设计候选</small></th>
+      <td class="lines value"><span>4 组 · 6 ∶ 1</span><span>太阳轮 20 齿 · 齿圈 100 齿</span></td>
+      <td class="lines model"><span>行星轮 30 ＋ 30 齿</span><span>模数 0.35 与 0.25 mm</span></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="wheels">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="5">快拆轮组<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">标准轮</a></th>
+      <td class="lines value"><span>外径 80 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="5">
+        <figure>
+          <a href="assets/spec-002/wheels.png" target="_blank" rel="noopener" aria-label="放大标准轮与轮毂"><img src="assets/spec-002/wheels.png" alt="标准轮与轮毂" width="900" height="708"></a>
+          <figcaption>标准轮与轮毂</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">越野轮</a></th>
+      <td class="lines value"><span>外径 100 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">轮胎</a></th>
+      <td class="lines value"><span>模压胎块 · NR/SBR</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">驱动盘</a></th>
+      <td class="lines value"><span>端面筋传扭 · 双肩防脱</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">端面锁固</a></th>
+      <td class="lines value"><span>每侧 3 颗十字螺钉</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="rotor">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="4">轮毂电机<small>工程复原</small></th>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">传动</a></th>
+      <td class="lines value"><span>双侧独立直驱</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="4">
+        <figure>
+          <a href="assets/spec-002/rotor.png" target="_blank" rel="noopener" aria-label="放大轮毂定子与换相环板"><img src="assets/spec-002/rotor.png" alt="轮毂定子与换相环板" width="900" height="708"></a>
+          <figcaption>轮毂定子与换相环板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">转子</a></th>
+      <td class="lines value"><span>14 片弧形磁钢</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">定子</a></th>
+      <td class="lines value"><span>三层绕组</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">相线环板</a></th>
+      <td class="lines value"><span>4 层换向铜箔</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+  <tbody id="gimbal">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="6">水平云台</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=91" target="_blank" rel="noopener">水平转角</a></th>
+      <td class="lines value"><span>±270°</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="6">
+        <figure>
+          <a href="assets/spec-002/yaw.png" target="_blank" rel="noopener" aria-label="放大空心轴与云台驱动板"><img src="assets/spec-002/yaw.png" alt="空心轴与云台驱动板" width="900" height="708"></a>
+          <figcaption>空心轴与云台驱动板</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">穿轴连接</a><small>工程复原</small></th>
+      <td class="lines value"><span>空心轴 · 柔性排线</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/msp430g2353.pdf" target="_blank" rel="noopener">控制器</a></th>
+      <td class="lines value"><span>偏航与换相控制</span></td>
+      <td class="lines model"><span>MSP430G2353 · TI</span><small>工程复原</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://www.ti.com/lit/ds/symlink/drv8313.pdf" target="_blank" rel="noopener">无刷驱动</a></th>
+      <td class="lines value"><span>三相半桥</span></td>
+      <td class="lines model"><span>DRV8313 · TI</span><small>工程复原</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/pcb_layers.json" target="_blank" rel="noopener">驱动板</a><small>工程复原</small></th>
+      <td class="lines value"><span>38.8 × 32 mm · 8 层</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#assembly" target="_blank" rel="noopener">穿轴扫掠</a><small>首轮布线</small></th>
+      <td class="lines value"><span>60 路 · 1,081 个姿态</span><span>间隔下界估算 0.119 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m9">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="8">体感追踪器</th>
+      <th class="item" scope="row"><a href="https://fccid.io/2BXIE-MTA9100" target="_blank" rel="noopener">产品型号</a></th>
+      <td class="lines value"><span>Motion Tracker</span></td>
+      <td class="lines model"><span>MTA9100 · 妙动</span></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="8">
+        <figure class="accessory">
+          <a href="../web/assets/evidence/official/motion_tracker.png" target="_blank" rel="noopener" aria-label="放大腕带式体感追踪器"><img src="../web/assets/evidence/official/motion_tracker.png" alt="腕带式体感追踪器"></a>
+          <figcaption>腕带式体感追踪器</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://fccid.io/2BXIE-MTA9100" target="_blank" rel="noopener">无线认证</a></th>
+      <td class="lines value"><span>FCC ID 2BXIE-MTA9100</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=96" target="_blank" rel="noopener">本体尺寸</a></th>
+      <td class="lines value"><span>47 × 36 × 22 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=96" target="_blank" rel="noopener">佩戴重量</a></th>
+      <td class="lines value"><span>43 g · 含表带与表盘</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">通信</a></th>
+      <td class="lines value"><span>UWB 直连</span><span>摇杆与惯性数据</span></td>
+      <td class="lines model"><span>MKSemi</span><small>固件资料</small></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://raw.githubusercontent.com/k5njm/open_ineb/559ea622a175b2d6a20affa394963ef4ff81fa81/docs/hardware.md" target="_blank" rel="noopener">辅助控制器</a><small>固件资料</small></th>
+      <td class="lines value"><span>Cortex-M0 系列</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=96" target="_blank" rel="noopener">电池</a></th>
+      <td class="lines value"><span>110 mAh · 3.6 V</span><span>396 mWh</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=96" target="_blank" rel="noopener">续航</a></th>
+      <td class="lines value"><span>10 小时</span><span>25 ℃ · 相距 1 m 静置连接</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m10">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="6">续航与充电</th>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">整机录像均功率</a></th>
+      <td class="lines value"><span>约 21.2 W · 续航折算</span><span>31.83 Wh ÷ 1.5 h</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="6">
+        <figure class="accessory">
+          <a href="../web/assets/evidence/official/charging_hub.png" target="_blank" rel="noopener" aria-label="放大充电仓"><img src="../web/assets/evidence/official/charging_hub.png" alt="充电仓"></a>
+          <figcaption>充电仓</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=96" target="_blank" rel="noopener">追踪器静置均功率</a></th>
+      <td class="lines value"><span>约 39.6 mW · 续航折算</span><span>396 mWh ÷ 10 h</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">机身快充</a></th>
+      <td class="lines value"><span>45 W · USB-C PD 3.0</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=95" target="_blank" rel="noopener">充电仓输入</a></th>
+      <td class="lines value"><span>最大 65 W · PD 3.0</span><span>USB-C</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=95" target="_blank" rel="noopener">充电仓</a></th>
+      <td class="lines value"><span>200 × 70 × 50 mm</span><span>274 g</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260#page=94" target="_blank" rel="noopener">充电环境</a></th>
+      <td class="lines value"><span>5–35 ℃</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+  <tbody id="m11">
+    <tr>
+      <th class="module" scope="rowgroup" rowspan="23">装配验证<small>按版本区分</small></th>
+      <th class="item" scope="row"><a href="../web/assets/models/parts_manifest.json" target="_blank" rel="noopener">标准轮装配</a><small>首轮复原</small></th>
+      <td class="lines value"><span>2280 个对象</span><span>模型质量 1.906 kg</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+      <td class="illustration" rowspan="23">
+        <figure>
+          <a href="assets/spec-002/cross.png" target="_blank" rel="noopener" aria-label="放大机身线束与供电路径"><img src="assets/spec-002/cross.png" alt="机身线束与供电路径" width="900" height="708"></a>
+          <figcaption>机身线束与供电路径</figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/checks/installed_fv.json" target="_blank" rel="noopener">板级互连</a></th>
+      <td class="lines value"><span>27 块板 · 224 条路径</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/checks/flow_timing.json" target="_blank" rel="noopener">板级时序</a></th>
+      <td class="lines value"><span>23 项约束</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/checks/rays.json" target="_blank" rel="noopener">光路</a></th>
+      <td class="lines value"><span>155° 视场 · 8 个方位</span><span>每个入射角采样 89 条光线</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/checks/capture.json" target="_blank" rel="noopener">拾音链路</a></th>
+      <td class="lines value"><span>三路 PDM · 3.072 MHz</span><span>48 kHz 数字抽取</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/jump_power.json" target="_blank" rel="noopener">20 cm 跳跃</a></th>
+      <td class="lines value"><span>超过 15 A 累计 0 ms</span><span>15.95 V · 绕组 45 ℃</span><span>单芯内阻 17 mΩ</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/jump_power.json" target="_blank" rel="noopener">20 cm 热态</a></th>
+      <td class="lines value"><span>超过 15 A 累计 5.5 ms</span><span>15.95 V · 绕组 65 ℃</span><span>单芯内阻 21 mΩ</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/jump_power.json" target="_blank" rel="noopener">20 cm 热态低电压</a></th>
+      <td class="lines value"><span>超过 15 A 累计 128.7 ms</span><span>14.4 V · 绕组 65 ℃</span><span>单芯内阻 21 mΩ</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/jump_power.json" target="_blank" rel="noopener">25 cm 跳跃</a></th>
+      <td class="lines value"><span>超过 15 A 累计 99.8 ms</span><span>16.22 V · 绕组 35 ℃</span><span>单芯内阻 17 mΩ</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../web/assets/models/checks/installed_fv.json" target="_blank" rel="noopener">实机待测</a></th>
+      <td class="lines value"><span>跌落与防护等级</span><span>电磁兼容与满载温升</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="../deliveries/prototype/mechanics/stack.json" target="_blank" rel="noopener">换件装配</a><small>设计候选</small></th>
+      <td class="lines value"><span>2286 个对象</span><span>模型质量 1.917 kg</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#sources" target="_blank" rel="noopener">实物重量</a><small>调研稿</small></th>
+      <td class="lines value"><span>约 1.75 kg</span><span>逐件称重待核</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#leap" target="_blank" rel="noopener">20 cm 换向校核</a><small>设计候选</small></th>
+      <td class="lines value"><span>电池峰值 14.28 A</span><span>14.4 V · 绕组 45 ℃</span><span>单芯内阻 22 mΩ</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#leap" target="_blank" rel="noopener">20 cm 同动作升温</a><small>设计候选</small></th>
+      <td class="lines value"><span>电池峰值 16.78 A</span><span>14.4 V · 绕组 65 ℃</span><span>单芯内阻 21 mΩ</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#leap" target="_blank" rel="noopener">20 cm 热态重算</a><small>设计候选</small></th>
+      <td class="lines value"><span>电池峰值 14.58 A</span><span>14.4 V · 绕组 65 ℃</span><span>单芯内阻 22 mΩ</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#leap" target="_blank" rel="noopener">21.5 cm 换向对照</a><small>设计候选</small></th>
+      <td class="lines value"><span>电池峰值 15.17 A → 14.73 A</span><span>15.95 V · 绕组 45 ℃</span><span>单芯内阻 17 mΩ</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#leap" target="_blank" rel="noopener">25 cm 换件对照</a><small>设计候选</small></th>
+      <td class="lines value"><span>电池峰值 25.59 A</span><span>16.22 V · 绕组 35 ℃</span><span>单芯内阻 17 mΩ</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#handwork" target="_blank" rel="noopener">隐藏口握持</a><small>手部包络</small></th>
+      <td class="lines value"><span>颈宽 8 mm · 指尖后退 22 mm</span><span>P95 最小余量 0.696 mm</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#handwork" target="_blank" rel="noopener">压板螺纹</a><small>设计候选</small></th>
+      <td class="lines value"><span>M2 × 5 mm 沉头</span><span>完整牙底余量 0.313 mm</span><span>扭矩待实测</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#handwork" target="_blank" rel="noopener">电池锁扣</a><small>模型行程</small></th>
+      <td class="lines value"><span>两侧各按 1.72 mm</span><span>直退 12 mm 再松开</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#handwork" target="_blank" rel="noopener">单扣失效</a><small>载荷假设</small></th>
+      <td class="lines value"><span>8 倍自重轴向拉拔</span><span>余下单扣 18.34 N</span><span>禁止单扣使用</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#handwork" target="_blank" rel="noopener">顶部附加质量</a><small>载荷假设</small></th>
+      <td class="lines value"><span>支架 53.8 g · 相机假设 145 g</span><span>拆耳后重心上移 12.88 mm</span><span>17 cm 需 11.01 A · 18.5 cm 需 14.03 A</span><span>20 cm 未收敛 · 支架保持力待测</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+    <tr>
+      <th class="item" scope="row"><a href="RESEARCH-030-beni-evidence.html#handwork" target="_blank" rel="noopener">20 cm 单簧失效</a><small>热态回放</small></th>
+      <td class="lines value"><span>左侧失效需 17.22 A</span><span>右侧失效需 17.15 A</span><span>拒绝原轨迹</span></td>
+      <td class="lines model"></td>
+      <td class="lines typical"></td>
+    </tr>
+  </tbody>
+
+</table>
+
+<footer class="doc-footer">
+  <span>妙动科技 · MONDO Robotics · Beni · LZA5211</span>
+  <span><a href="../cad/mfg_parts/head_packages.json" target="_blank" rel="noopener">工程复原选型</a>　<a href="../web/assets/models/checks/installed_fv.json" target="_blank" rel="noopener">整机验证范围</a>　2026-12-13</span>
+</footer>
+</main>
+
+</div>
+<script>
+  const jump=document.getElementById("module-choice")
+  const menu=document.querySelector(".toc")
+  const choices=Array.from(document.querySelectorAll(".toc li a"))
+  const sections=choices.map(a=>document.getElementById(a.hash.slice(1)))
+  function highlight(index){
+    if(index===jump.selectedIndex&&choices[index].hasAttribute("aria-current"))return
+    choices.forEach((a,i)=>{
+      a.removeAttribute("aria-current")
+      sections[i].toggleAttribute("data-active",i===index)
+    })
+    choices[index].setAttribute("aria-current","location")
+    jump.selectedIndex=index
+    const row=choices[index].getBoundingClientRect()
+    if(menu.offsetWidth&&(row.bottom>menu.clientHeight||row.top<0))menu.scrollTop+=row.top-menu.clientHeight/2
+  }
+  jump.addEventListener("change",()=>{
+    if(location.hash==="#"+jump.value)sections[jump.selectedIndex].scrollIntoView()
+    else location.hash=jump.value
+  })
+  function follow(){
+    const top=parseFloat(getComputedStyle(sections[0]).scrollMarginTop)+8
+    let i=sections.length-1
+    while(i>0&&sections[i].getBoundingClientRect().top>top)i--
+    if(Math.ceil(window.scrollY+window.innerHeight)>=document.documentElement.scrollHeight){
+      const requested=choices.findIndex(a=>a.hash===location.hash)
+      i=requested>=0&&sections[requested].getBoundingClientRect().top>=top-10?requested:sections.length-1
+    }
+    highlight(i)
+  }
+  window.addEventListener("scroll",follow,{passive:true})
+  window.addEventListener("resize",follow)
+  window.addEventListener("load",follow)
+  window.addEventListener("hashchange",follow)
+  const demo=document.getElementById("leg-demo")
+  const toggle=demo.querySelector("button")
+  const reduced=matchMedia("(prefers-reduced-motion:reduce)")
+  function motion(active){
+    demo.classList.toggle("playing",active)
+    demo.classList.toggle("paused",!active)
+    const image=demo.querySelector(active?".animation":".poster")
+    demo.querySelector("a").href=image.getAttribute("src")
+    demo.querySelector("a").setAttribute("aria-label","放大"+image.alt)
+    toggle.textContent=active?"看静图":"看动图"
+    toggle.setAttribute("aria-label",active?"切换到轮腿静图":"切换到轮腿动图")
+  }
+  toggle.addEventListener("click",()=>motion(!demo.classList.contains("playing")))
+  reduced.addEventListener("change",()=>motion(!reduced.matches))
+  motion(!reduced.matches)
+</script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+{
+  "total_pads": 42,
+  "through_holes": 18,
+  "npth": 4,
+  "slots": 0,
+  "via_count": 0,
+  "area_mm2": 2095.7672593741686,
+  "min_foreign_hole_mm": [
+    1.1399999999999988,
+    "B",
+    "M02",
+    "TP1",
+    6.41,
+    28.5
+  ],
+  "hole_edge_mm": 2.299999999999997,
+  "locating_hole_mm": null,
+  "hole_hole_mm": 1.5399999999999991,
+  "annular_ring_mm": 0.39998661356695536,
+  "copper_edge_mm": 3.4999999999999996,
+  "clearance_mm": [
+    0.19355339059327323,
+    "F",
+    "M03",
+    "M04"
+  ],
+  "width_mm": 0.16,
+  "segments": 54,
+  "wire_mm": {
+    "M01": 27.83246317154947,
+    "M02": 26.987467504308356,
+    "M03": 26.14247183706724,
+    "M04": 25.297476169826126,
+    "M05": 24.45248050258501,
+    "M06": 23.607484835343897,
+    "M07": 22.76248916810279,
+    "M08": 21.917493500861667,
+    "M09": 21.07249783362056,
+    "M10": 21.07249783362056,
+    "M11": 21.917493500861667,
+    "M12": 22.76248916810279,
+    "M13": 23.607484835343897,
+    "M14": 24.45248050258501,
+    "M15": 25.297476169826126,
+    "M16": 26.14247183706724,
+    "M17": 26.987467504308356,
+    "M18": 27.83246317154947
+  },
+  "connections": {
+    "J1:M@21.85,4.6": {
+      "top": 1,
+      "bottom": 0,
+      "plated": 0
+    },
+    "J1:M@34.15,4.6": {
+      "top": 1,
+      "bottom": 0,
+      "plated": 0
+    },
+    "M01": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M02": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M03": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M04": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M05": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M06": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M07": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M08": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M09": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M10": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M11": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M12": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M13": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M14": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M15": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M16": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M17": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    },
+    "M18": {
+      "top": 1,
+      "bottom": 1,
+      "plated": 1
+    }
+  },
+  "apertures": {
+    "F_Mask": {
+      "locations": 42,
+      "spacing": 0.12000000000000455
+    },
+    "F_Paste": {
+      "locations": 20,
+      "spacing": 0.20000000000000284
+    },
+    "B_Mask": {
+      "locations": 22,
+      "spacing": 0.6599999999999966
+    },
+    "B_Paste": {
+      "locations": 0,
+      "spacing": null
+    }
+  },
+  "file_hashes": {
+    "Map18-B_Cu.gbr": "ae5efcc1fef3be50ac14fdc952d02410a547f93a1f477cb8d429acc0a2eb0729",
+    "Map18-B_Mask.gbr": "31bfd9aacce35dfa2bb56fe74d7c90b275000fe076e508828ecdd1b571908156",
+    "Map18-B_Paste.gbr": "c1a666b61f6345962196bbafdefced7713afc82c40c1646af214b93930b96657",
+    "Map18-B_Silkscreen.gbr": "6c207bd5571e601ad431c4920e3879f93739f428a8cb24cb55a558b378a78df2",
+    "Map18-Edge_Cuts.gbr": "1532e849e2e1b5c30c93d574901df0e8f4874409c21a18d255d5da23d5b56279",
+    "Map18-F_Cu.gbr": "750e1dc8529b923f39a573543aa407666fe8ca1f20550454ecd7b5711e13fef9",
+    "Map18-F_Mask.gbr": "d7bc7c6435e85b2e10039fdd9116e5908ec7ba9569e42d2c54040b0f1e1a464f",
+    "Map18-F_Paste.gbr": "845d77d26984ece62d0e7b60e59710190773325dd053445131179d921de34ec3",
+    "Map18-F_Silkscreen.gbr": "288691a1cc82fdf6907c56c60130f5d65e258824ba7949ba16bfaceedbd759e7",
+    "Map18-job.gbrjob": "b75b17ea00297b3022113ff17fc9f8e22e041a2dbf038a840262e307830251e5",
+    "Map18-NPTH.drl": "2dd4c56e88d0e38481da3e0845d0f8faa23c008b8579b868c055118d778e57ee",
+    "Map18-PTH.drl": "30bdac1de173b11ce69ec52175dcf1ac59a884e68be4c3d5bb6fc959cfbc0351"
+  },
+  "ipc356": 42,
+  "ipc2581": {
+    "thickness_mm": 1.6,
+    "state": "PROPOSED",
+    "nets": 18,
+    "parts": 2,
+    "with_mounting_holes": 6
+  },
+  "mechanics": {
+    "name": "Map18",
+    "substrate": [
+      0.0,
+      56.0,
+      0.0,
+      38.0,
+      0.0,
+      1.51,
+      3164.6086
+    ],
+    "installed": [
+      0.0,
+      56.0,
+      0.0,
+      38.0,
+      0.0,
+      3.595,
+      3295.3404
+    ],
+    "components": {
+      "J1": [
+        21.45,
+        34.55,
+        1.6,
+        8.0,
+        1.595,
+        3.595,
+        130.7319
+      ]
+    },
+    "solids": 4,
+    "contacts": [],
+    "gap_mm": 0.08499999999999996,
+    "overlap_mm3": 0.0,
+    "closest_parts": null,
+    "board_sha256": "72af6b75254007b00cf71b6ae4bfae828d20d7c229fdbd021bc203a2c772018b",
+    "assembled_sha256": "ff41c8d14e2a87bb6a07b7b92a93333b2cd14c897cd93a3783f8a53c869046a7"
+  },
+  "landing": {
+    "body_only": true,
+    "sites": 18,
+    "checked_contacts": null
+  }
+}

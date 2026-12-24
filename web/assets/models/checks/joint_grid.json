@@ -1,0 +1,185 @@
+{
+ "revision": {
+  "cad/assembly_take.py": "cf9bcae1fda4a6e5ada39b876383574b2384edca33238efd26c4395ab70471d1",
+  "cad/assembly_service.py": "7c9635f1822ddf4821bba9428f82e9342fce8cec309651f4df5c36876a235512",
+  "scripts/assembly_playback.py": "ce8cc5275d886ece0049432a868230948eaa70c7328bb7cfe411a010e03069fc",
+  "deliveries/video1_frames/engineering/assembly02/assembly_film/layout.json": "4136b9f02ba967a7c77e8545af00272e18fe68be0d88ff602ae16429c40707ce"
+ },
+ "proof": "b3503bc11bec8dc04c267a4b73f0a0895af89fa38bffbaabcd259ca2afc04949",
+ "test": "af0fd7417cf3f5ddb641fff6720b708bf97d0f142e821c3894482cdb18d0baed",
+ "native": "71ae9078f98fa22efcf3615b517562ac540167045ec7dba5176765b84bd104a8",
+ "sides": {
+  "Left": {
+   "101": {
+    "pairs": 3535,
+    "trees": 147,
+    "translations": 220,
+    "prior": [
+     [
+      "Hip_Timing_Belt_Left",
+      "Hip_Bearing_Clamp_Left",
+      44
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Front_Torso_Shell",
+      45
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Hip_Bearing_Clamp_Left",
+      45
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Front_Torso_Shell",
+      46
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Hip_Bearing_Clamp_Left",
+      46
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Hip_Bearing_Clamp_Left",
+      47
+     ]
+    ]
+   },
+   "133": {
+    "pairs": 4655,
+    "trees": 182,
+    "translations": 286,
+    "prior": [
+     [
+      "Hip_Timing_Belt_Left",
+      "Hip_Bearing_Clamp_Left",
+      58
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Front_Torso_Shell",
+      59
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Hip_Bearing_Clamp_Left",
+      59
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Front_Torso_Shell",
+      60
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Hip_Bearing_Clamp_Left",
+      60
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Front_Torso_Shell",
+      61
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Hip_Bearing_Clamp_Left",
+      61
+     ],
+     [
+      "Hip_Timing_Belt_Left",
+      "Hip_Bearing_Clamp_Left",
+      62
+     ]
+    ]
+   }
+  },
+  "Right": {
+   "101": {
+    "pairs": 3535,
+    "trees": 147,
+    "translations": 220,
+    "prior": [
+     [
+      "Hip_Timing_Belt_Right",
+      "Hip_Bearing_Clamp_Right",
+      44
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Front_Torso_Shell",
+      45
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Hip_Bearing_Clamp_Right",
+      45
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Front_Torso_Shell",
+      46
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Hip_Bearing_Clamp_Right",
+      46
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Hip_Bearing_Clamp_Right",
+      47
+     ]
+    ]
+   },
+   "133": {
+    "pairs": 4655,
+    "trees": 182,
+    "translations": 286,
+    "prior": [
+     [
+      "Hip_Timing_Belt_Right",
+      "Hip_Bearing_Clamp_Right",
+      58
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Front_Torso_Shell",
+      59
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Hip_Bearing_Clamp_Right",
+      59
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Front_Torso_Shell",
+      60
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Hip_Bearing_Clamp_Right",
+      60
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Front_Torso_Shell",
+      61
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Hip_Bearing_Clamp_Right",
+      61
+     ],
+     [
+      "Hip_Timing_Belt_Right",
+      "Hip_Bearing_Clamp_Right",
+      62
+     ]
+    ]
+   }
+  }
+ }
+}

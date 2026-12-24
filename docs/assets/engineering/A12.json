@@ -1,0 +1,315 @@
+{
+ "code": "A12",
+ "name": "A12-inside-the-bay.mp4",
+ "bytes": 107988151,
+ "sha256": "dd437d7d876aa88432d1029fb861158d3a17cdfc798ca8a2f84d9977cdbc3ca5",
+ "input": "17a2bdab63c6914eafcebd7cb2972bfb05dfd24683187ade3963418f7e7d5b05",
+ "seconds": 176.5,
+ "fps": 24,
+ "dimensions": [
+  1920,
+  1080
+ ],
+ "intro": 132,
+ "outro": 4068,
+ "motion": {
+  "stages": {
+   "cover": 132,
+   "orbit": 174,
+   "latch": 218,
+   "revision": 211,
+   "keeper": 260,
+   "circuit": 223,
+   "late": 215,
+   "early": 198,
+   "fit": 223,
+   "grip": 222,
+   "reach": 211,
+   "close": 293,
+   "locate": 216,
+   "ear": 244,
+   "trace": 211,
+   "matrix": 241,
+   "press": 345,
+   "window": 231,
+   "closing": 168
+  },
+  "camera": {
+   "az": [
+    1.506847,
+    0.061168
+   ],
+   "el": [
+    1.201833,
+    0.037055
+   ],
+   "log_span": [
+    0.0378584,
+    0.0016272
+   ],
+   "cx": [
+    0.000673,
+    2.3e-05
+   ],
+   "cy": [
+    0.000674,
+    2.9e-05
+   ]
+  }
+ },
+ "negative": {
+  "overlap": 0,
+  "crop": 0,
+  "brand": 0,
+  "duration": -1,
+  "camera": 144,
+  "picture": 0,
+  "mark-pixels": 0,
+  "dark": 0,
+  "cut": 3,
+  "abrupt": 3
+ },
+ "picture": {
+  "decoded": 4236,
+  "max_color_error": 3.5332,
+  "logo_min": 134,
+  "scene_peak_min": 74,
+  "change_p50_p95_p99_peak": [
+   1.0472,
+   5.2102,
+   6.7527,
+   9.1662
+  ],
+  "busiest_frame": 4022,
+  "isolated_max": 2.814,
+  "isolated_frame": 3442
+ },
+ "sound": {
+  "rate": 48000,
+  "padding_samples": 0,
+  "rms_db": -25.0,
+  "peak_db": -9.69
+ },
+ "content": {
+  "part_count": {
+   "Service": 21,
+   "Camera": 22
+  },
+  "assembly": "2009d9edc2b8a774e2198382b0a72ca2298974d02b49613d4c51df183922102e",
+  "current": "432c8cb395f7f3c4e120eda73adb1ed303ef3fc77241025cc6f69c1d408bd214",
+  "roll": "0b3aff466891c4a40ced5411cfcacd0ea3e565ace9fc34809110b8be509c8ce4",
+  "revision": 815,
+  "latch": {
+   "lock_Left_0": 20.29335,
+   "lock_Left_0.86": 8.28658126,
+   "lock_Left_1.47": 0,
+   "lock_Left_1.72": 0,
+   "lock_Right_0": 20.29335,
+   "lock_Right_0.86": 8.28658126,
+   "lock_Right_1.47": 0,
+   "lock_Right_1.72": 0
+  },
+  "release_after": 12.0,
+  "insertion": 22.0,
+  "board_mm": 0.633999,
+  "interference": {
+   "CrossBoard": {
+    "trial": "cassette_late",
+    "offset": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "mesh_mm3": 89.8501016,
+    "solid_mm3": 89.84250045791998
+   },
+   "CrossHand": {
+    "trial": "P95_plug_12_0_check",
+    "offset": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "mesh_mm3": 59.9989819,
+    "solid_mm3": 60.10202777943943
+   }
+  },
+  "finger_mm": 0.695873,
+  "grip": [
+   12.35,
+   8.0
+  ],
+  "pressed": 0.105003,
+  "measurements": 1.4856,
+  "ray_count": 356,
+  "ray_fraction": {
+   "axial": 0.915881,
+   "diagonal": 0.492409
+  },
+  "matrix": [
+   2,
+   20
+  ],
+  "old_jf": 27,
+  "flex_count": 18,
+  "tested": 1360,
+  "feasible": 42,
+  "initial": -0.08,
+  "revised": 0.04,
+  "measured": false,
+  "released": false,
+  "pinout": null,
+  "index_end": 1.249999999999993,
+  "index_min": 1.249999999999993,
+  "target_delta_mm": [
+   0.0,
+   0.0,
+   -1.52587890625e-05
+  ],
+  "pin_pitch_assumed": 0.3
+ },
+ "checks": {
+  "review.py": "5b8a971d4f484eb469ab53dc74278f9615c664b991dad4d86774a4557345b3e6",
+  "encode.py": "929a3c494bca75a428fdfd05e142c99cab9182b358abd2342195b409753844cc",
+  "score.py": "9036a17c4514894cd776b265c5fa7d86a94dc7df40967eccb140c4bc0d55992c",
+  "review_revision.py": "061b03a2af0ea7fb7cbff55202fbaf290445b7bce7f21719e0a606a0d6cb73e4"
+ },
+ "continuity": {
+  "pairs": {
+   "housing": {
+    "frames": [
+     612,
+     672
+    ],
+    "states": [
+     0.0,
+     1.0
+    ],
+    "projection_error": 0.0
+   },
+   "card": {
+    "frames": [
+     1314,
+     1374
+    ],
+    "states": [
+     0.0,
+     1.0
+    ],
+    "projection_error": 0.0
+   },
+   "camera_new": {
+    "frames": [
+     2910,
+     2964
+    ],
+    "states": [
+     0.0,
+     1.0
+    ],
+    "projection_error": 0.0
+   },
+   "jf_original": {
+    "frames": [
+     3318,
+     3396
+    ],
+    "states": [
+     1.0,
+     0.0028425898014861266
+    ],
+    "projection_error": 0.0
+   }
+  },
+  "grips": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ "sync": {
+  "aligned": {
+   "orbit": 0.999999,
+   "latch": 0.999997,
+   "revision": 0.999995,
+   "keeper": 0.999999,
+   "circuit": 0.999999,
+   "late": 0.999998,
+   "early": 0.999995,
+   "fit": 0.999999,
+   "grip": 0.999998,
+   "reach": 0.999999,
+   "close": 1.0,
+   "locate": 0.999999,
+   "ear": 0.999997,
+   "trace": 1.0,
+   "matrix": 0.999999,
+   "press": 0.999993,
+   "window": 0.999999,
+   "closing": 0.999998
+  },
+  "delayed_frame": 1854,
+  "shifted": -0.126228,
+  "score": "6201003ec461d53c7851a566ab574d6062052fd0d76b9ef7991082e289bbf12e"
+ },
+ "inputs": {
+  "scripts/series/take.py": "05a1e872d85576e2e4bd719d9056796c5c73f7a180520e9d04550de8eaa9d4cc",
+  "scripts/series/episode.py": "a2aea7458869b68eab699b7b24ebae755ea435fa8e4b53e8711601361b702862",
+  "scripts/series/stage_mesh.py": "d76f3c0b8c61ed93b03bb7fa5745858ead15a592eb31f3370991d0cbd264fbfa",
+  "scripts/series/studio_gl.py": "1f1da84889b21503e7e044403ed09fd26cc355d2dd8a77f3edaaa296ad3dd36f",
+  "scripts/series/studio_render.py": "f8ba4b64e501d7eb91255cc0e0530ae914a1718c4eef7d2abbbbba9a5fc7caf3",
+  "scripts/series/rig.py": "759c23bd3d43f464a8e9c1ecb65c4dbc8acf0e4abfa4d4c0ccbe21f1cf621ce7",
+  "scripts/series/lettering.py": "d522fabca8d14d050401a05e73a3316e8355da56a99d9b0c816c9f471ccad4ba",
+  "scripts/series/proof.py": "8e559ae2f5754d145f63052bd3233339d689ddaf11fe432e2329dfa7c3dc8bdd",
+  "scripts/series/unpack.cjs": "001daf9425a8de94c5867c8d7e99a2b7504a993e6f7eef6b6dc08cc4041489f0",
+  "scripts/series/a12.py": "4278cd439f2ba49f54452dc8b2fd2e6a49ebcb45c5d90d5833470a88bc29682a",
+  "cad/belt_motion.py": "2b52eaaa1f3a67ebeb2f5a13a8eb20255c17d1b38eaf9689caffb3da829ae5c7",
+  "cad/rig_motion.py": "0c01da5106cbd66e39ef5ef8817f5b57e1d56a82f2ef0ba095b43ea70a28cc25",
+  "cad/kinematics.py": "b254b7a7669799fc2454ef952d1d914c0b02db823954fa6cfaa7f1fa22a07921",
+  "cad/axis_ratio.py": "7a9b9d44ff983d9f051137daf1a27239b0777821ad4f27f38d3780e7e96365eb",
+  "scripts/film_brand.py": "4abe4fc3dc77e8b632d62945ec9378d17d99c1a03ea14c95e747bf3af2441fbb",
+  "blender/shot_type.py": "d02a11950e3a6922ff1e28503b27e9e5759c3f24f41bfb3b9a45bbec40f512bf",
+  "blender/fonts/mondo-robotics.svg": "6ee0d14e7f193ede221e875cccb4e402abbf98f096ce39cabcc6d1f6b7aab91c",
+  "docs/assets/engineering/replay.json": "b4ea541f34360ff9240d7ae8e0ff35c36be875c63b00bfbfed3d85813a48cfbf",
+  "scripts/series/revision_geometry.py": "b548a39aa7b4d20e6263bcf32a80055a098d4917e82313f3b617435adbeb1ab6",
+  "docs/assets/engineering/A12/sections.json": "93707541fbdbadac9e03de4e7d1d7d60adaf62cb53924c042d62867801a133f0",
+  "deliveries/prototype/mechanics/stack.json": "b33ce3964f648b7882e5b8727ee09dcd5165d985128c944be6403ac54975043c",
+  "deliveries/prototype/mechanics/BeniStudy.FCStd": "2009d9edc2b8a774e2198382b0a72ca2298974d02b49613d4c51df183922102e",
+  "deliveries/prototype/mechanics/checks/interfaces.json": "33ddb26f0b4dbdbc945356fa21eed4090179803b4327b8cdb04724c5ca311c2e",
+  "deliveries/prototype/mechanics/assembly/access.json": "432c8cb395f7f3c4e120eda73adb1ed303ef3fc77241025cc6f69c1d408bd214",
+  "deliveries/prototype/mechanics/assembly/Insertion.FCStd": "93860b2a30f132c1dc7f8fd0542bc8f3c68b1dfb830aa6b93ce3edeb3188425c",
+  "deliveries/prototype/mechanics/assembly/ServiceBezel.FCStd": "79a92d70fb5efafcd067631e74a4621ef1c1360af469cb5be41997a007745916",
+  "docs/assets/beni-evidence/prototype.js": "599cadff03ec7bd8bdea563bce464a1882bc8433fee77dd4708be2ed68a7124d",
+  "docs/assets/beni-evidence/fixtures.js": "ec293a637ec39e4a3e72e8c6184f4874e1723ec55ab6f95b4aa33d8b2087a54e",
+  "docs/assets/beni-evidence/research.js": "f9b5dc2d1d8e1a2abd09aa5ee7426fbf3e548daeeede4da6b72ac18929748f57",
+  "reference/beni-product-research/media/images/27-img12.jpg": "e51bba33c9548a61804d95acea96bdfdd4e44ca879dcecc7b4ad48a42334c00a",
+  "reference/beni-product-research/media/images/28-img14.jpg": "10fe29ea6da007973c9995b87da7825f56907967b927747e39751790114d44bd",
+  "cad/pilot_shots.py": "4288e3f36fc6af2eaa29be3ea22c0c5bb0b7dd938dc279cbc7ef5280a9b86d74",
+  "cad/pilot_access.py": "2db7b2ea8623037fef3c0d24851eed3dcff693b14c173f5bf3f636cb8bbc663f",
+  "deliveries/prototype/mechanics/Service/Service.FCStd": "0340c47ca18716040bf65067687763a6193e203db244eca01d3767752b1cb0a8",
+  "deliveries/prototype/mechanics/Camera/Camera.FCStd": "acc1ae60f55554d2e15e3fac1c9ad563b018e8b5302b1c45c9139f82896d18fc",
+  "deliveries/prototype/mechanics/Service/assembly.json": "572a1a81736bc748b4b3000b22f4a544a81c5f0be9a4f9896aa8ee370f2695fc",
+  "deliveries/prototype/mechanics/Camera/assembly.json": "ff98e53bc225fbb14958d1b24b4b7c5e8b1f6f2584c6507712ce8ff241d78d39",
+  "scripts/pilot_checks.py": "ca87d93be24142dfa2e617fd81f0006f6961d7e2fd9091fe72c9d9df5d9a344d",
+  "scripts/pilot_fit.py": "90ec60a8ee0e55631924de8600b73062fe58f626130e62ee5aa1ce713ede0f3d",
+  "scripts/pilot_interfaces.py": "f8d1c5614bd0d09ae2f1951688b6be5033f84234eddf570757bbdf88df7b0a60",
+  "scripts/pilot_assembly.py": "00ab741e0f5142058833803421c447ee9269f46eec5ba988ab4d338877ee4b95",
+  "scripts/product_evidence.py": "b6a7f418d8b1835269936a84503cabf28aa0f2719df4927402a59da52363fd64",
+  "scripts/series/chapters.py": "b8d854cd17fad3073b28a9106d62e0e5eb9fff9920734d3f80a70a78d79e80ba",
+  "scripts/series/exhibits.py": "07ea13f7fe4d1bba0412285249ae8a61608fb5d36c1a1255a30ccafbd3f8b57e"
+ },
+ "counterexamples": [
+  "compare",
+  "interface",
+  "solid",
+  "sync",
+  "tooling",
+  "unmeasured",
+  "view"
+ ]
+}

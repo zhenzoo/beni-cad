@@ -1,0 +1,9 @@
+Beni LED passive rise nom-1600-100
+.options reltol=1e-6 vntol=1n abstol=1p method=gear
+Vref rail 0 1.8
+Rpu rail sig 1600
+Iload sig 0 0u
+Cl sig 0 100p ic=0
+.save v(sig)
+.tran 0.4n 3u 0 0.4n uic
+.end

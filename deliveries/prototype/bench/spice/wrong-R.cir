@@ -1,0 +1,6 @@
+divider
+V1 src 0 5
+R1 src cc 56000
+R2 cc 0 510
+.op
+.end

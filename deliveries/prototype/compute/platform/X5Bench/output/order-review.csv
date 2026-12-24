@@ -1,0 +1,16 @@
+﻿Manufacturer,MPN,Quantity,References,Source,Disposition
+Yageo,CC0805KKX7R8BB225,13,C1 C10 C11 C12 C13 C2 C3 C4 C5 C6 C7 C8 C9,https://yageogroup.com/download/specsheet/CC0805KKX7R8BB225,REVIEW
+Hirose,DF40HC(3.0)-100DS-0.4V(51),2,J1 J2,https://www.hirose.com/en/product/p/CL0684-4151-0-51,REVIEW
+Hirose,DF40HC(3.0)-60DS-0.4V(51),1,J3,https://www.hirose.com/en/product/p/CL0684-4100-0-51,REVIEW
+Yageo,RC0805FR-07100KL,1,R25,https://yageogroup.com/download/specsheet/RC0805FR-07100KL,REVIEW
+Yageo,RC0805FR-07100RL,2,R23 R24,https://yageogroup.com/download/specsheet/RC0805FR-07100RL,REVIEW
+Yageo,RC0805FR-0710KL,2,R17 R18,https://yageogroup.com/download/specsheet/RC0805FR-0710KL,REVIEW
+Yageo,RC0805FR-071KL,1,R13,https://yageogroup.com/download/specsheet/RC0805FR-071KL,REVIEW
+Yageo,RC0805FR-0747KL,1,R15,https://yageogroup.com/download/specsheet/RC0805FR-0747KL,REVIEW
+Yageo,RC0805FR-074K7L,7,R12 R14 R16 R19 R20 R21 R22,https://yageogroup.com/download/specsheet/RC0805FR-074K7L,REVIEW
+Yageo,RT1206BRD071R1L,11,R1 R10 R11 R2 R3 R4 R5 R6 R7 R8 R9,https://yageogroup.com/download/specsheet/RT1206BRD071R1L,REVIEW
+TI,TPD1E05U06DPYR,2,D1 D2,https://www.ti.com/product/TPD1E05U06,REVIEW
+TI,TPD1E10B06DYAR,6,D3 D4 D5 D6 D7 D8,https://www.ti.com/product/TPD1E10B06,REVIEW
+Samtec,TSW-102-07-G-S,2,J6 J7,https://www.samtec.com/products/tsw-102-07-g-s,REVIEW
+Samtec,TSW-103-07-G-S,1,J5,https://www.samtec.com/products/tsw-103-07-g-s,REVIEW
+GCT,USB3076-30-A,1,J4,https://gct.co/files/drawings/usb3076.pdf,REVIEW

@@ -1,0 +1,187 @@
+{
+ "code": "A11",
+ "name": "A11-behind-the-frames.mp4",
+ "publication": {
+  "zh": "Beni 逆向拆解幕后｜1,806 张图怎么查\n\nGPT 6.3 Astra 在 Persistent Mode 下重建 Beni\n\n- 图像筛选｜9 组共 5,436 张，1,806 张能与本次工程检查逐一对应\n- 传动｜600 张渲染图，回到 Blender 核对 25 个时刻的皮带和弹簧\n- 膝关节排线｜扫描 112 个姿态，最小弯曲半径 9.32 mm\n- 电池卡扣｜移动标注，看射线先碰到外壳还是卡扣\n- 三麦阵列｜从 1,274 张头部图中筛出 297 张，声学模型最大偏差 0.92 dB\n- 校核用图｜1,806 张 × 平均 2.3157 MB ≈ 4.18 GB",
+  "en": "Behind the Beni Teardown | How We Checked 1,806 Images\n\nRebuilding Beni with GPT 6.3 Astra in Persistent Mode\n\n- Image selection | 1,806 of 5,436 images across nine sets matched the engineering checks in this review\n- Drivetrain | 600 renders, with belt and spring positions checked at 25 points in Blender\n- Knee flex cable | 112 poses, 9.32 mm minimum bend radius\n- Battery latch | Move the callout and trace a ray to see whether it hits the housing or the latch first\n- Three microphones | 297 of 1,274 head images selected, 0.92 dB maximum deviation in the acoustic model\n- Image storage | 1,806 images × 2.3157 MB on average ≈ 4.18 GB"
+ },
+ "readset": "A11/readset.json",
+ "seconds": 84,
+ "bytes": 39927088,
+ "sha256": "dafcd1f98cfb3087a8921c945c3a05351b9bdc47bea7eced906e25552301d6eb",
+ "fps": 24,
+ "dimensions": [
+  1920,
+  1080
+ ],
+ "picture": {
+  "decoded": 2016,
+  "max_color_error": 2.3669,
+  "logo_min": 139,
+  "scene_peak_min": 102,
+  "change_p50_p95_p99_peak": [
+   1.1921,
+   10.8535,
+   18.9239,
+   23.4315
+  ],
+  "busiest_frame": 1516,
+  "isolated_max": 9.8862,
+  "isolated_frame": 1545
+ },
+ "sound": {
+  "rate": 48000,
+  "padding_samples": 0,
+  "rms_db": -24.99,
+  "peak_db": -10.84
+ },
+ "scenes": {
+  "opening": 288,
+  "drive": 276,
+  "flex": 168,
+  "battery": 216,
+  "body": 132,
+  "board": 149,
+  "optics": 151,
+  "ears": 216,
+  "grass": 156,
+  "memory": 108,
+  "closing": 156
+ },
+ "facts": {
+  "measured": {
+   "sections": {
+    "assembly": {
+     "pool": 1056,
+     "count": 1056,
+     "size": 2284589379,
+     "digest": "4557bd6a6998f0e41c3ebe541e2b157d4d9637bcb86b72f569f7271ab0574629"
+    },
+    "drive": {
+     "pool": 600,
+     "count": 25,
+     "size": 38149118,
+     "digest": "8b3799b1675049d8928638fb000c964fb96a18f13b46fe762d672b6198805ad0"
+    },
+    "flex": {
+     "pool": 192,
+     "count": 10,
+     "size": 11817724,
+     "digest": "81923d7c3f5617d7f925644f789c92f9589ef605228e6c52f22e6f6288843bd6"
+    },
+    "battery": {
+     "pool": 348,
+     "count": 230,
+     "size": 292117657,
+     "digest": "aef581b6a3afd3f8fb3f072ddd4f60327d69342d2e003c6701ee77e25f7f9a3a"
+    },
+    "body": {
+     "pool": 746,
+     "count": 19,
+     "size": 36639412,
+     "digest": "e741e928da982788496ba781660ed8f6f3671b5ada0e14e9d3536b04a3323139"
+    },
+    "board": {
+     "pool": 540,
+     "count": 30,
+     "size": 70493285,
+     "digest": "1bfb38d780dfd31b3ca8489bd9e4db4b5c0552725562d42873045298557c35f8"
+    },
+    "optics": {
+     "pool": 222,
+     "count": 52,
+     "size": 324106900,
+     "digest": "f06bad862a6dc10fe2fff5891545d96c4b327746f283217b1a15b2821ce63308"
+    },
+    "ears": {
+     "pool": 1274,
+     "count": 297,
+     "size": 581944544,
+     "digest": "c4aaa4b9647eab55460767ad367df7eee1bba16eecf90dda3d789fc9ea259006"
+    },
+    "grass": {
+     "pool": 458,
+     "count": 87,
+     "size": 542255775,
+     "digest": "67a50986d6c66f10e556e45051ad2cd761dc037c04fd78e856494d38de9a4215"
+    }
+   },
+   "count": 1806,
+   "size": 4182113794,
+   "mean_bytes": 2315677.626799557,
+   "sources": {
+    "deliveries/video1_frames/engineering/assembly02/feature/assemAll01/shots.json": "f7da58aff894431c709e4e6dcd9b1ea609cf4d4800bc9bb0beb998dc174e30eb",
+    "deliveries/video1_frames/engineering/drive09/blender_motion.json": "25faabb169f3b6a332afb695f38ed1bf544120f6374139275c3051864eb556e7",
+    "deliveries/video1_frames/engineering/flex01/motion_receipt.json": "7b540527a0f93e95563e5194545559f1e76ed4608f719b8b05adee917120b8b4",
+    "deliveries/video1_frames/engineering/flex01/roll_audit.json": "f97558db39fbd83dd2804123a649b50f3e3affdfc20e9ff43d77ac4d389bc0a6",
+    "deliveries/video1_frames/engineering/flex01/knee_section.receipt.json": "edb060dd18ae660873236596930058a95f99755b7f909ae0359a687e093e30f7",
+    "deliveries/video1_frames/engineering/pack09/projected_labels.json": "7af7383a07e1116a72eb9ed62c44ac02738443af269d005ded65153396c9175f",
+    "deliveries/video1_frames/engineering/pack09/selected_takes.json": "465aa1c17f73dcbe490722902a3b014f8e5190a149937ea92543618f7d196557",
+    "deliveries/video1_frames/engineering/pack09/fit_inside.json": "1a420a1fe12fbae6c4084a9305cfa89886bc9a630bcf3c924eed5592d939b20e",
+    "deliveries/video1_frames/engineering/assembly02/rev12/bodyRoute02/render.json": "062d7e4470385ac9b2bfee0025e81373d850dd2c4cca1b4cdbac998969892068",
+    "docs/assets/engineering/A06.json": "1607432970212e695a3d65aa487621abd6e914594b187fcf4bd1ea985b357e0b",
+    "deliveries/video1_frames/engineering/assembly02/rev12/boardRoute01/render.json": "4cbfbf0650f62eca2b9db77191fc69118376164474061516014308dc15c45818",
+    "docs/assets/engineering/A07.json": "5230b9d54219917fad513f2e4450ed77b2a99e3cea0b016a4f12ed73898340d3",
+    "deliveries/video1_frames/engineering/assembly02/feature/sight04/shots.json": "789ad57e0d077fb1b1c8c1ce2cd1050c59d084b415e9275e7d78b49f8f9170cf",
+    "docs/assets/engineering/A08.json": "dc4a598d2e6b085d845a3e32f1bdf757766d3d83612df124c738445fc06108f8",
+    "deliveries/video1_frames/engineering/assembly02/rev12/headRoute01/render.json": "90d29794f3b02bcedebd75adbd0dda772a53f64dd14bf10cef6ea7f838c403e2",
+    "senses/sound.npz": "866bb9a96584b2da7403230e71bb69a73eb39385e9a35d4faa01d7915f376a51",
+    "deliveries/video1_frames/engineering/assembly02/feature/fieldRun01/shots.json": "af4a99ddfea5e298c4500a20ee33d959785f027675df8ce67e01a65358c0f98c",
+    "docs/assets/engineering/A10.json": "b7015cc75342c4eafbebde79fa53a9f45ed902c13926660d73c31a941b08157d",
+    "web/assets/models/checks/film_program.json": "0c7f56f758fab4bac798e4687c510264a367ef285444f9ff93a883c88830db28"
+   }
+  },
+  "blender": {
+   "transmission": {
+    "name": "transmission.blend",
+    "objects": 102,
+    "meshes": 80,
+    "camera": "Track",
+    "source_range": [
+     1,
+     600
+    ],
+    "rendered": [
+     1,
+     64
+    ],
+    "version": [
+     5,
+     3,
+     1
+    ],
+    "sha256": "e0f02d85392b9f2d845bdd12bc89edc642a7ce6fd50144dd6c5bf1d7ad7c4cff"
+   },
+   "knee_section": {
+    "name": "knee_section.blend",
+    "objects": 393,
+    "meshes": 388,
+    "camera": "Track",
+    "source_range": [
+     1,
+     192
+    ],
+    "rendered": [
+     1,
+     44
+    ],
+    "version": [
+     5,
+     3,
+     1
+    ],
+    "sha256": "f4fdd6390b0af996c1be643b361917257fff3a7deaecf295f3612b8612194ef2"
+   }
+  },
+  "memory": {
+   "source": "headRoute01.log",
+   "sha256": "2037eda27869c251fe63b79b718d4d15eb4d76e12d45a07c25193a9600f99233",
+   "label": "Peak 2276.25M",
+   "peak_M": 2276.25,
+   "frame": 1167,
+   "plate": "take00056_1167.png",
+   "frames": 1218,
+   "scope": "Blender headRoute01 log only"
+  }
+ }
+}

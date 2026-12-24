@@ -1,0 +1,203 @@
+{
+  "overall_pass": true,
+  "cad_part_count": 172,
+  "cad_mass_std_wheels_g": 2045.3,
+  "belt_drive_optimization": {
+    "before_defect": {
+      "center_distance_mm": 13.5,
+      "r1_plus_r2_mm": 34.0,
+      "radial_clearance_mm": -20.5,
+      "status": "FAIL_GEOMETRIC_OVERLAP_AND_FRAME_WALL_CLASH"
+    },
+    "after_optimized": {
+      "motor_xy_mm": [
+        39.0,
+        -12.0
+      ],
+      "center_distance_mm": 40.8,
+      "pinion_pitch_d_mm": 10.6,
+      "driven_pulley_pitch_d_mm": 55.0,
+      "reduction_ratio": 5.19,
+      "radial_tooth_clearance_mm": 8.0,
+      "belt_y_plane_mm": [
+        24.8,
+        32.8
+      ],
+      "frame_wall_clearance_mm": 1.2,
+      "belt_pitch_length_mm": 187.7,
+      "pinion_wrap_deg_with_tensioner": 148.1,
+      "driven_pulley_wrap_deg": 245.9,
+      "meshed_pinion_teeth": 6,
+      "peak_tangential_force_N": 50.0,
+      "shock_2p5g_force_N": 125.0,
+      "sf_tooth_shear_peak": 6.24,
+      "sf_tooth_shear_2p5g": 2.5,
+      "sf_belt_cord_2p5g": 6.08,
+      "pass": true
+    }
+  },
+  "knee_4bar_and_wheel_force_chain": {
+    "before_defect": {
+      "knee_crank": "MISSING (pushrod floating inside thigh without crank or rocker lug)",
+      "transmission_angle": "UNDEFINED",
+      "status": "FAIL_OPEN_KINEMATIC_CHAIN"
+    },
+    "after_optimized": {
+      "r_crank_mm": 14.92,
+      "r_rocker_mm": 14.99,
+      "transmission_angle_range_deg": [
+        46.8,
+        88.7
+      ],
+      "stroke_samples": [
+        {
+          "l2_rad": 0.18,
+          "rod_length_mm": 62.46,
+          "transmission_angle_deg": 79.7
+        },
+        {
+          "l2_rad": 0.49,
+          "rod_length_mm": 57.87,
+          "transmission_angle_deg": 82.8
+        },
+        {
+          "l2_rad": 1.05,
+          "rod_length_mm": 50.34,
+          "transmission_angle_deg": 46.8
+        }
+      ],
+      "pushrod_peak_force_stand_N": 244.6,
+      "pushrod_peak_force_crouch_N": 329.6,
+      "pushrod_euler_buckling_load_N": 37329.2,
+      "sf_pushrod_buckling": 113.2,
+      "sf_pushrod_yield": 44.6,
+      "sf_clevis_pin_double_shear": 22.9,
+      "wheel_traction_per_wheel_N": 15.0,
+      "shin_peak_bending_stress_MPa": 4.13,
+      "shin_tip_deflection_mm": 0.0132,
+      "sf_shin_yield": 66.8,
+      "sf_star_spline_clutch": 192.5,
+      "sf_hub_shaft_15g": 151.5,
+      "no_drive_binding_deformation": true,
+      "pass": true
+    }
+  },
+  "fastener_shear_dowel_optimization": {
+    "thigh_to_hip_pulley": {
+      "before_dry_anti_slip_15g": 0.7,
+      "before_dry_anti_slip_30g": 0.47,
+      "optimization_applied": "Added 2x Ø3.0x8.0mm DIN 6325 hardened steel shear dowel pins (Hip_Pulley_Shear_Dowels_Left/Right) at r=18.0mm",
+      "after_dowel_bearing_sf_15g": 11.18,
+      "after_dowel_bearing_sf_30g": 8.71,
+      "pass": true
+    },
+    "hip_bearing_clamp": {
+      "before_dry_anti_slip_30g": 0.88,
+      "optimization_applied": "Added 2x Ø3.0x8.0mm DIN 6325 hardened steel shear dowel pins (Hip_Clamp_Shear_Dowels) at r=28.2mm",
+      "after_dowel_bearing_sf_30g": 19.71,
+      "pass": true
+    }
+  },
+  "electrical_vascular_chain": {
+    "before_defect": "BMS PCB had no internal conductor to 9-Pin female receptacle; PDB lacked physical harnesses to coaxial knee motors, wheel hub motors, neck gimbal motor, dock pads, and OV50H-to-A350/X5 links.",
+    "after_optimized": {
+      "nominal_bus_V": 14.4,
+      "nine_pin_continuous_rating_A": 24.0,
+      "peak_burst_current_A": 18.5,
+      "ampacity_margin_x": 1.3,
+      "peak_voltage_drop_V": 0.294,
+      "peak_voltage_drop_pct": 2.04,
+      "cruise_harness_loss_W": 0.163,
+      "power_rails": [
+        {
+          "rail": "VBAT_14V4",
+          "source": "4S_18650 -> BMS -> 9Pin -> PDB",
+          "consumers": [
+            "7x LKS32MC07x Motor FOC",
+            "Buck_5V_SYS"
+          ],
+          "max_A": 24.0
+        },
+        {
+          "rail": "5V_SYS",
+          "source": "PDB_Buck -> HollowNeck_FPC",
+          "consumers": [
+            "Head_X5_HPU3501",
+            "Head_A350_ACT88760",
+            "PWM_Fan",
+            "AW88166_Speaker",
+            "14x_RGBW_LEDs"
+          ],
+          "max_A": 4.0
+        },
+        {
+          "rail": "3V3_IO",
+          "source": "HPU3501 / CMS32C030",
+          "consumers": [
+            "AIC8800D40_WiFi6",
+            "MK8000_UWB",
+            "BMI270/ICM-42670_IMUs",
+            "PDM_4Mic_Array",
+            "microSD_Card"
+          ],
+          "max_A": 1.5
+        },
+        {
+          "rail": "1V8_2V8_CAM",
+          "source": "ACT88760_LDO",
+          "consumers": [
+            "OV50H_1/1.3_CMOS",
+            "2x_SC035HGS_Stereo"
+          ],
+          "max_A": 0.9
+        },
+        {
+          "rail": "0V8_1V1_SOC",
+          "source": "HPU3501_MultiPhase",
+          "consumers": [
+            "Horizon_Sunrise_X5_CPU_BPU",
+            "A350_ISP_Core",
+            "LPDDR5",
+            "eMMC"
+          ],
+          "max_A": 8.0
+        }
+      ],
+      "pass": true
+    }
+  },
+  "optics_and_gimbal_chain": {
+    "sensor": "OmniVision OV50H (1/1.3\" CMOS)",
+    "sensor_active_mm": [
+      9.83,
+      7.37
+    ],
+    "resolution_px": [
+      3840,
+      2160
+    ],
+    "dfov_deg": 155.0,
+    "hfov_deg": 120.0,
+    "vfov_16_9_deg": 88.5,
+    "equiv_35mm_focal_mm": 10.4,
+    "angular_resolution_px_per_deg": 32.0,
+    "fov_height_at_2p2m_m": 4.29,
+    "full_human_fill_at_2p2m": 0.4,
+    "pipeline_chain": "Scene -> OV50H CMOS -> 4-Lane MIPI CSI-2 -> A350 ISP (EIS+4K60) -> USB 3.0 B2B -> Sunrise X5 (10 TOPS BPU Tracking PID) -> RS485 -> Head Yaw Gimbal (±298°) & Wheels",
+    "head_module_mass_g": 286.7,
+    "neck_15g_impact_N": 42.2,
+    "neck_bolt_tension_15g_N": 29.9,
+    "sf_neck_overturning_15g": 38.44,
+    "yaw_hard_stop_deg": [
+      -298.0,
+      298.0
+    ],
+    "pass": true
+  },
+  "fem_coupled_summary": null,
+  "fv_coupled_summary": {
+    "overall_pass": true,
+    "gates_passed": 10,
+    "gates_total": 10
+  }
+}

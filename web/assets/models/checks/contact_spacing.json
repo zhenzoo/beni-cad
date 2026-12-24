@@ -1,0 +1,1258 @@
+{
+ "sources": {
+  "trunk02": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+  "esc03L": "3b4fbd54d9956611ce1f869a782bdc4c8b5b14f03e3eb832429aace6c3f8a5a7",
+  "esc02R": "5500ce497d4c6d53e68e41fe577ebdb936943d4f42f0db1da64aac480630fe59",
+  "planet01": "c3295cf7050661c631545e49d9075a244d770728174d6d5d0b18d016b866df9d",
+  "coil01": "05b3fd661e120c83566f8493995f013331ca9e34da71458b53d68ce505b2cea4",
+  "tails01": "c9de282b32f52c0fda34b4aa88ce93782f16fc1fd35ccecaabf9a987e1f40471",
+  "seat01": "d34c654aff1e802c396ca70e05705082e4e0532f84a6be88b68e951aabf4b0ef",
+  "nest03": "1a88703912608d503915e1eac66c3763f252edff6db3611164619be609b011f4",
+  "pocket01": "a1a551f9ac953ac53ab0bcaf8fa45101d10f8525fe2d6faef8072d4376280955",
+  "cap03": "e5bd36b877411244e98d30e52421a1ab00e0fcd09420826528125a0cb2fc84a0",
+  "visor03": "ca638c31cb422b28a5c148b43dfde3214d5b0de8cccf3b490df3aac581eeb878",
+  "lens05": "34883372a643d3a4f36f514b2d6ee1fc982e59389da878ee9cacdf628506b6f1",
+  "ears05": "fcbddb0eebcf56fcd6340ca44b4ae74a0300fc83fabcf1370f90dd79c920eea9",
+  "voice04": "b9a6d6f4bce089a21f6720ddf6cbf0f7291270552692f3102ef160bdf89271a6",
+  "roof04": "58512783e121b0d24580bc6b79d9d1ddd797c78cffd2095d673f3971d78bd1c0",
+  "swivel02": "9cbb5ac9ea4a9ddc281380f66736f8f347b0f9092d488df11a07a369fd26ecd4",
+  "swind01": "4da22719490c3ef2957b9f31658ef2eea83252b15999b9ecd314522bbc37ea55",
+  "yawpcb03": "92a15823d72e2ce8ed41e8ce3f4d3b27bd8b398752e872e34f88e919a420b64d",
+  "hall02": "701dda90f81165495550a7b0ce675c802d57ab560bf466437a57949705fa0d0e",
+  "yw03": "511bf5c99bf32d3f27b3fb704b3ee929a84d4166235d316ca7c5f59528a835ef",
+  "clock01": "02c62ce3c679141e1bf5ef9ae6ff0cc99e30de48e4be28a022b7326a70031573",
+  "pigtail01": "80f6dd17bb48cc0dcb40534c61c318250a941ced32b7309f8ec885ccfe17052e",
+  "recess01": "9f16f5ab441a785e7afaa0c55dbbe6956564fac4910db70d4d1fd9f03b19549d",
+  "brace03": "445cad7c614e6e68ce3fbe16a03347152509f579f411d80724fdeeeabb2e0dfa",
+  "second03": "aa569c6e13b3f134f342dbd564334a33bebe2f94cbc9389e1964a32ea16d95a5",
+  "anchor01": "3cd1623a5295524b946004e5abbe9b0aa96921f454ea07444f7f7b74f89d59a0",
+  "clear02": "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50",
+  "taps01": "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+  "gel01": "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f",
+  "term01": "69ab615a9477f629636d1e1b579a10762aa357ca388703386f88bf5ba3c077a9",
+  "iris01": "e02b2f089e1731971245f509983acc8e01177f0b48a90b4618124d3166a807d4"
+ },
+ "register": "37f10b57d7c5baac4b81333dc0e2fc2cfb8460ec128c6416f529477dc5e5e04f",
+ "seats": [
+  {
+   "board": "PDB_Carrier_Board",
+   "seat": "PDB_Cradle",
+   "clearance_mm": 0.09400177001953125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.09400177001953125,
+   "witness": [
+    [
+     -32.854000091552734,
+     -30.788002014160156,
+     -31.543087005615234
+    ],
+    [
+     -32.7599983215332,
+     -30.788002014160156,
+     -31.543087005615234
+    ]
+   ],
+   "origin": "PDB_Carrier_Board",
+   "nominal": "外缘立筋连接两侧，三处板柱与四处仓柱热压螺套",
+   "part": "PA6_GF30"
+  },
+  {
+   "board": "BMS_Substrate",
+   "seat": "Pack_Clamp_A",
+   "clearance_mm": 0.0,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.09400177001953125,
+   "witness": [
+    [
+     -88.5999984741211,
+     18.899999618530273,
+     10.920000076293945
+    ],
+    [
+     -88.69400024414062,
+     18.899999618530273,
+     10.920000076293945
+    ]
+   ],
+   "origin": "Pack_Clamp_A",
+   "nominal": "贴合内壁热铆，卡齿夹住板边",
+   "part": "LCP_SOCKET"
+  },
+  {
+   "board": "BMS_Substrate",
+   "seat": "Pack_Clamp_B",
+   "clearance_mm": 0.0,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.09400177001953125,
+   "witness": [
+    [
+     -88.5999984741211,
+     -18.899999618530273,
+     10.920000076293945
+    ],
+    [
+     -88.69400024414062,
+     -18.899999618530273,
+     10.920000076293945
+    ]
+   ],
+   "origin": "Pack_Clamp_B",
+   "nominal": "贴合内壁热铆，卡齿夹住板边",
+   "part": "LCP_SOCKET"
+  },
+  {
+   "board": "Stereo_Bridge",
+   "seat": "Main_Structural_Frame",
+   "clearance_mm": 0.3730010986328125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.3730010986328125,
+   "witness": [
+    [
+     38.66999816894531,
+     28.510000228881836,
+     -32.733001708984375
+    ],
+    [
+     38.66999816894531,
+     28.510000228881836,
+     -32.36000061035156
+    ]
+   ],
+   "origin": "Stereo_Bridge",
+   "nominal": "铣削减重窗与滑座承面，螺纹孔先攻后遮蔽阳极",
+   "part": "ALU_6061"
+  },
+  {
+   "board": "Inertial_Mezzanine",
+   "seat": "Main_Structural_Frame",
+   "clearance_mm": 0.3339996337890625,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.3339996337890625,
+   "witness": [
+    [
+     14.779999732971191,
+     -5.360000133514404,
+     -32.619998931884766
+    ],
+    [
+     14.779999732971191,
+     -5.360000133514404,
+     -32.95399856567383
+    ]
+   ],
+   "origin": "Main_Structural_Frame",
+   "nominal": "铣削减重窗与滑座承面，螺纹孔先攻后遮蔽阳极",
+   "part": "ALU_6061"
+  },
+  {
+   "board": "Charging_Edge_Card",
+   "seat": "USB_Carrier",
+   "clearance_mm": 0.10400009155273438,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.10400009155273438,
+   "witness": [
+    [
+     -46.400001525878906,
+     6.429999828338623,
+     37.01100158691406
+    ],
+    [
+     -46.400001525878906,
+     6.533999919891357,
+     37.01100158691406
+    ]
+   ],
+   "origin": "Charging_Edge_Card",
+   "nominal": "外壳台阶限位，插孔朝后，顶部压铣让位，分腔减重",
+   "part": "PC_ABS_WHITE"
+  },
+  {
+   "board": "Charging_Edge_Card",
+   "seat": "Conn_Main_USBC_16P",
+   "clearance_mm": 0.060001373291015625,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.060001373291015625,
+   "witness": [
+    [
+     -45.94709777832031,
+     4.448892116546631,
+     37.097999572753906
+    ],
+    [
+     -45.94709777832029,
+     4.448892116546633,
+     37.15800094604492
+    ]
+   ],
+   "origin": "Charging_Edge_Card",
+   "nominal": "冲压卷边，四个锚脚穿孔补焊",
+   "part": "STEEL_BEARING"
+  },
+  {
+   "board": "Head_FanPcb",
+   "seat": "Head_FanDuct",
+   "clearance_mm": 0.0410003662109375,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.0410003662109375,
+   "witness": [
+    [
+     -12.473577499389648,
+     -20.089160919189453,
+     75.03199768066406
+    ],
+    [
+     -12.473577499389648,
+     -20.089160919189453,
+     75.072998046875
+    ]
+   ],
+   "origin": "Head_FanDuct",
+   "nominal": "注塑与进线槽封装",
+   "part": "PC_ABS_CHARCOAL"
+  },
+  {
+   "board": "PCB_CPU_Core",
+   "seat": "Head_Post1_M2",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     -32.0,
+     -31.53499984741211,
+     86.68000030517578
+    ],
+    [
+     -32.0,
+     -31.53499984741211,
+     86.63700103759766
+    ]
+   ],
+   "origin": "Head_Post1_M2",
+   "nominal": "螺纹紧固",
+   "part": "NI_STEEL"
+  },
+  {
+   "board": "PCB_CPU_Core",
+   "seat": "Head_Post2_M2",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     -32.0,
+     28.46500015258789,
+     86.68000030517578
+    ],
+    [
+     -32.0,
+     28.46500015258789,
+     86.63700103759766
+    ]
+   ],
+   "origin": "Head_Post2_M2",
+   "nominal": "螺纹紧固",
+   "part": "NI_STEEL"
+  },
+  {
+   "board": "PCB_CPU_Core",
+   "seat": "Head_Post3_M2",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     16.0,
+     -31.53499984741211,
+     86.68000030517578
+    ],
+    [
+     16.0,
+     -31.53499984741211,
+     86.63700103759766
+    ]
+   ],
+   "origin": "Head_Post3_M2",
+   "nominal": "螺纹紧固",
+   "part": "NI_STEEL"
+  },
+  {
+   "board": "PCB_CPU_Core",
+   "seat": "Head_Post4_M2",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     16.0,
+     28.46500015258789,
+     86.68000030517578
+    ],
+    [
+     16.0,
+     28.46500015258789,
+     86.63700103759766
+    ]
+   ],
+   "origin": "Head_Post4_M2",
+   "nominal": "螺纹紧固",
+   "part": "NI_STEEL"
+  },
+  {
+   "board": "PCB_ISP_Core",
+   "seat": "Head_Post1_Foot",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     -32.0,
+     -28.889999389648438,
+     70.12299346923828
+    ],
+    [
+     -32.0,
+     -28.889999389648438,
+     70.07999420166016
+    ]
+   ],
+   "origin": "PCB_ISP_Core",
+   "nominal": "压铆",
+   "part": "BRASS"
+  },
+  {
+   "board": "PCB_ISP_Core",
+   "seat": "Head_Post2_Foot",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     -32.0,
+     31.110000610351562,
+     70.12299346923828
+    ],
+    [
+     -32.0,
+     31.110000610351562,
+     70.07999420166016
+    ]
+   ],
+   "origin": "PCB_ISP_Core",
+   "nominal": "压铆",
+   "part": "BRASS"
+  },
+  {
+   "board": "PCB_ISP_Core",
+   "seat": "Head_Post3_Foot",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     16.0,
+     -28.889999389648438,
+     70.12299346923828
+    ],
+    [
+     16.0,
+     -28.889999389648438,
+     70.07999420166016
+    ]
+   ],
+   "origin": "PCB_ISP_Core",
+   "nominal": "压铆",
+   "part": "BRASS"
+  },
+  {
+   "board": "PCB_ISP_Core",
+   "seat": "Head_Post4_Foot",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     16.0,
+     31.110000610351562,
+     70.12299346923828
+    ],
+    [
+     16.0,
+     31.110000610351562,
+     70.07999420166016
+    ]
+   ],
+   "origin": "PCB_ISP_Core",
+   "nominal": "压铆",
+   "part": "BRASS"
+  },
+  {
+   "board": "PCB_Sensor_Core",
+   "seat": "Head_Prime_Carrier",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     40.22700119018555,
+     -8.470000267028809,
+     59.45000076293945
+    ],
+    [
+     40.27000045776367,
+     -8.470000267028809,
+     59.45000076293945
+    ]
+   ],
+   "origin": "PCB_Sensor_Core",
+   "nominal": "黑色阳极氧化，四角精加工垫肩，中心孔定位",
+   "part": "BLACK_ALU"
+  },
+  {
+   "board": "PCB_Sensor_Core",
+   "seat": "Head_Prime_M14_1",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     39.4900016784668,
+     -9.300000190734863,
+     79.14800262451172
+    ],
+    [
+     39.53300094604492,
+     -9.300000190734863,
+     79.14800262451172
+    ]
+   ],
+   "origin": "Head_Prime_M14_1",
+   "nominal": "从感光板背面交叉拧入镜座",
+   "part": "BLACK_OXIDE"
+  },
+  {
+   "board": "PCB_Sensor_Core",
+   "seat": "Head_Prime_M14_2",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     39.4900016784668,
+     9.300000190734863,
+     79.14800262451172
+    ],
+    [
+     39.53300094604492,
+     9.300000190734863,
+     79.14800262451172
+    ]
+   ],
+   "origin": "Head_Prime_M14_2",
+   "nominal": "从感光板背面交叉拧入镜座",
+   "part": "BLACK_OXIDE"
+  },
+  {
+   "board": "PCB_Sensor_Core",
+   "seat": "Head_Prime_M14_3",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     39.4900016784668,
+     -9.300000190734863,
+     60.54800033569336
+    ],
+    [
+     39.53300094604492,
+     -9.300000190734863,
+     60.54800033569336
+    ]
+   ],
+   "origin": "Head_Prime_M14_3",
+   "nominal": "从感光板背面交叉拧入镜座",
+   "part": "BLACK_OXIDE"
+  },
+  {
+   "board": "PCB_Sensor_Core",
+   "seat": "Head_Prime_M14_4",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     39.4900016784668,
+     9.300000190734863,
+     60.54800033569336
+    ],
+    [
+     39.53300094604492,
+     9.300000190734863,
+     60.54800033569336
+    ]
+   ],
+   "origin": "Head_Prime_M14_4",
+   "nominal": "从感光板背面交叉拧入镜座",
+   "part": "BLACK_OXIDE"
+  },
+  {
+   "board": "PCB_UWB_Core",
+   "seat": "PCB_UWB_Mask_F",
+   "clearance_mm": 0.0260009765625,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.0260009765625,
+   "witness": [
+    [
+     39.892765045166016,
+     -18.119009017944336,
+     82.87699890136719
+    ],
+    [
+     39.892765045166016,
+     -18.119009017944336,
+     82.90299987792969
+    ]
+   ],
+   "origin": "PCB_UWB_Core",
+   "nominal": "涂覆、曝光与显影",
+   "part": "SOLDER_GREEN"
+  },
+  {
+   "board": "PCB_UWB_Core",
+   "seat": "Head_Ranging_Adhesive",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     27.12700080871582,
+     -15.420000076293945,
+     82.91999816894531
+    ],
+    [
+     27.127000808715824,
+     -15.420000076293944,
+     82.87699890136719
+    ]
+   ],
+   "origin": "Head_Ranging_Adhesive",
+   "nominal": "局部压敏胶环贴合",
+   "part": "BOND_FILM"
+  },
+  {
+   "board": "PCB_Yaw_Core",
+   "seat": "Head_Yaw_Standoff",
+   "clearance_mm": 0.05200004577636719,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.05200004577636719,
+   "witness": [
+    [
+     10.359999656677246,
+     -11.859999656677246,
+     31.79800033569336
+    ],
+    [
+     10.359999656677246,
+     -11.859999656677246,
+     31.850000381469727
+    ]
+   ],
+   "origin": "PCB_Yaw_Core",
+   "nominal": "内牙 M1.6，镀镍，贴合背环定厚定位",
+   "part": "NI_STEEL"
+  },
+  {
+   "board": "PCB_Yaw_Core",
+   "seat": "Head_Yaw_PCB_Bolts",
+   "clearance_mm": 0.05200004577636719,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.05200004577636719,
+   "witness": [
+    [
+     10.359999656677246,
+     -11.859999656677246,
+     30.902000427246094
+    ],
+    [
+     10.359999656677246,
+     -11.859999656677246,
+     30.850000381469727
+    ]
+   ],
+   "origin": "PCB_Yaw_Core",
+   "nominal": "M1.6 × 5 板底向上紧固，牙形用配合径简化",
+   "part": "BLACK_OXIDE"
+  },
+  {
+   "board": "PCB_Encoder_Core",
+   "seat": "Head_Yaw_Stay",
+   "clearance_mm": 0.14200210571289062,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.14200210571289062,
+   "witness": [
+    [
+     8.512128829956055,
+     13.408601760864258,
+     48.81999969482422
+    ],
+    [
+     8.512128829956055,
+     13.408601760864256,
+     48.96200180053711
+    ]
+   ],
+   "origin": "Head_Yaw_Stay",
+   "nominal": "三点隔离支撑，避开取样器件和出线槽",
+   "part": "PA6_GF30"
+  },
+  {
+   "board": "PCB_Encoder_Core",
+   "seat": "Head_Yaw_Dots",
+   "clearance_mm": 0.052001953125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.052001953125,
+   "witness": [
+    [
+     8.507133483886719,
+     13.408367156982422,
+     48.90999984741211
+    ],
+    [
+     8.507133483886719,
+     13.408367156982422,
+     48.96200180053711
+    ]
+   ],
+   "origin": "Head_Yaw_Dots",
+   "nominal": "冲切胶垫，两面贴合",
+   "part": "BOND_FILM"
+  },
+  {
+   "board": "PCB_Encoder_Core",
+   "seat": "Head_Yaw_Sensing",
+   "clearance_mm": 0.0,
+   "method": "vertex-on-face",
+   "vertex_bound_mm": 0.0,
+   "witness": [
+    [
+     6.0746049880981445,
+     9.091288566589355,
+     49.34299850463867
+    ],
+    [
+     6.0746049880981445,
+     9.091288566589355,
+     49.34299850463867
+    ]
+   ],
+   "origin": "PCB_Encoder_Core",
+   "nominal": "边缘点胶，避开两路窗口和绕组端子",
+   "part": "POTTING_GEL"
+  },
+  {
+   "board": "PCB_Mic1_Core",
+   "seat": "PCB_Mic1_Mask_F",
+   "clearance_mm": 0.0260009765625,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.0260009765625,
+   "witness": [
+    [
+     25.999658584594727,
+     24.008594512939453,
+     92.63700103759766
+    ],
+    [
+     25.999658584594727,
+     24.008594512939453,
+     92.66300201416016
+    ]
+   ],
+   "origin": "PCB_Mic1_Core",
+   "nominal": "涂覆、曝光与显影",
+   "part": "SOLDER_GREEN"
+  },
+  {
+   "board": "PCB_Mic1_Core",
+   "seat": "Head_Mic1_Bond",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     23.617000579833984,
+     27.75,
+     92.68000030517578
+    ],
+    [
+     23.617000579833984,
+     27.75,
+     92.63700103759766
+    ]
+   ],
+   "origin": "Head_Mic1_Bond",
+   "nominal": "环形模切，背压贴合阻焊面",
+   "part": "BOND_FILM"
+  },
+  {
+   "board": "PCB_Mic1_Core",
+   "seat": "Head_Mic1_Seat",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     22.825000762939453,
+     27.75,
+     92.68000030517578
+    ],
+    [
+     22.825000762939453,
+     27.75,
+     92.63700103759766
+    ]
+   ],
+   "origin": "Head_Mic1_Seat",
+   "nominal": "双面胶模切，下粘阻焊层",
+   "part": "BOND_FILM"
+  },
+  {
+   "board": "PCB_Mic2_Core",
+   "seat": "PCB_Mic2_Mask_F",
+   "clearance_mm": 0.0260009765625,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.0260009765625,
+   "witness": [
+    [
+     25.999658584594727,
+     -31.491405487060547,
+     92.63700103759766
+    ],
+    [
+     25.999658584594727,
+     -31.491405487060547,
+     92.66300201416016
+    ]
+   ],
+   "origin": "PCB_Mic2_Core",
+   "nominal": "涂覆、曝光与显影",
+   "part": "SOLDER_GREEN"
+  },
+  {
+   "board": "PCB_Mic2_Core",
+   "seat": "Head_Mic2_Bond",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     22.241249084472656,
+     -29.76752471923828,
+     92.63700103759766
+    ],
+    [
+     22.241249084472656,
+     -29.76752471923828,
+     92.68000030517578
+    ]
+   ],
+   "origin": "PCB_Mic2_Core",
+   "nominal": "环形模切，背压贴合阻焊面",
+   "part": "BOND_FILM"
+  },
+  {
+   "board": "PCB_Mic2_Core",
+   "seat": "Head_Mic2_Seat",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     21.12874984741211,
+     -28.9675235748291,
+     92.63700103759766
+    ],
+    [
+     21.12874984741211,
+     -28.9675235748291,
+     92.68000030517578
+    ]
+   ],
+   "origin": "PCB_Mic2_Core",
+   "nominal": "双面胶模切，下粘阻焊层",
+   "part": "BOND_FILM"
+  },
+  {
+   "board": "PCB_Mic3_Core",
+   "seat": "PCB_Mic3_Mask_F",
+   "clearance_mm": 0.0260009765625,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.0260009765625,
+   "witness": [
+    [
+     -27.310340881347656,
+     -3.7414050102233887,
+     92.63700103759766
+    ],
+    [
+     -27.310340881347656,
+     -3.7414050102233887,
+     92.66300201416016
+    ]
+   ],
+   "origin": "PCB_Mic3_Core",
+   "nominal": "涂覆、曝光与显影",
+   "part": "SOLDER_GREEN"
+  },
+  {
+   "board": "PCB_Mic3_Core",
+   "seat": "Head_Mic3_Bond",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     -29.69300079345703,
+     -1.0000000036274937e-15,
+     92.68000030517578
+    ],
+    [
+     -29.69300079345703,
+     -8.881784197001252e-16,
+     92.63700103759766
+    ]
+   ],
+   "origin": "Head_Mic3_Bond",
+   "nominal": "环形模切，背压贴合阻焊面",
+   "part": "BOND_FILM"
+  },
+  {
+   "board": "PCB_Mic3_Core",
+   "seat": "Head_Mic3_Seat",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     -30.485000610351562,
+     0.0,
+     92.68000030517578
+    ],
+    [
+     -30.485000610351562,
+     0.0,
+     92.63700103759766
+    ]
+   ],
+   "origin": "Head_Mic3_Seat",
+   "nominal": "双面胶模切，下粘阻焊层",
+   "part": "BOND_FILM"
+  },
+  {
+   "board": "PCB_EyeL_Core",
+   "seat": "Head_EyeL_Mount",
+   "clearance_mm": 0.043003082275390625,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.043003082275390625,
+   "witness": [
+    [
+     49.8849983215332,
+     38.094505310058594,
+     68.85518646240234
+    ],
+    [
+     49.928001403808594,
+     38.09450531005859,
+     68.85518646240234
+    ]
+   ],
+   "origin": "Head_EyeL_Mount",
+   "nominal": "外壁贴合，走线避让槽朝下",
+   "part": "PC_ABS_WHITE"
+  },
+  {
+   "board": "PCB_EyeL_Core",
+   "seat": "Head_EyeL_Upper_M16",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     50.672000885009766,
+     30.575571060180664,
+     91.67017364501953
+    ],
+    [
+     50.71500015258789,
+     30.575571060180664,
+     91.67017364501953
+    ]
+   ],
+   "origin": "PCB_EyeL_Core",
+   "nominal": "自前向后锁入灯板架",
+   "part": "NI_STEEL"
+  },
+  {
+   "board": "PCB_EyeL_Core",
+   "seat": "Head_EyeL_Lower_M16",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     50.672000885009766,
+     30.575571060180664,
+     63.75017547607422
+    ],
+    [
+     50.71500015258789,
+     30.575571060180664,
+     63.75017547607422
+    ]
+   ],
+   "origin": "PCB_EyeL_Core",
+   "nominal": "自前向后锁入灯板架",
+   "part": "NI_STEEL"
+  },
+  {
+   "board": "Stereo_Sensor_PCB_Left",
+   "seat": "Stereo_Cell_Left",
+   "clearance_mm": 0.0410003662109375,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.0410003662109375,
+   "witness": [
+    [
+     58.055999755859375,
+     26.79800033569336,
+     -19.850000381469727
+    ],
+    [
+     58.09700012207031,
+     26.79800033569336,
+     -19.850000381469727
+    ]
+   ],
+   "origin": "Stereo_Sensor_PCB_Left",
+   "nominal": "四脚胶合，光轴定位",
+   "part": "LCP_SOCKET"
+  },
+  {
+   "board": "Stereo_Sensor_PCB_Left",
+   "seat": "Stereo_Flex_Left",
+   "clearance_mm": 0.0410003662109375,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.0410003662109375,
+   "witness": [
+    [
+     57.279998779296875,
+     25.277000427246094,
+     -16.38599967956543
+    ],
+    [
+     57.32099914550781,
+     25.277000427246094,
+     -16.38599967956543
+    ]
+   ],
+   "origin": "Stereo_Flex_Left",
+   "nominal": "热压补强与覆膜",
+   "part": "PI_ROLL_FILM"
+  },
+  {
+   "board": "Wheel_Star_Laminate_Left",
+   "seat": "Wheel_Star_Adhesive_Left",
+   "clearance_mm": 0.07000017166137695,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.07000017166137695,
+   "witness": [
+    [
+     -26.74519322639327,
+     67.46199989318848,
+     -57.26524647429558
+    ],
+    [
+     -26.74519322639327,
+     67.53200006484985,
+     -57.26524647429558
+    ]
+   ],
+   "origin": "Wheel_Star_Adhesive_Left",
+   "nominal": "定子侧贴装，三相各串四线圈汇入星点",
+   "part": "TIM_PAD"
+  },
+  {
+   "board": "Hip_ESC_Substrate_Left",
+   "seat": "Hip_ESC_Bond_Left",
+   "clearance_mm": 0.05900001525878906,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.05900001525878906,
+   "witness": [
+    [
+     16.600000381469727,
+     3.559999942779541,
+     -17.68000030517578
+    ],
+    [
+     16.600000381469727,
+     3.500999927520752,
+     -17.68000030517578
+    ]
+   ],
+   "origin": "Hip_ESC_Bond_Left",
+   "nominal": "背胶定位，铜面朝热沉",
+   "part": "TIM_PAD"
+  },
+  {
+   "board": "Knee_ESC_Substrate_Left",
+   "seat": "Knee_ESC_Bond_Left",
+   "clearance_mm": 0.059001922607421875,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.059001922607421875,
+   "witness": [
+    [
+     -7.850190559987652,
+     8.590999603271484,
+     -2.7423739994871252
+    ],
+    [
+     -7.850190559987652,
+     8.650001525878906,
+     -2.7423739994871257
+    ]
+   ],
+   "origin": "Knee_ESC_Substrate_Left",
+   "nominal": "背胶定位，铜面朝热沉",
+   "part": "TIM_PAD"
+  },
+  {
+   "board": "Wheel_ESC_Substrate_Left",
+   "seat": "Wheel_ESC_Bond_Left",
+   "clearance_mm": 0.05900001525878906,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.05900001525878906,
+   "witness": [
+    [
+     -22.61268288299261,
+     63.97999954223633,
+     -63.67321896455891
+    ],
+    [
+     -22.61268288299261,
+     63.92099952697754,
+     -63.67321896455891
+    ]
+   ],
+   "origin": "Wheel_ESC_Bond_Left",
+   "nominal": "背胶定位，铜面朝热沉",
+   "part": "TIM_PAD"
+  },
+  {
+   "board": "PCB_EyeR_Core",
+   "seat": "Head_EyeR_Mount",
+   "clearance_mm": 0.043003082275390625,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.043003082275390625,
+   "witness": [
+    [
+     49.8849983215332,
+     -21.225494384765625,
+     68.85518646240234
+    ],
+    [
+     49.928001403808594,
+     -21.225494384765618,
+     68.85518646240234
+    ]
+   ],
+   "origin": "Head_EyeR_Mount",
+   "nominal": "外壁贴合，走线避让槽朝下",
+   "part": "PC_ABS_WHITE"
+  },
+  {
+   "board": "PCB_EyeR_Core",
+   "seat": "Head_EyeR_Upper_M16",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     50.672000885009766,
+     -28.744428634643555,
+     91.67017364501953
+    ],
+    [
+     50.71500015258789,
+     -28.744428634643555,
+     91.67017364501953
+    ]
+   ],
+   "origin": "PCB_EyeR_Core",
+   "nominal": "自前向后锁入灯板架",
+   "part": "NI_STEEL"
+  },
+  {
+   "board": "PCB_EyeR_Core",
+   "seat": "Head_EyeR_Lower_M16",
+   "clearance_mm": 0.042999267578125,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.042999267578125,
+   "witness": [
+    [
+     50.672000885009766,
+     -28.744428634643555,
+     63.75017547607422
+    ],
+    [
+     50.71500015258789,
+     -28.744428634643555,
+     63.75017547607422
+    ]
+   ],
+   "origin": "PCB_EyeR_Core",
+   "nominal": "自前向后锁入灯板架",
+   "part": "NI_STEEL"
+  },
+  {
+   "board": "Stereo_Sensor_PCB_Right",
+   "seat": "Stereo_Cell_Right",
+   "clearance_mm": 0.0410003662109375,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.0410003662109375,
+   "witness": [
+    [
+     58.055999755859375,
+     -26.217042922973633,
+     -19.2185001373291
+    ],
+    [
+     58.09700012207031,
+     -26.217042922973633,
+     -19.2185001373291
+    ]
+   ],
+   "origin": "Stereo_Sensor_PCB_Right",
+   "nominal": "四脚胶合，光轴定位",
+   "part": "LCP_SOCKET"
+  },
+  {
+   "board": "Stereo_Sensor_PCB_Right",
+   "seat": "Stereo_Flex_Right",
+   "clearance_mm": 0.0410003662109375,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.0410003662109375,
+   "witness": [
+    [
+     57.279998779296875,
+     -28.14699935913086,
+     -16.38599967956543
+    ],
+    [
+     57.32099914550781,
+     -28.14699935913086,
+     -16.38599967956543
+    ]
+   ],
+   "origin": "Stereo_Flex_Right",
+   "nominal": "热压补强与覆膜",
+   "part": "PI_ROLL_FILM"
+  },
+  {
+   "board": "Wheel_Star_Laminate_Right",
+   "seat": "Wheel_Star_Adhesive_Right",
+   "clearance_mm": 0.07000017166137695,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.07000017166137695,
+   "witness": [
+    [
+     -26.74519322639327,
+     -67.46199989318848,
+     -57.26524647429558
+    ],
+    [
+     -26.74519322639327,
+     -67.53200006484985,
+     -57.26524647429558
+    ]
+   ],
+   "origin": "Wheel_Star_Adhesive_Right",
+   "nominal": "定子侧贴装，三相各串四线圈汇入星点",
+   "part": "TIM_PAD"
+  },
+  {
+   "board": "Hip_ESC_Substrate_Right",
+   "seat": "Hip_ESC_Bond_Right",
+   "clearance_mm": 0.05900001525878906,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.05900001525878906,
+   "witness": [
+    [
+     16.600000381469727,
+     -3.559999942779541,
+     -5.679999828338623
+    ],
+    [
+     16.600000381469727,
+     -3.500999927520752,
+     -5.679999828338623
+    ]
+   ],
+   "origin": "Hip_ESC_Bond_Right",
+   "nominal": "背胶定位，铜面朝热沉",
+   "part": "TIM_PAD"
+  },
+  {
+   "board": "Knee_ESC_Substrate_Right",
+   "seat": "Knee_ESC_Bond_Right",
+   "clearance_mm": 0.059001922607421875,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.059001922607421875,
+   "witness": [
+    [
+     1.9791106698538385,
+     -8.590999603271484,
+     -7.245402181065558
+    ],
+    [
+     1.9791106698538383,
+     -8.650001525878906,
+     -7.245402181065558
+    ]
+   ],
+   "origin": "Knee_ESC_Substrate_Right",
+   "nominal": "背胶定位，铜面朝热沉",
+   "part": "TIM_PAD"
+  },
+  {
+   "board": "Wheel_ESC_Substrate_Right",
+   "seat": "Wheel_ESC_Bond_Right",
+   "clearance_mm": 0.05900001525878906,
+   "method": "triangle BVH",
+   "vertex_bound_mm": 0.05900001525878906,
+   "witness": [
+    [
+     -24.275302784246975,
+     -63.92099952697754,
+     -69.28440918443559
+    ],
+    [
+     -24.275302784246975,
+     -63.97999954223633,
+     -69.28440918443559
+    ]
+   ],
+   "origin": "Wheel_ESC_Substrate_Right",
+   "nominal": "背胶定位，铜面朝热沉",
+   "part": "TIM_PAD"
+  }
+ ],
+ "displaced": 6.0051505602893025,
+ "axis": 2,
+ "shift": [
+  0.0,
+  0.0,
+  24.957000732421875
+ ],
+ "lower_bound": 6.0,
+ "nominal": 0.042999267578125,
+ "scope": "Closest distances from rigid board substrates to referenced support components on native tessellations, including gaps occupied by masks and solder. No proof of preload, pressure or thread engagement."
+}

@@ -1,0 +1,74 @@
+kpoprc_audio_原文
+2026年11月27日 02:02
+
+发言人1   00:00
+The extreme testing shown in this video should not be replicated. 
+
+发言人1   00:04
+I'm also not a professional engineer, just a hobbyist who enjoys taking things apart. So anything I say from this point forward is simply my interpretation of what we're seeing. This particular Benny is an early engineering prototype, and the production version will include further design optimizations. Please do not disassemble Benny yourself. His internal components are delicate and opening him can cause permanent damage. 
+
+发言人1   00:35
+Let's get to the video. This is Benny, and today we're going a full Frankenstein, we're tearing him apart to discover what brings this little monster to life. You've probably seen this little robot all over social media, it follows people and pets shoot stabilized 4K video runs almost 18 mph, jumps, flips, and gets back up when it crashes. And somehow it manages to be pretty dang cute while doing all of it. There are already some pretty amazing videos showing what Benny can do, but I want to know how it does it because this is much more than a camera bolted to a toy chassis. So we're going to push it, crash it, and then tear into it to see exactly what Mondo Robotics put inside. Don't look at me like that. We're still gonna tear you apart if you want a Benny of your own. 
+
+发言人1   01:30
+The Kickstarter is live right now, there's a link below where you can back the project and claim one of the early bird reward tiers before they sell out. 
+
+发言人1   01:40
+Hey Benny, oh you're excited? Oh hey now, so what is Benny is an on road off-road camera platform with a surprising amount of personality, it stabilized camera shoots up to 4K and it's onboard tracking letsgo follow a person or pet from behind, lead from the front, move alongside them or orbit while they're walking. It can avoid obstacles, jump over them and like basically pick itself up when it crashes. You can also drive it manually through the app or the wrist controller. My unit came with standard tires and offroad wheels, snap on body protectors and mounts that replace its ears, so you can put an action camera on its head, Bondo advertises 90 minutes for each swappable battery, and with its animated eyes and gestures, this little guy feels less like a camera and more like a little character. You're so freaking cute, I wonder what your insides look like. 
+
+发言人1   02:47
+Before Benny went under the knife, I took him outside to try his tracking modes, object avoidance, and all the things he's actually designed to do and even took him through some pretty extremely rip terrain. He kept following, he kept filming, he kept doing everything in his power to stay upright. 
+
+发言人1   03:06
+But this is an RC channel, so eventually we stopped treating Benny like a camera robot and started treating it more like a stunt bot. 
+
+发言人1   03:19
+We drove it with the controller, made it jump, launched it over a crawler, and watched it perform increasingly desperate acts of self preservation. 
+
+发言人1   03:31
+We crashed it into curbs at full speed. 
+
+发言人1   03:36
+We sent it tumbling downstairs. We took it into the forest, where it bounced off of rocks, flipped over, and continued tracking me while fighting its way back onto its wheels. 
+
+发言人1   03:52
+At one point, we even shattered the body protectors, but that's exactly what they're there for. The protectors took the damage. Benny kept moving, and every time we thought it might finally surrender, it stood itself back up and came back for more. 
+
+发言人1   04:12
+Ouch, oh my god. This thing takes a massive beating. And remember, this is a free production robot. I genuinely tried to find its breaking point and I couldn't. After all the crashes, jumps, rocks, stares, and completely unnecessary abuse, Benny still works. He's cute, he's stubborn, and apparently he's nearly indestructible. 
+
+发言人1   04:43
+And this is what nearly indestructible looks like after we gave him hell, Benny is back on the bench, covered in scratches, scuffs, and grass stains. His protective covers didn't survive, but those are replaceable, and Mondo provides the Stl files so you can print another set in PLA ABS or whatever, every material and color you want. Everything underneath them is working. He still drives, balances, tracks, and jumps exactly as he did before. 
+
+发言人1   05:22
+For a pre-reproductive robot that just survived, curbs, stairs, rocks, and repeated attempts to launch him through the air, that's seriously impressive. Most people would print him some new armor and call it a day, but I want to know why he survived. 
+
+发言人1   05:40
+Dim the lights, cue the lighting, prepare the operating table. Benny is going under the knife. 
+
+发言人1   05:52
+Okay, so I'm going to start by unscrewing just these four. We're going to try to get the bottom plate off. Okay, this kind of just popped open, which is good. I, it's a little freaky to be honest. 
+
+发言人1   06:04
+Benny's shell removed, we can finally see how tightly everything is packaged. It's really interesting to see it without the cover, All right, so interesting. So this is what's in here. It looks like this is the main power board here, which has the battery contacts in it, as well as all of the power rails. Those rails distribute power to the wheel motors and the two actuators inside each leg. These are probably what power these really high powered actuators, these spring loaded actuators, there is 2 per leg, I believe, at least the strongest one being, I guess, the knee. We'll call this the knee also copper shielding and thermal material around some of the major components to help manage heat. These like flex cables have been just hot glued so that you can't, so I guess they don't pop out when you're flipping these things around like this thing build quite rigidly. 
+
+发言人1   07:04
+You know, I sacrifice this robot so you guys could see what's inside. So you better give a thumbs up and subscribe to k-pop RC. We pretty much make a living off of doing dumb things and with Benny officially sacrifice to the robot gods, there was no reason to stop and underneath the power board, I finally found what I came here to see. 
+
+发言人1   07:24
+Oh, interesting. Oh my God, crazy. So that's the tension on the, oh, there's belts, no way there's belts. Okay, hold on, you can't see this, this mechanism is where Benny's design becomes genuinely brilliant. 
+
+发言人1   07:42
+If you look in here, you can see there's giant motors in the back there, that run a belt, it's like belt driven, Wow, that's so interesting. Each hip is driven by a brushless motor through a tooth belt. Wow, that's really cool. That belt tates the section of the leg mechanism with the entire pivot supported inside a massive bearing. This inner motor here is what gives the power to the knee, a second brushless motor sits concentrically inside the belt driven cog and controls the knee through a reduction mechanism and a spring loaded linkage. There's also a spring in here, loaded spring. So it does have sort of this like active suspension. It packages two powerful joints into an incredibly small space while the spring stores and releases the energy Benny needs to jump, flip and perform all of those explosive moves. 
+
+发言人1   08:40
+This part here is made of metal. This whole thigh is also super, super thick plastic. The legs explain how Benny moves, Coordinating that movement with his cameras and sensors is the job of the main board where everything comes together. Then we've got, you know, I don't know if I'm going to open it up anymore, it's just a camera and then there's theres another brushless motor you can see in there that deals with the head and then a bunch of Leds for the eyes and that's it. And there's a speaker as well. You can see the speaker there, the brushless motors give Benny the power and precise control to move the springs, store energy and soften the impact when he lands and the rigid castings with metal femurs keep the entire structure from twisting or breaking. This is the engineering that makes Benny so acrobatic and damn near indestructible. 
+
+发言人1   09:35
+So is Benny worth it? Absolutely, he's already a seriously capable camera robot and an incredibly fun little companion for the price. I think this is a remarkable step forward in personal robotics, and the exciting part is that Benny is already this good before release. The hardware is fantastic, the software already works incredibly well, and future updates can continue adding new features and behaviors over time. 
+
+发言人1   10:06
+If you want your own Benny, you can support the Kickstarter linked below, just don't let me take him apart. 
+
+发言人1   10:17
+Kpop out. 

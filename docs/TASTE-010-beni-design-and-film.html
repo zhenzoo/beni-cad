@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beni 造型与运镜 · TASTE-010</title>
+<script type="application/json" id="document-metadata">
+{
+  "doc_type": "TASTE",
+  "doc_id": "TASTE-010",
+  "title": "Beni 造型与运镜",
+  "status": "active",
+  "url": "",
+  "purpose": "把实物细节、影像节奏和用户已确认的审美判断保留在同一入口。",
+  "owns": [
+    "Beni 外观与材质",
+    "摄影、声音与读数呈现"
+  ],
+  "does_not_own": [
+    "物理求解步骤",
+    "工厂物料与实机指标"
+  ],
+  "read_when": [
+    "新建 Beni 模型、做演示片或复核影片时"
+  ],
+  "last_reviewed": "2026-12-17"
+}
+</script>
+<link rel="stylesheet" href="assets/engineering/guide.css">
+<script src="assets/engineering/shots.js" defer></script>
+</head>
+<body id="top">
+<nav aria-label="仓库入口">
+<a class="brand" href="../web/index.html"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><span>Beni</span></a>
+<div><a href="ARCH-010-beni-engineering-map.html">能力地图</a><a href="SOP-010-beni-engineering-replay.html">操作规程</a><a href="TASTE-010-beni-design-and-film.html" aria-current="page">造型与运镜</a><a href="RESEARCH-010-beni-engineering-loops.md">七张复盘卡</a></div>
+</nav>
+<main>
+<header class="hero">
+<article>
+<div class="eyebrow">TASTE 010　/　DESIGN &amp; FILM</div>
+<h1>Beni 造型与运镜</h1>
+<p class="lead">观众跟着哪一个零件，才会看懂下一步？</p>
+<p>先让人认出 Beni。镜头靠近时保留一个熟悉的结构。盖板掀开，里面的带轮开始工作。再把盖板装回，让人知道这股力最终推着哪只轮子走。</p>
+<div class="flex"><a href="#reference">看原片</a><a href="#product">看实物</a><a href="#proof">看工程反馈</a></div>
+</article>
+<figure><a href="assets/beni-evidence/studio-cmf.jpg"><img src="assets/beni-evidence/studio-cmf.jpg" alt="早期 Blender 渲染的白色机身、橙色装饰、深色越野轮与棚景"></a><figcaption>主人选定的材质和棚拍参考。零件身份按最新模型核对。</figcaption></figure>
+</header>
+<section id="reference">
+<div class="eyebrow">REFERENCE　/　MODULES</div>
+<h2>回到原片看转场</h2>
+<div class="switch" aria-label="原片片段">
+<button data-clip="03-battery" data-second="0" data-caption="看完整的机器轮廓。电池保持实体，其他部位保留颜色和外缘。" aria-pressed="true">03 · 留白与整机</button>
+<button data-clip="03-battery" data-second="5" data-caption="先交代卡扣的让位方向，再沿接口开合。壳体逐渐淡去，电芯和保护板仍在装配位置。" aria-pressed="false">03 · 两侧卡扣</button>
+<button data-clip="04-body" data-second="3" data-caption="沿同一台机器从双目绕至后仓。先看到侧扣，再让电池退出。" aria-pressed="false">04 · 从正面到背面</button>
+<button data-clip="05-boards" data-second="29" data-caption="从板级全景进入 X5，沿板面移到 LPDDR4。保留相邻封装或板边作为参照。" aria-pressed="false">05 · 芯片之间</button>
+<button data-clip="06-head" data-second="31" data-caption="并列正向取景和感光面倒像。只有感光面内的成像倒置。" aria-pressed="false">06 · 成像方向</button>
+<button data-clip="06-head" data-second="53" data-caption="先看拾音孔，淡化壳体再看阻尼网、腔道与器件。回到外部时重新实体化。" aria-pressed="false">06 · 从声孔进去</button>
+<button data-clip="07-motion" data-second="4.8" data-caption="先以真实时间腾空，再在最高点展开尺寸线。原片 25.8 A 是当时的工况，同条件回算见下方工程反馈。" aria-pressed="false">07 · 起跳与定格</button>
+<button data-clip="07-motion" data-second="28.5" data-caption="贴着草地看轮轴和重心的高低变化。曲线与车体位置同步，再接路沿、触墙和复位。" aria-pressed="false">07 · 重心与路面</button>
+</div>
+<figure class="panel">
+<video style="display:block;width:100%;aspect-ratio:16/9" controls playsinline muted preload="metadata" id="shot" src="../deliveries/modules/03-battery.mp4" aria-label="原模组影片"></video>
+<figcaption><span id="caption" aria-live="polite">看完整的机器轮廓。电池保持实体，其他部位保留颜色和外缘。</span>　<a href="../deliveries/modules/03-battery.mp4#t=0" id="direct">打开对应原片</a></figcaption>
+</figure>
+<p class="fine">点击片段才开始播放。可用播放器恢复原声。机位、时长和画面证据见<a href="../web/assets/models/checks/film_program.json">原片记录</a>。</p>
+</section>
+<section id="product">
+<div class="eyebrow">INDUSTRIAL DESIGN　/　EVIDENCE</div>
+<h2>先画准完整的外形，再决定哪里要打开</h2>
+<div class="grid">
+<article><figure><a href="assets/beni-evidence/profile.jpg"><img style="width:100%;height:250px;object-fit:contain;background:white" src="assets/beni-evidence/profile.jpg" alt="腿不再像一只方盒"></a><figcaption>侧影 · 髋、膝与轮轴的相对位置</figcaption></figure><h4>腿不再像一只方盒</h4><p>看髋端圆罩、膝帽与小腿的比例。沿两张照片标出拐点，用另一段轴距核尺，保留接合面的连续性。</p></article>
+<article><figure><a href="assets/beni-evidence/battery-back.jpg"><img style="width:100%;height:250px;object-fit:contain;background:white" src="assets/beni-evidence/battery-back.jpg" alt="每条缝都有用途"></a><figcaption>电池背面 · 灯窗以外的锁止与取电面</figcaption></figure><h4>每条缝都有用途</h4><p>以真机的圆角、灯窗、按键、侧扣和端部触点定边界。维修口和固定件藏在合理的结合面里。</p></article>
+<article><figure><a href="assets/beni-evidence/wheel-bay.jpg"><img style="width:100%;height:250px;object-fit:contain;background:white" src="assets/beni-evidence/wheel-bay.jpg" alt="先理解怎么拆"></a><figcaption>轮组拆装 · 两侧轮与机身的装配方向</figcaption></figure><h4>先理解怎么拆</h4><p>看轮面可捏持的斜向结构、锁止位置与拔出方向。不能把槽画成承重辐条，装回时还要核错位和干涉。</p></article>
+</div>
+<div class="stack"><h3>产品识别</h3><div>
+<p>中文名称用<strong>多地形跟拍轮式机器人</strong>。保留橙色双耳、正面双目、主摄、头部开口和机身的干净轮廓。后部开孔与 microSD 独立盖要分开核图。顶部另装的相机或灯只在展示配件时出现。</p>
+<p>先看正、侧、后、底、内侧，再定分缝、螺钉和卡扣。缩窄大腿后重新检查内部滚轮、带、轴承、弹簧、驱动板和线束的装配余量。外形改对了，内部顶住壳体，仍要退回修改。</p>
+</div></div>
+<div class="stack"><h3>内部堆叠</h3><div><p>看实拍、封装手册和安装方向，再画焊盘、走线、过孔、元件高度、连接器、焊锡与固定层。器件排列要能解释供电、信号、散热或维修。单靠连通图推不出实物布局。</p>
+<p>电池按卡扣和触点退出。电芯、保护板、绝缘与固定关系一起保留。需要看板卡时先令壳体半透。新做胶层、密封、灌封或防护结构时要注明证据等级，不凭外观承诺防火、防水或寿命。</p></div></div>
+</section>
+<section id="light">
+<div class="eyebrow">SURFACES　/　STUDIO</div><h2>让材料在转动中显出区别</h2>
+<div class="pair">
+<article><h3>颜色、材质与表面处理</h3><p>壳体用珍珠白工程塑料的粗晒纹和柔和高光。橙色耳部、标识与深炭色橡胶胎纹保持可辨。铝件用喷砂阳极质感，铜绕组、黄铜嵌件、紧固件和多层镀膜玻璃各自响应光源。</p><p>板卡保留阻焊、铜层、丝印和器件倒角。黑色封装与底板之间要有能看见的厚度、接触暗部和轮廓光。</p></article>
+<article><h3>棚景和主镜头</h3><p>用无遮挡的深石板灰背景、微反光地面和柔光箱。按主光、冷轮廓光、补光与顶光安排层次。先以 58 mm 机位和原棚拍色彩为参照，再为微距调焦。轮胎接地，阴影不能与轮底分家。</p><p>用近景核粗糙度、倒角和遮挡，退到整机核轮廓。浅色件不能过曝，深色件不能糊成一块。主角靠材质和照明区分，辅助高亮只提示正在分析的位置。</p></article>
+</div>
+</section>
+<section id="camera">
+<div class="eyebrow">DIRECTION　/　CONTINUITY</div><h2>每次换焦点，先交代去向</h2>
+<ol class="routing">
+<li><b>首帧能做封面</b><div>左上用<a href="../blender/fonts/mondo-robotics.svg">官方图形和英文标识</a>、妙动科技、Beni 和集号。整机入画，分析部位保持实体，其余按约 60% 透明度起调。右侧机器与左栏间距参考 03 的 281 px 缩到 140 px。标题长短或模型宽度变化后重新量首帧。后续平滑收回位移。</div></li>
+<li><b>说明贴着对象</b><div>标题先英文再中文，参数另行。沿用原片衬线英文、中文无衬线和等宽读数。中英文同等清晰，细引线跟到真实端点。尺寸用带基准的标注，保留单位。封面直接给关键图和结论，删去装饰性比喻。</div></li>
+<li><b>从外部进入</b><div>先让镜头靠近卡扣、接缝或声孔。按真实顺序松开、移出、淡化。壳体仍挡住中心时让它彻底隐去，别让镜头硬穿。拆开后留出能看清位置的一拍，约半秒只适合简单动作，重要参数要留够阅读时间。</div></li>
+<li><b>跨位置移动</b><div>近邻器件沿板面移焦，保留共同边缘。跨模组先退出局部、恢复壳体，让两个位置同框，再进新位置。镜头位置、朝向、焦距、速度和加速度都要连续。不要匀速乱转或硬切到一块陌生的黑色芯片。</div></li>
+<li><b>让结构传递动力</b><div>让轴带动轮、带齿啮合、连杆跟随销孔、弹簧储能和回弹。力的方向通过真实机械运动说明。引线只定位，不拿彩色光点代替传动。光路和声波按不同物理含义单独表达。</div></li>
+<li><b>看清动作的重量</b><div>先以正常速度加速、起跳，到顶点再停住环绕。标注轮底离地和重心升高各自的基准。换越野轮后连续越过草地、泥沙、直线起伏草坪，接着冲上路沿、前行触墙、倒地和复位。动作之间不插独立倒车段。</div></li>
+<li><b>听见正在发生的事</b><div>底乐克制。螺钉、卡扣、马达、脚步和落地跟随动作。进入收音段前先压低音乐，说明处理前后条件，模拟信号和实录分开标明。</div></li>
+</ol>
+</section>
+<section id="proof">
+<div class="eyebrow">ENGINEERING STORY　/　REVIEW</div><h2>一集只追一个能被推翻的问题</h2>
+<div class="stack"><h3>输入到决策</h3><div><p>用实拍交代拆机依据。前后对比用实际三维模型、相同投影和相同尺度。展示运行过的 Python 函数、变化的参数和模型响应。重放算例要能回到代码和记录，不能捏造界面点击。</p><p>总片先认清八个模组，再区分机械传递路径和纠偏回路。分集以 A01 起，首尾统一。合片把重复封面和片尾收掉，连续地回到整机。</p></div></div>
+<div class="stack"><h3>局部分析</h3><div><p>热图只覆盖承载零件，并列同位置曲线、坐标和单位。颜色标清高低与范围。显示一次明确的失败，再让改动和复验在同一视角发生。半齿是本次主动注入的反例，不能写成历史实物故障。</p><p>例如原 07 的 25 cm 起跳是旧参数下的 25.8 A。同一电气条件下重算为 29.84 A。说明变化的是工况，不能把两种读数相减当改进幅度。20 cm 仿真对照为 13.38 A。</p></div></div>
+<div class="stack"><h3>最后一遍</h3><div><p>关掉文字先看能否指认上一件零件，再暂停读首帧、最密的曲线和最小的参数。检查遮挡、位移、加速突变、音画同步、回位和成片解码。与参考片不同但更易懂时，以物理关系和观众能否跟上为准。</p><p>来源、推演、试算和实测各有标记。配套图按原始依据与重建结果两列对照。新图另存，旧图保留。</p></div></div>
+<div class="stack" id="posts"><h3>发布标题与正文</h3><div>
+<p><strong>Beni 头部主摄+麦克风+云台 逆向拆解</strong></p>
+<p>两侧是眼灯，主摄在正中间</p>
+<p>- 主摄｜1/1.3 英寸 CMOS，5000 万像素，155° 视场，f/2.8</p>
+<p>- 云台｜水平转动范围 ±270°</p>
+<p>标题点明片里的部件，开头一句交代位置或功能。每条用短横线加空格，写「部件｜组成或用途」。装配片按拆装顺序写，整机拆解按模块写，动作片按镜头顺序写。省去情绪开场、设问和话题标签。</p>
+<p>数字只用原厂资料、实拍或固件能确认的产品规格。看不清的内部走线只作示意。建模假设、仿真读数、装配间隙、优化对比和检查次数留在工程记录里。中英文各自成篇，逐条对应。参照<a href="../deliveries/modules/publication.json">十组双语发布稿</a>。</p>
+</div></div>
+</section>
+</main>
+<footer><span>TASTE-010　·　Beni 4K　/　多地形跟拍轮式机器人</span><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,1703 @@
+{
+ "triangles": {
+  "common": 12154612,
+  "standard": 1622920,
+  "offroad": 957972
+ },
+ "assignments": {
+  "PA6_GF30": 14,
+  "BLACK_ALU": 25,
+  "STAINLESS": 24,
+  "SILICON_STEEL": 7,
+  "WINDING": 18,
+  "STEEL_BEARING": 36,
+  "STAMP_CAGE": 31,
+  "CU_ED": 164,
+  "PCB_GLASS": 33,
+  "CU_VIA": 27,
+  "SOLDER_GREEN": 33,
+  "SAC305": 99,
+  "ENIG": 43,
+  "TIN_PLATE": 114,
+  "IC_PACKAGE": 105,
+  "FERRITE_MN": 27,
+  "SMD_MLCC": 211,
+  "METAL_FILM": 147,
+  "TIM_PAD": 11,
+  "ALU_6061": 29,
+  "CU_WIRE": 110,
+  "JACKET_GRAY": 9,
+  "JACKET_INK": 33,
+  "JACKET_PEARL": 20,
+  "CU_TAB": 20,
+  "GROUND_SHAFT": 27,
+  "MAGNET_N52": 9,
+  "STEEL_SPACER": 18,
+  "GEAR_STEEL": 14,
+  "BALL_STEEL": 18,
+  "TIMING_BELT": 4,
+  "PA6_NATURAL": 37,
+  "GROMMET": 26,
+  "SPRING_CLIP": 13,
+  "PC_ABS_WHITE": 67,
+  "BLACK_OXIDE": 34,
+  "BRASS": 17,
+  "FPC_POLYIMIDE": 29,
+  "CU_RA": 27,
+  "JACKET_TEAL": 14,
+  "JACKET_RED": 21,
+  "PI_ROLL_FILM": 31,
+  "PSA": 29,
+  "BOND_FILM": 18,
+  "BUSH_BRONZE": 15,
+  "BEARING_LIP": 8,
+  "SPRING_WIRE": 6,
+  "RUBBER_TIRE": 10,
+  "INNER_TUBE": 4,
+  "INDEX_INK": 6,
+  "FLUX_RETURN": 7,
+  "PC_ABS_ORANGE": 5,
+  "BOARD_INK": 6,
+  "CONTACT_AU": 53,
+  "SILICONE_SEAL": 15,
+  "PC_ABS_CHARCOAL": 8,
+  "STEEL_PRESS": 2,
+  "LCP_SOCKET": 29,
+  "SOLDER_BLACK": 11,
+  "ZIF_CAM": 17,
+  "CAP_FILM": 2,
+  "AL_CAN": 2,
+  "POTTING_GEL": 8,
+  "INSULATION_CLOTH": 1,
+  "COVER_GLASS": 4,
+  "FRIT": 2,
+  "IR_CUT": 3,
+  "OPTICAL_GLASS": 17,
+  "OPTIC_STOP": 6,
+  "SILICON_DIE": 6,
+  "CFA": 3,
+  "CONN_IVORY": 15,
+  "ACF": 4,
+  "EYE_CHIP": 2,
+  "LED_CAP": 2,
+  "MIC_CAN": 3,
+  "CHIP_CARRIER": 11,
+  "MEMS_FRAME": 3,
+  "MEMS_FILM": 3,
+  "RF_BRASS": 12,
+  "NI_SCREW": 11,
+  "CU_THERMAL": 2,
+  "SHIELD_CAN": 1,
+  "COPPER_COIL": 2,
+  "RF_ANTENNA": 2,
+  "COAX": 2,
+  "VENT_MESH": 4,
+  "FLASH_CARD": 1,
+  "MICRO_PU": 9,
+  "LED_EYE_EMISSIVE": 2,
+  "LCP_BLACK": 13,
+  "POLISHED_RING": 1,
+  "EPTFE": 4,
+  "ACOUSTIC_MESH": 3,
+  "PREPREG": 3,
+  "PPA_FRAME": 1,
+  "PEEK_CONE": 1,
+  "AL_DOME": 1,
+  "NI_HARDWARE": 4,
+  "MICA_PAPER": 3,
+  "SOC_LIGHT": 1,
+  "LABEL": 1,
+  "SAFETY_FUSE": 1,
+  "THERMISTOR": 5,
+  "SMD_EMITTER": 4,
+  "LED_CUP": 4,
+  "CELL_PP": 17,
+  "NICKEL_STRIP": 5,
+  "NI_STEEL": 20,
+  "LIION_CELL": 4,
+  "AL_CURRENT": 4,
+  "PET_SKIN": 4,
+  "INSULATOR_GREEN": 4
+ },
+ "shaders": {
+  "PA6_GF30_dfded8_395_1450": {
+   "finish": "PA6_GF30",
+   "images": []
+  },
+  "BLACK_ALU_343539_290_710": {
+   "finish": "BLACK_ALU",
+   "images": []
+  },
+  "STAINLESS_c4c8cb_239_440": {
+   "finish": "STAINLESS",
+   "images": []
+  },
+  "SILICON_STEEL_666c71_265_350": {
+   "finish": "SILICON_STEEL",
+   "images": []
+  },
+  "WINDING_e18248_225_0": {
+   "finish": "WINDING",
+   "images": []
+  },
+  "STEEL_BEARING_c2c6ca_193_380": {
+   "finish": "STEEL_BEARING",
+   "images": []
+  },
+  "STAMP_CAGE_95989a_320_440": {
+   "finish": "STAMP_CAGE",
+   "images": []
+  },
+  "CU_ED_be6839_314_420": {
+   "finish": "CU_ED",
+   "images": []
+  },
+  "PCB_GLASS_a29e61_511_420": {
+   "finish": "PCB_GLASS",
+   "images": []
+  },
+  "CU_VIA_b36539_310_440": {
+   "finish": "CU_VIA",
+   "images": []
+  },
+  "Hip_ESC_Mask_Left   /   L1": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Hip_ESC_Mask_Left_F.png"
+   ]
+  },
+  "Hip_ESC_Mask_Left   /   L6": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Hip_ESC_Mask_Left_B.png"
+   ]
+  },
+  "SAC305_a9afb2_294_420": {
+   "finish": "SAC305",
+   "images": []
+  },
+  "ENIG_dca451_291_420": {
+   "finish": "ENIG",
+   "images": []
+  },
+  "TIN_PLATE_b7b9b9_261_420": {
+   "finish": "TIN_PLATE",
+   "images": []
+  },
+  "Hip_ESC_U1_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U1.png"
+   ]
+  },
+  "Hip_ESC_U2_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U2.png"
+   ]
+  },
+  "Hip_ESC_U3_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U3.png"
+   ]
+  },
+  "Hip_ESC_Coil_L1_Left   /   Etch": {
+   "finish": "FERRITE_MN",
+   "images": [
+    "esc_L1.png"
+   ]
+  },
+  "SMD_MLCC_b5996c_314_420": {
+   "finish": "SMD_MLCC",
+   "images": []
+  },
+  "METAL_FILM_242326_539_420": {
+   "finish": "METAL_FILM",
+   "images": []
+  },
+  "TIM_PAD_627683_577_420": {
+   "finish": "TIM_PAD",
+   "images": []
+  },
+  "ALU_6061_b8bec3_313_860": {
+   "finish": "ALU_6061",
+   "images": []
+  },
+  "CU_WIRE_c97c47_220_440": {
+   "finish": "CU_WIRE",
+   "images": []
+  },
+  "JACKET_GRAY_646978_404_620": {
+   "finish": "JACKET_GRAY",
+   "images": []
+  },
+  "JACKET_INK_151820_404_620": {
+   "finish": "JACKET_INK",
+   "images": []
+  },
+  "JACKET_PEARL_dedacf_404_620": {
+   "finish": "JACKET_PEARL",
+   "images": []
+  },
+  "Hip_ESC_Mask_Right   /   L1": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Hip_ESC_Mask_Right_F.png"
+   ]
+  },
+  "Hip_ESC_Mask_Right   /   L6": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Hip_ESC_Mask_Right_B.png"
+   ]
+  },
+  "Hip_ESC_U1_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U1.png"
+   ]
+  },
+  "Hip_ESC_U2_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U2.png"
+   ]
+  },
+  "Hip_ESC_U3_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U3.png"
+   ]
+  },
+  "Hip_ESC_Coil_L1_Right   /   Etch": {
+   "finish": "FERRITE_MN",
+   "images": [
+    "esc_L1.png"
+   ]
+  },
+  "Hip_ESC_Q1_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q2_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q3_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q4_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q5_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q6_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "IC_PACKAGE_282a2b_604_610": {
+   "finish": "IC_PACKAGE",
+   "images": []
+  },
+  "Hip_ESC_Q1_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q2_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q3_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q4_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q5_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Hip_ESC_Q6_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "CU_TAB_c17b50_237_440": {
+   "finish": "CU_TAB",
+   "images": []
+  },
+  "GROUND_SHAFT_979b9e_250_440": {
+   "finish": "GROUND_SHAFT",
+   "images": []
+  },
+  "BLACK_ALU_292a2d_234_650": {
+   "finish": "BLACK_ALU",
+   "images": []
+  },
+  "MAGNET_N52_aaaeb1_220_350": {
+   "finish": "MAGNET_N52",
+   "images": []
+  },
+  "STEEL_SPACER_a0a5ab_274_440": {
+   "finish": "STEEL_SPACER",
+   "images": []
+  },
+  "GEAR_STEEL_979a9f_298_440": {
+   "finish": "GEAR_STEEL",
+   "images": []
+  },
+  "BALL_STEEL_c3c8ce_137_440": {
+   "finish": "BALL_STEEL",
+   "images": []
+  },
+  "TIMING_BELT_242527_595_900": {
+   "finish": "TIMING_BELT",
+   "images": []
+  },
+  "PA6_NATURAL_e6e5df_352_1180": {
+   "finish": "PA6_NATURAL",
+   "images": []
+  },
+  "GROMMET_1d1e20_620_1500": {
+   "finish": "GROMMET",
+   "images": []
+  },
+  "SPRING_CLIP_393b40_397_440": {
+   "finish": "SPRING_CLIP",
+   "images": []
+  },
+  "ALU_6061_b8bec3_313_980": {
+   "finish": "ALU_6061",
+   "images": []
+  },
+  "PC_ABS_WHITE_e8e8e7_343_2270": {
+   "finish": "PC_ABS_WHITE",
+   "images": []
+  },
+  "BLACK_OXIDE_28292d_305_580": {
+   "finish": "BLACK_OXIDE",
+   "images": []
+  },
+  "BRASS_d5a968_236_380": {
+   "finish": "BRASS",
+   "images": []
+  },
+  "Knee_ESC_U1_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U1.png"
+   ]
+  },
+  "Knee_ESC_U2_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U2.png"
+   ]
+  },
+  "Knee_ESC_U3_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U3.png"
+   ]
+  },
+  "Knee_ESC_Coil_L1_Left   /   Etch": {
+   "finish": "FERRITE_MN",
+   "images": [
+    "esc_L1.png"
+   ]
+  },
+  "Knee_ESC_Mask_Left   /   L1": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Knee_ESC_Mask_Left_F.png"
+   ]
+  },
+  "Knee_ESC_Mask_Left   /   L6": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Knee_ESC_Mask_Left_B.png"
+   ]
+  },
+  "FPC_POLYIMIDE_b56a23_341_440": {
+   "finish": "FPC_POLYIMIDE",
+   "images": []
+  },
+  "CU_RA_c27947_271_440": {
+   "finish": "CU_RA",
+   "images": []
+  },
+  "JACKET_TEAL_436d78_404_620": {
+   "finish": "JACKET_TEAL",
+   "images": []
+  },
+  "JACKET_RED_b53528_404_620": {
+   "finish": "JACKET_RED",
+   "images": []
+  },
+  "PI_ROLL_FILM_693410_376_720": {
+   "finish": "PI_ROLL_FILM",
+   "images": []
+  },
+  "PSA_82776a_430_440": {
+   "finish": "PSA",
+   "images": []
+  },
+  "Knee_ESC_Q1_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q2_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q3_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q4_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q5_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q6_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "BOND_FILM_a97a57_389_910": {
+   "finish": "BOND_FILM",
+   "images": []
+  },
+  "BUSH_BRONZE_b08b58_284_440": {
+   "finish": "BUSH_BRONZE",
+   "images": []
+  },
+  "BEARING_LIP_202224_453_440": {
+   "finish": "BEARING_LIP",
+   "images": []
+  },
+  "SPRING_WIRE_717478_216_280": {
+   "finish": "SPRING_WIRE",
+   "images": []
+  },
+  "ALU_6061_b8bec3_313_760": {
+   "finish": "ALU_6061",
+   "images": []
+  },
+  "Wheel_ESC_Mask_Left   /   L1": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Wheel_ESC_Mask_Left_F.png"
+   ]
+  },
+  "Wheel_ESC_Mask_Left   /   L6": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Wheel_ESC_Mask_Left_B.png"
+   ]
+  },
+  "Wheel_ESC_U1_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U1.png"
+   ]
+  },
+  "Wheel_ESC_U2_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U2.png"
+   ]
+  },
+  "Wheel_ESC_U3_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U3.png"
+   ]
+  },
+  "Wheel_ESC_Coil_L1_Left   /   Etch": {
+   "finish": "FERRITE_MN",
+   "images": [
+    "esc_L1.png"
+   ]
+  },
+  "Wheel_Star_Coat_Left   /   L1": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Wheel_Star_Coat_Left_F.png"
+   ]
+  },
+  "Wheel_Star_Coat_Left   /   L6": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Wheel_Star_Coat_Left_B.png"
+   ]
+  },
+  "Wheel_ESC_Q1_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q2_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q3_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q4_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q5_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q6_Left   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "RUBBER_TIRE_26262a_543_1680": {
+   "finish": "RUBBER_TIRE",
+   "images": []
+  },
+  "INNER_TUBE_333437_666_440": {
+   "finish": "INNER_TUBE",
+   "images": []
+  },
+  "RUBBER_TIRE_232428_602_2160": {
+   "finish": "RUBBER_TIRE",
+   "images": []
+  },
+  "PC_ABS_WHITE_e8e8e7_339_1560": {
+   "finish": "PC_ABS_WHITE",
+   "images": []
+  },
+  "INDEX_INK_da3324_364_360": {
+   "finish": "INDEX_INK",
+   "images": []
+  },
+  "RUBBER_TIRE_2b2c30_467_1410": {
+   "finish": "RUBBER_TIRE",
+   "images": []
+  },
+  "BLACK_OXIDE_29292c_302_510": {
+   "finish": "BLACK_OXIDE",
+   "images": []
+  },
+  "ALU_6061_a4a8ad_313_650": {
+   "finish": "ALU_6061",
+   "images": []
+  },
+  "FLUX_RETURN_585c61_290_440": {
+   "finish": "FLUX_RETURN",
+   "images": []
+  },
+  "Knee_ESC_U1_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U1.png"
+   ]
+  },
+  "Knee_ESC_U2_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U2.png"
+   ]
+  },
+  "Knee_ESC_U3_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U3.png"
+   ]
+  },
+  "Knee_ESC_Coil_L1_Right   /   Etch": {
+   "finish": "FERRITE_MN",
+   "images": [
+    "esc_L1.png"
+   ]
+  },
+  "Knee_ESC_Mask_Right   /   L1": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Knee_ESC_Mask_Right_F.png"
+   ]
+  },
+  "Knee_ESC_Mask_Right   /   L6": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Knee_ESC_Mask_Right_B.png"
+   ]
+  },
+  "Knee_ESC_Q1_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q2_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q3_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q4_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q5_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Knee_ESC_Q6_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Mask_Right   /   L1": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Wheel_ESC_Mask_Right_F.png"
+   ]
+  },
+  "Wheel_ESC_Mask_Right   /   L6": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Wheel_ESC_Mask_Right_B.png"
+   ]
+  },
+  "Wheel_ESC_U1_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U1.png"
+   ]
+  },
+  "Wheel_ESC_U2_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U2.png"
+   ]
+  },
+  "Wheel_ESC_U3_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_U3.png"
+   ]
+  },
+  "Wheel_ESC_Coil_L1_Right   /   Etch": {
+   "finish": "FERRITE_MN",
+   "images": [
+    "esc_L1.png"
+   ]
+  },
+  "Wheel_Star_Coat_Right   /   L1": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Wheel_Star_Coat_Right_F.png"
+   ]
+  },
+  "Wheel_Star_Coat_Right   /   L6": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Wheel_Star_Coat_Right_B.png"
+   ]
+  },
+  "Wheel_ESC_Q1_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q2_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q3_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q4_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q5_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "Wheel_ESC_Q6_Right   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "esc_Q1.png"
+   ]
+  },
+  "PC_ABS_ORANGE_ff591e_303_1280": {
+   "finish": "PC_ABS_ORANGE",
+   "images": []
+  },
+  "BOARD_INK_edeada_485_1200": {
+   "finish": "BOARD_INK",
+   "images": []
+  },
+  "CONTACT_AU_ebc062_196_440": {
+   "finish": "CONTACT_AU",
+   "images": []
+  },
+  "SILICONE_SEAL_25272b_465_780": {
+   "finish": "SILICONE_SEAL",
+   "images": []
+  },
+  "BLACK_OXIDE_29292c_302_510.001": {
+   "finish": "BLACK_OXIDE",
+   "images": []
+  },
+  "BLACK_OXIDE_29292c_302_510.002": {
+   "finish": "BLACK_OXIDE",
+   "images": []
+  },
+  "BLACK_OXIDE_29292c_302_510.003": {
+   "finish": "BLACK_OXIDE",
+   "images": []
+  },
+  "PC_ABS_CHARCOAL_2b2c30_450_1510": {
+   "finish": "PC_ABS_CHARCOAL",
+   "images": []
+  },
+  "STEEL_PRESS_c0c3c8_244_440": {
+   "finish": "STEEL_PRESS",
+   "images": []
+  },
+  "LCP_SOCKET_26272f_348_590": {
+   "finish": "LCP_SOCKET",
+   "images": []
+  },
+  "USB_Mask   /   L1": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "USB_Mask_F.png"
+   ]
+  },
+  "BC2 • resist over tracks, rear": {
+   "finish": "SOLDER_BLACK",
+   "images": [
+    "bc2_0.png"
+   ]
+  },
+  "BC2 • motor face": {
+   "finish": "SOLDER_BLACK",
+   "images": [
+    "bc2_5.png"
+   ]
+  },
+  "ZIF_CAM_27272a_320_440": {
+   "finish": "ZIF_CAM",
+   "images": []
+  },
+  "IC_PACKAGE_282a2b_604_610.001": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "bc2_U1.png"
+   ]
+  },
+  "FERRITE_MN_514d48_481_420.001": {
+   "finish": "FERRITE_MN",
+   "images": [
+    "bc2_T1.png"
+   ]
+  },
+  "CAP_FILM_28292c_359_440": {
+   "finish": "CAP_FILM",
+   "images": []
+  },
+  "AL_CAN_b5b8bb_250_440": {
+   "finish": "AL_CAN",
+   "images": []
+  },
+  "IC_PACKAGE_282a2b_604_610.002": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "bc2_U3.png"
+   ]
+  },
+  "IC_PACKAGE_282a2b_604_610.003": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "bc2_U2.png"
+   ]
+  },
+  "POTTING_GEL_3f4149_398_1700": {
+   "finish": "POTTING_GEL",
+   "images": []
+  },
+  "INSULATION_CLOTH_36373b_620_440.001": {
+   "finish": "INSULATION_CLOTH",
+   "images": []
+  },
+  "BOND_FILM_a97a57_389_910.001": {
+   "finish": "BOND_FILM",
+   "images": []
+  },
+  "SOLDER_GREEN_08543d_353_420": {
+   "finish": "SOLDER_GREEN",
+   "images": []
+  },
+  "Stereo_Window_Left_coating": {
+   "finish": "COVER_GLASS",
+   "images": []
+  },
+  "FRIT_111216_561_440": {
+   "finish": "FRIT",
+   "images": []
+  },
+  "IR_CUT_264047_104_0": {
+   "finish": "IR_CUT",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0.001": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "OPTIC_STOP_131416_576_440": {
+   "finish": "OPTIC_STOP",
+   "images": []
+  },
+  "Stereo_Mask_Left   /   L1": {
+   "finish": "SOLDER_BLACK",
+   "images": [
+    "Stereo_Mask_Left_F.png"
+   ]
+  },
+  "SILICON_DIE_352f49_127_440": {
+   "finish": "SILICON_DIE",
+   "images": []
+  },
+  "CFA_163239_135_0": {
+   "finish": "CFA",
+   "images": []
+  },
+  "COVER_GLASS_121923_59_0": {
+   "finish": "COVER_GLASS",
+   "images": []
+  },
+  "Stereo_Window_Right_coating": {
+   "finish": "COVER_GLASS",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0.002": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "Stereo_Mask_Right   /   L1": {
+   "finish": "SOLDER_BLACK",
+   "images": [
+    "Stereo_Mask_Right_F.png"
+   ]
+  },
+  "Stereo_Bridge_Mask   /   L1": {
+   "finish": "SOLDER_BLACK",
+   "images": [
+    "Stereo_Bridge_Mask_F.png"
+   ]
+  },
+  "Inertial_Mezzanine_IMU   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "Inertial_Mezzanine_IMU.png"
+   ]
+  },
+  "SOLDER_BLACK_202524_320_440": {
+   "finish": "SOLDER_BLACK",
+   "images": []
+  },
+  "PCB_IMU_Mask_F   /   L1": {
+   "finish": "SOLDER_BLACK",
+   "images": [
+    "PCB_IMU_Mask_F_F.png"
+   ]
+  },
+  "PCB_IMU_Mask_B   /   L4": {
+   "finish": "SOLDER_BLACK",
+   "images": [
+    "PCB_IMU_Mask_B_B.png"
+   ]
+  },
+  "Sensor  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Sensor_F.png"
+   ]
+  },
+  "Sensor  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Sensor_B.png"
+   ]
+  },
+  "CFA_163239_135_0.001": {
+   "finish": "CFA",
+   "images": []
+  },
+  "CONN_IVORY_eee7d6_390_880": {
+   "finish": "CONN_IVORY",
+   "images": []
+  },
+  "EyeR  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "EyeR_F.png"
+   ]
+  },
+  "EyeR  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "EyeR_B.png"
+   ]
+  },
+  "EyeR  •  U1   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "EyeR_U1.png"
+   ]
+  },
+  "ACF_b78448_345_440": {
+   "finish": "ACF",
+   "images": []
+  },
+  "EYE_CHIP_e2eee8_255_440": {
+   "finish": "EYE_CHIP",
+   "images": []
+  },
+  "LED_CAP_c5cac5_145_0.001": {
+   "finish": "LED_CAP",
+   "images": []
+  },
+  "EyeL  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "EyeL_F.png"
+   ]
+  },
+  "EyeL  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "EyeL_B.png"
+   ]
+  },
+  "EyeL  •  U1   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "EyeL_U1.png"
+   ]
+  },
+  "LED_CAP_c5cac5_145_0.002": {
+   "finish": "LED_CAP",
+   "images": []
+  },
+  "Mic1  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Mic1_F.png"
+   ]
+  },
+  "Mic1  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Mic1_B.png"
+   ]
+  },
+  "MIC_CAN_b5b5b3_297_440": {
+   "finish": "MIC_CAN",
+   "images": []
+  },
+  "CHIP_CARRIER_233a32_424_440": {
+   "finish": "CHIP_CARRIER",
+   "images": []
+  },
+  "MEMS_FRAME_5d6277_218_440": {
+   "finish": "MEMS_FRAME",
+   "images": []
+  },
+  "MEMS_FILM_707579_180_440": {
+   "finish": "MEMS_FILM",
+   "images": []
+  },
+  "Mic2  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Mic2_F.png"
+   ]
+  },
+  "Mic2  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Mic2_B.png"
+   ]
+  },
+  "Mic3  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Mic3_F.png"
+   ]
+  },
+  "Mic3  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Mic3_B.png"
+   ]
+  },
+  "UWB  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "UWB_F.png"
+   ]
+  },
+  "UWB  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "UWB_B.png"
+   ]
+  },
+  "UWB  •  U1   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "UWB_U1.png"
+   ]
+  },
+  "FERRITE_MN_514d48_481_420": {
+   "finish": "FERRITE_MN",
+   "images": []
+  },
+  "RF_BRASS_c59a5d_260_440": {
+   "finish": "RF_BRASS",
+   "images": []
+  },
+  "CPU  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "CPU_F.png"
+   ]
+  },
+  "CPU  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "CPU_B.png"
+   ]
+  },
+  "CPU  •  U4   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "CPU_U4.png"
+   ]
+  },
+  "CPU  •  U2   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "CPU_U2.png"
+   ]
+  },
+  "CPU  •  U3   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "CPU_U3.png"
+   ]
+  },
+  "CPU  •  U5   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "CPU_U5.png"
+   ]
+  },
+  "CPU  •  U6   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "CPU_U6.png"
+   ]
+  },
+  "CPU  •  U7L   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "CPU_U7L.png"
+   ]
+  },
+  "CPU  •  U7R   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "CPU_U7R.png"
+   ]
+  },
+  "CPU  •  U7H   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "CPU_U7H.png"
+   ]
+  },
+  "CPU  •  U8   /   Laser": {
+   "finish": "FERRITE_MN",
+   "images": [
+    "CPU_U8.png"
+   ]
+  },
+  "CPU  •  U9   /   Laser": {
+   "finish": "FERRITE_MN",
+   "images": [
+    "CPU_U9.png"
+   ]
+  },
+  "CPU  •  U1   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "CPU_U1.png"
+   ]
+  },
+  "ISP  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "ISP_F.png"
+   ]
+  },
+  "ISP  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "ISP_B.png"
+   ]
+  },
+  "ISP  •  U4   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "ISP_U4.png"
+   ]
+  },
+  "ISP  •  U2   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "ISP_U2.png"
+   ]
+  },
+  "ISP  •  U3   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "ISP_U3.png"
+   ]
+  },
+  "ISP  •  U5   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "ISP_U5.png"
+   ]
+  },
+  "ISP  •  U1   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "ISP_U1.png"
+   ]
+  },
+  "NI_SCREW_b6b9bf_226_440": {
+   "finish": "NI_SCREW",
+   "images": []
+  },
+  "CU_THERMAL_d88959_284_440": {
+   "finish": "CU_THERMAL",
+   "images": []
+  },
+  "SHIELD_CAN_bbc0c5_326_440": {
+   "finish": "SHIELD_CAN",
+   "images": []
+  },
+  "COPPER_COIL_dd8241_225_0": {
+   "finish": "COPPER_COIL",
+   "images": []
+  },
+  "RF_ANTENNA_27272a_426_440": {
+   "finish": "RF_ANTENNA",
+   "images": []
+  },
+  "COAX_19191b_459_440": {
+   "finish": "COAX",
+   "images": []
+  },
+  "PCB_Fan_Mask_F   /   L1": {
+   "finish": "SOLDER_BLACK",
+   "images": [
+    "PCB_Fan_Mask_F_F.png"
+   ]
+  },
+  "PCB_Fan_Mask_B   /   L4": {
+   "finish": "SOLDER_BLACK",
+   "images": [
+    "PCB_Fan_Mask_B_B.png"
+   ]
+  },
+  "VENT_MESH_24262a_666_440": {
+   "finish": "VENT_MESH",
+   "images": []
+  },
+  "PC_ABS_ORANGE_ff591e_303_1280.001": {
+   "finish": "PC_ABS_ORANGE",
+   "images": []
+  },
+  "PC_ABS_ORANGE_ff591e_303_1280.002": {
+   "finish": "PC_ABS_ORANGE",
+   "images": []
+  },
+  "PC_ABS_WHITE_e8e8e7_343_2270.001": {
+   "finish": "PC_ABS_WHITE",
+   "images": []
+  },
+  "GROMMET_1d1e20_620_1500.001": {
+   "finish": "GROMMET",
+   "images": []
+  },
+  "FLASH_CARD_232429_430_440.001": {
+   "finish": "FLASH_CARD",
+   "images": []
+  },
+  "MICRO_PU_454a50_713_2800": {
+   "finish": "MICRO_PU",
+   "images": []
+  },
+  "LED_EYE_EMISSIVE_d6e1e3_280_410.001": {
+   "finish": "LED_EYE_EMISSIVE",
+   "images": []
+  },
+  "LED_EYE_EMISSIVE_d6e1e3_280_410.002": {
+   "finish": "LED_EYE_EMISSIVE",
+   "images": []
+  },
+  "IR_CUT_264047_104_0.001": {
+   "finish": "IR_CUT",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0.003": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0.004": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "LCP_BLACK_14151a_584_440": {
+   "finish": "LCP_BLACK",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0.005": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0.006": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0.007": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0.008": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "OPTICAL_GLASS_101824_60_0.009": {
+   "finish": "OPTICAL_GLASS",
+   "images": []
+  },
+  "LCP_BLACK_14151a_584_440.001": {
+   "finish": "LCP_BLACK",
+   "images": []
+  },
+  "Head_Prime_Window_coating.001": {
+   "finish": "BLACK_ALU",
+   "images": []
+  },
+  "POLISHED_RING_bbbfc3_111_440": {
+   "finish": "POLISHED_RING",
+   "images": []
+  },
+  "BOND_FILM_a97a57_389_910.002": {
+   "finish": "BOND_FILM",
+   "images": []
+  },
+  "EPTFE_ededed_770_1000": {
+   "finish": "EPTFE",
+   "images": []
+  },
+  "ACOUSTIC_MESH_22232a_768_440": {
+   "finish": "ACOUSTIC_MESH",
+   "images": []
+  },
+  "PREPREG_99835c_475_440": {
+   "finish": "PREPREG",
+   "images": []
+  },
+  "PPA_FRAME_24272a_410_2110": {
+   "finish": "PPA_FRAME",
+   "images": []
+  },
+  "PEEK_CONE_35373b_272_340": {
+   "finish": "PEEK_CONE",
+   "images": []
+  },
+  "AL_DOME_3e4046_310_440": {
+   "finish": "AL_DOME",
+   "images": []
+  },
+  "NI_HARDWARE_a2a6ab_289_440": {
+   "finish": "NI_HARDWARE",
+   "images": []
+  },
+  "MICA_PAPER_c0b7a3_715_1840": {
+   "finish": "MICA_PAPER",
+   "images": []
+  },
+  "Yaw  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Yaw_F.png"
+   ]
+  },
+  "Yaw  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Yaw_B.png"
+   ]
+  },
+  "PCB_Yaw_U1_Case   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "PCB_Yaw_U1_Case.png"
+   ]
+  },
+  "PCB_Yaw_U2_Case   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "PCB_Yaw_U2_Case.png"
+   ]
+  },
+  "PCB_Yaw_U3_Case   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "PCB_Yaw_U3_Case.png"
+   ]
+  },
+  "PCB_Yaw_U4_Case   /   Etch": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "PCB_Yaw_U4_Case.png"
+   ]
+  },
+  "Encoder  •  F   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Encoder_F.png"
+   ]
+  },
+  "Encoder  •  B   /   Cu + mask": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "Encoder_B.png"
+   ]
+  },
+  "Encoder  •  H1   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "Encoder_H1.png"
+   ]
+  },
+  "Encoder  •  H2   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "Encoder_H2.png"
+   ]
+  },
+  "Encoder  •  H3   /   Laser": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "Encoder_H3.png"
+   ]
+  },
+  "PC_ABS_WHITE_e8e8e7_406_1810": {
+   "finish": "PC_ABS_WHITE",
+   "images": []
+  },
+  "Beni • SOC optics": {
+   "finish": "SOC_LIGHT",
+   "images": []
+  },
+  "LABEL_e3e1dc_517_440.001": {
+   "finish": "LABEL",
+   "images": [
+    "I0982A.png"
+   ]
+  },
+  "Beni • 4S / legend over laminated copper": {
+   "finish": "SOLDER_GREEN",
+   "images": [
+    "gauge_4s.png"
+   ]
+  },
+  "4S / U1": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "gauge_U1.png"
+   ]
+  },
+  "4S / U2": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "gauge_U2.png"
+   ]
+  },
+  "4S / Q1": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "gauge_Q1.png"
+   ]
+  },
+  "4S / Q1.001": {
+   "finish": "IC_PACKAGE",
+   "images": [
+    "gauge_Q1.png"
+   ]
+  },
+  "4S / F1": {
+   "finish": "SAFETY_FUSE",
+   "images": [
+    "gauge_F1.png"
+   ]
+  },
+  "4S / R1": {
+   "finish": "METAL_FILM",
+   "images": [
+    "gauge_R1.png"
+   ]
+  },
+  "THERMISTOR_433638_431_440": {
+   "finish": "THERMISTOR",
+   "images": []
+  },
+  "SMD_EMITTER_cae54a_280_260": {
+   "finish": "SMD_EMITTER",
+   "images": []
+  },
+  "LED_CUP_eeece0_350_440": {
+   "finish": "LED_CUP",
+   "images": []
+  },
+  "CELL_PP_f0eacf_620_870": {
+   "finish": "CELL_PP",
+   "images": []
+  },
+  "NICKEL_STRIP_b4b2ad_305_600": {
+   "finish": "NICKEL_STRIP",
+   "images": []
+  },
+  "NI_STEEL_b1b7bc_204_620": {
+   "finish": "NI_STEEL",
+   "images": []
+  },
+  "LIION_CELL_6b6e6c_490_440": {
+   "finish": "LIION_CELL",
+   "images": []
+  },
+  "AL_CURRENT_bdbcbc_267_450": {
+   "finish": "AL_CURRENT",
+   "images": []
+  },
+  "4S / blue PET sleeve": {
+   "finish": "PET_SKIN",
+   "images": [
+    "pack_sleeve.png"
+   ]
+  },
+  "INSULATOR_GREEN_31795d_593_440": {
+   "finish": "INSULATOR_GREEN",
+   "images": []
+  },
+  "4S / blue PET sleeve.001": {
+   "finish": "PET_SKIN",
+   "images": [
+    "pack_sleeve.png"
+   ]
+  },
+  "4S / blue PET sleeve.002": {
+   "finish": "PET_SKIN",
+   "images": [
+    "pack_sleeve.png"
+   ]
+  },
+  "4S / blue PET sleeve.003": {
+   "finish": "PET_SKIN",
+   "images": [
+    "pack_sleeve.png"
+   ]
+  }
+ },
+ "packed": 96,
+ "tires": {
+  "standard": {
+   "z_mm": {
+    "Wheel_Standard_Tread_Left": -5.9604644775390625e-06,
+    "Wheel_Standard_Tread_Right": -5.9604644775390625e-06
+   },
+   "visible": 2280
+  },
+  "offroad": {
+   "z_mm": {
+    "Wheel_OffRoad_Tread_Left": 0.0,
+    "Wheel_OffRoad_Tread_Right": 0.0
+   },
+   "visible": 2282
+  }
+ },
+ "poses": {
+  "1": {
+   "max_matrix_residual": 1.1920928955078125e-07,
+   "worst": "Wheel_Standard_Tube_Right",
+   "lens_mm": 58.0
+  },
+  "42": {
+   "max_matrix_residual": 2.225134721811628e-06,
+   "worst": "Fastener_Dock_4",
+   "lens_mm": 59.396907806396484
+  },
+  "88": {
+   "max_matrix_residual": 2.225134721811628e-06,
+   "worst": "Fastener_Yaw_3",
+   "lens_mm": 73.95254516601562
+  },
+  "148": {
+   "max_matrix_residual": 2.225134721811628e-06,
+   "worst": "Fastener_Yaw_3",
+   "lens_mm": 74.0
+  },
+  "194": {
+   "max_matrix_residual": 2.225134721811628e-06,
+   "worst": "Fastener_Yaw_3",
+   "lens_mm": 74.0
+  },
+  "326": {
+   "max_matrix_residual": 1.1920928955078125e-07,
+   "worst": "Wheel_Standard_Tube_Right",
+   "lens_mm": 58.0
+  },
+  "341": {
+   "max_matrix_residual": 1.1920928955078125e-07,
+   "worst": "Wheel_Standard_Tube_Right",
+   "lens_mm": 58.0
+  }
+ },
+ "reopened_view_modes": [
+  "MATERIAL"
+ ],
+ "count": 2298,
+ "groups": 83,
+ "cad": "0b3aff466891c4a40ced5411cfcacd0ea3e565ace9fc34809110b8be509c8ce4",
+ "drawing": "11d3e2a3ad4db9cdc18271ef0d21d204aa6fa9f4da8144dbc5126b236b6782e2",
+ "assembly": "61f5b48e101264505b0397295570f975159c0d02dc7617ffde0a474af549af57",
+ "parts": "ecd2c0bd7c2a792c0822cdf68478af6900a2521e281853d0db170c563411aed7",
+ "file": "fc6b873bca46f727f5743b3c637a79bd09656a4f631b0311803b44d423be13db",
+ "brightness": {
+  "Key • silk": [
+   512.4213256835938,
+   2.9846880435943604,
+   4.093739986419678
+  ],
+  "Rim • cool": [
+   417.57562255859375,
+   3.869999885559082,
+   1.9700000286102295
+  ],
+  "Fill • strip": [
+   91.66294860839844,
+   1.05840003490448,
+   2.990000009536743
+  ],
+  "Top • contour": [
+   218.22994995117188,
+   3.6287999153137207,
+   0.8002259731292725
+  ]
+ },
+ "look": "AgX - Medium High Contrast",
+ "engine": "BLENDER_EEVEE",
+ "views": [
+  "CAMERA"
+ ],
+ "camera": 58.0,
+ "f12": "81e36527438aae457a8cda149883d2535cc3c8425008c0e9e2696a1de71a57c0"
+}

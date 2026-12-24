@@ -1,0 +1,1565 @@
+{
+  "suite": "bench",
+  "source_signatures": {
+    "inventory": "c95f9bd320ed8e5f43ff5a5cdf797f8fc8471d854ca27075d4d22c29cc6ec5f8",
+    "profile": "c3e8a9d64b611f1cedae10596621e95016bcd8870add4f1bd698c46c819d9872",
+    "drive": "af0589b7e3fce5750d4fe1f1bb0e3cffdb39e2f070ada3e872f231addd2cead4",
+    "impact": "54add8fec9313029e07475a0d8c16712d9e11631b54dc39d9d119cbbd6f68e51",
+    "channels": "f1a2b0028f12d87b8e74e3dd6e6f54cd0e0954ae5a46eda7e1994ba0cb711437",
+    "senses": "1e638ab2471d57b73e5eb1324c12939afa6f54956477854fefe1f2cdd3ef72a2",
+    "jump": "317c3b244ffe94fcea0ece2584971ed24ef0de7df69cd9750f083b0ec963f480",
+    "terrain": "d98064300b72f8cb98cd8626f26bf5bd38483afff001f1472d02b889af10415b",
+    "pin": "f7e03a54a5653aeeb141d1a8f5ba839404a21b64a8f503c914aa7063731d69ae",
+    "cad": "4d24721a97433481a053f56f94a78e0c880d2e238e0f5aa66bdc073269858c66",
+    "preview": "747bc838d9d79da3e128b00e00e386dcb62d7df69236d78b7cfe67b293a018ad",
+    "jf_kicad": "3a9f9fe5f6e2e81b5620fddaf33683fdebe00c2f118ac06f9ea1c742ccb32aac",
+    "jf_librepcb": "d6526d85e33588961c5a78ca2c5cccd19e0b7ef846146e3dde5faa311a498c20",
+    "head_review": "8243485659ca3392d9a99d499f1a1457c539cfdd73691be5f3ae0693ee5f7802",
+    "head_routing": "b80b9bf313eb3382b17de33015aeefed1b141fd56ef98ff16ccc6eaa0e4ba539",
+    "head_signal": "ea06da41c61c7f49e22fc168a9b299c86836dcff362beb5433ab051877ace210",
+    "head_fit": "433cd3ab527aee75cd47080adca54d7206b16713942b0eec343dc6189577c978"
+  },
+  "runs": [
+    {
+      "start_utc": "2026-12-16T17:39:35.175+00:00",
+      "updated_utc": "2026-12-16T18:56:26.050+00:00",
+      "versions": {
+        "beautifulsoup4": "4.15.0",
+        "host": "Windows-AMD64",
+        "manifold3d": "4.0.0",
+        "numpy": "2.5.5",
+        "opencv-python": "5.1.0.95",
+        "pillow": "13.0.0",
+        "python": "3.12.14",
+        "scipy": "1.18.1",
+        "shapely": "2.2.0",
+        "z3-solver": "5.5.0.0"
+      },
+      "reused": [
+        "inventory",
+        "profile",
+        "drive",
+        "impact",
+        "senses",
+        "jump",
+        "terrain",
+        "pin",
+        "cad",
+        "preview",
+        "jf_kicad",
+        "jf_librepcb",
+        "head_review",
+        "head_routing",
+        "head_signal",
+        "head_fit"
+      ],
+      "receipts": {
+        "inventory": "07a3a6bbc0e3d03354991c17e990232cb61e712bb2dcc758728ce394bce48520",
+        "profile": "f32c041bf67fd93b7f7ff81d41682c76eff0b496d336db307b0f229709b401ef",
+        "drive": "6bf45c9736c10ffc716b353c1aee8b573cfa20ae32f2252d25bf7d2c60b18e2c",
+        "impact": "6f7a85d713e884560c05585b867d08ac4fedc8bb8422f92de4d3120f1a419d7d",
+        "channels": "6b3634242a0046950fba432a42afc9f9a07df844df319c033cfecbd2245264a9",
+        "senses": "29dcfc9a9d3535c65523e15d4a819980d4194b55c5e0b63a9e793c7fdb514acc",
+        "jump": "2273f29d91352616f075782d4170c2b5c0ac35c83c60429e6830d2dda12bbacf",
+        "terrain": "02716abf1679457e85343511d7fa394ebe0fabb9831b8a2a598dd22ac60af9d9",
+        "pin": "e234dff42949ae5983bd78c85f4ba5e335143bfdae69fdeb31c770870ff57710",
+        "cad": "4e977859e236b70bcd2598760bce96715d5082251b223ccfeffe51e2c8ccbe33",
+        "preview": "468e848d149995388305d525b03359b60834ce9ce65853b77d8755ccddd57ab3",
+        "jf_kicad": "2f994c4704c10683e5e097a9fc5b0973e5f0a9e29323400d77a60fd45c76ed48",
+        "jf_librepcb": "fce45c231be0cd4c38e5daffc527f0447eead3569b63dc198fb781c6c2720e0a",
+        "head_review": "8057372d589bb17eb7f0bf5fe2771622fe1b330ba600d087394226c3d6cc74be",
+        "head_routing": "6db4fd342c29cf52d03b1b8d570ea246b40ed48c7a95275bd953a7bd99820b61",
+        "head_signal": "01b7763371209b2f5bbf6edfe69fd3f100a2339cb48e3fa88a12cc6fb53e6ed4",
+        "head_fit": "2ae550f55b9ef364706c0bf0302954c34839b6070ea79b25ca61ba7b44def9e7"
+      }
+    },
+    {
+      "start_utc": "2026-12-16T18:21:29.512+00:00",
+      "updated_utc": "2026-12-16T18:56:19.066+00:00",
+      "versions": {
+        "beautifulsoup4": "4.15.0",
+        "host": "Windows-AMD64",
+        "manifold3d": "4.0.0",
+        "numpy": "2.5.5",
+        "opencv-python": "5.1.0.95",
+        "pillow": "13.0.0",
+        "python": "3.12.14",
+        "scipy": "1.18.1",
+        "shapely": "2.2.0",
+        "z3-solver": "5.5.0.0"
+      },
+      "reused": [
+        "inventory",
+        "profile",
+        "drive",
+        "impact",
+        "senses",
+        "jump",
+        "terrain",
+        "pin",
+        "cad",
+        "preview",
+        "jf_kicad",
+        "jf_librepcb",
+        "head_review",
+        "head_routing",
+        "head_signal",
+        "head_fit"
+      ],
+      "receipts": {
+        "inventory": "23ede786f0cc87b66c930ca0df38c3341fcd5a8915f2d1840417f2e20b677377",
+        "profile": "bced8b618c722ea35e951ed9ed9132e28a77cb6025f1d155bf2f9236ff6ee3a7",
+        "drive": "8a6c4fe005da6041b72ba0185a91f98fe29005ebdfeb292a80f7a45d1e4a2b1d",
+        "impact": "5aaba707a35b3088346f09120e3295161e79e261496ae07c458478ee6dcc0576",
+        "channels": "47fe9cb29e1c16b7c9eaaad7432cf5bac727e30ca21119850f7008dbf1a5fa9f",
+        "senses": "8479b2886a00cc310efc88c5388f2d39e90843b1e8560322696af38fb21f176a",
+        "jump": "63896824bbffcb010877484963a260bc1edf26498c4b42fab6dd9e4c68533d5b",
+        "terrain": "75e2ed8b045c1263669b69d6a7f0703210de494100646bc6c6eea0b66868eae5",
+        "pin": "600eb2cdefff0553ff28fdff9f83e55ef942f2d8a31084d27b246dce277c0dcc",
+        "cad": "a952735ab81cd2f0d8438a2ac6b9be0480305af3a7a9cc31fd48479f01329e51",
+        "preview": "6c24b8c3ecdeb3034297856af295ec09419d0fd2b24f986e47c4c7f14297a6be",
+        "jf_kicad": "0296c0e1ac6a843a1e026c7dacb95e0fdbc25e6820412d41fb179a85eee89992",
+        "jf_librepcb": "cdd82706e72bbb8e46d71896f7a5b776e85739fe313fa696331218fb0a948e4d",
+        "head_review": "7649d33b59153950f940e6f2f0cd05fe3ce0f459bf5f8acfb240f41f569efa72",
+        "head_routing": "7e7118d1e73f01e5fe869387d9f10219fc5dc0ae07cb25063d37d78b29ede38a",
+        "head_signal": "849568330f98ba84b2599b3ac57f7633071e3fe3a410751e1d7958cd937af8b3",
+        "head_fit": "27b7096b49d5b4458f6985a0abcaeda70951a1e3b80966c7fe11a1c1b483f93d"
+      }
+    }
+  ],
+  "results": {
+    "inventory": {
+      "measured": {
+        "extra_g": 106.31424504000006,
+        "groups": {
+          "Mod_01_Main_Housing_Shells": 6,
+          "Mod_02_Battery_Pack": 205,
+          "Mod_03_Chassis_Frame_And_Bay": 74,
+          "Mod_04_Torso_Power_Electronics": 340,
+          "Mod_05_Head_Gimbal_Module": 818,
+          "Mod_06_Central_Hip_Motor_Module": 185,
+          "Mod_07_Left_Leg_Assembly": 335,
+          "Mod_08_Right_Leg_Assembly": 335
+        },
+        "offroad_g": 1947.51826574,
+        "parts": 2298,
+        "paths": [
+          [
+            "Hip_Rotor_Cup_Left",
+            "Hip_Drive_Shaft_Left",
+            "Hip_Pinion_Left",
+            "Hip_Timing_Belt_Teeth_Left",
+            "Hip_Driven_Pulley_Left",
+            "Hip_Journal_Left",
+            "Hip_Flange_Left",
+            "Thigh_Carrier_Left"
+          ],
+          [
+            "Knee_Hollow_Spindle_Left",
+            "Knee_Drive_Crank_Left",
+            "Knee_Crank_Pin_Left",
+            "Knee_Link_Input_Bush_Left",
+            "Knee_Drive_Link_Left",
+            "Knee_Link_Output_Bush_Left",
+            "Knee_Control_Pin_Left",
+            "Knee_Rocker_Left",
+            "Shin_Metal_Link_Left",
+            "Wheel_Hub_Shaft_Left"
+          ],
+          [
+            "Thigh_Carrier_Left",
+            "Knee_Spring_Pin_Left",
+            "Knee_Big_End_Bush_Left",
+            "Knee_Spring_Suspension_Left",
+            "Knee_Coil_Left",
+            "Knee_Slider_Left",
+            "Knee_Small_End_Bush_Left",
+            "Knee_Rocker_Pin_Left",
+            "Knee_Rocker_Left"
+          ],
+          [
+            "Knee_Coaxial_Motor_Rotor_Left",
+            "Knee_Sun_Shaft_Left",
+            "Knee_Sun_Left",
+            "Knee_Planet1_Left",
+            "Knee_Gear_Bearings_Left",
+            "Knee_Carrier_Shafts_Left",
+            "Knee_Follower_Plate_Left",
+            "Knee_Hollow_Spindle_Left"
+          ],
+          [
+            "Knee_Coaxial_Motor_Rotor_Left",
+            "Knee_Sun_Shaft_Left",
+            "Knee_Sun_Left",
+            "Knee_Planet2_Left",
+            "Knee_Gear_Bearings_Left",
+            "Knee_Carrier_Shafts_Left",
+            "Knee_Follower_Plate_Left",
+            "Knee_Hollow_Spindle_Left"
+          ],
+          [
+            "Knee_Coaxial_Motor_Rotor_Left",
+            "Knee_Sun_Shaft_Left",
+            "Knee_Sun_Left",
+            "Knee_Planet3_Left",
+            "Knee_Gear_Bearings_Left",
+            "Knee_Carrier_Shafts_Left",
+            "Knee_Follower_Plate_Left",
+            "Knee_Hollow_Spindle_Left"
+          ],
+          [
+            "Knee_Coaxial_Motor_Rotor_Left",
+            "Knee_Sun_Shaft_Left",
+            "Knee_Sun_Left",
+            "Knee_Planet4_Left",
+            "Knee_Gear_Bearings_Left",
+            "Knee_Carrier_Shafts_Left",
+            "Knee_Follower_Plate_Left",
+            "Knee_Hollow_Spindle_Left"
+          ],
+          [
+            "Wheel_Hub_Rotor_Cup_Left",
+            "Wheel_Quick_Plate_Left",
+            "Wheel_Standard_Hub_Left",
+            "Wheel_Standard_Tire_Left",
+            "Wheel_Standard_Tread_Left"
+          ],
+          [
+            "Wheel_Hub_Rotor_Cup_Left",
+            "Wheel_Quick_Plate_Left",
+            "Wheel_OffRoad_Hub_Left",
+            "Wheel_OffRoad_Tire_Left",
+            "Wheel_OffRoad_Tread_Left"
+          ],
+          [
+            "Hip_Rotor_Cup_Right",
+            "Hip_Drive_Shaft_Right",
+            "Hip_Pinion_Right",
+            "Hip_Timing_Belt_Teeth_Right",
+            "Hip_Driven_Pulley_Right",
+            "Hip_Journal_Right",
+            "Hip_Flange_Right",
+            "Thigh_Carrier_Right"
+          ],
+          [
+            "Knee_Hollow_Spindle_Right",
+            "Knee_Drive_Crank_Right",
+            "Knee_Crank_Pin_Right",
+            "Knee_Link_Input_Bush_Right",
+            "Knee_Drive_Link_Right",
+            "Knee_Link_Output_Bush_Right",
+            "Knee_Control_Pin_Right",
+            "Knee_Rocker_Right",
+            "Shin_Metal_Link_Right",
+            "Wheel_Hub_Shaft_Right"
+          ],
+          [
+            "Thigh_Carrier_Right",
+            "Knee_Spring_Pin_Right",
+            "Knee_Big_End_Bush_Right",
+            "Knee_Spring_Suspension_Right",
+            "Knee_Coil_Right",
+            "Knee_Slider_Right",
+            "Knee_Small_End_Bush_Right",
+            "Knee_Rocker_Pin_Right",
+            "Knee_Rocker_Right"
+          ],
+          [
+            "Knee_Coaxial_Motor_Rotor_Right",
+            "Knee_Sun_Shaft_Right",
+            "Knee_Sun_Right",
+            "Knee_Planet1_Right",
+            "Knee_Gear_Bearings_Right",
+            "Knee_Carrier_Shafts_Right",
+            "Knee_Follower_Plate_Right",
+            "Knee_Hollow_Spindle_Right"
+          ],
+          [
+            "Knee_Coaxial_Motor_Rotor_Right",
+            "Knee_Sun_Shaft_Right",
+            "Knee_Sun_Right",
+            "Knee_Planet2_Right",
+            "Knee_Gear_Bearings_Right",
+            "Knee_Carrier_Shafts_Right",
+            "Knee_Follower_Plate_Right",
+            "Knee_Hollow_Spindle_Right"
+          ],
+          [
+            "Knee_Coaxial_Motor_Rotor_Right",
+            "Knee_Sun_Shaft_Right",
+            "Knee_Sun_Right",
+            "Knee_Planet3_Right",
+            "Knee_Gear_Bearings_Right",
+            "Knee_Carrier_Shafts_Right",
+            "Knee_Follower_Plate_Right",
+            "Knee_Hollow_Spindle_Right"
+          ],
+          [
+            "Knee_Coaxial_Motor_Rotor_Right",
+            "Knee_Sun_Shaft_Right",
+            "Knee_Sun_Right",
+            "Knee_Planet4_Right",
+            "Knee_Gear_Bearings_Right",
+            "Knee_Carrier_Shafts_Right",
+            "Knee_Follower_Plate_Right",
+            "Knee_Hollow_Spindle_Right"
+          ],
+          [
+            "Wheel_Hub_Rotor_Cup_Right",
+            "Wheel_Quick_Plate_Right",
+            "Wheel_Standard_Hub_Right",
+            "Wheel_Standard_Tire_Right",
+            "Wheel_Standard_Tread_Right"
+          ],
+          [
+            "Wheel_Hub_Rotor_Cup_Right",
+            "Wheel_Quick_Plate_Right",
+            "Wheel_OffRoad_Hub_Right",
+            "Wheel_OffRoad_Tire_Right",
+            "Wheel_OffRoad_Tread_Right"
+          ]
+        ],
+        "standard_g": 1906.31424504
+      },
+      "negative": {
+        "Head_Post3_M2": [
+          "missing:Head_Post3_M2"
+        ],
+        "Knee_Drive_Link_Left": [
+          "unequal:Knee_Drive_Link"
+        ],
+        "Knee_Hollow_Spindle_Right": [
+          "role:Knee_Hollow_Spindle_Right"
+        ],
+        "Knee_Spool_VM_Right": [
+          "lead:Knee_Spool_VM_Right"
+        ],
+        "Wheel_Hub_Rotor_Cup_Right": [
+          "role:Wheel_Hub_Rotor_Cup_Right"
+        ]
+      },
+      "scope": "Manifest, role, mass symmetry and mechanical chain. No hardware measurements."
+    },
+    "profile": {
+      "measured": {
+        "bench": {
+          "holdout_mm": 75.91406462721369,
+          "new": {
+            "max_abs_projection_mm": 5.5208712153905175,
+            "mean_abs_projection_mm": 1.6162046333358377,
+            "residuals_mm": [
+              2.814464014442134,
+              3.3932379795669436,
+              3.075076295763452,
+              3.296351021245782,
+              2.322000503540039,
+              1.2168560028076172,
+              0.9613592363473572,
+              0.34648350963666236,
+              -0.17559964997196834,
+              0.13385581970214844,
+              0.07557106018066406,
+              0.9871284993337142,
+              -0.07385730743408203,
+              0.41428565979003906,
+              3.723347389225204,
+              5.5208712153905175,
+              0.2215719223022461,
+              0.3397663133645108
+            ],
+            "rms_projection_mm": 2.277764828330594
+          },
+          "new_shell": {
+            "max_abs_projection_mm": 3.3932379795669436,
+            "mean_abs_projection_mm": 1.2394404785289925,
+            "residuals_mm": [
+              2.814464014442134,
+              3.3932379795669436,
+              3.075076295763452,
+              3.296351021245782,
+              2.322000503540039,
+              1.2168560028076172,
+              0.9613592363473572,
+              0.34648350963666236,
+              -0.17559964997196834,
+              0.13385581970214844,
+              0.07557106018066406,
+              0.9871284993337142,
+              -0.07385730743408203,
+              -0.5928568840026855,
+              -0.9410663306659051,
+              -1.3428262632139538,
+              0.2215719223022461,
+              0.3397663133645108
+            ],
+            "rms_projection_mm": 1.6982528140603856
+          },
+          "points": 18,
+          "prior": {
+            "max_abs_projection_mm": 19.319000244140625,
+            "mean_abs_projection_mm": 6.590769933062166,
+            "residuals_mm": [
+              -0.3119964599609375,
+              -0.378997802734375,
+              2.4942256991705105,
+              -1.2159996032714844,
+              -2.927999496459961,
+              -4.426000595092773,
+              -4.62299919128418,
+              -2.167999267578125,
+              -0.14849177667358185,
+              -4.009000778198242,
+              -4.103000640869141,
+              -0.6310005187988281,
+              19.319000244140625,
+              18.799999237060547,
+              16.698999404907227,
+              13.288000106811523,
+              12.471571922302246,
+              10.618576049804688
+            ],
+            "rms_projection_mm": 9.267290892868857
+          },
+          "prior_shell": {
+            "max_abs_projection_mm": 17.001156984388313,
+            "mean_abs_projection_mm": 8.404919400075743,
+            "residuals_mm": [
+              -2.8119964599609375,
+              -7.915845158377923,
+              -9.18948639829609,
+              -11.009925399879204,
+              -10.927999496459961,
+              -10.063619800996712,
+              -7.909822800756597,
+              -8.830443080351024,
+              -9.468320409437643,
+              -9.347179852853241,
+              -7.127202780684062,
+              -3.7776845742864897,
+              17.001156984388313,
+              14.390514424156203,
+              9.051702037162295,
+              5.288000106811523,
+              3.3399321506708977,
+              3.8377172858342385
+            ],
+            "rms_projection_mm": 9.163530333456068
+          },
+          "px_per_mm": 5.045608314693693
+        },
+        "profile": {
+          "holdout_mm": 75.17625682141217,
+          "new": {
+            "max_abs_projection_mm": 5.91671402519485,
+            "mean_abs_projection_mm": 1.6194533277523862,
+            "residuals_mm": [
+              1.3732857704162598,
+              -0.7670169469561385,
+              -0.8893257554933361,
+              -3.543492510498994,
+              -2.326352720910733,
+              -0.7195720672607422,
+              -1.6460563622529587,
+              1.5925048219404063,
+              -0.202423095703125,
+              -0.32886671822663005,
+              0.127829138174461,
+              5.91671402519485
+            ],
+            "rms_projection_mm": 2.276139200959133
+          },
+          "new_shell": {
+            "max_abs_projection_mm": 3.543492510498994,
+            "mean_abs_projection_mm": 1.1717810970212266,
+            "residuals_mm": [
+              -1.5518569946289062,
+              -0.7670169469561385,
+              -0.8893257554933361,
+              -3.543492510498994,
+              -2.326352720910733,
+              -0.7195720672607422,
+              -1.6460563622529587,
+              1.5925048219404063,
+              -0.202423095703125,
+              -0.32886671822663005,
+              0.127829138174461,
+              -0.36607603220828694
+            ],
+            "rms_projection_mm": 1.5225682545096122
+          },
+          "points": 12,
+          "prior": {
+            "max_abs_projection_mm": 14.3439998626709,
+            "mean_abs_projection_mm": 5.92217268372825,
+            "residuals_mm": [
+              7.420000076293945,
+              -2.7719993591308594,
+              -3.865827624007107,
+              -3.4054262474048196,
+              -7.0279998779296875,
+              -6.2910003662109375,
+              -6.694999694824219,
+              -0.07424872273136646,
+              -4.1309967041015625,
+              2.927001953125,
+              12.112571716308594,
+              14.3439998626709
+            ],
+            "rms_projection_mm": 7.078000743198139
+          },
+          "prior_shell": {
+            "max_abs_projection_mm": 16.28912887451266,
+            "mean_abs_projection_mm": 8.626441142835239,
+            "residuals_mm": [
+              3.362278754068598,
+              -5.967115313177971,
+              -11.167136145655096,
+              -12.69882994629212,
+              -11.560776355833152,
+              -14.291000366210938,
+              -16.28912887451266,
+              -10.740938562941384,
+              -6.982894694016428,
+              -0.32868122666236654,
+              3.7845136119812657,
+              6.343999862670898
+            ],
+            "rms_projection_mm": 9.810292403876078
+          },
+          "px_per_mm": 2.9009498796224715
+        }
+      },
+      "negative": {
+        "bench_offset12_mm": 7.939957740093821,
+        "profile_offset12_mm": 6.233015940799075,
+        "transposed_profile_px": 156.22571428571428
+      },
+      "scope": "Two fitted photos. The independent 75 mm segment checks scale, not manufacturing accuracy."
+    },
+    "drive": {
+      "measured": {
+        "alternate_mm": 40.74674372969956,
+        "center_mm": 47.3348459200968,
+        "energy_error_Nm": 2.9880742324905896e-10,
+        "pin_error_mm": 0.0,
+        "samples": 1003,
+        "spring": {
+          "mae_Nm": 0.006014911039106302,
+          "max_error_Nm": 0.019727829795842977,
+          "rmse_Nm": 0.007049574266874199,
+          "worst_knee_rad": -0.7853981633974483
+        },
+        "target_mm": 210.0,
+        "teeth": 105
+      },
+      "negative": {
+        "frozen_pin_mm": 20.138435030075403,
+        "half_pitch_mm": 209.0,
+        "old_length_mm": 198.85640000585028,
+        "old_spring": {
+          "mae_Nm": 0.20091990489999953,
+          "max_error_Nm": 0.42885369606737006,
+          "rmse_Nm": 0.24625177758160985,
+          "worst_knee_rad": 1.0000736613927508
+        },
+        "reason": "Non-integral belt",
+        "reversed_spring": {
+          "mae_Nm": 0.43290560779255344,
+          "max_error_Nm": 0.6366097699398736,
+          "rmse_Nm": 0.4726793734941957,
+          "worst_knee_rad": 0.026703537555513246
+        }
+      },
+      "scope": "Open-Beni spring reference. Frozen pin and shortened belt are injected. Multiple driven pulleys can fit."
+    },
+    "impact": {
+      "measured": {
+        "arm_mm": 32.0,
+        "current": [
+          {
+            "critical_mm": 3.2633482456883462,
+            "exceeds": "sat",
+            "limit_N": 469.40402026635815,
+            "max_N": 510.3424029531147,
+            "stop_mm": 3.0
+          },
+          {
+            "critical_mm": 3.2633482456883462,
+            "exceeds": "unsat",
+            "limit_N": 469.40402026635815,
+            "max_N": 437.8711727694858,
+            "stop_mm": 3.5
+          },
+          {
+            "critical_mm": 3.2633482456883462,
+            "exceeds": "unsat",
+            "limit_N": 469.40402026635815,
+            "max_N": 220.4574822185991,
+            "stop_mm": 7.0
+          },
+          {
+            "critical_mm": 3.2633482456883462,
+            "exceeds": "unsat",
+            "limit_N": 469.40402026635815,
+            "max_N": 36.86369908673923,
+            "stop_mm": 45.0
+          }
+        ],
+        "drop_m": 0.25,
+        "head_kg": 0.210548232492,
+        "pulse_factor": 2.0,
+        "seats": [
+          [
+            18.7,
+            0.0
+          ],
+          [
+            -9.349999999999996,
+            16.194675050769003
+          ],
+          [
+            -9.350000000000009,
+            -16.194675050769
+          ]
+        ],
+        "upper_440g": [
+          {
+            "critical_mm": 6.868541607826726,
+            "exceeds": "sat",
+            "limit_N": 469.40402026635815,
+            "max_N": 1066.5045944183005,
+            "stop_mm": 3.0
+          },
+          {
+            "critical_mm": 6.868541607826726,
+            "exceeds": "sat",
+            "limit_N": 469.40402026635815,
+            "max_N": 915.0554898431371,
+            "stop_mm": 3.5
+          },
+          {
+            "critical_mm": 6.868541607826726,
+            "exceeds": "unsat",
+            "limit_N": 469.40402026635815,
+            "max_N": 460.708176117647,
+            "stop_mm": 7.0
+          },
+          {
+            "critical_mm": 6.868541607826726,
+            "exceeds": "unsat",
+            "limit_N": 469.40402026635815,
+            "max_N": 77.03711119389976,
+            "stop_mm": 45.0
+          }
+        ]
+      },
+      "negative": {
+        "four_point": {
+          "critical_mm": 1.5487925666518803,
+          "exceeds": "unsat",
+          "limit_N": 571.694464729656,
+          "max_N": 295.9993681555782,
+          "stop_mm": 3.0
+        },
+        "prior_mass_g": 2045.2,
+        "prior_pulses": {
+          "damped": {
+            "delta_mps": 1.9665787965668908,
+            "ms": 21.0,
+            "net_peak_required_g": 23.88582491177429
+          },
+          "rigid": {
+            "delta_mps": 1.9665787965668908,
+            "ms": 10.5,
+            "net_peak_required_g": 47.77164982354858
+          }
+        },
+        "prior_speed_mps": 3.1315571206669692,
+        "short_thread": [
+          "short_thread"
+        ]
+      },
+      "scope": "Equivalent axial load and one-axis moment, margin 1.8. 0.5 m net half-sine check is separate. No fatigue or performed drop test."
+    },
+    "channels": {
+      "measured": {
+        "board_designs": 23,
+        "board_instances": 27,
+        "connections": 224,
+        "control": {
+          "asymmetric": "unsat",
+          "drive": "unsat",
+          "mute": "unsat",
+          "over": "unsat",
+          "supply": "unsat",
+          "watch": "unsat",
+          "yaw": "unsat"
+        },
+        "reachable": {
+          "blocked_jump": "sat",
+          "fold": "sat",
+          "gate_at_3ms": "sat",
+          "live": "sat",
+          "muted_motion": "sat"
+        },
+        "solver": "5.5.0",
+        "timing": [
+          "HQ_clock",
+          "boot",
+          "deadline_0",
+          "deadline_1",
+          "deadline_2",
+          "deadline_3",
+          "drive_after_init",
+          "leg_sample",
+          "leg_uart",
+          "live",
+          "media_path",
+          "pdm_fall",
+          "pdm_rise",
+          "raw_lane",
+          "sdio_clock",
+          "sdio_drive",
+          "sdio_read",
+          "spi_data",
+          "spi_half",
+          "spi_select",
+          "spi_word",
+          "watchdog",
+          "wifi_path"
+        ]
+      },
+      "negative": {
+        "control": [
+          "asymmetric",
+          "drive",
+          "mute",
+          "over",
+          "supply",
+          "watch",
+          "yaw"
+        ],
+        "shared_return": {
+          "edge": [
+            "bc2.JL_KNEE.3",
+            "foc_knee_left.J1.1"
+          ],
+          "failed": [
+            "foc_knee_left.return",
+            "wheel_left.return"
+          ]
+        },
+        "timing": [
+          "drop",
+          "early",
+          "incomplete",
+          "lane",
+          "pdm_skew",
+          "phase",
+          "polarity",
+          "raw_on_usb",
+          "reset",
+          "sd_setup",
+          "sdio_payload",
+          "watchdog"
+        ],
+        "watchdog": {
+          "crc": "True",
+          "driver_fault": "False",
+          "seqgood": "True",
+          "stale_us": "3000"
+        },
+        "wiring": [
+          "cis",
+          "differential",
+          "gate",
+          "microphone",
+          "motor",
+          "phase",
+          "polarity",
+          "return",
+          "stereo",
+          "topology"
+        ]
+      },
+      "scope": "Finite timing and logic constraints on reconstructed endpoints. No firmware, ball map, signal integrity or EMC certification."
+    },
+    "senses": {
+      "measured": {
+        "admitted": 13884,
+        "air_column_error": 1.7763568394002505e-14,
+        "max_abs_db": [
+          0.09539594802991733,
+          0.09539593633302612,
+          0.9227887897021291
+        ],
+        "through": [
+          0,
+          72,
+          89,
+          0,
+          89
+        ]
+      },
+      "negative": {
+        "altered_column_error": 5.078822843175288,
+        "blocked_by_mask": 0,
+        "offset_margin_mm": -0.018749417331383356,
+        "offset_mm": 0.04,
+        "prior_db": [
+          20.188384423980423,
+          18.546974735122173
+        ],
+        "resonance_hz": [
+          9190.0,
+          13240.0
+        ]
+      },
+      "scope": "Recount of saved optical rays and independent three-channel duct calculation. Monochromatic optics and linear pressure model."
+    },
+    "jump": {
+      "measured": {
+        "conditions": {
+          "bus_temp": 50.0,
+          "cell": 0.017,
+          "field": 0.82,
+          "flux_factor": 1.0,
+          "limit": 15.0,
+          "load": 10.0,
+          "modelled": "coil01",
+          "mu": 0.655,
+          "temp": 45.0,
+          "voltage": 15.95
+        },
+        "eco05": {
+          "above15_ms": 0.0,
+          "ballistic_error_m": 1.6653345369377348e-16,
+          "faults": [],
+          "flight_s": 0.33264727928341,
+          "lift_mps": 1.5891219891844242,
+          "max_bus_iterations": 11,
+          "peak_A": 13.380714731526242,
+          "rise_m": 0.12875479016342342,
+          "samples": 2017,
+          "search_limit_A": 14.7,
+          "vertical_J": 2.407015970589184,
+          "wheel_m": 0.1999994831221052
+        },
+        "take20": {
+          "above15_ms": 110.353817046841,
+          "ballistic_error_m": 2.220446049250313e-16,
+          "faults": [
+            "above_15A_design_envelope"
+          ],
+          "flight_s": 0.3911584046294021,
+          "lift_mps": 1.893017860975095,
+          "max_bus_iterations": 15,
+          "peak_A": 29.835942928160776,
+          "rise_m": 0.18270825140122296,
+          "samples": 2123,
+          "search_limit_A": 28.0,
+          "vertical_J": 3.4156543918285354,
+          "wheel_m": 0.2499997542431848
+        }
+      },
+      "negative": {
+        "both": {
+          "above15_ms": 5.5405405405405395,
+          "faults": [
+            "above_15A_design_envelope"
+          ],
+          "max_bus_iterations": 13,
+          "peak_A": 15.219543875587012
+        },
+        "cell_21": {
+          "above15_ms": 0.0,
+          "faults": [],
+          "max_bus_iterations": 12,
+          "peak_A": 13.605596100175552
+        },
+        "reduced_ocv": {
+          "above15_ms": 128.66089276996806,
+          "faults": [
+            "above_15A_design_envelope"
+          ],
+          "max_bus_iterations": 17,
+          "peak_A": 18.17580956247064
+        },
+        "winding_65": {
+          "above15_ms": 0.0,
+          "faults": [],
+          "max_bus_iterations": 12,
+          "peak_A": 14.871703464976873
+        }
+      },
+      "scope": "Same recorded joint rates and torques through the motor and DC solvers. 15 A is a design comparison. Ballistic correction was part of the original fit."
+    },
+    "terrain": {
+      "measured": {
+        "reduction": 0.5788586095110939,
+        "samples": 87,
+        "spans_mm": {
+          "compensated": 10.16071332232903,
+          "ground": 24.115321298088045,
+          "locked": 24.126608193351373,
+          "wheel": 24.080292717030687
+        }
+      },
+      "negative": {
+        "locked_mm": 24.126608193351373,
+        "swapped_gain": -1.3744994497907053
+      },
+      "scope": "Same all-terrain wheels and ground. The comparison isolates joint compensation, not tire performance."
+    },
+    "pin": {
+      "measured": {
+        "piloted": {
+          "axial_projection_mm": 0.001991263389871085,
+          "cells": 5080,
+          "fixed": 1137,
+          "imbalance_N": 1.8349259832740847e-06,
+          "load_N": [
+            200.00000000290007,
+            0.0,
+            0.0
+          ],
+          "moment_error_Nmm": 4.090396118262137e-05,
+          "nodes": 9013,
+          "stress_p99_MPa": 69.59319830800032,
+          "stress_peak_MPa": 273.30952941157284,
+          "volume_rel_error": 0.0009791349354515422
+        },
+        "ratio": 9.710784235173525
+      },
+      "negative": {
+        "loose": {
+          "axial_projection_mm": 0.019336729134438325,
+          "cells": 5080,
+          "fixed": 610,
+          "imbalance_N": 2.2082834691770054e-05,
+          "load_N": [
+            200.00000000290007,
+            0.0,
+            0.0
+          ],
+          "moment_error_Nmm": 0.0003661961997631003,
+          "nodes": 9013,
+          "stress_p99_MPa": 215.52208824444267,
+          "stress_peak_MPa": 922.582683954445,
+          "volume_rel_error": 0.0009791349354515422
+        }
+      },
+      "scope": "CalculiX linear static solution for the same pin mesh and 200 N ring load, comparing two support constraints."
+    },
+    "cad": {
+      "measured": {
+        "facets": 222832,
+        "freecad": [
+          "1",
+          "1",
+          "3"
+        ],
+        "instances": 9,
+        "interface_mm3": 0.0,
+        "volumes_mm3": {
+          "loft": 112869.18422424383,
+          "wall135": 14555.984178633838,
+          "wall155": 16622.707486928266
+        }
+      },
+      "negative": {
+        "hatch_offset_mm": 3.0,
+        "intersection_mm3": 79.24569861319198
+      },
+      "scope": "Rebuilt, saved and reopened nine FreeCAD features. 1.35 mm wall is a new sensitivity case. 1.55 mm is the retained nominal."
+    },
+    "preview": {
+      "measured": {
+        "blender": "5.3.1",
+        "engine": "CYCLES",
+        "parts": 9,
+        "shift_px": [
+          63.72518033137345,
+          62.834890041724464
+        ],
+        "travel_mm": [
+          0.0,
+          37.00000047683716
+        ]
+      },
+      "negative": {
+        "duplicate_frame": "hatch did not move in rendered pixels"
+      },
+      "scope": "Keyframe and rendered-pixel motion test. Orange is a diagnostic material. Two poses do not validate the full removal path."
+    },
+    "jf_kicad": {
+      "measured": {
+        "delta_mm3": 24.16,
+        "drills": [
+          [
+            2.0,
+            3.0,
+            2.0
+          ],
+          [
+            18.0,
+            12.0,
+            2.0
+          ]
+        ],
+        "inputs": {
+          "cad/mfg_parts/head/ISP.json": "3796fba6c3507688fa966626bdeb9761331785e8063fe326854322092e2f659c",
+          "cad/mfg_parts/head/Sensor.json": "24a380c55a66919575d8abe9bd4298cd1242387a63ed9ac5a8ab2e440c0c1c85"
+        },
+        "layers_mm": {
+          "B.Cu": 0.035,
+          "B.Mask": 0.01,
+          "DIELECTRIC_1": 1.51,
+          "F.Cu": 0.035,
+          "F.Mask": 0.01
+        },
+        "nominal_mm": 1.6,
+        "pads": 54,
+        "reader": "1.1.3",
+        "routes": 27,
+        "size_mm": [
+          20.0,
+          16.0,
+          1.51
+        ],
+        "tool": "f2c96a96cecfee3a029f65c6fa269bcf979abd341306a27ade2cd12b65e892cc",
+        "version": "10.0.9",
+        "width_change_mm": 1.0
+      },
+      "negative": {
+        "clearance": {
+          "drc": [
+            {
+              "items": [
+                "Track [/T14] on F.Cu, length 8.0000 mm",
+                "Track [/T13] on F.Cu, length 8.0000 mm"
+              ],
+              "message": "Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)",
+              "severity": "error",
+              "type": "clearance"
+            },
+            {
+              "items": [
+                "Track [/T15] on F.Cu, length 8.0000 mm",
+                "Track [/T14] on F.Cu, length 8.0000 mm"
+              ],
+              "message": "Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)",
+              "severity": "error",
+              "type": "clearance"
+            },
+            {
+              "items": [
+                "Pad 13 [/T13] of J1 on F.Cu",
+                "Track [/T14] on F.Cu, length 8.0000 mm"
+              ],
+              "message": "Clearance violation ( clearance 0.1500 mm; actual 0.0705 mm)",
+              "severity": "error",
+              "type": "clearance"
+            },
+            {
+              "items": [
+                "Track [/T14] on F.Cu, length 8.0000 mm",
+                "Pad 15 [/T15] of J1 on F.Cu"
+              ],
+              "message": "Clearance violation ( clearance 0.1500 mm; actual 0.0705 mm)",
+              "severity": "error",
+              "type": "clearance"
+            },
+            {
+              "items": [
+                "Track [/T14] on F.Cu, length 8.0000 mm",
+                "Pad 15 [/T13] of J2 on F.Cu"
+              ],
+              "message": "Clearance violation ( clearance 0.1500 mm; actual 0.0705 mm)",
+              "severity": "error",
+              "type": "clearance"
+            },
+            {
+              "items": [
+                "Track [/T14] on F.Cu, length 8.0000 mm",
+                "Pad 13 [/T15] of J2 on F.Cu"
+              ],
+              "message": "Clearance violation ( clearance 0.1500 mm; actual 0.0705 mm)",
+              "severity": "error",
+              "type": "clearance"
+            }
+          ],
+          "erc": []
+        },
+        "erc": {
+          "erc": [
+            {
+              "items": [
+                "Symbol J1 Pin 14 [P14, Passive, Line]"
+              ],
+              "message": "Pin not connected",
+              "severity": "error",
+              "type": "pin_not_connected"
+            },
+            {
+              "items": [
+                "Symbol J2 Pin 14 [P14, Passive, Line]"
+              ],
+              "message": "Pin not connected",
+              "severity": "error",
+              "type": "pin_not_connected"
+            }
+          ]
+        },
+        "open": {
+          "drc": [
+            {
+              "items": [
+                "Pad 14 [/T14] of J2 on F.Cu",
+                "Pad 14 [/T14] of J1 on F.Cu"
+              ],
+              "message": "Missing connection between items",
+              "severity": "error",
+              "type": "unconnected_items"
+            }
+          ],
+          "erc": []
+        },
+        "swap": {
+          "independent": [
+            [
+              "J2",
+              14,
+              "T14",
+              "T13"
+            ],
+            [
+              "J2",
+              15,
+              "T13",
+              "T14"
+            ]
+          ],
+          "native": {
+            "drc": [],
+            "erc": []
+          }
+        }
+      },
+      "scope": "JF27 test coupon, synthetic nets and board. No production release."
+    },
+    "jf_librepcb": {
+      "measured": {
+        "delta_mm3": 25.6,
+        "drills": [
+          [
+            2.0,
+            3.0,
+            2.0
+          ],
+          [
+            18.0,
+            12.0,
+            2.0
+          ]
+        ],
+        "inputs": {
+          "cad/mfg_parts/head/ISP.json": "3796fba6c3507688fa966626bdeb9761331785e8063fe326854322092e2f659c",
+          "cad/mfg_parts/head/Sensor.json": "24a380c55a66919575d8abe9bd4298cd1242387a63ed9ac5a8ab2e440c0c1c85"
+        },
+        "layers_mm": {},
+        "nominal_mm": 1.6,
+        "pads": 54,
+        "reader": "1.1.3",
+        "routes": 27,
+        "size_mm": [
+          20.0,
+          16.0,
+          1.6
+        ],
+        "tool": "d4403b87370bc721e431c270e92e242f1d4126466f108788caca3a83fbce9e5a",
+        "version": "LibrePCB CLI Version 2.1.1",
+        "width_change_mm": 1.0
+      },
+      "negative": {
+        "clearance": {
+          "drc": [
+            "Clearance on 'Top Copper': 'T14' trace ↔ 'J1:13' < 0.15 mm",
+            "Clearance on 'Top Copper': 'T14' trace ↔ 'J1:15' < 0.15 mm",
+            "Clearance on 'Top Copper': 'T14' trace ↔ 'J2:13' < 0.15 mm",
+            "Clearance on 'Top Copper': 'T14' trace ↔ 'J2:15' < 0.15 mm",
+            "Clearance on 'Top Copper': 'T14' trace ↔ 'T13' trace < 0.15 mm",
+            "Clearance on 'Top Copper': 'T14' trace ↔ 'T15' trace < 0.15 mm"
+          ],
+          "erc": []
+        },
+        "erc": {
+          "erc": [
+            "Unconnected component signal: 'J1:14'",
+            "Unconnected component signal: 'J2:14'"
+          ]
+        },
+        "open": {
+          "drc": [
+            "Missing connection in 'T14': 'J2:14' ↔ 'J1:14'"
+          ],
+          "erc": []
+        },
+        "swap": {
+          "independent": [
+            [
+              "J2",
+              14,
+              "T14",
+              "T13"
+            ],
+            [
+              "J2",
+              15,
+              "T13",
+              "T14"
+            ]
+          ],
+          "native": {
+            "drc": [],
+            "erc": []
+          }
+        }
+      },
+      "scope": "JF27 test coupon, synthetic nets and board. No production release."
+    },
+    "head_review": {
+      "measured": {
+        "CPU": {
+          "body": {
+            "comparisons": 51463,
+            "min_mm": 0.208,
+            "pair": [
+              "C259",
+              "C280"
+            ]
+          },
+          "issues": {
+            "drc": {
+              "warning.track_dangling": 40,
+              "warning.via_dangling": 125
+            },
+            "erc": {
+              "warning.isolated_pin_label": 168
+            },
+            "parity": {},
+            "unconnected": 0
+          },
+          "layers": 12,
+          "logical_u1": 186,
+          "parts": 438,
+          "segments": 3478,
+          "single_net": 168,
+          "vias": 1423
+        },
+        "ISP": {
+          "body": {
+            "comparisons": 23950,
+            "min_mm": 0.305,
+            "pair": [
+              "C291",
+              "C292"
+            ]
+          },
+          "issues": {
+            "drc": {
+              "warning.track_dangling": 44,
+              "warning.via_dangling": 72
+            },
+            "erc": {
+              "warning.isolated_pin_label": 30
+            },
+            "parity": {},
+            "unconnected": 0
+          },
+          "layers": 12,
+          "logical_u1": 138,
+          "parts": 300,
+          "segments": 2593,
+          "single_net": 30,
+          "vias": 1010
+        },
+        "Sensor": {
+          "body": {
+            "comparisons": 1716,
+            "min_mm": 0.5,
+            "pair": [
+              "C143",
+              "C144"
+            ]
+          },
+          "issues": {
+            "drc": {
+              "warning.track_dangling": 15,
+              "warning.via_dangling": 9
+            },
+            "erc": {},
+            "parity": {},
+            "unconnected": 0
+          },
+          "layers": 8,
+          "logical_u1": 27,
+          "parts": 77,
+          "segments": 285,
+          "single_net": 0,
+          "vias": 180
+        }
+      },
+      "negative": {
+        "CPU": [
+          {
+            "fault": "drift",
+            "reason": "track geometry or net"
+          },
+          {
+            "fault": "lost via",
+            "reason": "via geometry or net"
+          },
+          {
+            "fault": "fictional ball",
+            "reason": "invented U1 pads"
+          },
+          {
+            "fault": "edge drift",
+            "reason": "edge contour"
+          },
+          {
+            "fault": "lost copper plane",
+            "reason": "missing plane fill"
+          },
+          {
+            "fault": "wrong connector face",
+            "reason": "test-point side ('JI1', '1')"
+          },
+          {
+            "fault": "connector moved by 0.1016 mm",
+            "reason": "test-point position ('JI1', '1')"
+          }
+        ],
+        "ISP": [
+          {
+            "fault": "drift",
+            "reason": "track geometry or net"
+          },
+          {
+            "fault": "lost via",
+            "reason": "via geometry or net"
+          },
+          {
+            "fault": "fictional ball",
+            "reason": "invented U1 pads"
+          },
+          {
+            "fault": "edge drift",
+            "reason": "edge contour"
+          },
+          {
+            "fault": "lost copper plane",
+            "reason": "missing plane fill"
+          },
+          {
+            "fault": "wrong connector face",
+            "reason": "test-point side ('JX1', '1')"
+          },
+          {
+            "fault": "connector moved by 0.1016 mm",
+            "reason": "test-point position ('JX1', '1')"
+          }
+        ],
+        "Sensor": [
+          {
+            "fault": "drift",
+            "reason": "track geometry or net"
+          },
+          {
+            "fault": "lost via",
+            "reason": "via geometry or net"
+          },
+          {
+            "fault": "fictional ball",
+            "reason": "invented U1 pads"
+          },
+          {
+            "fault": "edge drift",
+            "reason": "edge contour"
+          },
+          {
+            "fault": "lost copper plane",
+            "reason": "missing plane fill"
+          },
+          {
+            "fault": "wrong connector face",
+            "reason": "test-point side ('JF1', '1')"
+          },
+          {
+            "fault": "connector moved by 0.1016 mm",
+            "reason": "test-point position ('JF1', '1')"
+          }
+        ]
+      },
+      "scope": "CAD reconstruction. Incomplete U1 interfaces. No production, power-on or fitted-part approval."
+    },
+    "head_routing": {
+      "measured": {
+        "drc": {
+          "errors": {},
+          "open_items": 0,
+          "parity": 0,
+          "warnings": {
+            "warning.holes_co_located": 123,
+            "warning.track_dangling": 15,
+            "warning.via_dangling": 9
+          }
+        },
+        "via_track_events": {
+          "baseline": 47,
+          "selected": 0
+        }
+      },
+      "negative": {
+        "thin": {
+          "diagnostics": {
+            "error.track_width": 8,
+            "warning.track_dangling": 15,
+            "warning.via_dangling": 9
+          },
+          "errors": 8,
+          "modified": 8,
+          "parity": {},
+          "unconnected": 0,
+          "width_mm": 0.04,
+          "witnesses": [
+            {
+              "description": "Track width (board setup constraints min width 0.0750 mm; actual 0.0400 mm)",
+              "items": [
+                {
+                  "description": "Track [/CLK+] on F.Cu, length 0.1061 mm",
+                  "pos": {
+                    "x": 153.225,
+                    "y": 104.5815
+                  },
+                  "uuid": "7a97a6eb-22f1-42a3-aefe-f0c448503ab0"
+                }
+              ],
+              "severity": "error",
+              "type": "track_width"
+            },
+            {
+              "description": "Track width (board setup constraints min width 0.0750 mm; actual 0.0400 mm)",
+              "items": [
+                {
+                  "description": "Track [/CLK+] on F.Cu, length 0.1061 mm",
+                  "pos": {
+                    "x": 153.3,
+                    "y": 104.9935
+                  },
+                  "uuid": "e578e3ed-6f64-4336-853c-06195ea36b63"
+                }
+              ],
+              "severity": "error",
+              "type": "track_width"
+            },
+            {
+              "description": "Track width (board setup constraints min width 0.0750 mm; actual 0.0400 mm)",
+              "items": [
+                {
+                  "description": "Track [/CLK+] on F.Cu, length 0.3370 mm",
+                  "pos": {
+                    "x": 153.225,
+                    "y": 104.9185
+                  },
+                  "uuid": "304d8ad2-2ea9-4f39-a54a-d8526b117019"
+                }
+              ],
+              "severity": "error",
+              "type": "track_width"
+            }
+          ]
+        },
+        "wrong_layer": {
+          "fault": "clock moved to In2",
+          "reason": "track geometry or net"
+        }
+      },
+      "scope": "CAD hypotheses. Copper-centre lengths. No U1 ball map, approved stack or JF pinout."
+    },
+    "head_signal": {
+      "measured": {
+        "length_mm": 2.3065,
+        "pair_ohm": {
+          "original": 102.19104,
+          "other": 101.02167,
+          "protected": 97.89581,
+          "refine": 99.04529,
+          "selected": 100.26116,
+          "thin": 128.88791,
+          "wide": 68.72657
+        },
+        "skrf": "2.3.0"
+      },
+      "negative": {
+        "veto": {
+          "next": "refine",
+          "reason": "fabrication screen",
+          "rejected": "selected"
+        },
+        "wide_first_mv": 19.489967
+      },
+      "scope": "Model-only comparison of a common continuous surface section. Not the whole channel or hardware."
+    },
+    "head_fit": {
+      "measured": {
+        "conflict_mm3": 0.21695602,
+        "contacts": {
+          "CPU": {
+            "adjacent_mm": 0.2305994,
+            "count": 28,
+            "max_mm": 0.0,
+            "min_mm": 0.0
+          },
+          "ISP": {
+            "adjacent_mm": 0.2305994,
+            "count": 28,
+            "max_mm": 0.0,
+            "min_mm": 0.0
+          }
+        },
+        "guide_states": 11,
+        "paths": 313,
+        "restored_mm": 0.11,
+        "round_trip_mOhm": {
+          "full": 65.264943,
+          "lost_stripe": 81.218596,
+          "restored": 65.264943
+        }
+      },
+      "negative": {
+        "H2 shifted towards H4": "fixed shank conflict",
+        "ignored ISP": "missing terminal readback",
+        "legacy copper side": "CPU open strip",
+        "mirror ISP contact order": "ISP open strip",
+        "missing alias": "broken alias",
+        "omit installed lift": "installed datum CPU",
+        "reuse retired holes": "retired mounting outside CameraCore H1",
+        "straight pin numbering": "wrong bridge link CPU.JI.2 ISP.JX.27"
+      },
+      "scope": {
+        "assembly_complete": false,
+        "bend_rule_multiplier": 10,
+        "clearance": "Bounds-filtered triangulated scene near the bridge and four posts. Board masks and copper details excluded.",
+        "dynamic_reference_multiplier": 100,
+        "grip_assumes_stiffener": false,
+        "hand_release": false,
+        "measured": false,
+        "production": false,
+        "static_fixed": "Wuerth PURE.flex 1 or 2 conductor layers, individual bends <=90 deg. Screen only.",
+        "tools": "local swept envelopes only"
+      }
+    }
+  }
+}

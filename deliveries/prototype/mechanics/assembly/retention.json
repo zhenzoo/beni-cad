@@ -1,0 +1,2003 @@
+{
+  "inputs": {
+    "M2_pan_CN": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3A35FC135DAEF8B0B65710BED0A69287",
+    "cs_CN": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=313FEEBFCE004EA2BFBC2645379A3C9D",
+    "ISO7046_2_Table1": "https://cdn.standards.iteh.ai/samples/57374/71894bdb10e347c2adab36a1c4bcc1bf/ISO-7046-2-2011.pdf#page=7",
+    "DIN965_table": "https://www.aspenfasteners.com/content/pdf/Metric_DIN_965_spec.pdf#page=2",
+    "DIN7985_table": "https://www.aspenfasteners.com/content/pdf/Metric_DIN_7985_spec.pdf#page=1",
+    "accu": "https://accu-components.com/us/phillips-countersunk-screws/65897-SIK-M2-5-A2",
+    "tap": "https://www.yamawa.com/Portals/0/resources/en/product-pdf/taps/SU-HT_J.pdf#page=2",
+    "tap_data": "https://www.sorma.net/sites/default/files/documents/yamawa_catalogue_update23.pdf#page=319",
+    "spirol": "https://www.spirol.com/library/main_catalogs/SPIROL-Inserts-for-Plastics-us.pdf#page=10",
+    "ejot": "https://www.ejot.com/medias/sys_master/Industry_Flyer/Industry_Flyer/h11/hc7/9331662782494/EJOT-DELTA-PT-Flyer-08.23-en.pdf#page=1",
+    "plug": "https://gct.co/files/drawings/usb4725.pdf",
+    "typec": "https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019_0.pdf#page=42",
+    "torque": "https://ntrs.nasa.gov/api/citations/19900009424/downloads/19900009424.pdf#page=22",
+    "bare_fastener": "https://www.trfastenings.com/knowledge-base/metric-screws/stainless-steel-pre-load-and-tightening-torques",
+    "pc": "https://solutions.covestro.com/en/products/bayblend/bayblend-t65-xf_000000000006563805?SelectedCountry=US",
+    "pom": "https://www.ensingerplastics.com/en/shapes/acetal-tecaform-ah-natural",
+    "mount": "https://www.mondorobotics.com/products/action-camera-mount",
+    "hats": "https://www.mondorobotics.com/products/ears-hats-pack",
+    "guards": "https://www.mondorobotics.com/products/protection-plates-pack",
+    "attachment_test": "https://fstoppers.com/gear/mondo-robotics-beni-camera-robot-follows-your-kids-and-does-flips-905631",
+    "support": "https://www.mondorobotics.com/pages/support/product-tutorials",
+    "threadlocker": "https://next.henkel-adhesives.com/in/en/products/industrial-adhesives/central-pdp.html/loctite-222/BP000340.html"
+  },
+  "geometry": {
+    "bezel": {
+      "fcstd": "79a92d70fb5efafcd067631e74a4621ef1c1360af469cb5be41997a007745916",
+      "step": "57f2269a6bc84ec182dddc5736182b08778f4150715db37e5f6b9bad17ae4c07",
+      "width_volume": [
+        [
+          13.0,
+          99.971217
+        ],
+        [
+          12.85,
+          101.494167
+        ],
+        [
+          13.0,
+          99.971217
+        ]
+      ],
+      "post_mm3": {
+        "BayRevision": 0,
+        "BayScrew1": 0,
+        "BayScrew2": 0,
+        "BayScrew3": 0,
+        "BayScrew4": 0,
+        "ServiceBody": 0,
+        "ServiceShell": 0,
+        "ServiceClamp": 0,
+        "boot": 0,
+        "neck": 0,
+        "cable": 0,
+        "thumb": 0,
+        "index": 0,
+        "palm": 0
+      },
+      "corners": {
+        "0,0": {
+          "overlap": 0,
+          "mm": 0.3
+        },
+        "-0.2,0.2": {
+          "overlap": 0,
+          "mm": 0.1
+        },
+        "0.2,-0.2": {
+          "overlap": 0,
+          "mm": 0.1
+        },
+        "0.2,0.2": {
+          "overlap": 0,
+          "mm": 0.1
+        },
+        "-0.2,-0.2": {
+          "overlap": 0,
+          "mm": 0.1
+        }
+      },
+      "failed_mm3": {
+        "large": 10.07389745,
+        "closed": 0.37706395,
+        "offset": 0.24050371
+      },
+      "dim_mm": [
+        13.0,
+        7.1,
+        1.24
+      ],
+      "shift_yz_mm": 0.2,
+      "facet": {
+        "file": "ServiceBezel.stl",
+        "digest": "0976158ccd9ba75047327b5d2f2f14708fe3e319b232da5272b6f9d83616bdd9",
+        "facets": 3668,
+        "mesh_only": false
+      },
+      "minimum_lower_web_mm": 0.46999999999999975,
+      "dry_unpowered_only": true,
+      "release": false
+    },
+    "source": "2009d9edc2b8a774e2198382b0a72ca2298974d02b49613d4c51df183922102e",
+    "fasteners": {
+      "L": {
+        "mount_mm": [
+          -15.240000000000002,
+          42.57,
+          75.8
+        ],
+        "insert_limits_mm": [
+          37.25,
+          42.33
+        ],
+        "insert_radial_clearance_mm": 0.01399999999999979,
+        "axial_overlap_mm": 4.289999999999999,
+        "removed": [
+          "Head_FinL",
+          "Head_FinL_Grip",
+          "Head_FinL_Spindle"
+        ],
+        "removed_model_g": 7.081443939000001,
+        "pad_thickness_mm": 0.1700000000000017
+      },
+      "R": {
+        "mount_mm": [
+          -15.240000000000002,
+          -42.57,
+          75.8
+        ],
+        "insert_limits_mm": [
+          37.25,
+          42.33
+        ],
+        "insert_radial_clearance_mm": 0.01399999999999979,
+        "axial_overlap_mm": 4.289999999999999,
+        "removed": [
+          "Head_FinR",
+          "Head_FinR_Grip",
+          "Head_FinR_Spindle"
+        ],
+        "removed_model_g": 7.081443939000001,
+        "pad_thickness_mm": 0.1700000000000017
+      }
+    },
+    "assembled_pairs": [
+      [
+        "Bridge",
+        "Head_Cowl_Dorsal",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_Cowl_Ventral",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_FinL_Insert",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_FinL_Pad",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_FinR_Insert",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_FinR_Pad",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_Accessory_Pin1",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_Accessory_Pin2",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_Accessory_Pin3",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_Accessory_Pin4",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_Accessory_Pin5",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_Accessory_SeatL",
+        0
+      ],
+      [
+        "Bridge",
+        "Head_Accessory_SeatR",
+        0
+      ],
+      [
+        "FastenL",
+        "Head_Cowl_Dorsal",
+        0
+      ],
+      [
+        "FastenL",
+        "Head_Cowl_Ventral",
+        0
+      ],
+      [
+        "FastenL",
+        "Head_FinL_Insert",
+        0
+      ],
+      [
+        "FastenL",
+        "Head_FinL_Pad",
+        0
+      ],
+      [
+        "FastenR",
+        "Head_Cowl_Dorsal",
+        0
+      ],
+      [
+        "FastenR",
+        "Head_Cowl_Ventral",
+        0
+      ],
+      [
+        "FastenR",
+        "Head_FinR_Insert",
+        0
+      ],
+      [
+        "FastenR",
+        "Head_FinR_Pad",
+        0
+      ]
+    ],
+    "failed_mm3": {
+      "low": 2490.41462359,
+      "ears_L": 377.97521529,
+      "shift_L": 3.93030637,
+      "ears_R": 377.97521529,
+      "shift_R": 3.93030637,
+      "occlude": 34.32265138
+    },
+    "clearances": {
+      "mic_axis_mm3": [
+        0,
+        0,
+        0
+      ],
+      "microphone_xy": [
+        [
+          21.44,
+          27.75
+        ],
+        [
+          21.44,
+          -27.75
+        ],
+        [
+          -31.87,
+          0.0
+        ]
+      ],
+      "mic_probe_diameter_mm": 3.0,
+      "rear_vent_axis_mm3": 0,
+      "vents_x_y_z_w_h": [
+        [
+          -45.4,
+          -17.76,
+          79.33999999999999,
+          5.72,
+          2.57
+        ],
+        [
+          -45.4,
+          -6.96,
+          79.33999999999999,
+          12.04,
+          2.57
+        ],
+        [
+          -45.4,
+          -17.76,
+          73.78999999999999,
+          5.72,
+          2.57
+        ],
+        [
+          -45.4,
+          17.76,
+          79.33999999999999,
+          5.72,
+          2.57
+        ],
+        [
+          -45.4,
+          6.96,
+          79.33999999999999,
+          12.04,
+          2.57
+        ],
+        [
+          -45.4,
+          17.76,
+          73.78999999999999,
+          5.72,
+          2.57
+        ]
+      ],
+      "shell_roof_z_mm": 99.112,
+      "saddle_bottom_z_mm": 100.4,
+      "pogo_to_saddle_mm": 2.603999999999999
+    },
+    "lift_mm_vs_shell_overlap_mm3": {
+      "0.0": 0,
+      "0.2": 0,
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0,
+      "4.0": 0,
+      "5.0": 0,
+      "6.0": 0,
+      "8.0": 0,
+      "10.0": 0,
+      "12.0": 0,
+      "15.0": 0,
+      "19.0": 0,
+      "24.0": 0,
+      "30.0": 0,
+      "35.0": 0
+    },
+    "bridge_mm": [
+      [
+        -26.24,
+        -44.57,
+        68.8
+      ],
+      [
+        -4.24,
+        44.57,
+        124.8
+      ]
+    ],
+    "fixture": {
+      "fcstd": "80d32be802990ac108bf8901640927dcb27b3e36f9d30b7d0d30738ef7e9a624",
+      "step": "71b679abfbd8d1ef0cab3ab250364dccd04a77d9b0989ea8936b481d2be8833b",
+      "step_components": [
+        "Bridge",
+        "FastenL",
+        "FastenR"
+      ],
+      "volume_error_mm3": 5.4569682106375694e-12,
+      "dimension_scope": "Simplified side interface and tool gauge. External camera, cross pin and exact proprietary fit excluded."
+    },
+    "release": false,
+    "blank": {
+      "fcstd": "faefaa962f354136f57dfa8f740dce4710e4bf053d5a3a56ac265b590f084821",
+      "step": "1c8c20881cf6b71001f52034091ea0ddbbcd1a43510dba9055febf379ba032d6",
+      "bounds": [
+        [
+          -40.35,
+          -15.3,
+          12.35
+        ],
+        [
+          -34.2,
+          15.3,
+          23.25
+        ]
+      ],
+      "cylinders": [
+        [
+          0.8,
+          4.950000000000003
+        ],
+        [
+          0.8,
+          4.950000000000003
+        ],
+        [
+          0.8,
+          4.950000000000003
+        ],
+        [
+          0.8,
+          4.950000000000003
+        ]
+      ],
+      "volume_mm3": 249.764311209843,
+      "edit_diameter_depth_volume": [
+        [
+          1.6,
+          4.95,
+          249.7643112
+        ],
+        [
+          1.65,
+          4.95,
+          247.1126678
+        ],
+        [
+          1.6,
+          5.05,
+          248.9600635
+        ],
+        [
+          1.6,
+          4.95,
+          249.7643112
+        ]
+      ],
+      "unthreaded": true,
+      "thread_design_mm": 4.1,
+      "pitch_mm": 0.4,
+      "release": false
+    }
+  },
+  "release": false,
+  "attachment": {
+    "source": "MONDO Robotics product pages. Dimensions as printed. Model ear subassembly mass is not the weight of the accessory pack.",
+    "supported_by": "two side seats replacing the ears, 3-prong camera end",
+    "excluded": "No 1/4 accessory hole inferred on the bare head. M4 only in the candidate. Roof contacts and locating sleeves are not load mounts.",
+    "size_mm": [
+      95,
+      60,
+      56
+    ],
+    "mass_g": 53.8,
+    "upper_exclusive_g": 200.0,
+    "bracket_in_budget": true,
+    "candidate_camera_g": 145.0,
+    "hats": {
+      "ears_each_g": 13.0,
+      "ear_mm": [
+        60,
+        30,
+        11
+      ],
+      "hat_g": 22.0,
+      "hat_mm": [
+        75,
+        50,
+        35
+      ]
+    },
+    "snapped_guards": [
+      {
+        "region": "bottom",
+        "size_mm": [
+          63,
+          98,
+          59
+        ],
+        "mass_g": 27.0
+      },
+      {
+        "region": "head",
+        "size_mm": [
+          107,
+          52,
+          17
+        ],
+        "mass_g": 17.0
+      },
+      {
+        "region": "back_of_head",
+        "size_mm": [
+          54,
+          69,
+          8
+        ],
+        "mass_g": 11.0
+      },
+      {
+        "region": "leg_L",
+        "size_mm": [
+          120,
+          25,
+          16
+        ],
+        "mass_g": 12.0
+      },
+      {
+        "region": "leg_R",
+        "size_mm": [
+          120,
+          25,
+          16
+        ],
+        "mass_g": 12.0
+      },
+      {
+        "region": "back",
+        "size_mm": [
+          74,
+          53,
+          16
+        ],
+        "mass_g": 15.0
+      }
+    ],
+    "guard_retention_N": null,
+    "roof_retention_N": null,
+    "plate_material": null,
+    "restore": "Measure hook undercut, housing slot, elastic locks, pad thickness and screw retention before reuse.",
+    "measured_model": {
+      "L": {
+        "mount_mm": [
+          -15.240000000000002,
+          42.57,
+          75.8
+        ],
+        "insert_limits_mm": [
+          37.25,
+          42.33
+        ],
+        "insert_radial_clearance_mm": 0.01399999999999979,
+        "axial_overlap_mm": 4.289999999999999,
+        "removed": [
+          "Head_FinL",
+          "Head_FinL_Grip",
+          "Head_FinL_Spindle"
+        ],
+        "removed_model_g": 7.081443939000001,
+        "pad_thickness_mm": 0.1700000000000017
+      },
+      "R": {
+        "mount_mm": [
+          -15.240000000000002,
+          -42.57,
+          75.8
+        ],
+        "insert_limits_mm": [
+          37.25,
+          42.33
+        ],
+        "insert_radial_clearance_mm": 0.01399999999999979,
+        "axial_overlap_mm": 4.289999999999999,
+        "removed": [
+          "Head_FinR",
+          "Head_FinR_Grip",
+          "Head_FinR_Spindle"
+        ],
+        "removed_model_g": 7.081443939000001,
+        "pad_thickness_mm": 0.1700000000000017
+      }
+    }
+  },
+  "window": {
+    "bezel_placement": {
+      "mode": "temporary lower screws retained",
+      "isolated": false,
+      "interval": null,
+      "samples": 14,
+      "static_parts": 610,
+      "pairs": 11,
+      "tests": 79,
+      "min_gap_mm": 0.0,
+      "lower_bound": false,
+      "near": [
+        "OpenBezel",
+        "BayRevision",
+        [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "touch"
+    },
+    "gct": {
+      "mode": "swept hull",
+      "isolated": false,
+      "interval": [
+        -52,
+        0.0,
+        0.0
+      ],
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 2,
+      "tests": 2,
+      "min_gap_mm": 1.510103,
+      "lower_bound": false,
+      "near": [
+        "barrel",
+        "OpenBezel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "clear"
+    },
+    "long": {
+      "mode": "swept hull",
+      "isolated": false,
+      "interval": [
+        -52,
+        0.0,
+        0.0
+      ],
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 2,
+      "tests": 2,
+      "min_gap_mm": 0.3,
+      "lower_bound": false,
+      "near": [
+        "barrel",
+        "OpenBezel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "clear"
+    },
+    "wide": {
+      "mode": "swept hull",
+      "isolated": false,
+      "interval": [
+        -52,
+        0.0,
+        0.0
+      ],
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 2,
+      "tests": 2,
+      "min_gap_mm": 0.0,
+      "lower_bound": false,
+      "near": [
+        "barrel",
+        "OpenBezel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "clashes": [
+        {
+          "tool": "barrel",
+          "obstacle": "OpenBezel",
+          "volume_mm3": 10.0692498,
+          "shift": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox": [
+            -42.17,
+            -10.5,
+            13.78,
+            -41.8,
+            4.5,
+            22.3
+          ]
+        }
+      ],
+      "unresolved": [],
+      "verdict": "blocked"
+    },
+    "loom": {
+      "mode": "swept hull",
+      "isolated": false,
+      "interval": [
+        -52,
+        0.0,
+        0.0
+      ],
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 1,
+      "tests": 1,
+      "min_gap_mm": 1.510103,
+      "lower_bound": false,
+      "near": [
+        "boot",
+        "OpenBezel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "clear"
+    },
+    "P50_neck": {
+      "mode": "swept hull",
+      "isolated": false,
+      "interval": [
+        -52,
+        0.0,
+        0.0
+      ],
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 0,
+      "tests": 0,
+      "min_gap_mm": 1.95,
+      "lower_bound": true,
+      "near": null,
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "clear"
+    },
+    "P95_neck": {
+      "mode": "swept hull",
+      "isolated": false,
+      "interval": [
+        -52,
+        0.0,
+        0.0
+      ],
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 0,
+      "tests": 0,
+      "min_gap_mm": 1.95,
+      "lower_bound": true,
+      "near": null,
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "clear"
+    },
+    "driver_2": {
+      "mode": "swept hull",
+      "isolated": false,
+      "interval": [
+        -35.0,
+        0.0,
+        0.0
+      ],
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 1,
+      "tests": 1,
+      "min_gap_mm": 0.466532,
+      "lower_bound": false,
+      "near": [
+        "bit",
+        "OpenBezel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "clear"
+    },
+    "driver_4": {
+      "mode": "swept hull",
+      "isolated": false,
+      "interval": [
+        -35.0,
+        0.0,
+        0.0
+      ],
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 1,
+      "tests": 1,
+      "min_gap_mm": 0.466532,
+      "lower_bound": false,
+      "near": [
+        "bit",
+        "OpenBezel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "clear"
+    },
+    "retained_1": {
+      "mode": "pose",
+      "isolated": false,
+      "interval": null,
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 1,
+      "tests": 1,
+      "min_gap_mm": 0.350213,
+      "lower_bound": false,
+      "near": [
+        "BayScrew1",
+        "OpenBezel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "clear"
+    },
+    "retained_3": {
+      "mode": "pose",
+      "isolated": false,
+      "interval": null,
+      "samples": 1,
+      "static_parts": 1,
+      "pairs": 1,
+      "tests": 1,
+      "min_gap_mm": 0.350213,
+      "lower_bound": false,
+      "near": [
+        "BayScrew3",
+        "OpenBezel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "clashes": [],
+      "unresolved": [],
+      "verdict": "clear"
+    }
+  },
+  "bolts": {
+    "cases": {
+      "2": {
+        "machine": {
+          "thread_mm": 2,
+          "pitch": 0.4,
+          "aperture": 3.7,
+          "sleeve_radial_wall_mm": 0.7,
+          "collar_alignment_budget_mm": 0.15,
+          "control": "stainless clamp, machine thread in metal only"
+        },
+        "flat": {
+          "max_head_diameter_mm": 3.8,
+          "max_head_height_mm": 1.2,
+          "adjacent_margin_mm": 1.6,
+          "seat_diameter_mm": 4.0,
+          "head_margin_mm": 0.2,
+          "available_pack_mm": 0.18,
+          "seat_check": "DIN 965 and ISO 7046-2 have different M3 limits"
+        },
+        "pan": {
+          "max_diameter_mm": 4.0,
+          "max_height_mm": 1.72,
+          "margin_to_pack_plane_mm": -1.54,
+          "adjacent_margin_mm": 1.4
+        },
+        "heat": {
+          "series": "SPIROL 19 short",
+          "knurl_mm": 3.58,
+          "pilot_diameter_mm": 3.2,
+          "length_mm": 3.18,
+          "hole_depth_min_mm": 3.9800000000000004,
+          "boss_min_mm": 7.16,
+          "outer_mm": 5.04,
+          "radial_web_mm": 0.73,
+          "diameter_deficit_mm": 2.12,
+          "hole_change_mm": -0.5
+        },
+        "forming": {
+          "profile": "EJOT DELTA PT",
+          "d1_mm": 2,
+          "nominal_pilot_mm": 1.6,
+          "upper_material_case_mm": 1.76,
+          "boss_mm": 4,
+          "boss_remaining_mm": 1.04,
+          "existing_hole_mm": 3.7,
+          "nominal_pilot_change_mm": -2.1,
+          "pullout_measured_N": null
+        }
+      },
+      "3": {
+        "machine": {
+          "thread_mm": 3,
+          "pitch": 0.5,
+          "aperture": 3.7,
+          "sleeve_radial_wall_mm": 0.2,
+          "collar_alignment_budget_mm": 0.15,
+          "control": "stainless clamp, machine thread in metal only"
+        },
+        "flat": {
+          "max_head_diameter_mm": 5.5,
+          "max_head_height_mm": 1.65,
+          "adjacent_margin_mm": -0.1,
+          "seat_diameter_mm": 4.0,
+          "head_margin_mm": -1.5,
+          "available_pack_mm": 0.18,
+          "seat_check": "DIN 965 and ISO 7046-2 have different M3 limits"
+        },
+        "pan": {
+          "max_diameter_mm": 6.0,
+          "max_height_mm": 2.52,
+          "margin_to_pack_plane_mm": -2.34,
+          "adjacent_margin_mm": -0.6
+        },
+        "heat": {
+          "series": "SPIROL 19 short",
+          "knurl_mm": 4.62,
+          "pilot_diameter_mm": 3.99,
+          "length_mm": 3.56,
+          "hole_depth_min_mm": 4.5600000000000005,
+          "boss_min_mm": 9.24,
+          "outer_mm": 5.04,
+          "radial_web_mm": 0.21,
+          "diameter_deficit_mm": 4.2,
+          "hole_change_mm": 0.29
+        },
+        "forming": {
+          "profile": "EJOT DELTA PT",
+          "d1_mm": 3,
+          "nominal_pilot_mm": 2.4000000000000004,
+          "upper_material_case_mm": 2.64,
+          "boss_mm": 6,
+          "boss_remaining_mm": -0.96,
+          "existing_hole_mm": 3.7,
+          "nominal_pilot_change_mm": -1.3,
+          "pullout_measured_N": null
+        }
+      }
+    },
+    "boss_gap_mm": 0.36,
+    "pillar_wall_mm": 0.67,
+    "retained": "M2 x 0.4, stainless pressure plate, flat cross recess. Drill blank is not a thread.",
+    "forming": "New molded bosses compulsory. No cycle or pull data.",
+    "heat": "Enlarged bosses and layout required. Inserts not drop-in.",
+    "procurement": "SIK-M2-5-A2 size reference. Purchase class, recess and mating material pending.",
+    "warning": "Master recess 0.66 mm and synthetic driver only. Catalog H recess engagement 0.90 to 1.20 mm. Test actual part, 90-degree seat and drive fit."
+  },
+  "thread": {
+    "cases": [
+      {
+        "length_mm": 4.0,
+        "positions": {
+          "cover": {
+            "engagement_nom_mm": 2.227,
+            "low_mm": 1.847,
+            "high_mm": 2.607,
+            "full_thread_overlap_min_mm": 1.507,
+            "pitch_count_min": 3.7675,
+            "bottom_full_threads_margin_mm": 1.443,
+            "bottom_drilled_margin_mm": 2.293
+          },
+          "front": {
+            "engagement_nom_mm": 2.357,
+            "low_mm": 1.977,
+            "high_mm": 2.737,
+            "full_thread_overlap_min_mm": 1.637,
+            "pitch_count_min": 4.0925,
+            "bottom_full_threads_margin_mm": 1.313,
+            "bottom_drilled_margin_mm": 2.163
+          }
+        },
+        "loss": 0.060762250000000025,
+        "rejected": [
+          "incomplete"
+        ]
+      },
+      {
+        "length_mm": 5.0,
+        "positions": {
+          "cover": {
+            "engagement_nom_mm": 3.227,
+            "low_mm": 2.847,
+            "high_mm": 3.607,
+            "full_thread_overlap_min_mm": 2.507,
+            "pitch_count_min": 6.2675,
+            "bottom_full_threads_margin_mm": 0.443,
+            "bottom_drilled_margin_mm": 1.293
+          },
+          "front": {
+            "engagement_nom_mm": 3.357,
+            "low_mm": 2.977,
+            "high_mm": 3.737,
+            "full_thread_overlap_min_mm": 2.637,
+            "pitch_count_min": 6.5925,
+            "bottom_full_threads_margin_mm": 0.313,
+            "bottom_drilled_margin_mm": 1.163
+          }
+        },
+        "loss": 0.0,
+        "rejected": []
+      },
+      {
+        "length_mm": 6.0,
+        "positions": {
+          "cover": {
+            "engagement_nom_mm": 4.227,
+            "low_mm": 3.847,
+            "high_mm": 4.607,
+            "full_thread_overlap_min_mm": 3.507,
+            "pitch_count_min": 8.7675,
+            "bottom_full_threads_margin_mm": -0.557,
+            "bottom_drilled_margin_mm": 0.293
+          },
+          "front": {
+            "engagement_nom_mm": 4.357,
+            "low_mm": 3.977,
+            "high_mm": 4.737,
+            "full_thread_overlap_min_mm": 3.637,
+            "pitch_count_min": 9.0925,
+            "bottom_full_threads_margin_mm": -0.687,
+            "bottom_drilled_margin_mm": 0.163
+          }
+        },
+        "loss": 19.669224999999997,
+        "rejected": [
+          "bottom"
+        ]
+      }
+    ],
+    "length_mm": 5.0,
+    "thread_group": "M2 × 0.4",
+    "length_tol_mm": 0.25,
+    "budget_mm": {
+      "cone_seat": 0.08,
+      "sleeve": 0.05,
+      "thread_depth": 0.05,
+      "drill_depth": 0.05,
+      "entrance": 0.2,
+      "tip": 0.14,
+      "usable_thread_min": 2.0,
+      "end_clearance": 0.2
+    },
+    "pilot_mm": 1.6,
+    "drill_degrees": 118.0,
+    "point_mm": 0.48069,
+    "full_diameter_depth_mm": 4.950000000000003,
+    "tap": "YAMAWA SU-HT TUMQ2.0E1 1.5P, evaluation candidate",
+    "lead_mm": 0.6000000000000001,
+    "full_thread_mm": 4.1,
+    "bottom_process_space_mm": 0.25,
+    "process_space_worst_mm": 0.15,
+    "end_wall_nominal_mm": 0.71931,
+    "end_wall_design_min_mm": 0.55429,
+    "required_thread_gauge": true,
+    "fit_class_verified": false
+  },
+  "locator": {
+    "source": "GCT USB4725 A3 sheet 1. Guide-only corners, independent signs. No terminal or shell fit assertion.",
+    "guide_only": {
+      "round_round_nominal": {
+        "pair_end_width_mm": 0.55,
+        "total_lateral_float_mm": 0.15,
+        "spacing_error_mm": 0.0,
+        "residual_mm": 0.15,
+        "transverse_min_mm": 0.075
+      },
+      "round_round_adverse": {
+        "pair_end_width_mm": 0.55,
+        "total_lateral_float_mm": 0.05,
+        "spacing_error_mm": 0.2,
+        "residual_mm": -0.15,
+        "transverse_min_mm": 0.025
+      },
+      "round_slot_nominal": {
+        "pair_end_width_mm": 0.75,
+        "total_lateral_float_mm": 0.25,
+        "spacing_error_mm": 0.0,
+        "residual_mm": 0.25,
+        "transverse_min_mm": 0.075
+      },
+      "round_slot_adverse": {
+        "pair_end_width_mm": 0.75,
+        "total_lateral_float_mm": 0.15,
+        "spacing_error_mm": 0.2,
+        "residual_mm": -0.05,
+        "transverse_min_mm": 0.025
+      },
+      "review_slot_nominal": {
+        "pair_end_width_mm": 0.9,
+        "total_lateral_float_mm": 0.325,
+        "spacing_error_mm": 0.0,
+        "residual_mm": 0.325,
+        "transverse_min_mm": 0.075
+      },
+      "review_slot_adverse": {
+        "pair_end_width_mm": 0.9,
+        "total_lateral_float_mm": 0.225,
+        "spacing_error_mm": 0.2,
+        "residual_mm": 0.025,
+        "transverse_min_mm": 0.025
+      }
+    },
+    "shell_corners": {
+      "vendor": {
+        "opening_mm": [
+          0.85,
+          0.6
+        ],
+        "nominal_mm": 0.104744,
+        "adverse_mm": -0.115512,
+        "annular_lower_mm": 0.2,
+        "annulus_assumes_concentric": true
+      },
+      "trials": [
+        {
+          "opening_mm": [
+            0.85,
+            0.6
+          ],
+          "nominal_mm": 0.104744,
+          "adverse_mm": -0.115512,
+          "annular_lower_mm": 0.2,
+          "annulus_assumes_concentric": true,
+          "cost": 31.589795430399995
+        },
+        {
+          "opening_mm": [
+            0.85,
+            0.65
+          ],
+          "nominal_mm": 0.112868,
+          "adverse_mm": -0.106971,
+          "annular_lower_mm": 0.175,
+          "annulus_assumes_concentric": true,
+          "cost": 27.866151745599996
+        },
+        {
+          "opening_mm": [
+            0.85,
+            0.7
+          ],
+          "nominal_mm": 0.119511,
+          "adverse_mm": -0.099264,
+          "annular_lower_mm": 0.15,
+          "annulus_assumes_concentric": true,
+          "cost": 24.706466713599998
+        },
+        {
+          "opening_mm": [
+            0.85,
+            0.75
+          ],
+          "nominal_mm": 0.125,
+          "adverse_mm": -0.092295,
+          "annular_lower_mm": 0.125,
+          "annulus_assumes_concentric": true,
+          "cost": 22.012987239999998
+        },
+        {
+          "opening_mm": [
+            0.85,
+            0.8
+          ],
+          "nominal_mm": 0.129584,
+          "adverse_mm": -0.085977,
+          "annular_lower_mm": 0.1,
+          "annulus_assumes_concentric": true,
+          "cost": 19.705431246399996
+        },
+        {
+          "opening_mm": [
+            0.85,
+            0.85
+          ],
+          "nominal_mm": 0.133452,
+          "adverse_mm": -0.080234,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 17.781211609599993
+        },
+        {
+          "opening_mm": [
+            0.9,
+            0.6
+          ],
+          "nominal_mm": 0.119722,
+          "adverse_mm": -0.1,
+          "annular_lower_mm": 0.175,
+          "annulus_assumes_concentric": true,
+          "cost": 25.0
+        },
+        {
+          "opening_mm": [
+            0.9,
+            0.65
+          ],
+          "nominal_mm": 0.129744,
+          "adverse_mm": -0.090512,
+          "annular_lower_mm": 0.175,
+          "annulus_assumes_concentric": true,
+          "cost": 21.348835430399998
+        },
+        {
+          "opening_mm": [
+            0.9,
+            0.7
+          ],
+          "nominal_mm": 0.137868,
+          "adverse_mm": -0.081971,
+          "annular_lower_mm": 0.15,
+          "annulus_assumes_concentric": true,
+          "cost": 18.3084717456
+        },
+        {
+          "opening_mm": [
+            0.9,
+            0.75
+          ],
+          "nominal_mm": 0.144511,
+          "adverse_mm": -0.074264,
+          "annular_lower_mm": 0.125,
+          "annulus_assumes_concentric": true,
+          "cost": 15.765346713599996
+        },
+        {
+          "opening_mm": [
+            0.9,
+            0.8
+          ],
+          "nominal_mm": 0.15,
+          "adverse_mm": -0.067295,
+          "annular_lower_mm": 0.1,
+          "annulus_assumes_concentric": true,
+          "cost": 13.629387239999994
+        },
+        {
+          "opening_mm": [
+            0.9,
+            0.85
+          ],
+          "nominal_mm": 0.154584,
+          "adverse_mm": -0.060977,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 11.889771246399999
+        },
+        {
+          "opening_mm": [
+            0.9,
+            0.9
+          ],
+          "nominal_mm": 0.158452,
+          "adverse_mm": -0.055234,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 10.5499916096
+        },
+        {
+          "opening_mm": [
+            0.95,
+            0.6
+          ],
+          "nominal_mm": 0.132295,
+          "adverse_mm": -0.085555,
+          "annular_lower_mm": 0.15,
+          "annulus_assumes_concentric": true,
+          "cost": 19.55585284
+        },
+        {
+          "opening_mm": [
+            0.95,
+            0.65
+          ],
+          "nominal_mm": 0.144722,
+          "adverse_mm": -0.075,
+          "annular_lower_mm": 0.15,
+          "annulus_assumes_concentric": true,
+          "cost": 16.0
+        },
+        {
+          "opening_mm": [
+            0.95,
+            0.7
+          ],
+          "nominal_mm": 0.154744,
+          "adverse_mm": -0.065512,
+          "annular_lower_mm": 0.15,
+          "annulus_assumes_concentric": true,
+          "cost": 13.107875430400002
+        },
+        {
+          "opening_mm": [
+            0.95,
+            0.75
+          ],
+          "nominal_mm": 0.162868,
+          "adverse_mm": -0.056971,
+          "annular_lower_mm": 0.125,
+          "annulus_assumes_concentric": true,
+          "cost": 10.750791745599999
+        },
+        {
+          "opening_mm": [
+            0.95,
+            0.8
+          ],
+          "nominal_mm": 0.169511,
+          "adverse_mm": -0.049264,
+          "annular_lower_mm": 0.1,
+          "annulus_assumes_concentric": true,
+          "cost": 8.8242267136
+        },
+        {
+          "opening_mm": [
+            0.95,
+            0.85
+          ],
+          "nominal_mm": 0.175,
+          "adverse_mm": -0.042295,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 7.3082872399999985
+        },
+        {
+          "opening_mm": [
+            0.95,
+            0.9
+          ],
+          "nominal_mm": 0.179584,
+          "adverse_mm": -0.035977,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 6.199111246400001
+        },
+        {
+          "opening_mm": [
+            0.95,
+            0.95
+          ],
+          "nominal_mm": 0.183452,
+          "adverse_mm": -0.030234,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 5.443771609600001
+        },
+        {
+          "opening_mm": [
+            1.0,
+            0.6
+          ],
+          "nominal_mm": 0.141886,
+          "adverse_mm": -0.072311,
+          "annular_lower_mm": 0.125,
+          "annulus_assumes_concentric": true,
+          "cost": 15.151089153600001
+        },
+        {
+          "opening_mm": [
+            1.0,
+            0.65
+          ],
+          "nominal_mm": 0.157295,
+          "adverse_mm": -0.060555,
+          "annular_lower_mm": 0.125,
+          "annulus_assumes_concentric": true,
+          "cost": 11.711452839999998
+        },
+        {
+          "opening_mm": [
+            1.0,
+            0.7
+          ],
+          "nominal_mm": 0.169722,
+          "adverse_mm": -0.05,
+          "annular_lower_mm": 0.125,
+          "annulus_assumes_concentric": true,
+          "cost": 9.000000000000004
+        },
+        {
+          "opening_mm": [
+            1.0,
+            0.75
+          ],
+          "nominal_mm": 0.179744,
+          "adverse_mm": -0.040512,
+          "annular_lower_mm": 0.125,
+          "annulus_assumes_concentric": true,
+          "cost": 6.866915430399999
+        },
+        {
+          "opening_mm": [
+            1.0,
+            0.8
+          ],
+          "nominal_mm": 0.187868,
+          "adverse_mm": -0.031971,
+          "annular_lower_mm": 0.1,
+          "annulus_assumes_concentric": true,
+          "cost": 5.193111745599999
+        },
+        {
+          "opening_mm": [
+            1.0,
+            0.85
+          ],
+          "nominal_mm": 0.194511,
+          "adverse_mm": -0.024264,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 3.9456067136
+        },
+        {
+          "opening_mm": [
+            1.0,
+            0.9
+          ],
+          "nominal_mm": 0.2,
+          "adverse_mm": -0.017295,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 3.11218724
+        },
+        {
+          "opening_mm": [
+            1.0,
+            0.95
+          ],
+          "nominal_mm": 0.204584,
+          "adverse_mm": -0.010977,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 2.6334512464
+        },
+        {
+          "opening_mm": [
+            1.05,
+            0.6
+          ],
+          "nominal_mm": 0.147931,
+          "adverse_mm": -0.06041,
+          "annular_lower_mm": 0.1,
+          "annulus_assumes_concentric": true,
+          "cost": 11.671788959999999
+        },
+        {
+          "opening_mm": [
+            1.05,
+            0.65
+          ],
+          "nominal_mm": 0.166886,
+          "adverse_mm": -0.047311,
+          "annular_lower_mm": 0.1,
+          "annulus_assumes_concentric": true,
+          "cost": 8.366209153599998
+        },
+        {
+          "opening_mm": [
+            1.05,
+            0.7
+          ],
+          "nominal_mm": 0.182295,
+          "adverse_mm": -0.035555,
+          "annular_lower_mm": 0.1,
+          "annulus_assumes_concentric": true,
+          "cost": 5.86705284
+        },
+        {
+          "opening_mm": [
+            1.05,
+            0.75
+          ],
+          "nominal_mm": 0.194722,
+          "adverse_mm": -0.025,
+          "annular_lower_mm": 0.1,
+          "annulus_assumes_concentric": true,
+          "cost": 4.0
+        },
+        {
+          "opening_mm": [
+            1.05,
+            0.8
+          ],
+          "nominal_mm": 0.204744,
+          "adverse_mm": -0.015512,
+          "annular_lower_mm": 0.1,
+          "annulus_assumes_concentric": true,
+          "cost": 2.6259554304
+        },
+        {
+          "opening_mm": [
+            1.05,
+            0.85
+          ],
+          "nominal_mm": 0.212868,
+          "adverse_mm": -0.006971,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 1.6979317456
+        },
+        {
+          "opening_mm": [
+            1.05,
+            0.9
+          ],
+          "nominal_mm": 0.219511,
+          "adverse_mm": 0.000736,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 1.1919867136
+        },
+        {
+          "opening_mm": [
+            1.05,
+            0.95
+          ],
+          "nominal_mm": 0.225,
+          "adverse_mm": 0.007705,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 1.0410872400000002
+        },
+        {
+          "opening_mm": [
+            1.1,
+            0.6
+          ],
+          "nominal_mm": 0.15,
+          "adverse_mm": -0.05,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 9.062500000000004
+        },
+        {
+          "opening_mm": [
+            1.1,
+            0.65
+          ],
+          "nominal_mm": 0.172931,
+          "adverse_mm": -0.03541,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 5.901488959999999
+        },
+        {
+          "opening_mm": [
+            1.1,
+            0.7
+          ],
+          "nominal_mm": 0.191886,
+          "adverse_mm": -0.022311,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 3.6438291536000005
+        },
+        {
+          "opening_mm": [
+            1.1,
+            0.75
+          ],
+          "nominal_mm": 0.207295,
+          "adverse_mm": -0.010555,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 2.0851528400000006
+        },
+        {
+          "opening_mm": [
+            1.1,
+            0.8
+          ],
+          "nominal_mm": 0.219722,
+          "adverse_mm": 0.0,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 1.0625
+        },
+        {
+          "opening_mm": [
+            1.1,
+            0.85
+          ],
+          "nominal_mm": 0.229744,
+          "adverse_mm": 0.009488,
+          "annular_lower_mm": 0.075,
+          "annulus_assumes_concentric": true,
+          "cost": 0.44749543040000006
+        },
+        {
+          "opening_mm": [
+            1.1,
+            0.9
+          ],
+          "nominal_mm": 0.237868,
+          "adverse_mm": 0.018029,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 0.32775174560000003
+        },
+        {
+          "opening_mm": [
+            1.1,
+            0.95
+          ],
+          "nominal_mm": 0.244511,
+          "adverse_mm": 0.025736,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 0.5625000000000002
+        },
+        {
+          "opening_mm": [
+            1.15,
+            0.6
+          ],
+          "nominal_mm": 0.15,
+          "adverse_mm": -0.041228,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 7.267836774400002
+        },
+        {
+          "opening_mm": [
+            1.15,
+            0.65
+          ],
+          "nominal_mm": 0.175,
+          "adverse_mm": -0.025,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 4.25
+        },
+        {
+          "opening_mm": [
+            1.15,
+            0.7
+          ],
+          "nominal_mm": 0.197931,
+          "adverse_mm": -0.01041,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 2.2561889600000002
+        },
+        {
+          "opening_mm": [
+            1.15,
+            0.75
+          ],
+          "nominal_mm": 0.216886,
+          "adverse_mm": 0.002689,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 1.0464491536
+        },
+        {
+          "opening_mm": [
+            1.15,
+            0.8
+          ],
+          "nominal_mm": 0.232295,
+          "adverse_mm": 0.014445,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 0.4282528400000001
+        },
+        {
+          "opening_mm": [
+            1.15,
+            0.85
+          ],
+          "nominal_mm": 0.244722,
+          "adverse_mm": 0.025,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 0.25
+        },
+        {
+          "opening_mm": [
+            1.15,
+            0.9
+          ],
+          "nominal_mm": 0.254744,
+          "adverse_mm": 0.034488,
+          "annular_lower_mm": 0.05,
+          "annulus_assumes_concentric": true,
+          "cost": 0.25
+        },
+        {
+          "opening_mm": [
+            1.15,
+            0.95
+          ],
+          "nominal_mm": 0.262868,
+          "adverse_mm": 0.043029,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 0.5625000000000002
+        },
+        {
+          "opening_mm": [
+            1.2,
+            0.6
+          ],
+          "nominal_mm": 0.15,
+          "adverse_mm": -0.034233,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 6.1761772624
+        },
+        {
+          "opening_mm": [
+            1.2,
+            0.65
+          ],
+          "nominal_mm": 0.175,
+          "adverse_mm": -0.016228,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 3.2820967744000002
+        },
+        {
+          "opening_mm": [
+            1.2,
+            0.7
+          ],
+          "nominal_mm": 0.2,
+          "adverse_mm": -0.0,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 1.5625000000000002
+        },
+        {
+          "opening_mm": [
+            1.2,
+            0.75
+          ],
+          "nominal_mm": 0.222931,
+          "adverse_mm": 0.01459,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 0.7358889600000003
+        },
+        {
+          "opening_mm": [
+            1.2,
+            0.8
+          ],
+          "nominal_mm": 0.241886,
+          "adverse_mm": 0.027689,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 0.5625000000000002
+        },
+        {
+          "opening_mm": [
+            1.2,
+            0.85
+          ],
+          "nominal_mm": 0.257295,
+          "adverse_mm": 0.039445,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 0.5625000000000002
+        },
+        {
+          "opening_mm": [
+            1.2,
+            0.9
+          ],
+          "nominal_mm": 0.269722,
+          "adverse_mm": 0.05,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 0.5625000000000002
+        },
+        {
+          "opening_mm": [
+            1.2,
+            0.95
+          ],
+          "nominal_mm": 0.279744,
+          "adverse_mm": 0.059488,
+          "annular_lower_mm": 0.025,
+          "annulus_assumes_concentric": true,
+          "cost": 0.5625000000000002
+        }
+      ],
+      "best": {
+        "opening_mm": [
+          1.15,
+          0.85
+        ],
+        "nominal_mm": 0.244722,
+        "adverse_mm": 0.025,
+        "annular_lower_mm": 0.05,
+        "annulus_assumes_concentric": true,
+        "cost": 0.25
+      },
+      "feasible": 0,
+      "scope": "Independent rectangular tab and obround aperture extremes. Same symmetric nominal centres. No allowance for tab rounding, plated barrel or placement drift.",
+      "max_tab_mm": [
+        0.55,
+        0.35
+      ],
+      "adverse_pitch_each_mm": [
+        0.1,
+        0.125
+      ],
+      "tool_bias_mm": -0.05,
+      "proposed_goals_mm": {
+        "corner": 0.025,
+        "annulus": 0.1
+      },
+      "changes_issued": false
+    },
+    "review_slot_only": "No pad change. Short slot or supplier tolerance sorting requires trial.",
+    "frozen": false,
+    "clamp_mask_corner_mm": 0.06,
+    "prong_mask_corner_mm": 0.06
+  },
+  "sealed": {
+    "standard": "GCT A3 sheet 2 USBTJ-04, component only",
+    "density": "silicone 60A",
+    "nominal_mm": [
+      10.64,
+      4.86,
+      1.5
+    ],
+    "squeeze_mm": [
+      0.44999999999999996,
+      0.6000000000000001
+    ],
+    "compressed_mm": [
+      0.9,
+      1.05
+    ],
+    "recommended_throat_mm": [
+      9.14,
+      3.36,
+      1.43
+    ],
+    "recommended_recess_mm": [
+      11.0,
+      5.5,
+      5.9
+    ],
+    "aperture_mm": [
+      13.0,
+      7.1,
+      1.24
+    ],
+    "land_overlap_each_side_mm": [
+      -1.18,
+      -1.12
+    ],
+    "installed": false,
+    "gasket_land": false,
+    "waterproof": false,
+    "adhesive": false,
+    "limitations": "Dry service only. No land for the specified gasket. Do not obstruct microphones, rear outlet, underside inlet, speaker, pressure equalisation or service opening.",
+    "thread_retention": "No liquid lock in this evaluation. Inspect witness marks, residual preload and loosening after cycles. A metal threadlock trial needs polymer compatibility, migration and removal tests."
+  },
+  "preload": {
+    "model": "T=KFd, small centred axial load, simplified prying reaction. No proof of pressure distribution, creep, solder or wobble.",
+    "assumptions": {
+      "axial_N": 20.0,
+      "K": [
+        0.133,
+        0.25
+      ],
+      "driver_error": 0.1,
+      "retained_fraction": 0.65,
+      "moment_arm_mm": 2.7,
+      "assumed_compression_arm_mm": 1.65,
+      "trial_contact_cap_MPa": 10.0,
+      "load_factor": 2.0,
+      "step_Nm": 0.0001
+    },
+    "source_scope": "USB4725 maximum axial mating/unmating load only. K varies with seat and friction. Contact cap and relaxation fraction are proposed coupon scenarios.",
+    "open_two": {
+      "fasteners": 2,
+      "load_each_N": 26.363636363636367,
+      "leverage": 2.6363636363636367,
+      "cone_projected_area_mm2": 5.538313689013447,
+      "min_setting_Nm": 0.045066045066045064,
+      "max_setting_Nm": 0.013392649466159789,
+      "feasible": false,
+      "best": {
+        "target_Nm": 0.0246,
+        "retained_min_N": 28.782,
+        "preload_high_N": 101.7293233082707,
+        "stress_MPa": 18.36828482829978,
+        "hold_ratio": 0.5458655172413792,
+        "crush_ratio": 0.5444166449658451,
+        "min_margin": -0.4555833550341549
+      },
+      "sample_total": 991,
+      "candidates": 0
+    },
+    "window_four": {
+      "fasteners": 4,
+      "load_each_N": 5.0,
+      "leverage": 1.0,
+      "cone_projected_area_mm2": 5.538313689013447,
+      "min_setting_Nm": 0.008547008547008546,
+      "max_setting_Nm": 0.013392649466159789,
+      "feasible": true,
+      "best": {
+        "target_Nm": 0.0107,
+        "retained_min_N": 12.518999999999998,
+        "preload_high_N": 44.24812030075188,
+        "stress_MPa": 7.989457222065351,
+        "hold_ratio": 1.2518999999999998,
+        "crush_ratio": 1.251649482818672,
+        "min_margin": 0.25164948281867194
+      },
+      "sample_total": 991,
+      "candidates": 48
+    },
+    "retention_sweep": [
+      {
+        "retention": 0.3,
+        "feasible": false,
+        "low_Nm": 0.01851851851851852,
+        "high_Nm": 0.013392649466159789
+      },
+      {
+        "retention": 0.45,
+        "feasible": true,
+        "low_Nm": 0.012345679012345678,
+        "high_Nm": 0.013392649466159789
+      },
+      {
+        "retention": 0.65,
+        "feasible": true,
+        "low_Nm": 0.008547008547008546,
+        "high_Nm": 0.013392649466159789
+      },
+      {
+        "retention": 0.85,
+        "feasible": true,
+        "low_Nm": 0.006535947712418302,
+        "high_Nm": 0.013392649466159789
+      }
+    ],
+    "catalog_comparison": {
+      "pair": "M2 coarse A2-70, friction 0.1",
+      "torque_Nm": 0.2,
+      "preload_N": 600.0,
+      "projected_MPa": 108.33622537312066,
+      "note": "Metal fastener table only. Not a setting for the plastic joint."
+    },
+    "coupon_shear_MPa": 8.802883835486881,
+    "test_only": true,
+    "installed_torque_Nm": null,
+    "supplier_thread_grade": null,
+    "preload_measurement": null
+  },
+  "controls": [
+    {
+      "case": "upper_screw",
+      "message": "bezel obstruction"
+    },
+    {
+      "case": "mic_cover",
+      "message": "air path"
+    },
+    {
+      "case": "screw_end",
+      "message": "thread runout"
+    },
+    {
+      "case": "cone_budget",
+      "message": "preload boundary"
+    },
+    {
+      "case": "slot_short",
+      "message": "locating pin extremes"
+    },
+    {
+      "case": "wet",
+      "message": "unearned release"
+    },
+    {
+      "case": "camera",
+      "message": "accessory mass"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>Map18.kicad_sch</source>
+    <date>2026-12-16T05:08:33</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>18 independent paths   /   PASSIVE MAPPING ONLY</title>
+        <company>Beni   /   BENCH ONLY</company>
+        <rev>P0</rev>
+        <date/>
+        <source>Map18.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>FH12-18S-0.5SH(55)</value>
+      <footprint>BeniPrototype:FH12_18</footprint>
+      <fields>
+        <field name="MPN">FH12-18S-0.5SH(55)</field>
+        <field name="Footprint">BeniPrototype:FH12_18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="ZIF18" description=""/>
+      <property name="MPN" value="FH12-18S-0.5SH(55)"/>
+      <property name="Sheetname" value="Map18"/>
+      <property name="Sheetfile" value="Map18.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c45c2df4-3350-49df-ae90-7df2ad0a047c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>18 OPEN TEST RINGS</value>
+      <footprint>BeniPrototype:Probe_18</footprint>
+      <fields>
+        <field name="MPN">PCB TEST PADS</field>
+        <field name="Footprint">BeniPrototype:Probe_18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="PROBE18" description=""/>
+      <property name="MPN" value="PCB TEST PADS"/>
+      <property name="Sheetname" value="Map18"/>
+      <property name="Sheetfile" value="Map18.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5653d8f8-4688-4d99-a15d-dafd0fa9270b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="BeniPrototype" part="PROBE18">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">PROBE18</field>
+        <field name="Footprint">BeniPrototype:Probe_18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="T1" type="passive"/>
+        <pin num="2" name="T2" type="passive"/>
+        <pin num="3" name="T3" type="passive"/>
+        <pin num="4" name="T4" type="passive"/>
+        <pin num="5" name="T5" type="passive"/>
+        <pin num="6" name="T6" type="passive"/>
+        <pin num="7" name="T7" type="passive"/>
+        <pin num="8" name="T8" type="passive"/>
+        <pin num="9" name="T9" type="passive"/>
+        <pin num="10" name="T10" type="passive"/>
+        <pin num="11" name="T11" type="passive"/>
+        <pin num="12" name="T12" type="passive"/>
+        <pin num="13" name="T13" type="passive"/>
+        <pin num="14" name="T14" type="passive"/>
+        <pin num="15" name="T15" type="passive"/>
+        <pin num="16" name="T16" type="passive"/>
+        <pin num="17" name="T17" type="passive"/>
+        <pin num="18" name="T18" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BeniPrototype" part="ZIF18">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">ZIF18</field>
+        <field name="Footprint">BeniPrototype:FH12_18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="F1" type="passive"/>
+        <pin num="2" name="F2" type="passive"/>
+        <pin num="3" name="F3" type="passive"/>
+        <pin num="4" name="F4" type="passive"/>
+        <pin num="5" name="F5" type="passive"/>
+        <pin num="6" name="F6" type="passive"/>
+        <pin num="7" name="F7" type="passive"/>
+        <pin num="8" name="F8" type="passive"/>
+        <pin num="9" name="F9" type="passive"/>
+        <pin num="10" name="F10" type="passive"/>
+        <pin num="11" name="F11" type="passive"/>
+        <pin num="12" name="F12" type="passive"/>
+        <pin num="13" name="F13" type="passive"/>
+        <pin num="14" name="F14" type="passive"/>
+        <pin num="15" name="F15" type="passive"/>
+        <pin num="16" name="F16" type="passive"/>
+        <pin num="17" name="F17" type="passive"/>
+        <pin num="18" name="F18" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="BeniPrototype">
+      <uri>${KIPRJMOD}/BeniPrototype.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/M01" class="Default">
+      <node ref="J1" pin="1" pinfunction="F1_1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="T1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/M02" class="Default">
+      <node ref="J1" pin="2" pinfunction="F2_2" pintype="passive"/>
+      <node ref="TP1" pin="2" pinfunction="T2_2" pintype="passive"/>
+    </net>
+    <net code="3" name="/M03" class="Default">
+      <node ref="J1" pin="3" pinfunction="F3_3" pintype="passive"/>
+      <node ref="TP1" pin="3" pinfunction="T3_3" pintype="passive"/>
+    </net>
+    <net code="4" name="/M04" class="Default">
+      <node ref="J1" pin="4" pinfunction="F4_4" pintype="passive"/>
+      <node ref="TP1" pin="4" pinfunction="T4_4" pintype="passive"/>
+    </net>
+    <net code="5" name="/M05" class="Default">
+      <node ref="J1" pin="5" pinfunction="F5_5" pintype="passive"/>
+      <node ref="TP1" pin="5" pinfunction="T5_5" pintype="passive"/>
+    </net>
+    <net code="6" name="/M06" class="Default">
+      <node ref="J1" pin="6" pinfunction="F6_6" pintype="passive"/>
+      <node ref="TP1" pin="6" pinfunction="T6_6" pintype="passive"/>
+    </net>
+    <net code="7" name="/M07" class="Default">
+      <node ref="J1" pin="7" pinfunction="F7_7" pintype="passive"/>
+      <node ref="TP1" pin="7" pinfunction="T7_7" pintype="passive"/>
+    </net>
+    <net code="8" name="/M08" class="Default">
+      <node ref="J1" pin="8" pinfunction="F8_8" pintype="passive"/>
+      <node ref="TP1" pin="8" pinfunction="T8_8" pintype="passive"/>
+    </net>
+    <net code="9" name="/M09" class="Default">
+      <node ref="J1" pin="9" pinfunction="F9_9" pintype="passive"/>
+      <node ref="TP1" pin="9" pinfunction="T9_9" pintype="passive"/>
+    </net>
+    <net code="10" name="/M10" class="Default">
+      <node ref="J1" pin="10" pinfunction="F10_10" pintype="passive"/>
+      <node ref="TP1" pin="10" pinfunction="T10_10" pintype="passive"/>
+    </net>
+    <net code="11" name="/M11" class="Default">
+      <node ref="J1" pin="11" pinfunction="F11_11" pintype="passive"/>
+      <node ref="TP1" pin="11" pinfunction="T11_11" pintype="passive"/>
+    </net>
+    <net code="12" name="/M12" class="Default">
+      <node ref="J1" pin="12" pinfunction="F12_12" pintype="passive"/>
+      <node ref="TP1" pin="12" pinfunction="T12_12" pintype="passive"/>
+    </net>
+    <net code="13" name="/M13" class="Default">
+      <node ref="J1" pin="13" pinfunction="F13_13" pintype="passive"/>
+      <node ref="TP1" pin="13" pinfunction="T13_13" pintype="passive"/>
+    </net>
+    <net code="14" name="/M14" class="Default">
+      <node ref="J1" pin="14" pinfunction="F14_14" pintype="passive"/>
+      <node ref="TP1" pin="14" pinfunction="T14_14" pintype="passive"/>
+    </net>
+    <net code="15" name="/M15" class="Default">
+      <node ref="J1" pin="15" pinfunction="F15_15" pintype="passive"/>
+      <node ref="TP1" pin="15" pinfunction="T15_15" pintype="passive"/>
+    </net>
+    <net code="16" name="/M16" class="Default">
+      <node ref="J1" pin="16" pinfunction="F16_16" pintype="passive"/>
+      <node ref="TP1" pin="16" pinfunction="T16_16" pintype="passive"/>
+    </net>
+    <net code="17" name="/M17" class="Default">
+      <node ref="J1" pin="17" pinfunction="F17_17" pintype="passive"/>
+      <node ref="TP1" pin="17" pinfunction="T17_17" pintype="passive"/>
+    </net>
+    <net code="18" name="/M18" class="Default">
+      <node ref="J1" pin="18" pinfunction="F18_18" pintype="passive"/>
+      <node ref="TP1" pin="18" pinfunction="T18_18" pintype="passive"/>
+    </net>
+  </nets>
+</export>

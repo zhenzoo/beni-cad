@@ -1,0 +1,90 @@
+{
+  "platform": "Windows x64",
+  "kicad": "10.0.9",
+  "source": "scripts/eda/head_rebuild.py",
+  "program": "a96d0d646ef87fd5bcade3b7ecc0f7faa28b9644b13aa3290d97bde71b7090ea",
+  "runs": {
+    "primary": {
+      "compiler": "16.2.0",
+      "restarts": [],
+      "outputs": {
+        "boards/head-review/audit.json": "326066dca98a6b9fadd4a90feb08771ed55d323d103ce91c417f6ceccd7d3292",
+        "copper/head-routing/routing.json": "061bf5bd82af956b9f19fe0c7904b63ff9722dd3988578555b4f88798adfb226",
+        "copper/head-routing/signal.json": "fa2a1c6f6a69a3c267bbfc9965c3746696755ff0aeebb4a3baa29296983378a4",
+        "assembly/head-fit/fit.json": "0081ff368b3e7ac6578a6d5d868fcb0aca1c160db248c23bd8f02e24dc4561ff",
+        "assembly/head-fit/HeadFit.FCStd": "3f0e66f508ec26660f554bacf40f30ee0c0238d68404c91a2444d80575f06582"
+      }
+    },
+    "isolated": {
+      "compiler": "16.2.0",
+      "restarts": [],
+      "outputs": {
+        "boards/head-review/audit.json": "6b5a2212fe706c4df09a72ce3d3e3f253567d29c433a66f13e0053fe092eedf4",
+        "copper/head-routing/routing.json": "1f637290eceaad6bf230819d9b4dd315a1fafb6b0154239a0aefc41e3319a484",
+        "copper/head-routing/signal.json": "eef6064a6cf2a0b1800daa4583ccb40ec6e8c9b44534464c0671f30277651fd8",
+        "assembly/head-fit/fit.json": "f60777b4648d5aa7292e8cfeaf5420f367596cd15b72b68af841841687bbff3c",
+        "assembly/head-fit/HeadFit.FCStd": "c0879dbc1d2751f0a3b46a7698c1dcc802d27fb4d470779a9cc035ed77b31af0"
+      }
+    }
+  },
+  "results": {
+    "parts": {
+      "CPU": 438,
+      "ISP": 300,
+      "Sensor": 77
+    },
+    "unrouted": {
+      "return_ignored": [
+        0
+      ],
+      "protected": [
+        0
+      ],
+      "refine": [
+        0
+      ],
+      "CPU": [
+        12,
+        8,
+        8
+      ],
+      "ISP": [
+        41,
+        44,
+        50
+      ]
+    },
+    "selected": "selected",
+    "impedance_ohm": {
+      "original": 102.19104,
+      "thin": 128.88791,
+      "wide": 68.72657,
+      "protected": 97.89581,
+      "refine": 99.04529,
+      "selected": 100.26116,
+      "other": 101.02167
+    },
+    "reopened": {
+      "CPU": {
+        "count": 28,
+        "min_mm": 0.0,
+        "max_mm": 0.0,
+        "adjacent_mm": 0.2305994
+      },
+      "ISP": {
+        "count": 28,
+        "min_mm": 0.0,
+        "max_mm": 0.0,
+        "adjacent_mm": 0.2305994
+      }
+    },
+    "interference_mm3": 0.21695602,
+    "power_mOhm": {
+      "full": 65.264943,
+      "lost_stripe": 81.218596,
+      "restored": 65.264943
+    },
+    "ready_to_fabricate": false,
+    "measured": false
+  }
+}

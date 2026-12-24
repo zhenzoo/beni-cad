@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    "Service/assembly.json": "572a1a81736bc748b4b3000b22f4a544a81c5f0be9a4f9896aa8ee370f2695fc",
+    "Camera/assembly.json": "ff98e53bc225fbb14958d1b24b4b7c5e8b1f6f2584c6507712ce8ff241d78d39",
+    "Reducer/assembly.json": "a209b3ec434b525c1e3be33de6dacf0a4840752ea792eea5f9965b401fa6b6f3",
+    "HipLimit/assembly.json": "78d781653c750e52913944bf904cb8c4bd7ff7fa59e9b7ee0495bbd31f4a05dd",
+    "stack.json": "b33ce3964f648b7882e5b8727ee09dcd5165d985128c944be6403ac54975043c"
+  },
+  "artifacts": {
+    "articulation": "e755ce6d364207bf2bca75f6674d16fda6977633e22a3c7cad4b0e34e41e3ca4",
+    "interfaces": "33ddb26f0b4dbdbc945356fa21eed4090179803b4327b8cdb04724c5ca311c2e",
+    "meshing": "e234b7238209de9ace287a35c7b666603a2b27ec33801a80e0c0b40a9284b8e3",
+    "knee": "fadbd013d55ed95d6c1a2224a4834d767a684ec4ce6ff218bf7c8703c3822fb5",
+    "feedback": "5a219b07ad9074251efb23e07ac1054b1dd7b4ce2981a66771e81415accb7366"
+  },
+  "hardware_tested": false,
+  "release": false
+}

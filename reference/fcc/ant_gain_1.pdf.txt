@@ -1,0 +1,131 @@
+--- PAGE 1 ---
+Bluetooth Antenna Speciϐication 
+1.
+ 
+Electrical Speciϐications
+ 
+No. 
+Item 
+Speciϐication 
+Remark 
+1
+ 
+Frequency Range
+ 
+2.400 ~ 2.500 GHz 
+ 
+ 
+2
+ 
+Peak Gain
+ 
+1.2dBi
+ 
+ 
+3
+ 
+Return Loss
+ 
+<-6
+ 
+dB
+ 
+ 
+4
+ 
+Impedance
+ 
+50 Ohm
+ 
+ 
+5
+ 
+Polarization
+ 
+Linear
+ 
+ 
+6
+ 
+Radiation
+ 
+Omni-directional
+ 
+ 
+7
+ 
+Efϐiciency
+ 
+35%
+ 
+ 
+8
+ 
+Max Input Power
+ 
+1W
+ 
+ 
+9
+ 
+Operating Temp.
+ 
+-40 C ~ +85 ℃
+ 
+ 
+2.
+ 
+Mechanical Speciϐications
+ 
+No. 
+Item 
+Speciϐication 
+1
+ 
+Dimensions (L x W )
+ 
+14.40x5.21mm
+ 
+2
+ 
+Connector
+ 
+On-board Trace
+ 
+3
+ 
+Cable
+ 
+none
+ 
+4
+ 
+Substrate
+ 
+FR4
+ 
+5
+ 
+Color
+ 
+Black
+ 
+Client: Shenzhen Mondo Technology Co., Ltd
+Address: Room 417, Building T2-A, Hi-Tech Industrial Park, No. 022, 7th 
+Gaoxinnan Road, High-Tech Zone Community, Yuehai Subdistrict, Nanshan 
+District, Shenzhen City, 518063 Guangdong, P.R. China
+
+--- PAGE 2 ---
+3. Outline Drawing 
+ 
+ 
+4. Performance Charts 
+4.1 Return Loss  
+ 
+
+--- PAGE 3 ---
+4.2 Radiation Pattern 
+ 
+ 
+ 
+ 

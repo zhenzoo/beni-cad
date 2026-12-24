@@ -1,0 +1,2286 @@
+{
+ "assembly": {
+  "trunk02": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+  "esc03L": "3b4fbd54d9956611ce1f869a782bdc4c8b5b14f03e3eb832429aace6c3f8a5a7",
+  "esc02R": "5500ce497d4c6d53e68e41fe577ebdb936943d4f42f0db1da64aac480630fe59",
+  "planet01": "c3295cf7050661c631545e49d9075a244d770728174d6d5d0b18d016b866df9d",
+  "coil01": "05b3fd661e120c83566f8493995f013331ca9e34da71458b53d68ce505b2cea4",
+  "tails01": "c9de282b32f52c0fda34b4aa88ce93782f16fc1fd35ccecaabf9a987e1f40471",
+  "seat01": "d34c654aff1e802c396ca70e05705082e4e0532f84a6be88b68e951aabf4b0ef",
+  "nest03": "1a88703912608d503915e1eac66c3763f252edff6db3611164619be609b011f4",
+  "pocket01": "a1a551f9ac953ac53ab0bcaf8fa45101d10f8525fe2d6faef8072d4376280955",
+  "cap03": "e5bd36b877411244e98d30e52421a1ab00e0fcd09420826528125a0cb2fc84a0",
+  "visor03": "ca638c31cb422b28a5c148b43dfde3214d5b0de8cccf3b490df3aac581eeb878",
+  "lens05": "34883372a643d3a4f36f514b2d6ee1fc982e59389da878ee9cacdf628506b6f1",
+  "ears05": "fcbddb0eebcf56fcd6340ca44b4ae74a0300fc83fabcf1370f90dd79c920eea9",
+  "voice04": "b9a6d6f4bce089a21f6720ddf6cbf0f7291270552692f3102ef160bdf89271a6",
+  "roof04": "58512783e121b0d24580bc6b79d9d1ddd797c78cffd2095d673f3971d78bd1c0",
+  "swivel02": "9cbb5ac9ea4a9ddc281380f66736f8f347b0f9092d488df11a07a369fd26ecd4",
+  "swind01": "4da22719490c3ef2957b9f31658ef2eea83252b15999b9ecd314522bbc37ea55",
+  "yawpcb03": "92a15823d72e2ce8ed41e8ce3f4d3b27bd8b398752e872e34f88e919a420b64d",
+  "hall02": "701dda90f81165495550a7b0ce675c802d57ab560bf466437a57949705fa0d0e",
+  "yw03": "511bf5c99bf32d3f27b3fb704b3ee929a84d4166235d316ca7c5f59528a835ef",
+  "clock01": "02c62ce3c679141e1bf5ef9ae6ff0cc99e30de48e4be28a022b7326a70031573",
+  "pigtail01": "80f6dd17bb48cc0dcb40534c61c318250a941ced32b7309f8ec885ccfe17052e",
+  "recess01": "9f16f5ab441a785e7afaa0c55dbbe6956564fac4910db70d4d1fd9f03b19549d",
+  "brace03": "445cad7c614e6e68ce3fbe16a03347152509f579f411d80724fdeeeabb2e0dfa",
+  "second03": "aa569c6e13b3f134f342dbd564334a33bebe2f94cbc9389e1964a32ea16d95a5",
+  "anchor01": "3cd1623a5295524b946004e5abbe9b0aa96921f454ea07444f7f7b74f89d59a0",
+  "clear02": "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50",
+  "taps01": "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+  "gel01": "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f",
+  "term01": "69ab615a9477f629636d1e1b579a10762aa357ca388703386f88bf5ba3c077a9",
+  "iris01": "e02b2f089e1731971245f509983acc8e01177f0b48a90b4618124d3166a807d4"
+ },
+ "chassis": {
+  "gauge_4s": {
+   "copper_regions": 941,
+   "minimum_gap_mm": [
+    0.1251579002700176,
+    0,
+    "MINUS",
+    "ID"
+   ],
+   "boards": [
+    "BMS_Substrate"
+   ],
+   "vias": 203,
+   "terminals": 217
+  },
+  "bc2": {
+   "copper_regions": 740,
+   "minimum_gap_mm": [
+    0.11299999999999953,
+    5,
+    "GND",
+    "RC+"
+   ],
+   "boards": [
+    "PDB_Carrier_Board"
+   ],
+   "vias": 473,
+   "terminals": 503
+  },
+  "phase_star": {
+   "copper_regions": 38,
+   "minimum_gap_mm": [
+    0.13582341477079685,
+    0,
+    "U2",
+    "W2"
+   ],
+   "boards": [
+    "Wheel_Star_Laminate_Left",
+    "Wheel_Star_Laminate_Right"
+   ],
+   "vias": 5,
+   "terminals": 27
+  },
+  "foc_8323_left": {
+   "copper_regions": 565,
+   "minimum_gap_mm": [
+    0.11634633166232977,
+    5,
+    "VM",
+    "GND"
+   ],
+   "boards": [
+    "Hip_ESC_Substrate_Left",
+    "Wheel_ESC_Substrate_Left"
+   ],
+   "vias": 134,
+   "terminals": 240
+  },
+  "foc_knee_left": {
+   "copper_regions": 580,
+   "minimum_gap_mm": [
+    0.11634633166232977,
+    5,
+    "VM",
+    "GND"
+   ],
+   "boards": [
+    "Knee_ESC_Substrate_Left"
+   ],
+   "vias": 137,
+   "terminals": 240
+  },
+  "foc_8323_right": {
+   "copper_regions": 659,
+   "minimum_gap_mm": [
+    0.11918553856812321,
+    4,
+    "GND",
+    "V"
+   ],
+   "boards": [
+    "Hip_ESC_Substrate_Right",
+    "Wheel_ESC_Substrate_Right"
+   ],
+   "vias": 158,
+   "terminals": 240
+  },
+  "foc_knee_right": {
+   "copper_regions": 674,
+   "minimum_gap_mm": [
+    0.11918553856812321,
+    4,
+    "GND",
+    "V"
+   ],
+   "boards": [
+    "Knee_ESC_Substrate_Right"
+   ],
+   "vias": 161,
+   "terminals": 240
+  }
+ },
+ "systems": {
+  "EyeCamL": {
+   "minimum_copper_mm": 0.079726,
+   "islands": 258,
+   "reachable": 258,
+   "groups": 23,
+   "contacts": 88,
+   "boards": [
+    "Stereo_Sensor_PCB_Left"
+   ],
+   "thickness_mm": 0.817,
+   "solder": [
+    "Stereo_Sensor_PCB_Left_Piers",
+    "Stereo_Sensor_PCB_Left_Wets"
+   ],
+   "source": "cad/mfg_parts/interfaces/EyeCamL.json",
+   "sha": "f1984bd286376b359e315a03c05d7d2c121638719957733c8c0cf550ddd59d71",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_EyeCamL_Copper_01",
+     "volume_mm3": 0.15680406,
+     "thickness_mm": 0.024,
+     "traces": 26
+    },
+    {
+     "layer": 2,
+     "id": "PCB_EyeCamL_Copper_02",
+     "volume_mm3": 1.16131775,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_EyeCamL_Copper_03",
+     "volume_mm3": 0.03926464,
+     "thickness_mm": 0.014,
+     "traces": 7
+    },
+    {
+     "layer": 4,
+     "id": "PCB_EyeCamL_Copper_04",
+     "volume_mm3": 0.01967624,
+     "thickness_mm": 0.014,
+     "traces": 2
+    },
+    {
+     "layer": 5,
+     "id": "PCB_EyeCamL_Copper_05",
+     "volume_mm3": 0.01115051,
+     "thickness_mm": 0.014,
+     "traces": 1
+    },
+    {
+     "layer": 6,
+     "id": "PCB_EyeCamL_Copper_06",
+     "volume_mm3": 0.02252726,
+     "thickness_mm": 0.014,
+     "traces": 3
+    },
+    {
+     "layer": 7,
+     "id": "PCB_EyeCamL_Copper_07",
+     "volume_mm3": 1.15851675,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 8,
+     "id": "PCB_EyeCamL_Copper_08",
+     "volume_mm3": 0.28711591,
+     "thickness_mm": 0.024,
+     "traces": 14
+    }
+   ]
+  },
+  "EyeCamR": {
+   "minimum_copper_mm": 0.079168,
+   "islands": 257,
+   "reachable": 257,
+   "groups": 23,
+   "contacts": 88,
+   "boards": [
+    "Stereo_Sensor_PCB_Right"
+   ],
+   "thickness_mm": 0.817,
+   "solder": [
+    "Stereo_Sensor_PCB_Right_Piers",
+    "Stereo_Sensor_PCB_Right_Wets"
+   ],
+   "source": "cad/mfg_parts/interfaces/EyeCamR.json",
+   "sha": "8b3a7919c3026ae4d4c4a9a49ff4a2aea28decc0fe22009acc0835116959a8a1",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_EyeCamR_Copper_01",
+     "volume_mm3": 0.13487724,
+     "thickness_mm": 0.024,
+     "traces": 25
+    },
+    {
+     "layer": 2,
+     "id": "PCB_EyeCamR_Copper_02",
+     "volume_mm3": 1.15956675,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_EyeCamR_Copper_03",
+     "volume_mm3": 0.04617363,
+     "thickness_mm": 0.014,
+     "traces": 7
+    },
+    {
+     "layer": 4,
+     "id": "PCB_EyeCamR_Copper_04",
+     "volume_mm3": 0.03327617,
+     "thickness_mm": 0.014,
+     "traces": 3
+    },
+    {
+     "layer": 5,
+     "id": "PCB_EyeCamR_Copper_05",
+     "volume_mm3": 0.0250428,
+     "thickness_mm": 0.014,
+     "traces": 2
+    },
+    {
+     "layer": 6,
+     "id": "PCB_EyeCamR_Copper_06",
+     "volume_mm3": 0.02329409,
+     "thickness_mm": 0.014,
+     "traces": 2
+    },
+    {
+     "layer": 7,
+     "id": "PCB_EyeCamR_Copper_07",
+     "volume_mm3": 1.16202293,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 8,
+     "id": "PCB_EyeCamR_Copper_08",
+     "volume_mm3": 0.27446047,
+     "thickness_mm": 0.024,
+     "traces": 15
+    }
+   ]
+  },
+  "Pair": {
+   "minimum_copper_mm": 0.078842,
+   "islands": 434,
+   "reachable": 434,
+   "groups": 19,
+   "contacts": 133,
+   "boards": [
+    "Stereo_Bridge"
+   ],
+   "thickness_mm": 0.764,
+   "solder": [
+    "Stereo_Bridge_Wet_U1",
+    "Stereo_Bridge_Wets",
+    "Stereo_Bridge_Wet_U2",
+    "Stereo_Bridge_Wet_U3",
+    "Vision_Tap"
+   ],
+   "source": "cad/mfg_parts/interfaces/Pair.json",
+   "sha": "eb014968e8ba3e602c9ac621c16d3f72cea8bc386c296737792ddb64fed3dad1",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_Pair_Copper_01",
+     "volume_mm3": 0.58369135,
+     "thickness_mm": 0.024,
+     "traces": 18
+    },
+    {
+     "layer": 2,
+     "id": "PCB_Pair_Copper_02",
+     "volume_mm3": 7.37024488,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_Pair_Copper_03",
+     "volume_mm3": 0.0932152,
+     "thickness_mm": 0.014,
+     "traces": 5
+    },
+    {
+     "layer": 4,
+     "id": "PCB_Pair_Copper_04",
+     "volume_mm3": 0.03237307,
+     "thickness_mm": 0.014,
+     "traces": 3
+    },
+    {
+     "layer": 5,
+     "id": "PCB_Pair_Copper_05",
+     "volume_mm3": 0.10685927,
+     "thickness_mm": 0.014,
+     "traces": 5
+    },
+    {
+     "layer": 6,
+     "id": "PCB_Pair_Copper_06",
+     "volume_mm3": 0.22922346,
+     "thickness_mm": 0.014,
+     "traces": 15
+    },
+    {
+     "layer": 7,
+     "id": "PCB_Pair_Copper_07",
+     "volume_mm3": 7.34253175,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 8,
+     "id": "PCB_Pair_Copper_08",
+     "volume_mm3": 1.32827879,
+     "thickness_mm": 0.024,
+     "traces": 56
+    }
+   ]
+  },
+  "IMU": {
+   "minimum_copper_mm": 0.087775,
+   "islands": 42,
+   "reachable": 42,
+   "groups": 13,
+   "contacts": 30,
+   "boards": [
+    "Inertial_Mezzanine"
+   ],
+   "thickness_mm": 0.758,
+   "solder": [
+    "Inertial_Mezzanine_Wet_U1",
+    "Inertial_Mezzanine_Wets",
+    "Inertial_Tap"
+   ],
+   "source": "cad/mfg_parts/interfaces/IMU.json",
+   "sha": "f4a748f39843f9216bd59d91e8e79d8b3ba1f8bf76c8b4d07cd6b2f8b047f8c7",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_IMU_Copper_01",
+     "volume_mm3": 0.01278106,
+     "thickness_mm": 0.024,
+     "traces": 2
+    },
+    {
+     "layer": 2,
+     "id": "PCB_IMU_Copper_02",
+     "volume_mm3": 3.26548091,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_IMU_Copper_03",
+     "volume_mm3": 3.26548091,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 4,
+     "id": "PCB_IMU_Copper_04",
+     "volume_mm3": 0.20380725,
+     "thickness_mm": 0.024,
+     "traces": 10
+    }
+   ]
+  },
+  "Sensor": {
+   "minimum_copper_mm": 0.0815,
+   "islands": 516,
+   "reachable": 516,
+   "groups": 19,
+   "contacts": 197,
+   "boards": [
+    "PCB_Sensor_Core"
+   ],
+   "thickness_mm": 0.78,
+   "solder": [
+    "PCB_Sensor_Set_B_joint_Wet",
+    "PCB_Sensor_Set_F_joint_Wet"
+   ],
+   "source": "cad/mfg_parts/head/Sensor.json",
+   "sha": "24a380c55a66919575d8abe9bd4298cd1242387a63ed9ac5a8ab2e440c0c1c85",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_Sensor_Copper_01",
+     "volume_mm3": 0.67024391,
+     "thickness_mm": 0.026,
+     "traces": 40
+    },
+    {
+     "layer": 2,
+     "id": "PCB_Sensor_Copper_02",
+     "volume_mm3": 6.63397489,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_Sensor_Copper_03",
+     "volume_mm3": 0.07702099,
+     "thickness_mm": 0.014,
+     "traces": 5
+    },
+    {
+     "layer": 4,
+     "id": "PCB_Sensor_Copper_04",
+     "volume_mm3": 0.02856691,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 5,
+     "id": "PCB_Sensor_Copper_05",
+     "volume_mm3": 0.02856691,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 6,
+     "id": "PCB_Sensor_Copper_06",
+     "volume_mm3": 0.17930565,
+     "thickness_mm": 0.014,
+     "traces": 17
+    },
+    {
+     "layer": 7,
+     "id": "PCB_Sensor_Copper_07",
+     "volume_mm3": 6.59937411,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 8,
+     "id": "PCB_Sensor_Copper_08",
+     "volume_mm3": 1.4748087,
+     "thickness_mm": 0.026,
+     "traces": 56
+    }
+   ]
+  },
+  "EyeR": {
+   "minimum_copper_mm": 0.078735,
+   "islands": 153,
+   "reachable": 153,
+   "groups": 19,
+   "contacts": 54,
+   "boards": [
+    "PCB_EyeR_Core"
+   ],
+   "thickness_mm": 0.83,
+   "solder": [
+    "PCB_EyeR_Set_B_U1_Wet",
+    "PCB_EyeR_Set_B_joint_Wet",
+    "PCB_EyeR_Set_F_joint_Wet"
+   ],
+   "source": "cad/mfg_parts/head/EyeR.json",
+   "sha": "9581f3e240e54abec454641468c683d5a4bed82d8dd052f96ee55124da07366e",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_EyeR_Copper_01",
+     "volume_mm3": 1.5806945,
+     "thickness_mm": 0.026,
+     "traces": 19
+    },
+    {
+     "layer": 2,
+     "id": "PCB_EyeR_Copper_02",
+     "volume_mm3": 10.74961445,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_EyeR_Copper_03",
+     "volume_mm3": 10.74962216,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 4,
+     "id": "PCB_EyeR_Copper_04",
+     "volume_mm3": 1.27304073,
+     "thickness_mm": 0.026,
+     "traces": 30
+    }
+   ]
+  },
+  "EyeL": {
+   "minimum_copper_mm": 0.078735,
+   "islands": 151,
+   "reachable": 151,
+   "groups": 19,
+   "contacts": 54,
+   "boards": [
+    "PCB_EyeL_Core"
+   ],
+   "thickness_mm": 0.83,
+   "solder": [
+    "PCB_EyeL_Set_B_U1_Wet",
+    "PCB_EyeL_Set_B_joint_Wet",
+    "PCB_EyeL_Set_F_joint_Wet"
+   ],
+   "source": "cad/mfg_parts/head/EyeL.json",
+   "sha": "d39e806b8a734906ed8f7bf9bd268c8efa2a91aa219591e68e5c85472b515167",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_EyeL_Copper_01",
+     "volume_mm3": 1.57818849,
+     "thickness_mm": 0.026,
+     "traces": 18
+    },
+    {
+     "layer": 2,
+     "id": "PCB_EyeL_Copper_02",
+     "volume_mm3": 10.75116927,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_EyeL_Copper_03",
+     "volume_mm3": 10.7511748,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 4,
+     "id": "PCB_EyeL_Copper_04",
+     "volume_mm3": 1.27291178,
+     "thickness_mm": 0.026,
+     "traces": 30
+    }
+   ]
+  },
+  "Mic1": {
+   "minimum_copper_mm": 0.079196,
+   "islands": 21,
+   "reachable": 21,
+   "groups": 6,
+   "contacts": 15,
+   "boards": [
+    "PCB_Mic1_Core"
+   ],
+   "thickness_mm": 0.48,
+   "solder": [
+    "PCB_Mic1_Set_B_U1_Wet",
+    "PCB_Mic1_Set_B_joint_Wet"
+   ],
+   "source": "cad/mfg_parts/head/Mic1.json",
+   "sha": "f92fe643b11c9741e4bf09f9b964be1aaef08ad9d2f3fc22b9a1107cfac76ef5",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_Mic1_Copper_01",
+     "volume_mm3": 0.00466804,
+     "thickness_mm": 0.026,
+     "traces": 0
+    },
+    {
+     "layer": 2,
+     "id": "PCB_Mic1_Copper_02",
+     "volume_mm3": 0.79241501,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_Mic1_Copper_03",
+     "volume_mm3": 0.79244042,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 4,
+     "id": "PCB_Mic1_Copper_04",
+     "volume_mm3": 0.20559609,
+     "thickness_mm": 0.026,
+     "traces": 4
+    }
+   ]
+  },
+  "Mic2": {
+   "minimum_copper_mm": 0.079196,
+   "islands": 26,
+   "reachable": 26,
+   "groups": 6,
+   "contacts": 15,
+   "boards": [
+    "PCB_Mic2_Core"
+   ],
+   "thickness_mm": 0.48,
+   "solder": [
+    "PCB_Mic2_Set_B_U1_Wet",
+    "PCB_Mic2_Set_B_joint_Wet"
+   ],
+   "source": "cad/mfg_parts/head/Mic2.json",
+   "sha": "29f01e3a9c42ea41f2452658992abbe54481d71dc76bf926fe81bb274985872a",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_Mic2_Copper_01",
+     "volume_mm3": 0.02704616,
+     "thickness_mm": 0.026,
+     "traces": 1
+    },
+    {
+     "layer": 2,
+     "id": "PCB_Mic2_Copper_02",
+     "volume_mm3": 0.78994234,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_Mic2_Copper_03",
+     "volume_mm3": 0.78997216,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 4,
+     "id": "PCB_Mic2_Copper_04",
+     "volume_mm3": 0.2083154,
+     "thickness_mm": 0.026,
+     "traces": 5
+    }
+   ]
+  },
+  "Mic3": {
+   "minimum_copper_mm": 0.079196,
+   "islands": 21,
+   "reachable": 21,
+   "groups": 6,
+   "contacts": 15,
+   "boards": [
+    "PCB_Mic3_Core"
+   ],
+   "thickness_mm": 0.48,
+   "solder": [
+    "PCB_Mic3_Set_B_U1_Wet",
+    "PCB_Mic3_Set_B_joint_Wet"
+   ],
+   "source": "cad/mfg_parts/head/Mic3.json",
+   "sha": "b326c9232eac44f6ae6a8e4bd490af390e4dab1b3af1db5fcd6fda9b7c3bdec6",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_Mic3_Copper_01",
+     "volume_mm3": 0.00466804,
+     "thickness_mm": 0.026,
+     "traces": 0
+    },
+    {
+     "layer": 2,
+     "id": "PCB_Mic3_Copper_02",
+     "volume_mm3": 0.79241501,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_Mic3_Copper_03",
+     "volume_mm3": 0.79244042,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 4,
+     "id": "PCB_Mic3_Copper_04",
+     "volume_mm3": 0.20559609,
+     "thickness_mm": 0.026,
+     "traces": 4
+    }
+   ]
+  },
+  "UWB": {
+   "minimum_copper_mm": 0.079196,
+   "islands": 188,
+   "reachable": 188,
+   "groups": 35,
+   "contacts": 89,
+   "boards": [
+    "PCB_UWB_Core"
+   ],
+   "thickness_mm": 0.78,
+   "solder": [
+    "PCB_UWB_Set_F_U1_Wet",
+    "PCB_UWB_Set_F_joint_Wet",
+    "PCB_UWB_Set_F_AN0_Fillet",
+    "PCB_UWB_Set_F_AN1_Fillet",
+    "PCB_UWB_Set_F_AN2_Fillet",
+    "PCB_UWB_Set_F_AN3_Fillet"
+   ],
+   "source": "cad/mfg_parts/head/UWB.json",
+   "sha": "1d1b4aeea5879c5f4702bfbf9e399e4e4a1f9309067c0e1437c1dbcf6c85b4ec",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_UWB_Copper_01",
+     "volume_mm3": 1.52799746,
+     "thickness_mm": 0.026,
+     "traces": 37
+    },
+    {
+     "layer": 2,
+     "id": "PCB_UWB_Copper_02",
+     "volume_mm3": 9.80123039,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_UWB_Copper_03",
+     "volume_mm3": 0.19382471,
+     "thickness_mm": 0.014,
+     "traces": 13
+    },
+    {
+     "layer": 4,
+     "id": "PCB_UWB_Copper_04",
+     "volume_mm3": 0.04904918,
+     "thickness_mm": 0.014,
+     "traces": 3
+    },
+    {
+     "layer": 5,
+     "id": "PCB_UWB_Copper_05",
+     "volume_mm3": 9.83801652,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 6,
+     "id": "PCB_UWB_Copper_06",
+     "volume_mm3": 0.02616682,
+     "thickness_mm": 0.026,
+     "traces": 0
+    }
+   ]
+  },
+  "CPU": {
+   "minimum_copper_mm": 0.076368,
+   "islands": 4121,
+   "reachable": 4121,
+   "groups": 410,
+   "contacts": 1708,
+   "boards": [
+    "PCB_CPU_Core"
+   ],
+   "thickness_mm": 1.1,
+   "solder": [
+    "PCB_CPU_Set_F_U4_Wet_Pattern",
+    "PCB_CPU_Set_F_joint_Wet_Pattern",
+    "PCB_CPU_Set_B_joint_Wet_Pattern",
+    "PCB_CPU_Set_F_U2_Spheres_Pattern",
+    "PCB_CPU_Set_F_U3_Spheres_Pattern",
+    "PCB_CPU_Set_F_U5_Wet_Pattern",
+    "PCB_CPU_Set_F_U6_Spheres_Pattern",
+    "PCB_CPU_Set_F_U8_Wet_Pattern",
+    "PCB_CPU_Set_B_U9_Wet_Pattern",
+    "PCB_CPU_Set_F_U8_Wet",
+    "PCB_CPU_Set_B_U9_Wet"
+   ],
+   "source": "cad/mfg_parts/head/CPU.json",
+   "sha": "380875a0aa649b0e2ff9a936f861020d9756763d29b7216ac265949969ef45b4",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_CPU_Copper_01",
+     "volume_mm3": 15.34996629,
+     "thickness_mm": 0.026,
+     "traces": 527
+    },
+    {
+     "layer": 2,
+     "id": "PCB_CPU_Copper_02",
+     "volume_mm3": 48.34914963,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_CPU_Copper_03",
+     "volume_mm3": 2.80987268,
+     "thickness_mm": 0.014,
+     "traces": 201
+    },
+    {
+     "layer": 4,
+     "id": "PCB_CPU_Copper_04",
+     "volume_mm3": 1.82118778,
+     "thickness_mm": 0.014,
+     "traces": 109
+    },
+    {
+     "layer": 5,
+     "id": "PCB_CPU_Copper_05",
+     "volume_mm3": 48.84023954,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 6,
+     "id": "PCB_CPU_Copper_06",
+     "volume_mm3": 1.0849107,
+     "thickness_mm": 0.014,
+     "traces": 47
+    },
+    {
+     "layer": 7,
+     "id": "PCB_CPU_Copper_07",
+     "volume_mm3": 0.39992828,
+     "thickness_mm": 0.014,
+     "traces": 21
+    },
+    {
+     "layer": 8,
+     "id": "PCB_CPU_Copper_08",
+     "volume_mm3": 48.93968704,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 9,
+     "id": "PCB_CPU_Copper_09",
+     "volume_mm3": 0.8542855,
+     "thickness_mm": 0.014,
+     "traces": 25
+    },
+    {
+     "layer": 10,
+     "id": "PCB_CPU_Copper_10",
+     "volume_mm3": 0.91884801,
+     "thickness_mm": 0.014,
+     "traces": 35
+    },
+    {
+     "layer": 11,
+     "id": "PCB_CPU_Copper_11",
+     "volume_mm3": 48.92476991,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 12,
+     "id": "PCB_CPU_Copper_12",
+     "volume_mm3": 10.51374847,
+     "thickness_mm": 0.026,
+     "traces": 340
+    }
+   ]
+  },
+  "ISP": {
+   "minimum_copper_mm": 0.07566,
+   "islands": 2904,
+   "reachable": 2904,
+   "groups": 183,
+   "contacts": 1199,
+   "boards": [
+    "PCB_ISP_Core"
+   ],
+   "thickness_mm": 1.0,
+   "solder": [
+    "PCB_ISP_Set_F_U4_Spheres_Pattern",
+    "PCB_ISP_Set_F_joint_Wet_Pattern",
+    "PCB_ISP_Set_B_joint_Wet_Pattern",
+    "PCB_ISP_Set_F_U2_Spheres_Pattern",
+    "PCB_ISP_Set_F_U3_Wet_Pattern",
+    "PCB_ISP_Set_F_U5_Wet_Pattern"
+   ],
+   "source": "cad/mfg_parts/head/ISP.json",
+   "sha": "3796fba6c3507688fa966626bdeb9761331785e8063fe326854322092e2f659c",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_ISP_Copper_01",
+     "volume_mm3": 10.78949169,
+     "thickness_mm": 0.026,
+     "traces": 483
+    },
+    {
+     "layer": 2,
+     "id": "PCB_ISP_Copper_02",
+     "volume_mm3": 54.9931193,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_ISP_Copper_03",
+     "volume_mm3": 1.73149657,
+     "thickness_mm": 0.014,
+     "traces": 125
+    },
+    {
+     "layer": 4,
+     "id": "PCB_ISP_Copper_04",
+     "volume_mm3": 1.04410834,
+     "thickness_mm": 0.014,
+     "traces": 75
+    },
+    {
+     "layer": 5,
+     "id": "PCB_ISP_Copper_05",
+     "volume_mm3": 55.30178255,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 6,
+     "id": "PCB_ISP_Copper_06",
+     "volume_mm3": 0.72933206,
+     "thickness_mm": 0.014,
+     "traces": 49
+    },
+    {
+     "layer": 7,
+     "id": "PCB_ISP_Copper_07",
+     "volume_mm3": 0.77918837,
+     "thickness_mm": 0.014,
+     "traces": 35
+    },
+    {
+     "layer": 8,
+     "id": "PCB_ISP_Copper_08",
+     "volume_mm3": 55.42071548,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 9,
+     "id": "PCB_ISP_Copper_09",
+     "volume_mm3": 0.31042404,
+     "thickness_mm": 0.014,
+     "traces": 21
+    },
+    {
+     "layer": 10,
+     "id": "PCB_ISP_Copper_10",
+     "volume_mm3": 0.33164763,
+     "thickness_mm": 0.014,
+     "traces": 20
+    },
+    {
+     "layer": 11,
+     "id": "PCB_ISP_Copper_11",
+     "volume_mm3": 55.45801059,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 12,
+     "id": "PCB_ISP_Copper_12",
+     "volume_mm3": 3.5875811,
+     "thickness_mm": 0.026,
+     "traces": 184
+    }
+   ]
+  },
+  "Yaw": {
+   "minimum_copper_mm": 0.079196,
+   "islands": 509,
+   "reachable": 509,
+   "groups": 42,
+   "contacts": 166,
+   "boards": [
+    "PCB_Yaw_Core"
+   ],
+   "thickness_mm": 1.0,
+   "solder": [
+    "PCB_Yaw_Set_B_joint_Wet_Pattern",
+    "PCB_Yaw_Set_F_joint_Wet_Pattern",
+    "PCB_Yaw_Set_F_joint_Wet"
+   ],
+   "source": "cad/mfg_parts/head/Yaw.json",
+   "sha": "4238875dee7b57d5b3c339fe870491b27a247f9d61339b0932bba835eed3ad68",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_Yaw_Copper_01",
+     "volume_mm3": 5.00640668,
+     "thickness_mm": 0.035,
+     "traces": 43
+    },
+    {
+     "layer": 2,
+     "id": "PCB_Yaw_Copper_02",
+     "volume_mm3": 21.2745224,
+     "thickness_mm": 0.018,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_Yaw_Copper_03",
+     "volume_mm3": 1.70714999,
+     "thickness_mm": 0.035,
+     "traces": 7
+    },
+    {
+     "layer": 4,
+     "id": "PCB_Yaw_Copper_04",
+     "volume_mm3": 21.07997924,
+     "thickness_mm": 0.018,
+     "traces": 1
+    },
+    {
+     "layer": 5,
+     "id": "PCB_Yaw_Copper_05",
+     "volume_mm3": 20.97038041,
+     "thickness_mm": 0.018,
+     "traces": 3
+    },
+    {
+     "layer": 6,
+     "id": "PCB_Yaw_Copper_06",
+     "volume_mm3": 1.46521636,
+     "thickness_mm": 0.035,
+     "traces": 23
+    },
+    {
+     "layer": 7,
+     "id": "PCB_Yaw_Copper_07",
+     "volume_mm3": 21.31694916,
+     "thickness_mm": 0.018,
+     "traces": 0
+    },
+    {
+     "layer": 8,
+     "id": "PCB_Yaw_Copper_08",
+     "volume_mm3": 1.98100815,
+     "thickness_mm": 0.035,
+     "traces": 49
+    }
+   ]
+  },
+  "Encoder": {
+   "minimum_copper_mm": 0.076368,
+   "islands": 150,
+   "reachable": 150,
+   "groups": 18,
+   "contacts": 59,
+   "boards": [
+    "PCB_Encoder_Core"
+   ],
+   "thickness_mm": 0.541,
+   "solder": [
+    "PCB_Encoder_Set_B_joint_Wet_Pattern",
+    "PCB_Encoder_Set_F_joint_Wet_Pattern"
+   ],
+   "source": "cad/mfg_parts/head/Encoder.json",
+   "sha": "048387277f7c83cd1f089db013870c05f74ce9073cec729fdf6b3129380c7ecd",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_Encoder_Copper_01",
+     "volume_mm3": 2.35801991,
+     "thickness_mm": 0.035,
+     "traces": 18
+    },
+    {
+     "layer": 2,
+     "id": "PCB_Encoder_Copper_02",
+     "volume_mm3": 8.94927958,
+     "thickness_mm": 0.018,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_Encoder_Copper_03",
+     "volume_mm3": 2.1093694,
+     "thickness_mm": 0.035,
+     "traces": 4
+    },
+    {
+     "layer": 4,
+     "id": "PCB_Encoder_Copper_04",
+     "volume_mm3": 0.50152951,
+     "thickness_mm": 0.035,
+     "traces": 3
+    },
+    {
+     "layer": 5,
+     "id": "PCB_Encoder_Copper_05",
+     "volume_mm3": 8.95892502,
+     "thickness_mm": 0.018,
+     "traces": 0
+    },
+    {
+     "layer": 6,
+     "id": "PCB_Encoder_Copper_06",
+     "volume_mm3": 1.10879202,
+     "thickness_mm": 0.035,
+     "traces": 19
+    }
+   ]
+  },
+  "Charge": {
+   "minimum_copper_mm": 0.082,
+   "islands": 71,
+   "reachable": 71,
+   "groups": 8,
+   "contacts": 32,
+   "boards": [
+    "Charging_Edge_Card"
+   ],
+   "thickness_mm": 0.789,
+   "solder": [
+    "USB_Solder"
+   ],
+   "source": "cad/mfg_parts/interfaces/Charge.json",
+   "sha": "0759578d7560b0431afbadcd9724084c981defae00620952e4098b8ffcc90b03",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_Charge_Copper_01",
+     "volume_mm3": 0.33500973,
+     "thickness_mm": 0.035,
+     "traces": 21
+    },
+    {
+     "layer": 2,
+     "id": "PCB_Charge_Copper_02",
+     "volume_mm3": 2.37093561,
+     "thickness_mm": 0.018,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_Charge_Copper_03",
+     "volume_mm3": 2.37107675,
+     "thickness_mm": 0.018,
+     "traces": 0
+    },
+    {
+     "layer": 4,
+     "id": "PCB_Charge_Copper_04",
+     "volume_mm3": 0.1771582,
+     "thickness_mm": 0.035,
+     "traces": 8
+    }
+   ]
+  },
+  "Fan": {
+   "minimum_copper_mm": 0.081317,
+   "islands": 35,
+   "reachable": 35,
+   "groups": 6,
+   "contacts": 16,
+   "boards": [
+    "Head_FanPcb"
+   ],
+   "thickness_mm": 0.638,
+   "solder": [
+    "Head_FanPcb_Wet_UF",
+    "Head_FanPcb_Wets"
+   ],
+   "source": "cad/mfg_parts/interfaces/Fan.json",
+   "sha": "e277f982885d34791d51d231903e49f2215f01c1536bbe32d5ba320ca94b0d72",
+   "layers": [
+    {
+     "layer": 1,
+     "id": "PCB_Fan_Copper_01",
+     "volume_mm3": 0.07354423,
+     "thickness_mm": 0.024,
+     "traces": 6
+    },
+    {
+     "layer": 2,
+     "id": "PCB_Fan_Copper_02",
+     "volume_mm3": 0.39220019,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 3,
+     "id": "PCB_Fan_Copper_03",
+     "volume_mm3": 0.39220019,
+     "thickness_mm": 0.014,
+     "traces": 0
+    },
+    {
+     "layer": 4,
+     "id": "PCB_Fan_Copper_04",
+     "volume_mm3": 0.02367505,
+     "thickness_mm": 0.024,
+     "traces": 1
+    }
+   ]
+  }
+ },
+ "links": [
+  {
+   "id": "F1",
+   "terminals": [
+    [
+     "BC.JX.1",
+     "CPU.JB.1",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.2",
+     "CPU.JB.2",
+     "V5",
+     "V5"
+    ],
+    [
+     "BC.JX.3",
+     "CPU.JB.3",
+     "V5",
+     "V5"
+    ],
+    [
+     "BC.JX.4",
+     "CPU.JB.4",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.5",
+     "CPU.JB.5",
+     "V5",
+     "V5"
+    ],
+    [
+     "BC.JX.6",
+     "CPU.JB.6",
+     "V5",
+     "V5"
+    ],
+    [
+     "BC.JX.7",
+     "CPU.JB.7",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.8",
+     "CPU.JB.8",
+     "V5",
+     "V5"
+    ],
+    [
+     "BC.JX.9",
+     "CPU.JB.9",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.10",
+     "CPU.JB.10",
+     "RS_L_A",
+     "RS_L_A"
+    ],
+    [
+     "BC.JX.11",
+     "CPU.JB.11",
+     "RS_L_B",
+     "RS_L_B"
+    ],
+    [
+     "BC.JX.12",
+     "CPU.JB.12",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.13",
+     "CPU.JB.13",
+     "RS_R_A",
+     "RS_R_A"
+    ],
+    [
+     "BC.JX.14",
+     "CPU.JB.14",
+     "RS_R_B",
+     "RS_R_B"
+    ],
+    [
+     "BC.JX.15",
+     "CPU.JB.15",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.16",
+     "CPU.JB.16",
+     "RS_H_A",
+     "RS_H_A"
+    ],
+    [
+     "BC.JX.17",
+     "CPU.JB.17",
+     "RS_H_B",
+     "RS_H_B"
+    ],
+    [
+     "BC.JX.18",
+     "CPU.JB.18",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.19",
+     "CPU.JB.19",
+     "UART_TX",
+     "UART_TX"
+    ],
+    [
+     "BC.JX.20",
+     "CPU.JB.20",
+     "UART_RX",
+     "UART_RX"
+    ],
+    [
+     "BC.JX.21",
+     "CPU.JB.21",
+     "PWR_KEY",
+     "PWR_KEY"
+    ],
+    [
+     "BC.JX.22",
+     "CPU.JB.22",
+     "V5_OK",
+     "V5_OK"
+    ],
+    [
+     "BC.JX.23",
+     "CPU.JB.23",
+     "PRES",
+     "PRES"
+    ],
+    [
+     "BC.JX.24",
+     "CPU.JB.24",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.25",
+     "CPU.JB.25",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.26",
+     "CPU.JB.26",
+     "LC+",
+     "LC+"
+    ],
+    [
+     "BC.JX.27",
+     "CPU.JB.27",
+     "LC-",
+     "LC-"
+    ],
+    [
+     "BC.JX.28",
+     "CPU.JB.28",
+     "LD+",
+     "LD+"
+    ],
+    [
+     "BC.JX.29",
+     "CPU.JB.29",
+     "LD-",
+     "LD-"
+    ],
+    [
+     "BC.JX.30",
+     "CPU.JB.30",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.31",
+     "CPU.JB.31",
+     "RC+",
+     "RC+"
+    ],
+    [
+     "BC.JX.32",
+     "CPU.JB.32",
+     "RC-",
+     "RC-"
+    ],
+    [
+     "BC.JX.33",
+     "CPU.JB.33",
+     "RD+",
+     "RD+"
+    ],
+    [
+     "BC.JX.34",
+     "CPU.JB.34",
+     "RD-",
+     "RD-"
+    ],
+    [
+     "BC.JX.35",
+     "CPU.JB.35",
+     "XCLK",
+     "XCLK"
+    ],
+    [
+     "BC.JX.36",
+     "CPU.JB.36",
+     "VSYNC",
+     "VSYNC"
+    ],
+    [
+     "BC.JX.37",
+     "CPU.JB.37",
+     "I2C_D",
+     "I2C_D"
+    ],
+    [
+     "BC.JX.38",
+     "CPU.JB.38",
+     "I2C_C",
+     "I2C_C"
+    ],
+    [
+     "BC.JX.39",
+     "CPU.JB.39",
+     "RESET",
+     "RESET"
+    ],
+    [
+     "BC.JX.40",
+     "CPU.JB.40",
+     "3V3",
+     "3V3"
+    ],
+    [
+     "BC.JX.41",
+     "CPU.JB.41",
+     "3V3",
+     "3V3"
+    ],
+    [
+     "BC.JX.42",
+     "CPU.JB.42",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.43",
+     "CPU.JB.43",
+     "EN",
+     "EN"
+    ],
+    [
+     "BC.JX.44",
+     "CPU.JB.44",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.45",
+     "CPU.JB.45",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.46",
+     "CPU.JB.46",
+     "IMU_MOSI",
+     "IMU_MOSI"
+    ],
+    [
+     "BC.JX.47",
+     "CPU.JB.47",
+     "IMU_MISO",
+     "IMU_MISO"
+    ],
+    [
+     "BC.JX.48",
+     "CPU.JB.48",
+     "IMU_CLK",
+     "IMU_CLK"
+    ],
+    [
+     "BC.JX.49",
+     "CPU.JB.49",
+     "IMU_SS",
+     "IMU_SS"
+    ],
+    [
+     "BC.JX.50",
+     "CPU.JB.50",
+     "IMU_IRQ",
+     "IMU_IRQ"
+    ],
+    [
+     "BC.JX.51",
+     "CPU.JB.51",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.52",
+     "CPU.JB.52",
+     "3V3",
+     "3V3"
+    ],
+    [
+     "BC.JX.53",
+     "CPU.JB.53",
+     "3V3",
+     "3V3"
+    ],
+    [
+     "BC.JX.54",
+     "CPU.JB.54",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.55",
+     "CPU.JB.55",
+     "FSYNC",
+     "FSYNC"
+    ],
+    [
+     "BC.JX.56",
+     "CPU.JB.56",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.57",
+     "CPU.JB.57",
+     "GND",
+     "GND"
+    ],
+    [
+     "BC.JX.58",
+     "CPU.JB.58",
+     "PACK",
+     "VSENSE"
+    ],
+    [
+     "BC.JX.59",
+     "CPU.JB.59",
+     "PACK",
+     "VSENSE"
+    ],
+    [
+     "BC.JX.60",
+     "CPU.JB.60",
+     "GND",
+     "GND"
+    ]
+   ],
+   "reversal": false,
+   "form": "60-pin double folded flex",
+   "evidence": "terminal pairing. Artwork continuity and mechanical mounting evaluated separately"
+  },
+  {
+   "id": "F2",
+   "terminals": [
+    [
+     "CPU.JI.1",
+     "ISP.JX.28",
+     "CARD_DET",
+     "CARD_DET"
+    ],
+    [
+     "CPU.JI.2",
+     "ISP.JX.27",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.3",
+     "ISP.JX.26",
+     "XCLK_OUT",
+     "XCLK_OUT"
+    ],
+    [
+     "CPU.JI.4",
+     "ISP.JX.25",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.5",
+     "ISP.JX.24",
+     "ISP_OK",
+     "ISP_OK"
+    ],
+    [
+     "CPU.JI.6",
+     "ISP.JX.23",
+     "A3_EN",
+     "A3_EN"
+    ],
+    [
+     "CPU.JI.7",
+     "ISP.JX.22",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.8",
+     "ISP.JX.21",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.9",
+     "ISP.JX.20",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.10",
+     "ISP.JX.19",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.11",
+     "ISP.JX.18",
+     "HEAD_5V",
+     "HEAD_5V"
+    ],
+    [
+     "CPU.JI.12",
+     "ISP.JX.17",
+     "HEAD_5V",
+     "HEAD_5V"
+    ],
+    [
+     "CPU.JI.13",
+     "ISP.JX.16",
+     "HEAD_5V",
+     "HEAD_5V"
+    ],
+    [
+     "CPU.JI.14",
+     "ISP.JX.15",
+     "HEAD_5V",
+     "HEAD_5V"
+    ],
+    [
+     "CPU.JI.15",
+     "ISP.JX.14",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.16",
+     "ISP.JX.13",
+     "HEAD_3V3",
+     "HEAD_3V3"
+    ],
+    [
+     "CPU.JI.17",
+     "ISP.JX.12",
+     "HEAD_3V3",
+     "HEAD_3V3"
+    ],
+    [
+     "CPU.JI.18",
+     "ISP.JX.11",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.19",
+     "ISP.JX.10",
+     "A3_FSYNC",
+     "A3_FSYNC"
+    ],
+    [
+     "CPU.JI.20",
+     "ISP.JX.9",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.21",
+     "ISP.JX.8",
+     "A3_BOOT",
+     "A3_BOOT"
+    ],
+    [
+     "CPU.JI.22",
+     "ISP.JX.7",
+     "A3_NRST",
+     "A3_NRST"
+    ],
+    [
+     "CPU.JI.23",
+     "ISP.JX.6",
+     "X_RX",
+     "X_RX"
+    ],
+    [
+     "CPU.JI.24",
+     "ISP.JX.5",
+     "X_TX",
+     "X_TX"
+    ],
+    [
+     "CPU.JI.25",
+     "ISP.JX.4",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JI.26",
+     "ISP.JX.3",
+     "XUSB-",
+     "XUSB-"
+    ],
+    [
+     "CPU.JI.27",
+     "ISP.JX.2",
+     "XUSB+",
+     "XUSB+"
+    ],
+    [
+     "CPU.JI.28",
+     "ISP.JX.1",
+     "GND",
+     "GND"
+    ]
+   ],
+   "reversal": true,
+   "form": "folded FPC",
+   "evidence": "terminal pairing. Artwork continuity and mechanical mounting evaluated separately"
+  },
+  {
+   "id": "F3",
+   "terminals": [
+    [
+     "ISP.JF.1",
+     "Sensor.JF.27",
+     "GND",
+     "GND"
+    ],
+    [
+     "ISP.JF.2",
+     "Sensor.JF.26",
+     "CLK+",
+     "CLK+"
+    ],
+    [
+     "ISP.JF.3",
+     "Sensor.JF.25",
+     "CLK-",
+     "CLK-"
+    ],
+    [
+     "ISP.JF.4",
+     "Sensor.JF.24",
+     "GND",
+     "GND"
+    ],
+    [
+     "ISP.JF.5",
+     "Sensor.JF.23",
+     "D0+",
+     "D0+"
+    ],
+    [
+     "ISP.JF.6",
+     "Sensor.JF.22",
+     "D0-",
+     "D0-"
+    ],
+    [
+     "ISP.JF.7",
+     "Sensor.JF.21",
+     "GND",
+     "GND"
+    ],
+    [
+     "ISP.JF.8",
+     "Sensor.JF.20",
+     "D1+",
+     "D1+"
+    ],
+    [
+     "ISP.JF.9",
+     "Sensor.JF.19",
+     "D1-",
+     "D1-"
+    ],
+    [
+     "ISP.JF.10",
+     "Sensor.JF.18",
+     "GND",
+     "GND"
+    ],
+    [
+     "ISP.JF.11",
+     "Sensor.JF.17",
+     "D2+",
+     "D2+"
+    ],
+    [
+     "ISP.JF.12",
+     "Sensor.JF.16",
+     "D2-",
+     "D2-"
+    ],
+    [
+     "ISP.JF.13",
+     "Sensor.JF.15",
+     "GND",
+     "GND"
+    ],
+    [
+     "ISP.JF.14",
+     "Sensor.JF.14",
+     "D3+",
+     "D3+"
+    ],
+    [
+     "ISP.JF.15",
+     "Sensor.JF.13",
+     "D3-",
+     "D3-"
+    ],
+    [
+     "ISP.JF.16",
+     "Sensor.JF.12",
+     "GND",
+     "GND"
+    ],
+    [
+     "ISP.JF.17",
+     "Sensor.JF.11",
+     "MCLK",
+     "MCLK"
+    ],
+    [
+     "ISP.JF.18",
+     "Sensor.JF.10",
+     "GND",
+     "GND"
+    ],
+    [
+     "ISP.JF.19",
+     "Sensor.JF.9",
+     "CAM_SCL",
+     "CAM_SCL"
+    ],
+    [
+     "ISP.JF.20",
+     "Sensor.JF.8",
+     "CAM_SDA",
+     "CAM_SDA"
+    ],
+    [
+     "ISP.JF.21",
+     "Sensor.JF.7",
+     "RST_N",
+     "RST_N"
+    ],
+    [
+     "ISP.JF.22",
+     "Sensor.JF.6",
+     "STROBE",
+     "STROBE"
+    ],
+    [
+     "ISP.JF.23",
+     "Sensor.JF.5",
+     "GND",
+     "GND"
+    ],
+    [
+     "ISP.JF.24",
+     "Sensor.JF.4",
+     "DV_1V2",
+     "DV_1V2"
+    ],
+    [
+     "ISP.JF.25",
+     "Sensor.JF.3",
+     "AV_2V8",
+     "AV_2V8"
+    ],
+    [
+     "ISP.JF.26",
+     "Sensor.JF.2",
+     "CAM_1V8",
+     "CAM_1V8"
+    ],
+    [
+     "ISP.JF.27",
+     "Sensor.JF.1",
+     "GND",
+     "GND"
+    ]
+   ],
+   "reversal": true,
+   "form": "folded FPC",
+   "evidence": "terminal pairing. Artwork continuity and mechanical mounting evaluated separately"
+  },
+  {
+   "id": "F4",
+   "terminals": [
+    [
+     "CPU.JU.1",
+     "UWB.JX.8",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JU.2",
+     "UWB.JX.7",
+     "UWB_TX",
+     "UWB_TX"
+    ],
+    [
+     "CPU.JU.3",
+     "UWB.JX.6",
+     "UWB_RX",
+     "UWB_RX"
+    ],
+    [
+     "CPU.JU.4",
+     "UWB.JX.5",
+     "UWB_NRST",
+     "UWB_NRST"
+    ],
+    [
+     "CPU.JU.5",
+     "UWB.JX.4",
+     "UWB_RDY",
+     "UWB_RDY"
+    ],
+    [
+     "CPU.JU.6",
+     "UWB.JX.3",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JU.7",
+     "UWB.JX.2",
+     "HEAD_3V3",
+     "HEAD_3V3"
+    ],
+    [
+     "CPU.JU.8",
+     "UWB.JX.1",
+     "HEAD_3V3",
+     "HEAD_3V3"
+    ]
+   ],
+   "reversal": true,
+   "form": "folded FPC",
+   "evidence": "terminal pairing. Artwork continuity and mechanical mounting evaluated separately"
+  },
+  {
+   "id": "F5",
+   "terminals": [
+    [
+     "CPU.JEL.1",
+     "EyeL.JE.5",
+     "HEAD_5V",
+     "HEAD_5V"
+    ],
+    [
+     "CPU.JEL.2",
+     "EyeL.JE.4",
+     "LED_SCL",
+     "LED_SCL"
+    ],
+    [
+     "CPU.JEL.3",
+     "EyeL.JE.3",
+     "LED_SDA",
+     "LED_SDA"
+    ],
+    [
+     "CPU.JEL.4",
+     "EyeL.JE.2",
+     "LED_EN",
+     "LED_EN"
+    ],
+    [
+     "CPU.JEL.5",
+     "EyeL.JE.1",
+     "GND",
+     "GND"
+    ]
+   ],
+   "reversal": true,
+   "form": "folded FPC",
+   "evidence": "terminal pairing. Artwork continuity and mechanical mounting evaluated separately"
+  },
+  {
+   "id": "F6",
+   "terminals": [
+    [
+     "CPU.JER.1",
+     "EyeR.JE.5",
+     "HEAD_5V",
+     "HEAD_5V"
+    ],
+    [
+     "CPU.JER.2",
+     "EyeR.JE.4",
+     "LED_SCL",
+     "LED_SCL"
+    ],
+    [
+     "CPU.JER.3",
+     "EyeR.JE.3",
+     "LED_SDA",
+     "LED_SDA"
+    ],
+    [
+     "CPU.JER.4",
+     "EyeR.JE.2",
+     "LED_EN",
+     "LED_EN"
+    ],
+    [
+     "CPU.JER.5",
+     "EyeR.JE.1",
+     "GND",
+     "GND"
+    ]
+   ],
+   "reversal": true,
+   "form": "folded FPC",
+   "evidence": "terminal pairing. Artwork continuity and mechanical mounting evaluated separately"
+  },
+  {
+   "id": "F7",
+   "terminals": [
+    [
+     "CPU.JM1.1",
+     "Mic1.JP.1",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JM1.2",
+     "Mic1.JP.2",
+     "IO_1V8",
+     "IO_1V8"
+    ],
+    [
+     "CPU.JM1.3",
+     "Mic1.JP.3",
+     "PDM_CLK",
+     "PDM_CLK"
+    ],
+    [
+     "CPU.JM1.4",
+     "Mic1.JP.4",
+     "PDM0",
+     "PDM0"
+    ],
+    [
+     "CPU.JM1.5",
+     "Mic1.JP.5",
+     "GND",
+     "GND"
+    ]
+   ],
+   "reversal": false,
+   "form": "folded FPC",
+   "evidence": "terminal pairing. Artwork continuity and mechanical mounting evaluated separately"
+  },
+  {
+   "id": "F8",
+   "terminals": [
+    [
+     "CPU.JM0.1",
+     "Mic2.JP.1",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JM0.2",
+     "Mic2.JP.2",
+     "IO_1V8",
+     "IO_1V8"
+    ],
+    [
+     "CPU.JM0.3",
+     "Mic2.JP.3",
+     "PDM_CLK",
+     "PDM_CLK"
+    ],
+    [
+     "CPU.JM0.4",
+     "Mic2.JP.4",
+     "PDM0",
+     "PDM0"
+    ],
+    [
+     "CPU.JM0.5",
+     "Mic2.JP.5",
+     "GND",
+     "GND"
+    ]
+   ],
+   "reversal": false,
+   "form": "folded FPC",
+   "evidence": "terminal pairing. Artwork continuity and mechanical mounting evaluated separately"
+  },
+  {
+   "id": "F9",
+   "terminals": [
+    [
+     "CPU.JM2.1",
+     "Mic3.JP.1",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JM2.2",
+     "Mic3.JP.2",
+     "IO_1V8",
+     "IO_1V8"
+    ],
+    [
+     "CPU.JM2.3",
+     "Mic3.JP.3",
+     "PDM_CLK",
+     "PDM_CLK"
+    ],
+    [
+     "CPU.JM2.4",
+     "Mic3.JP.4",
+     "PDM1",
+     "PDM1"
+    ],
+    [
+     "CPU.JM2.5",
+     "Mic3.JP.5",
+     "GND",
+     "GND"
+    ]
+   ],
+   "reversal": false,
+   "form": "folded FPC",
+   "evidence": "terminal pairing. Artwork continuity and mechanical mounting evaluated separately"
+  },
+  {
+   "id": "HV",
+   "terminals": [
+    [
+     "Yaw.JV.1",
+     "CPU.JHV.1",
+     "PACK",
+     "PACK"
+    ],
+    [
+     "Yaw.JV.2",
+     "CPU.JHV.2",
+     "GND",
+     "GND"
+    ]
+   ],
+   "form": "gimbal driver pass-through JV to CPU JHV",
+   "evidence": "candidate"
+  }
+ ],
+ "negative": {
+  "screw": [
+   "washer",
+   "JF",
+   -9.3,
+   -9.3
+  ],
+  "reversed_FPC": {
+   "errors": 22,
+   "example": [
+    "crossover",
+    "ISP.JF.2",
+    "Sensor.JF.26",
+    "CLK+",
+    "CAM_1V8"
+   ]
+  },
+  "bridge": [
+   "gap",
+   7,
+   "CAM_1V8",
+   "GND",
+   0.0
+  ],
+  "missing_via": {
+   "removed": 171,
+   "net": "AV_2V8",
+   "missing": [
+    "C107.1",
+    "C121.1",
+    "C135.1"
+   ]
+  }
+ },
+ "boards": [
+  "BMS_Substrate",
+  "Charging_Edge_Card",
+  "Head_FanPcb",
+  "Hip_ESC_Substrate_Left",
+  "Hip_ESC_Substrate_Right",
+  "Inertial_Mezzanine",
+  "Knee_ESC_Substrate_Left",
+  "Knee_ESC_Substrate_Right",
+  "PCB_CPU_Core",
+  "PCB_Encoder_Core",
+  "PCB_EyeL_Core",
+  "PCB_EyeR_Core",
+  "PCB_ISP_Core",
+  "PCB_Mic1_Core",
+  "PCB_Mic2_Core",
+  "PCB_Mic3_Core",
+  "PCB_Sensor_Core",
+  "PCB_UWB_Core",
+  "PCB_Yaw_Core",
+  "PDB_Carrier_Board",
+  "Stereo_Bridge",
+  "Stereo_Sensor_PCB_Left",
+  "Stereo_Sensor_PCB_Right",
+  "Wheel_ESC_Substrate_Left",
+  "Wheel_ESC_Substrate_Right",
+  "Wheel_Star_Laminate_Left",
+  "Wheel_Star_Laminate_Right"
+ ]
+}

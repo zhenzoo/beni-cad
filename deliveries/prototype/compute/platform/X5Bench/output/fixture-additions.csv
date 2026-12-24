@@ -1,0 +1,7 @@
+﻿Qty,Candidate,Function,Decision
+1,RDKX5MD104032,X5 + LPDDR4 + eMMC,mechanical and electrical review
+4,960030010,3 mm nylon spacer,match actual spacing and connector compression
+4,M2,nominal shank gauge,thread length and clamping not released
+2,2.54 mm jumper,J6 J7,normally open
+1,1.8 V UART adapter,J5,"no VCC, disconnect when module is off"
+1,regulated test fixture,J8,"no battery, no USB supply, inhibit until sign-off"

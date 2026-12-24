@@ -1,0 +1,21 @@
+X5Bench ctrl-normal
+.options reltol=1e-5 abstol=1p vntol=10n method=gear
+Vref bus 0 1.8
+Rboot bus strap 100k
+R12 strap 0 4700.0
+Rpull bus reset 100k
+R13 reset rst 1000.0
+Rr rst 0 1000000000000.0
+R14 flash rec 4700.0
+R15 bus flash 47000.0
+Rb rec 0 1000000000000.0
+R17 bus id 10000.0
+R18 id 0 10000.0
+R16 bus sel 4700.0
+Rin sel 0 100meg
+VV5 p5 0 5
+Ren p5 en 10k
+Rscope en 0 10meg
+.save v(strap) v(reset) v(flash) v(id) v(sel) v(en)
+.op
+.end

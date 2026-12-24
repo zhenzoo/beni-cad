@@ -1,0 +1,23 @@
+{
+  "converged": false,
+  "status": "Maximum_Iterations_Exceeded",
+  "residual": [
+    0.6780999516220128
+  ],
+  "spec": {
+    "modelled": "coil01",
+    "field": 0.82,
+    "temp": 65.0,
+    "voltage": 14.4,
+    "cell": 0.022,
+    "load": 10.0,
+    "bus_temp": 50.0,
+    "limit": 14.7,
+    "flux_factor": 1.0,
+    "mu": 0.655
+  },
+  "goal": 0.2,
+  "steps": 380,
+  "exact_hessian": true,
+  "minimum_watts": null
+}

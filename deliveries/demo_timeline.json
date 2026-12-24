@@ -1,0 +1,58 @@
+{
+  "fps": 24,
+  "width": 1600,
+  "height": 900,
+  "frames": 1559,
+  "total_sec": 64.9583,
+  "segments": [
+    {
+      "scene": "studio",
+      "frame": 0,
+      "sec": 0.0,
+      "end_sec": 14.2083,
+      "dur_sec": 14.2083
+    },
+    {
+      "scene": "street",
+      "frame": 341,
+      "sec": 14.2083,
+      "end_sec": 28.6667,
+      "dur_sec": 14.4584
+    },
+    {
+      "scene": "coastal",
+      "frame": 688,
+      "sec": 28.6667,
+      "end_sec": 34.6667,
+      "dur_sec": 6.0
+    },
+    {
+      "scene": "park",
+      "frame": 832,
+      "sec": 34.6667,
+      "end_sec": 40.1667,
+      "dur_sec": 5.5
+    },
+    {
+      "scene": "court",
+      "frame": 964,
+      "sec": 40.1667,
+      "end_sec": 45.6667,
+      "dur_sec": 5.5
+    },
+    {
+      "scene": "dance",
+      "frame": 1096,
+      "sec": 45.6667,
+      "end_sec": 51.875,
+      "dur_sec": 6.2083
+    },
+    {
+      "scene": "spec",
+      "frame": 1245,
+      "sec": 51.875,
+      "end_sec": 64.9583,
+      "dur_sec": 13.0833
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+#interfaces [hidden]{display:none}
+.port-strip{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.9rem;margin:1.3rem 0 1.5rem}
+.port-detail{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(1.4rem,3.4vw,3.1rem)}
+.port-space{display:grid;place-items:center;aspect-ratio:1.25;background:radial-gradient(ellipse at 50% 44%,#223431,#101719 80%);overflow:hidden}
+.port-space img,.port-space svg{max-width:100%;width:100%;height:100%;object-fit:contain}
+.port-space svg{padding:2.8%}
+.port-detail svg,.port-chart svg{display:block;width:100%;font-family:Geist,"Microsoft YaHei",sans-serif;font-weight:450}
+.port-detail h3{margin:.55rem 0 1.3rem;font-size:clamp(1.2rem,1.85vw,1.45rem)}
+.port-detail output,.port-chart output{color:var(--orange)}
+#port-route,#slew-readout,#fault-label{color:var(--ink);margin:1.1rem 0}
+#port-dims{padding:.82rem 0;border-block:1px solid var(--line);margin:1rem 0;display:grid;gap:.28rem .9rem}
+#port-dims div{display:flex;justify-content:space-between;align-items:baseline;gap:.7rem}
+#port-dims dt{color:var(--muted);font-size:.88rem}
+#port-dims dd{color:var(--green);font:500 .93rem Geist,monospace;margin:0}
+.port-files{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem 1.2rem;font-size:.9rem}
+.port-chart{align-items:center;gap:clamp(1rem,3.4vw,3.2rem);margin:2rem 0 2.4rem}
+.port-chart svg{background:linear-gradient(110deg,#1b2425,#151c1e)}
+.port-chart .switch{margin-bottom:.75rem}
+.port-reading{font:500 clamp(1rem,1.4vw,1.27rem) Geist,"Microsoft YaHei",sans-serif;color:var(--orange);margin:1.1rem 0 .7rem}
+#interfaces .stack,#attachment .stack{margin-top:1.8rem}
+#interfaces button,#attachment button{padding:.43rem .83rem}
+#interfaces input,#attachment input{touch-action:pan-y}
+#interfaces button:focus-visible,#attachment button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media(max-width:820px){.port-detail{grid-template-columns:1fr}.port-space{aspect-ratio:1.2}.port-space svg{padding:0}.port-chart{margin:1rem 0 2rem}#interfaces button,#attachment button{font-size:.865rem;padding:.45rem .78rem}.port-chart svg{font-weight:510}}
+@media(max-width:390px){#interfaces button,#attachment button{padding:.4rem .68rem}.port-strip{gap:.65rem}}
+@media print{.port-space,.port-chart svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}}

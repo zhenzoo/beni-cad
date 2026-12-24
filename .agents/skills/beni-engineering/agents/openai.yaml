@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beni 工程复验"
+  short_description: "在 Beni 仓库定位证据、复验工程模型并从上一次有效结果接续"
+  default_prompt: "使用 $beni-engineering 接续 Beni 当前任务，选择对应的实物输入、工程工具、反例与验收方法。"

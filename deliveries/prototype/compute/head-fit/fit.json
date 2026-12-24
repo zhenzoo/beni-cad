@@ -1,0 +1,7521 @@
+{
+  "scope": {
+    "assembly_complete": false,
+    "measured": false,
+    "production": false,
+    "tools": "local swept envelopes only",
+    "static_fixed": "Wuerth PURE.flex 1 or 2 conductor layers, individual bends <=90 deg. Screen only.",
+    "clearance": "Bounds-filtered triangulated scene near the bridge and four posts. Board masks and copper details excluded.",
+    "bend_rule_multiplier": 10,
+    "dynamic_reference_multiplier": 100,
+    "hand_release": false,
+    "grip_assumes_stiffener": false
+  },
+  "inputs": {
+    "evidence": "b33ce3964f648b7882e5b8727ee09dcd5165d985128c944be6403ac54975043c",
+    "review": "36bb548062ed34252a6802a1722b49c575bfd411436d1abbd17654dbea67557a",
+    "routing": "a85721ae684a54fdaff85b0a3a2c9155bca449266dacb2655c58771b689e658f",
+    "signal": "b303674b39c844bc89223dfac98bacbdbc38f7698227e84d4235423223ba4b0c",
+    "paths": "9713868394c90b263af8c8dd7ccb29bdd26f062a431765e2ca07572846565e4c"
+  },
+  "source_fc": "2009d9edc2b8a774e2198382b0a72ca2298974d02b49613d4c51df183922102e",
+  "freecad": [
+    "1",
+    "1",
+    "3"
+  ],
+  "kicad": "10.0.9",
+  "manifold": "4.0.0",
+  "scene": [
+    "Head_Accessory_Lead1",
+    "Head_Accessory_Lead1_Skin",
+    "Head_Accessory_Lead2",
+    "Head_Accessory_Lead2_Skin",
+    "Head_Accessory_Lead3",
+    "Head_Accessory_Lead3_Skin",
+    "Head_Accessory_Lead4",
+    "Head_Accessory_Lead4_Skin",
+    "Head_Accessory_Lead5",
+    "Head_Accessory_Lead5_Skin",
+    "Head_Bed1_Upper",
+    "Head_Bed2_Upper",
+    "Head_Bed3_Upper",
+    "Head_Bed4_Upper",
+    "Head_Cowl_Dorsal",
+    "Head_Cowl_Ventral",
+    "Head_FanConductor",
+    "Head_FanLead0",
+    "Head_FanLead1",
+    "Head_FanLead2",
+    "Head_FanLead3",
+    "Head_Flex_LightL",
+    "Head_Flex_LightL_Lanes",
+    "Head_Flex_LightL_Seal",
+    "Head_Flex_LightR",
+    "Head_Flex_LightR_Lanes",
+    "Head_Flex_LightR_Seal",
+    "Head_Flex_Mic1",
+    "Head_Flex_Mic1_Lanes",
+    "Head_Flex_Mic1_Seal",
+    "Head_Flex_Mic2",
+    "Head_Flex_Mic2_Lanes",
+    "Head_Flex_Mic2_Seal",
+    "Head_Flex_Mic3",
+    "Head_Flex_Mic3_Lanes",
+    "Head_Flex_Mic3_Seal",
+    "Head_ISPplate",
+    "Head_MicroSD_Card",
+    "Head_MicroSD_Fingers",
+    "Head_Post1",
+    "Head_Post1_Foot",
+    "Head_Post1_M2",
+    "Head_Post2",
+    "Head_Post2_Foot",
+    "Head_Post2_M2",
+    "Head_Post3",
+    "Head_Post3_Foot",
+    "Head_Post3_M2",
+    "Head_Post4",
+    "Head_Post4_Foot",
+    "Head_Post4_M2",
+    "Head_RF0_CoaxJack",
+    "Head_RF0_Collar",
+    "Head_RF0_Crimp",
+    "Head_RF1_Cable",
+    "Head_Speaker_Line_A",
+    "Head_Speaker_Line_B",
+    "Head_Speaker_Tube_A",
+    "Head_Speaker_Tube_B",
+    "Head_X5Plate",
+    "PCB_CPU_Core",
+    "PCB_CPU_JI_Case",
+    "PCB_CPU_JI_Fingers",
+    "PCB_CPU_JI_Latch",
+    "PCB_CPU_JRF0_Case",
+    "PCB_CPU_JRF0_Shield",
+    "PCB_CPU_Set_B_C_Cap_Pattern",
+    "PCB_CPU_Set_B_C_Case_Pattern",
+    "PCB_CPU_Set_B_joint_Wet_Pattern",
+    "PCB_CPU_Set_B_term_Term",
+    "PCB_CPU_Set_F_C_Cap_Pattern",
+    "PCB_CPU_Set_F_C_Case_Pattern",
+    "PCB_CPU_Set_F_R_Cap_Pattern",
+    "PCB_CPU_Set_F_R_Case_Pattern",
+    "PCB_CPU_Set_F_U3_CapLand_Pattern",
+    "PCB_CPU_Set_F_U3_Spheres_Pattern",
+    "PCB_CPU_Set_F_joint_Wet_Pattern",
+    "PCB_CPU_Set_F_term_Term",
+    "PCB_CPU_U3_Case",
+    "PCB_CPU_U3_Substrate",
+    "PCB_ISP_Core",
+    "PCB_ISP_JS_Case",
+    "PCB_ISP_JS_Contacts",
+    "PCB_ISP_JS_Cover",
+    "PCB_ISP_JX_Case",
+    "PCB_ISP_JX_Fingers",
+    "PCB_ISP_JX_Latch",
+    "PCB_ISP_Set_F_C_Cap_Pattern",
+    "PCB_ISP_Set_F_C_Case_Pattern",
+    "PCB_ISP_Set_F_R_Cap_Pattern",
+    "PCB_ISP_Set_F_R_Case_Pattern",
+    "PCB_ISP_Set_F_U3_Term",
+    "PCB_ISP_Set_F_U3_Wet_Pattern",
+    "PCB_ISP_Set_F_joint_Wet_Pattern",
+    "PCB_ISP_Set_F_term_Term",
+    "PCB_ISP_U3_Case",
+    "PCB_Mic1_Copper_02",
+    "PCB_Mic1_Copper_03",
+    "PCB_Mic1_Core",
+    "PCB_Mic1_Mask_B",
+    "PCB_Mic1_Mask_F",
+    "PCB_Mic2_Copper_02",
+    "PCB_Mic2_Copper_03",
+    "PCB_Mic2_Core",
+    "PCB_Mic2_Mask_B",
+    "PCB_Mic2_Mask_F"
+  ],
+  "cards": {
+    "CPU": {
+      "transform": {
+        "origin": [
+          -8.0,
+          0.0,
+          86.13
+        ],
+        "basis": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lift": 5.13
+      },
+      "location_before_install": [
+        -8.0,
+        0.0,
+        81.0
+      ],
+      "size": [
+        67.0,
+        55.0,
+        1.1
+      ],
+      "active": true,
+      "layers": 12,
+      "holes": [
+        {
+          "key": "H1",
+          "uv": [
+            -30.0,
+            -24
+          ],
+          "xyz": [
+            16.0,
+            -30.0,
+            86.13
+          ],
+          "radius": 1.11,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00099
+        },
+        {
+          "key": "H2",
+          "uv": [
+            -30.0,
+            24
+          ],
+          "xyz": [
+            -32.0,
+            -30.0,
+            86.13
+          ],
+          "radius": 1.11,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00173
+        },
+        {
+          "key": "H3",
+          "uv": [
+            30.0,
+            -24
+          ],
+          "xyz": [
+            16.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00099
+        },
+        {
+          "key": "H4",
+          "uv": [
+            30.0,
+            24
+          ],
+          "xyz": [
+            -32.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00173
+        }
+      ],
+      "connectors": {
+        "JI": {
+          "reference": "JI1",
+          "side": "B.Cu",
+          "centre": [
+            -30.57,
+            5.47,
+            85.58
+          ],
+          "normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "angle": 0,
+          "size": [
+            14.100000000000001,
+            3.85,
+            1.15
+          ],
+          "pads": [
+            {
+              "pin": 1,
+              "net": "CARD_DET",
+              "xyz": [
+                -28.794,
+                10.87,
+                85.58
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                10.47,
+                85.58
+              ]
+            },
+            {
+              "pin": 3,
+              "net": "XCLK_OUT",
+              "xyz": [
+                -28.794,
+                10.07,
+                85.58
+              ]
+            },
+            {
+              "pin": 4,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                9.67,
+                85.58
+              ]
+            },
+            {
+              "pin": 5,
+              "net": "ISP_OK",
+              "xyz": [
+                -28.794,
+                9.27,
+                85.58
+              ]
+            },
+            {
+              "pin": 6,
+              "net": "A3_EN",
+              "xyz": [
+                -28.794,
+                8.87,
+                85.58
+              ]
+            },
+            {
+              "pin": 7,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                8.47,
+                85.58
+              ]
+            },
+            {
+              "pin": 8,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                8.07,
+                85.58
+              ]
+            },
+            {
+              "pin": 9,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                7.67,
+                85.58
+              ]
+            },
+            {
+              "pin": 10,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                7.27,
+                85.58
+              ]
+            },
+            {
+              "pin": 11,
+              "net": "HEAD_5V",
+              "xyz": [
+                -28.794,
+                6.87,
+                85.58
+              ]
+            },
+            {
+              "pin": 12,
+              "net": "HEAD_5V",
+              "xyz": [
+                -28.794,
+                6.47,
+                85.58
+              ]
+            },
+            {
+              "pin": 13,
+              "net": "HEAD_5V",
+              "xyz": [
+                -28.794,
+                6.07,
+                85.58
+              ]
+            },
+            {
+              "pin": 14,
+              "net": "HEAD_5V",
+              "xyz": [
+                -28.794,
+                5.67,
+                85.58
+              ]
+            },
+            {
+              "pin": 15,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                5.27,
+                85.58
+              ]
+            },
+            {
+              "pin": 16,
+              "net": "HEAD_3V3",
+              "xyz": [
+                -28.794,
+                4.87,
+                85.58
+              ]
+            },
+            {
+              "pin": 17,
+              "net": "HEAD_3V3",
+              "xyz": [
+                -28.794,
+                4.47,
+                85.58
+              ]
+            },
+            {
+              "pin": 18,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                4.07,
+                85.58
+              ]
+            },
+            {
+              "pin": 19,
+              "net": "A3_FSYNC",
+              "xyz": [
+                -28.794,
+                3.67,
+                85.58
+              ]
+            },
+            {
+              "pin": 20,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                3.27,
+                85.58
+              ]
+            },
+            {
+              "pin": 21,
+              "net": "A3_BOOT",
+              "xyz": [
+                -28.794,
+                2.87,
+                85.58
+              ]
+            },
+            {
+              "pin": 22,
+              "net": "A3_NRST",
+              "xyz": [
+                -28.794,
+                2.47,
+                85.58
+              ]
+            },
+            {
+              "pin": 23,
+              "net": "X_RX",
+              "xyz": [
+                -28.794,
+                2.07,
+                85.58
+              ]
+            },
+            {
+              "pin": 24,
+              "net": "X_TX",
+              "xyz": [
+                -28.794,
+                1.67,
+                85.58
+              ]
+            },
+            {
+              "pin": 25,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                1.27,
+                85.58
+              ]
+            },
+            {
+              "pin": 26,
+              "net": "XUSB-",
+              "xyz": [
+                -28.794,
+                0.87,
+                85.58
+              ]
+            },
+            {
+              "pin": 27,
+              "net": "XUSB+",
+              "xyz": [
+                -28.794,
+                0.47,
+                85.58
+              ]
+            },
+            {
+              "pin": 28,
+              "net": "GND",
+              "xyz": [
+                -28.794,
+                0.07,
+                85.58
+              ]
+            }
+          ]
+        }
+      },
+      "validation": {
+        "issues": {
+          "erc": {
+            "warning.isolated_pin_label": 168
+          },
+          "drc": {
+            "warning.track_dangling": 40,
+            "warning.via_dangling": 125
+          },
+          "unconnected": 0,
+          "parity": {}
+        },
+        "segments": 3478,
+        "vias": 1423,
+        "unverified_u1": 186,
+        "endpoints": 4901
+      },
+      "verification": {
+        "normal_axis": 2,
+        "max_error_um": 0.0061,
+        "mask_bounds": [
+          -35.5,
+          -33.5,
+          85.57999,
+          19.5,
+          33.5,
+          86.68
+        ],
+        "ipc": {
+          "pads": 1522,
+          "ipc_max_axis_delta_mm": 0.00127
+        },
+        "sheet": {
+          "named": 411,
+          "physical_pairs": 118,
+          "logic_only": 0,
+          "terminals": 1708
+        }
+      },
+      "project": "d22cda2c8e410138748d56eb4dddeea9eaff00372aef80c6493ba8717387060b"
+    },
+    "ISP": {
+      "transform": {
+        "origin": [
+          -11.8,
+          0.0,
+          70.58
+        ],
+        "basis": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lift": 5.13
+      },
+      "location_before_install": [
+        -11.8,
+        0.0,
+        65.45
+      ],
+      "size": [
+        67.0,
+        60.6,
+        1.0
+      ],
+      "active": true,
+      "layers": 12,
+      "holes": [
+        {
+          "key": "H1",
+          "uv": [
+            -30.0,
+            -27.8
+          ],
+          "xyz": [
+            16.0,
+            -30.0,
+            70.58
+          ],
+          "radius": 1.11,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00099
+        },
+        {
+          "key": "H2",
+          "uv": [
+            -30.0,
+            20.2
+          ],
+          "xyz": [
+            -32.0,
+            -30.0,
+            70.58
+          ],
+          "radius": 1.11,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00173
+        },
+        {
+          "key": "H3",
+          "uv": [
+            30.0,
+            -27.8
+          ],
+          "xyz": [
+            16.0,
+            30.0,
+            70.58
+          ],
+          "radius": 1.11,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00099
+        },
+        {
+          "key": "H4",
+          "uv": [
+            30.0,
+            20.2
+          ],
+          "xyz": [
+            -32.0,
+            30.0,
+            70.58
+          ],
+          "radius": 1.11,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00173
+        }
+      ],
+      "connectors": {
+        "JX": {
+          "reference": "JX1",
+          "side": "F.Cu",
+          "centre": [
+            -24.18,
+            3.71,
+            71.08
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "angle": 0,
+          "size": [
+            14.100000000000001,
+            3.85,
+            1.15
+          ],
+          "pads": [
+            {
+              "pin": 1,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                -1.69,
+                71.08
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "XUSB+",
+              "xyz": [
+                -22.404,
+                -1.29,
+                71.08
+              ]
+            },
+            {
+              "pin": 3,
+              "net": "XUSB-",
+              "xyz": [
+                -22.404,
+                -0.89,
+                71.08
+              ]
+            },
+            {
+              "pin": 4,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                -0.49,
+                71.08
+              ]
+            },
+            {
+              "pin": 5,
+              "net": "X_TX",
+              "xyz": [
+                -22.404,
+                -0.09,
+                71.08
+              ]
+            },
+            {
+              "pin": 6,
+              "net": "X_RX",
+              "xyz": [
+                -22.404,
+                0.31,
+                71.08
+              ]
+            },
+            {
+              "pin": 7,
+              "net": "A3_NRST",
+              "xyz": [
+                -22.404,
+                0.71,
+                71.08
+              ]
+            },
+            {
+              "pin": 8,
+              "net": "A3_BOOT",
+              "xyz": [
+                -22.404,
+                1.11,
+                71.08
+              ]
+            },
+            {
+              "pin": 9,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                1.51,
+                71.08
+              ]
+            },
+            {
+              "pin": 10,
+              "net": "A3_FSYNC",
+              "xyz": [
+                -22.404,
+                1.91,
+                71.08
+              ]
+            },
+            {
+              "pin": 11,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                2.31,
+                71.08
+              ]
+            },
+            {
+              "pin": 12,
+              "net": "HEAD_3V3",
+              "xyz": [
+                -22.404,
+                2.71,
+                71.08
+              ]
+            },
+            {
+              "pin": 13,
+              "net": "HEAD_3V3",
+              "xyz": [
+                -22.404,
+                3.11,
+                71.08
+              ]
+            },
+            {
+              "pin": 14,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                3.51,
+                71.08
+              ]
+            },
+            {
+              "pin": 15,
+              "net": "HEAD_5V",
+              "xyz": [
+                -22.404,
+                3.91,
+                71.08
+              ]
+            },
+            {
+              "pin": 16,
+              "net": "HEAD_5V",
+              "xyz": [
+                -22.404,
+                4.31,
+                71.08
+              ]
+            },
+            {
+              "pin": 17,
+              "net": "HEAD_5V",
+              "xyz": [
+                -22.404,
+                4.71,
+                71.08
+              ]
+            },
+            {
+              "pin": 18,
+              "net": "HEAD_5V",
+              "xyz": [
+                -22.404,
+                5.11,
+                71.08
+              ]
+            },
+            {
+              "pin": 19,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                5.51,
+                71.08
+              ]
+            },
+            {
+              "pin": 20,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                5.91,
+                71.08
+              ]
+            },
+            {
+              "pin": 21,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                6.31,
+                71.08
+              ]
+            },
+            {
+              "pin": 22,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                6.71,
+                71.08
+              ]
+            },
+            {
+              "pin": 23,
+              "net": "A3_EN",
+              "xyz": [
+                -22.404,
+                7.11,
+                71.08
+              ]
+            },
+            {
+              "pin": 24,
+              "net": "ISP_OK",
+              "xyz": [
+                -22.404,
+                7.51,
+                71.08
+              ]
+            },
+            {
+              "pin": 25,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                7.91,
+                71.08
+              ]
+            },
+            {
+              "pin": 26,
+              "net": "XCLK_OUT",
+              "xyz": [
+                -22.404,
+                8.31,
+                71.08
+              ]
+            },
+            {
+              "pin": 27,
+              "net": "GND",
+              "xyz": [
+                -22.404,
+                8.71,
+                71.08
+              ]
+            },
+            {
+              "pin": 28,
+              "net": "CARD_DET",
+              "xyz": [
+                -22.404,
+                9.11,
+                71.08
+              ]
+            }
+          ]
+        },
+        "JF": {
+          "reference": "JF1",
+          "side": "F.Cu",
+          "centre": [
+            15.57,
+            0.0,
+            71.08
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "angle": 180,
+          "size": [
+            13.700000000000001,
+            3.85,
+            1.15
+          ],
+          "pads": [
+            {
+              "pin": 1,
+              "net": "GND",
+              "xyz": [
+                13.794,
+                5.2,
+                71.08
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "CLK+",
+              "xyz": [
+                13.794,
+                4.8,
+                71.08
+              ]
+            },
+            {
+              "pin": 3,
+              "net": "CLK-",
+              "xyz": [
+                13.794,
+                4.4,
+                71.08
+              ]
+            },
+            {
+              "pin": 4,
+              "net": "GND",
+              "xyz": [
+                13.794,
+                4.0,
+                71.08
+              ]
+            },
+            {
+              "pin": 5,
+              "net": "D0+",
+              "xyz": [
+                13.794,
+                3.6,
+                71.08
+              ]
+            },
+            {
+              "pin": 6,
+              "net": "D0-",
+              "xyz": [
+                13.794,
+                3.2,
+                71.08
+              ]
+            },
+            {
+              "pin": 7,
+              "net": "GND",
+              "xyz": [
+                13.794,
+                2.8,
+                71.08
+              ]
+            },
+            {
+              "pin": 8,
+              "net": "D1+",
+              "xyz": [
+                13.794,
+                2.4,
+                71.08
+              ]
+            },
+            {
+              "pin": 9,
+              "net": "D1-",
+              "xyz": [
+                13.794,
+                2.0,
+                71.08
+              ]
+            },
+            {
+              "pin": 10,
+              "net": "GND",
+              "xyz": [
+                13.794,
+                1.6,
+                71.08
+              ]
+            },
+            {
+              "pin": 11,
+              "net": "D2+",
+              "xyz": [
+                13.794,
+                1.2,
+                71.08
+              ]
+            },
+            {
+              "pin": 12,
+              "net": "D2-",
+              "xyz": [
+                13.794,
+                0.8,
+                71.08
+              ]
+            },
+            {
+              "pin": 13,
+              "net": "GND",
+              "xyz": [
+                13.794,
+                0.4,
+                71.08
+              ]
+            },
+            {
+              "pin": 14,
+              "net": "D3+",
+              "xyz": [
+                13.794,
+                0.0,
+                71.08
+              ]
+            },
+            {
+              "pin": 15,
+              "net": "D3-",
+              "xyz": [
+                13.794,
+                -0.4,
+                71.08
+              ]
+            },
+            {
+              "pin": 16,
+              "net": "GND",
+              "xyz": [
+                13.794,
+                -0.8,
+                71.08
+              ]
+            },
+            {
+              "pin": 17,
+              "net": "MCLK",
+              "xyz": [
+                13.794,
+                -1.2,
+                71.08
+              ]
+            },
+            {
+              "pin": 18,
+              "net": "GND",
+              "xyz": [
+                13.794,
+                -1.6,
+                71.08
+              ]
+            },
+            {
+              "pin": 19,
+              "net": "CAM_SCL",
+              "xyz": [
+                13.794,
+                -2.0,
+                71.08
+              ]
+            },
+            {
+              "pin": 20,
+              "net": "CAM_SDA",
+              "xyz": [
+                13.794,
+                -2.4,
+                71.08
+              ]
+            },
+            {
+              "pin": 21,
+              "net": "RST_N",
+              "xyz": [
+                13.794,
+                -2.8,
+                71.08
+              ]
+            },
+            {
+              "pin": 22,
+              "net": "STROBE",
+              "xyz": [
+                13.794,
+                -3.2,
+                71.08
+              ]
+            },
+            {
+              "pin": 23,
+              "net": "GND",
+              "xyz": [
+                13.794,
+                -3.6,
+                71.08
+              ]
+            },
+            {
+              "pin": 24,
+              "net": "DV_1V2",
+              "xyz": [
+                13.794,
+                -4.0,
+                71.08
+              ]
+            },
+            {
+              "pin": 25,
+              "net": "AV_2V8",
+              "xyz": [
+                13.794,
+                -4.4,
+                71.08
+              ]
+            },
+            {
+              "pin": 26,
+              "net": "CAM_1V8",
+              "xyz": [
+                13.794,
+                -4.8,
+                71.08
+              ]
+            },
+            {
+              "pin": 27,
+              "net": "GND",
+              "xyz": [
+                13.794,
+                -5.2,
+                71.08
+              ]
+            }
+          ]
+        }
+      },
+      "validation": {
+        "issues": {
+          "erc": {
+            "warning.isolated_pin_label": 30
+          },
+          "drc": {
+            "warning.track_dangling": 44,
+            "warning.via_dangling": 72
+          },
+          "unconnected": 0,
+          "parity": {}
+        },
+        "segments": 2593,
+        "vias": 1010,
+        "unverified_u1": 138,
+        "endpoints": 3603
+      },
+      "verification": {
+        "normal_axis": 2,
+        "max_error_um": 0.0058,
+        "mask_bounds": [
+          -42.1,
+          -33.5,
+          70.07999,
+          18.5,
+          33.5,
+          71.07999
+        ],
+        "ipc": {
+          "pads": 1061,
+          "ipc_max_axis_delta_mm": 0.00126
+        },
+        "sheet": {
+          "named": 183,
+          "physical_pairs": 54,
+          "logic_only": 0,
+          "terminals": 1199
+        }
+      },
+      "project": "c40536832e648b2ab6d1b22424eaec5ed59d3c312efba591489746eec48d182e"
+    },
+    "Sensor": {
+      "transform": {
+        "origin": [
+          39.88,
+          0.0,
+          68.75
+        ],
+        "basis": [
+          [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0
+          ]
+        ],
+        "lift": 0.0
+      },
+      "location_before_install": [
+        39.88,
+        0.0,
+        68.75
+      ],
+      "size": [
+        22.8,
+        22.6,
+        0.78
+      ],
+      "active": false,
+      "layers": 8,
+      "holes": [
+        {
+          "key": "H1",
+          "uv": [
+            -9.3,
+            -9.3
+          ],
+          "xyz": [
+            39.88,
+            -9.3,
+            59.45
+          ],
+          "radius": 0.83,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00168,
+          "retired_bolt": "Head_Prime_M14_3",
+          "legacy_clearance_mm": 0.13
+        },
+        {
+          "key": "H2",
+          "uv": [
+            -9.3,
+            9.3
+          ],
+          "xyz": [
+            39.88,
+            -9.3,
+            78.05
+          ],
+          "radius": 0.83,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00375,
+          "retired_bolt": "Head_Prime_M14_1",
+          "legacy_clearance_mm": 0.13
+        },
+        {
+          "key": "H3",
+          "uv": [
+            9.3,
+            -9.3
+          ],
+          "xyz": [
+            39.88,
+            9.3,
+            59.45
+          ],
+          "radius": 0.83,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00168,
+          "retired_bolt": "Head_Prime_M14_4",
+          "legacy_clearance_mm": 0.13
+        },
+        {
+          "key": "H4",
+          "uv": [
+            9.3,
+            9.3
+          ],
+          "xyz": [
+            39.88,
+            9.3,
+            78.05
+          ],
+          "radius": 0.83,
+          "mesh_points": 64,
+          "largest_radius_delta_um": 0.00375,
+          "retired_bolt": "Head_Prime_M14_2",
+          "legacy_clearance_mm": 0.13
+        }
+      ],
+      "connectors": {
+        "JF": {
+          "reference": "JF1",
+          "side": "B.Cu",
+          "centre": [
+            39.49,
+            0.0,
+            70.02
+          ],
+          "normal": [
+            -1.0,
+            0.0,
+            -0.0
+          ],
+          "angle": 180,
+          "size": [
+            13.700000000000001,
+            3.85,
+            1.15
+          ],
+          "pads": [
+            {
+              "pin": 1,
+              "net": "GND",
+              "xyz": [
+                39.49,
+                -5.2,
+                71.796
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "CAM_1V8",
+              "xyz": [
+                39.49,
+                -4.8,
+                71.796
+              ]
+            },
+            {
+              "pin": 3,
+              "net": "AV_2V8",
+              "xyz": [
+                39.49,
+                -4.4,
+                71.796
+              ]
+            },
+            {
+              "pin": 4,
+              "net": "DV_1V2",
+              "xyz": [
+                39.49,
+                -4.0,
+                71.796
+              ]
+            },
+            {
+              "pin": 5,
+              "net": "GND",
+              "xyz": [
+                39.49,
+                -3.6,
+                71.796
+              ]
+            },
+            {
+              "pin": 6,
+              "net": "STROBE",
+              "xyz": [
+                39.49,
+                -3.2,
+                71.796
+              ]
+            },
+            {
+              "pin": 7,
+              "net": "RST_N",
+              "xyz": [
+                39.49,
+                -2.8,
+                71.796
+              ]
+            },
+            {
+              "pin": 8,
+              "net": "CAM_SDA",
+              "xyz": [
+                39.49,
+                -2.4,
+                71.796
+              ]
+            },
+            {
+              "pin": 9,
+              "net": "CAM_SCL",
+              "xyz": [
+                39.49,
+                -2.0,
+                71.796
+              ]
+            },
+            {
+              "pin": 10,
+              "net": "GND",
+              "xyz": [
+                39.49,
+                -1.6,
+                71.796
+              ]
+            },
+            {
+              "pin": 11,
+              "net": "MCLK",
+              "xyz": [
+                39.49,
+                -1.2,
+                71.796
+              ]
+            },
+            {
+              "pin": 12,
+              "net": "GND",
+              "xyz": [
+                39.49,
+                -0.8,
+                71.796
+              ]
+            },
+            {
+              "pin": 13,
+              "net": "D3-",
+              "xyz": [
+                39.49,
+                -0.4,
+                71.796
+              ]
+            },
+            {
+              "pin": 14,
+              "net": "D3+",
+              "xyz": [
+                39.49,
+                0.0,
+                71.796
+              ]
+            },
+            {
+              "pin": 15,
+              "net": "GND",
+              "xyz": [
+                39.49,
+                0.4,
+                71.796
+              ]
+            },
+            {
+              "pin": 16,
+              "net": "D2-",
+              "xyz": [
+                39.49,
+                0.8,
+                71.796
+              ]
+            },
+            {
+              "pin": 17,
+              "net": "D2+",
+              "xyz": [
+                39.49,
+                1.2,
+                71.796
+              ]
+            },
+            {
+              "pin": 18,
+              "net": "GND",
+              "xyz": [
+                39.49,
+                1.6,
+                71.796
+              ]
+            },
+            {
+              "pin": 19,
+              "net": "D1-",
+              "xyz": [
+                39.49,
+                2.0,
+                71.796
+              ]
+            },
+            {
+              "pin": 20,
+              "net": "D1+",
+              "xyz": [
+                39.49,
+                2.4,
+                71.796
+              ]
+            },
+            {
+              "pin": 21,
+              "net": "GND",
+              "xyz": [
+                39.49,
+                2.8,
+                71.796
+              ]
+            },
+            {
+              "pin": 22,
+              "net": "D0-",
+              "xyz": [
+                39.49,
+                3.2,
+                71.796
+              ]
+            },
+            {
+              "pin": 23,
+              "net": "D0+",
+              "xyz": [
+                39.49,
+                3.6,
+                71.796
+              ]
+            },
+            {
+              "pin": 24,
+              "net": "GND",
+              "xyz": [
+                39.49,
+                4.0,
+                71.796
+              ]
+            },
+            {
+              "pin": 25,
+              "net": "CLK-",
+              "xyz": [
+                39.49,
+                4.4,
+                71.796
+              ]
+            },
+            {
+              "pin": 26,
+              "net": "CLK+",
+              "xyz": [
+                39.49,
+                4.8,
+                71.796
+              ]
+            },
+            {
+              "pin": 27,
+              "net": "GND",
+              "xyz": [
+                39.49,
+                5.2,
+                71.796
+              ]
+            }
+          ]
+        }
+      },
+      "validation": {
+        "issues": {
+          "erc": {},
+          "drc": {
+            "warning.track_dangling": 15,
+            "warning.via_dangling": 9
+          },
+          "unconnected": 0,
+          "parity": {}
+        },
+        "segments": 285,
+        "vias": 180,
+        "unverified_u1": 27,
+        "endpoints": 465
+      },
+      "verification": {
+        "normal_axis": 0,
+        "max_error_um": 0.0023,
+        "mask_bounds": [
+          39.49,
+          -11.4,
+          57.45,
+          40.27,
+          11.4,
+          80.05
+        ],
+        "ipc": {
+          "pads": 170,
+          "ipc_max_axis_delta_mm": 0.00126
+        },
+        "sheet": {
+          "named": 19,
+          "physical_pairs": 9,
+          "logic_only": 0,
+          "terminals": 197
+        }
+      },
+      "project": "0ab83ed370b9c8e6df11548232f658a0e20081444e9cdafc2abc8aab95c35bef"
+    }
+  },
+  "posts": [
+    {
+      "post": 1,
+      "boards": {
+        "CPU": [
+          "H2",
+          1.11,
+          0.11
+        ],
+        "ISP": [
+          "H2",
+          1.11,
+          0.11
+        ]
+      },
+      "axis": [
+        -32.0,
+        -30.0
+      ],
+      "standoff_mm": 14.5,
+      "shank_radius": 1.0,
+      "bore": 1.022,
+      "shank_gap": 0.022,
+      "seat_gap": 0.015,
+      "foot_radius": 1.775,
+      "shoulder_bore": 1.79,
+      "bore_overlap": 2.26,
+      "foot_height": 2.82,
+      "shoulder_depth": 2.4,
+      "screw_contact_modelled": false,
+      "preload_N": null,
+      "threads": null
+    },
+    {
+      "post": 2,
+      "boards": {
+        "CPU": [
+          "H4",
+          1.11,
+          0.11
+        ],
+        "ISP": [
+          "H4",
+          1.11,
+          0.11
+        ]
+      },
+      "axis": [
+        -32.0,
+        30.0
+      ],
+      "standoff_mm": 14.5,
+      "shank_radius": 1.0,
+      "bore": 1.022,
+      "shank_gap": 0.022,
+      "seat_gap": 0.015,
+      "foot_radius": 1.775,
+      "shoulder_bore": 1.79,
+      "bore_overlap": 2.26,
+      "foot_height": 2.82,
+      "shoulder_depth": 2.4,
+      "screw_contact_modelled": false,
+      "preload_N": null,
+      "threads": null
+    },
+    {
+      "post": 3,
+      "boards": {
+        "CPU": [
+          "H1",
+          1.11,
+          0.11
+        ],
+        "ISP": [
+          "H1",
+          1.11,
+          0.11
+        ]
+      },
+      "axis": [
+        16.0,
+        -30.0
+      ],
+      "standoff_mm": 14.5,
+      "shank_radius": 1.0,
+      "bore": 1.022,
+      "shank_gap": 0.022,
+      "seat_gap": 0.015,
+      "foot_radius": 1.775,
+      "shoulder_bore": 1.79,
+      "bore_overlap": 2.26,
+      "foot_height": 2.82,
+      "shoulder_depth": 2.4,
+      "screw_contact_modelled": false,
+      "preload_N": null,
+      "threads": null
+    },
+    {
+      "post": 4,
+      "boards": {
+        "CPU": [
+          "H3",
+          1.11,
+          0.11
+        ],
+        "ISP": [
+          "H3",
+          1.11,
+          0.11
+        ]
+      },
+      "axis": [
+        16.0,
+        30.0
+      ],
+      "standoff_mm": 14.5,
+      "shank_radius": 1.0,
+      "bore": 1.022,
+      "shank_gap": 0.022,
+      "seat_gap": 0.015,
+      "foot_radius": 1.775,
+      "shoulder_bore": 1.79,
+      "bore_overlap": 2.26,
+      "foot_height": 2.82,
+      "shoulder_depth": 2.4,
+      "screw_contact_modelled": false,
+      "preload_N": null,
+      "threads": null
+    }
+  ],
+  "camera": {
+    "active_bounds": [
+      39.53,
+      -8.0,
+      60.8418221,
+      40.23,
+      8.0,
+      76.6581779
+    ],
+    "active_size": [
+      16.0,
+      15.816356,
+      0.7
+    ],
+    "retired_size": [
+      22.8,
+      22.6,
+      0.78
+    ],
+    "outside": [
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "sides": {
+      "CameraCore to PlusTape": {
+        "gap": 0.0,
+        "volume": 0.0
+      },
+      "CameraCore to MinusTape": {
+        "gap": 0.0,
+        "volume": 0.0
+      },
+      "PlusTape to PlusSeat": {
+        "gap": 0.0,
+        "volume": 0.0
+      },
+      "MinusTape to MinusSeat": {
+        "gap": 0.0,
+        "volume": 0.0
+      },
+      "PlusSeat to CameraLug": {
+        "gap": 0.0,
+        "volume": 0.0
+      },
+      "MinusSeat to CameraLug": {
+        "gap": 0.0,
+        "volume": 0.0
+      }
+    },
+    "scale_verified": false,
+    "assigned_pins": null,
+    "rejected": {
+      "fault": "reuse retired holes",
+      "reason": "retired mounting outside CameraCore H1"
+    }
+  },
+  "drill": [
+    {
+      "case": "CPU",
+      "axis": [
+        -32.0,
+        -30.0
+      ],
+      "post": 1,
+      "offset": 0.0,
+      "margin": 0.11,
+      "volume": 0.0,
+      "gap": 0.11,
+      "radius": 1.0,
+      "pair_gap": 0.22,
+      "pair_span": 60.0,
+      "pitch": 60.0,
+      "analytic_volume": 0.0,
+      "fixed_fit": true
+    },
+    {
+      "case": "offset",
+      "axis": [
+        -32.0,
+        -30.0
+      ],
+      "post": 1,
+      "offset": 0.25,
+      "margin": -0.14,
+      "volume": 0.21695602,
+      "gap": 0.0,
+      "radius": 1.0,
+      "pair_gap": -0.03,
+      "pair_span": 60.0,
+      "pitch": 59.75,
+      "analytic_volume": 0.21695602,
+      "fixed_fit": false
+    },
+    {
+      "case": "near",
+      "axis": [
+        -32.0,
+        -30.0
+      ],
+      "post": 1,
+      "offset": 0.1,
+      "margin": 0.01,
+      "volume": 0.0,
+      "gap": 0.01,
+      "radius": 1.0,
+      "pair_gap": 0.12,
+      "pair_span": 60.0,
+      "pitch": 59.9,
+      "analytic_volume": 0.0,
+      "fixed_fit": true
+    },
+    {
+      "case": "restored",
+      "axis": [
+        -32.0,
+        -30.0
+      ],
+      "post": 1,
+      "offset": 0.0,
+      "margin": 0.11,
+      "volume": 0.0,
+      "gap": 0.11,
+      "radius": 1.0,
+      "pair_gap": 0.22,
+      "pair_span": 60.0,
+      "pitch": 60.0,
+      "analytic_volume": 0.0,
+      "fixed_fit": true
+    }
+  ],
+  "exchange": {
+    "CPU": {
+      "project": "d22cda2c8e410138748d56eb4dddeea9eaff00372aef80c6493ba8717387060b",
+      "readback": {
+        "issues": {
+          "erc": {
+            "warning.isolated_pin_label": 168
+          },
+          "drc": {
+            "warning.track_dangling": 40,
+            "warning.via_dangling": 125
+          },
+          "unconnected": 0,
+          "parity": {}
+        },
+        "segments": 3478,
+        "vias": 1423,
+        "unverified_u1": 186,
+        "endpoints": 4901
+      },
+      "card": "CPU",
+      "thickness": 1.014,
+      "skin": 0.086,
+      "finished": 1.1,
+      "holes": {
+        "H1": {
+          "uv": [
+            -30.0,
+            -24.0
+          ],
+          "xyz": [
+            16.0,
+            -30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H2": {
+          "uv": [
+            -30.0,
+            24.0
+          ],
+          "xyz": [
+            -32.0,
+            -30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H3": {
+          "uv": [
+            30.0,
+            -24.0
+          ],
+          "xyz": [
+            16.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H4": {
+          "uv": [
+            30.0,
+            24.0
+          ],
+          "xyz": [
+            -32.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11
+        }
+      },
+      "volume": 3712.3996911,
+      "world": [
+        -35.5,
+        -33.5,
+        85.623,
+        19.5,
+        33.5,
+        86.637
+      ],
+      "checks": {
+        "H2": {
+          "axis": [
+            -32.0,
+            -30.0
+          ],
+          "post": 1,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H4": {
+          "axis": [
+            -32.0,
+            30.0
+          ],
+          "post": 2,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H1": {
+          "axis": [
+            16.0,
+            -30.0
+          ],
+          "post": 3,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H3": {
+          "axis": [
+            16.0,
+            30.0
+          ],
+          "post": 4,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        }
+      }
+    },
+    "ISP": {
+      "project": "c40536832e648b2ab6d1b22424eaec5ed59d3c312efba591489746eec48d182e",
+      "readback": {
+        "issues": {
+          "erc": {
+            "warning.isolated_pin_label": 30
+          },
+          "drc": {
+            "warning.track_dangling": 44,
+            "warning.via_dangling": 72
+          },
+          "unconnected": 0,
+          "parity": {}
+        },
+        "segments": 2593,
+        "vias": 1010,
+        "unverified_u1": 138,
+        "endpoints": 3603
+      },
+      "card": "ISP",
+      "thickness": 0.914,
+      "skin": 0.086,
+      "finished": 1.0,
+      "holes": {
+        "H1": {
+          "uv": [
+            -30.0,
+            -27.8
+          ],
+          "xyz": [
+            16.0,
+            -30.0,
+            70.58
+          ],
+          "radius": 1.11
+        },
+        "H2": {
+          "uv": [
+            -30.0,
+            20.2
+          ],
+          "xyz": [
+            -32.0,
+            -30.0,
+            70.58
+          ],
+          "radius": 1.11
+        },
+        "H3": {
+          "uv": [
+            30.0,
+            -27.8
+          ],
+          "xyz": [
+            16.0,
+            30.0,
+            70.58
+          ],
+          "radius": 1.11
+        },
+        "H4": {
+          "uv": [
+            30.0,
+            20.2
+          ],
+          "xyz": [
+            -32.0,
+            30.0,
+            70.58
+          ],
+          "radius": 1.11
+        }
+      },
+      "volume": 3689.2181231,
+      "world": [
+        -42.1,
+        -33.5,
+        70.123,
+        18.5,
+        33.5,
+        71.037
+      ],
+      "checks": {
+        "H2": {
+          "axis": [
+            -32.0,
+            -30.0
+          ],
+          "post": 1,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H4": {
+          "axis": [
+            -32.0,
+            30.0
+          ],
+          "post": 2,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H1": {
+          "axis": [
+            16.0,
+            -30.0
+          ],
+          "post": 3,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H3": {
+          "axis": [
+            16.0,
+            30.0
+          ],
+          "post": 4,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        }
+      }
+    },
+    "Sensor": {
+      "project": "0ab83ed370b9c8e6df11548232f658a0e20081444e9cdafc2abc8aab95c35bef",
+      "readback": {
+        "issues": {
+          "erc": {},
+          "drc": {
+            "warning.track_dangling": 15,
+            "warning.via_dangling": 9
+          },
+          "unconnected": 0,
+          "parity": {}
+        },
+        "segments": 285,
+        "vias": 180,
+        "unverified_u1": 27,
+        "endpoints": 465
+      },
+      "card": "Sensor",
+      "thickness": 0.694,
+      "skin": 0.086,
+      "finished": 0.78,
+      "holes": {
+        "H1": {
+          "uv": [
+            -9.3,
+            -9.3
+          ],
+          "xyz": [
+            39.88,
+            -9.3,
+            59.45
+          ],
+          "radius": 0.83
+        },
+        "H2": {
+          "uv": [
+            -9.3,
+            9.3
+          ],
+          "xyz": [
+            39.88,
+            -9.3,
+            78.05
+          ],
+          "radius": 0.83
+        },
+        "H3": {
+          "uv": [
+            9.3,
+            -9.3
+          ],
+          "xyz": [
+            39.88,
+            9.3,
+            59.45
+          ],
+          "radius": 0.83
+        },
+        "H4": {
+          "uv": [
+            9.3,
+            9.3
+          ],
+          "xyz": [
+            39.88,
+            9.3,
+            78.05
+          ],
+          "radius": 0.83
+        }
+      },
+      "volume": 350.1622977,
+      "world": [
+        39.533,
+        -11.4,
+        57.45,
+        40.227,
+        11.4,
+        80.05
+      ],
+      "checks": {}
+    },
+    "rerouted": {
+      "project": "e1ec2d273122ae7460786e7d7d4ab61b6768b0724652cf340bb3f118369308c9",
+      "readback": {
+        "drc": {
+          "warning.track_dangling": 15,
+          "warning.via_dangling": 9,
+          "warning.holes_co_located": 127
+        },
+        "layers": 8,
+        "columns": {
+          "columns": 183,
+          "adjacent_joins": 155,
+          "stacked_sites": 72,
+          "reported_pairs": 127,
+          "segment_counts": {
+            "L1-L2": 63,
+            "L1-L8": 24,
+            "L2-L3": 33,
+            "L3-L6": 31,
+            "L6-L7": 65,
+            "L7-L8": 122
+          }
+        }
+      },
+      "card": "Sensor",
+      "thickness": 0.694,
+      "skin": 0.086,
+      "finished": 0.78,
+      "holes": {
+        "H1": {
+          "uv": [
+            -9.3,
+            -9.3
+          ],
+          "xyz": [
+            39.88,
+            -9.3,
+            59.45
+          ],
+          "radius": 0.83
+        },
+        "H2": {
+          "uv": [
+            -9.3,
+            9.3
+          ],
+          "xyz": [
+            39.88,
+            -9.3,
+            78.05
+          ],
+          "radius": 0.83
+        },
+        "H3": {
+          "uv": [
+            9.3,
+            -9.3
+          ],
+          "xyz": [
+            39.88,
+            9.3,
+            59.45
+          ],
+          "radius": 0.83
+        },
+        "H4": {
+          "uv": [
+            9.3,
+            9.3
+          ],
+          "xyz": [
+            39.88,
+            9.3,
+            78.05
+          ],
+          "radius": 0.83
+        }
+      },
+      "volume": 350.1622977,
+      "world": [
+        39.533,
+        -11.4,
+        57.45,
+        40.227,
+        11.4,
+        80.05
+      ],
+      "checks": {}
+    },
+    "offset": {
+      "project": "9c6c11992ec4d5c9fa9106482a915a41fac134d87f5d747cf64e58aae5e1d19a",
+      "readback": {
+        "issues": {
+          "erc": {
+            "warning.isolated_pin_label": 168
+          },
+          "drc": {
+            "warning.track_dangling": 40,
+            "warning.via_dangling": 125
+          },
+          "unconnected": 0,
+          "parity": {}
+        },
+        "segments": 3478,
+        "vias": 1423,
+        "unverified_u1": 186,
+        "endpoints": 4901
+      },
+      "card": "CPU",
+      "thickness": 1.014,
+      "skin": 0.086,
+      "finished": 1.1,
+      "holes": {
+        "H1": {
+          "uv": [
+            -30.0,
+            -24.0
+          ],
+          "xyz": [
+            16.0,
+            -30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H2": {
+          "uv": [
+            -29.75,
+            24.0
+          ],
+          "xyz": [
+            -32.0,
+            -29.75,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H3": {
+          "uv": [
+            30.0,
+            -24.0
+          ],
+          "xyz": [
+            16.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H4": {
+          "uv": [
+            30.0,
+            24.0
+          ],
+          "xyz": [
+            -32.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11
+        }
+      },
+      "volume": 3712.3996911,
+      "world": [
+        -35.5,
+        -33.5,
+        85.623,
+        19.5,
+        33.5,
+        86.637
+      ],
+      "checks": {
+        "H2": {
+          "axis": [
+            -32.0,
+            -30.0
+          ],
+          "post": 1,
+          "offset": 0.25,
+          "margin": -0.14,
+          "volume": 0.21695602,
+          "gap": 0.0,
+          "radius": 1.0
+        },
+        "H4": {
+          "axis": [
+            -32.0,
+            30.0
+          ],
+          "post": 2,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H1": {
+          "axis": [
+            16.0,
+            -30.0
+          ],
+          "post": 3,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H3": {
+          "axis": [
+            16.0,
+            30.0
+          ],
+          "post": 4,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        }
+      }
+    },
+    "near": {
+      "project": "fc6b50a2c24d967030c961761cad433fb5d11444233ea2fcfaccba2472930a77",
+      "readback": {
+        "issues": {
+          "erc": {
+            "warning.isolated_pin_label": 168
+          },
+          "drc": {
+            "warning.track_dangling": 40,
+            "warning.via_dangling": 125
+          },
+          "unconnected": 0,
+          "parity": {}
+        },
+        "segments": 3478,
+        "vias": 1423,
+        "unverified_u1": 186,
+        "endpoints": 4901
+      },
+      "card": "CPU",
+      "thickness": 1.014,
+      "skin": 0.086,
+      "finished": 1.1,
+      "holes": {
+        "H1": {
+          "uv": [
+            -30.0,
+            -24.0
+          ],
+          "xyz": [
+            16.0,
+            -30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H2": {
+          "uv": [
+            -29.9,
+            24.0
+          ],
+          "xyz": [
+            -32.0,
+            -29.9,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H3": {
+          "uv": [
+            30.0,
+            -24.0
+          ],
+          "xyz": [
+            16.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H4": {
+          "uv": [
+            30.0,
+            24.0
+          ],
+          "xyz": [
+            -32.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11
+        }
+      },
+      "volume": 3712.3996911,
+      "world": [
+        -35.5,
+        -33.5,
+        85.623,
+        19.5,
+        33.5,
+        86.637
+      ],
+      "checks": {
+        "H2": {
+          "axis": [
+            -32.0,
+            -30.0
+          ],
+          "post": 1,
+          "offset": 0.1,
+          "margin": 0.01,
+          "volume": 0.0,
+          "gap": 0.01,
+          "radius": 1.0
+        },
+        "H4": {
+          "axis": [
+            -32.0,
+            30.0
+          ],
+          "post": 2,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H1": {
+          "axis": [
+            16.0,
+            -30.0
+          ],
+          "post": 3,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H3": {
+          "axis": [
+            16.0,
+            30.0
+          ],
+          "post": 4,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        }
+      }
+    },
+    "restored": {
+      "project": "d22cda2c8e410138748d56eb4dddeea9eaff00372aef80c6493ba8717387060b",
+      "readback": {
+        "issues": {
+          "erc": {
+            "warning.isolated_pin_label": 168
+          },
+          "drc": {
+            "warning.track_dangling": 40,
+            "warning.via_dangling": 125
+          },
+          "unconnected": 0,
+          "parity": {}
+        },
+        "segments": 3478,
+        "vias": 1423,
+        "unverified_u1": 186,
+        "endpoints": 4901
+      },
+      "card": "CPU",
+      "thickness": 1.014,
+      "skin": 0.086,
+      "finished": 1.1,
+      "holes": {
+        "H1": {
+          "uv": [
+            -30.0,
+            -24.0
+          ],
+          "xyz": [
+            16.0,
+            -30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H2": {
+          "uv": [
+            -30.0,
+            24.0
+          ],
+          "xyz": [
+            -32.0,
+            -30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H3": {
+          "uv": [
+            30.0,
+            -24.0
+          ],
+          "xyz": [
+            16.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11
+        },
+        "H4": {
+          "uv": [
+            30.0,
+            24.0
+          ],
+          "xyz": [
+            -32.0,
+            30.0,
+            86.13
+          ],
+          "radius": 1.11
+        }
+      },
+      "volume": 3712.3996911,
+      "world": [
+        -35.5,
+        -33.5,
+        85.623,
+        19.5,
+        33.5,
+        86.637
+      ],
+      "checks": {
+        "H2": {
+          "axis": [
+            -32.0,
+            -30.0
+          ],
+          "post": 1,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H4": {
+          "axis": [
+            -32.0,
+            30.0
+          ],
+          "post": 2,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H1": {
+          "axis": [
+            16.0,
+            -30.0
+          ],
+          "post": 3,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        },
+        "H3": {
+          "axis": [
+            16.0,
+            30.0
+          ],
+          "post": 4,
+          "offset": 0.0,
+          "margin": 0.11,
+          "volume": 0.0,
+          "gap": 0.11,
+          "radius": 1.0
+        }
+      }
+    }
+  },
+  "review_bounds": {
+    "CPU_BareStep": [
+      -35.5,
+      -33.5,
+      85.623,
+      19.5,
+      33.5,
+      86.637
+    ],
+    "ISP_BareStep": [
+      -42.1,
+      -33.5,
+      70.123,
+      18.5,
+      33.5,
+      71.037
+    ],
+    "Head_Post1": [
+      -33.828,
+      -31.828,
+      71.08,
+      -30.172,
+      -28.172,
+      85.58
+    ],
+    "Head_Post1_Foot": [
+      -33.775,
+      -31.775,
+      67.26,
+      -30.225,
+      -28.225,
+      70.08
+    ],
+    "Head_Post1_M2": [
+      -33.8346548,
+      -31.8346548,
+      67.68,
+      -30.1653452,
+      -28.1653452,
+      87.86
+    ],
+    "Head_Post2": [
+      -33.828,
+      28.172,
+      71.08,
+      -30.172,
+      31.828,
+      85.58
+    ],
+    "Head_Post2_Foot": [
+      -33.775,
+      28.225,
+      67.26,
+      -30.225,
+      31.775,
+      70.08
+    ],
+    "Head_Post2_M2": [
+      -33.8346548,
+      28.1653452,
+      67.68,
+      -30.1653452,
+      31.8346548,
+      87.86
+    ],
+    "Head_Post3": [
+      14.172,
+      -31.828,
+      71.08,
+      17.828,
+      -28.172,
+      85.58
+    ],
+    "Head_Post3_Foot": [
+      14.225,
+      -31.775,
+      67.26,
+      17.775,
+      -28.225,
+      70.08
+    ],
+    "Head_Post3_M2": [
+      14.1653452,
+      -31.8346548,
+      67.68,
+      17.8346548,
+      -28.1653452,
+      87.86
+    ],
+    "Head_Post4": [
+      14.172,
+      28.172,
+      71.08,
+      17.828,
+      31.828,
+      85.58
+    ],
+    "Head_Post4_Foot": [
+      14.225,
+      28.225,
+      67.26,
+      17.775,
+      31.775,
+      70.08
+    ],
+    "Head_Post4_M2": [
+      14.1653452,
+      28.1653452,
+      67.68,
+      17.8346548,
+      31.8346548,
+      87.86
+    ],
+    "PCB_CPU_JI_Case": [
+      -32.495,
+      -1.58,
+      84.43,
+      -28.645,
+      12.52,
+      85.501
+    ],
+    "PCB_CPU_JI_Latch": [
+      -32.2685,
+      -0.7,
+      84.455,
+      -30.4015,
+      11.64,
+      84.759
+    ],
+    "PCB_CPU_JI_Fingers": [
+      -32.23,
+      0.002,
+      85.207,
+      -28.44,
+      10.938,
+      85.501
+    ],
+    "PCB_ISP_JX_Case": [
+      -26.105,
+      -3.34,
+      71.159,
+      -22.255,
+      10.76,
+      72.23
+    ],
+    "PCB_ISP_JX_Latch": [
+      -25.8785,
+      -2.46,
+      71.901,
+      -24.0115,
+      9.88,
+      72.205
+    ],
+    "PCB_ISP_JX_Fingers": [
+      -25.84,
+      -1.758,
+      71.159,
+      -22.05,
+      9.178,
+      71.451
+    ],
+    "PCB_ISP_JS_Case": [
+      -41.6,
+      -7.3,
+      71.159,
+      -27.9,
+      7.3,
+      72.639
+    ],
+    "PCB_ISP_JS_Contacts": [
+      -33.7019526,
+      -4.1165,
+      71.4870998,
+      -29.3722114,
+      4.1165,
+      71.8367332
+    ],
+    "PCB_ISP_JS_Cover": [
+      -41.5535,
+      -7.2645,
+      71.461,
+      -28.3885,
+      7.2645,
+      72.97
+    ],
+    "Head_Bed1_Tap": [
+      -40.5165107,
+      -33.528,
+      60.5676422,
+      -35.1308652,
+      -30.294,
+      66.0438071
+    ],
+    "Head_Bed1_Screw": [
+      -43.7051221,
+      -33.902034,
+      57.0769254,
+      -36.0330192,
+      -29.919966,
+      65.1486104
+    ],
+    "Head_Bed1": [
+      -44.1503685,
+      -35.2617982,
+      56.7177305,
+      -29.105,
+      -27.105,
+      64.8576643
+    ],
+    "Head_Bed1_Upper": [
+      -41.3908991,
+      -34.692,
+      59.7783701,
+      -29.105,
+      -27.105,
+      69.66
+    ],
+    "Head_Bed2_Tap": [
+      -40.5165107,
+      30.294,
+      60.5676422,
+      -35.1308652,
+      33.528,
+      66.0438071
+    ],
+    "Head_Bed2_Screw": [
+      -43.7051221,
+      29.919966,
+      57.0769254,
+      -36.0330192,
+      33.902034,
+      65.1486104
+    ],
+    "Head_Bed2": [
+      -44.1503685,
+      27.105,
+      56.7177305,
+      -29.105,
+      35.2616944,
+      64.8576643
+    ],
+    "Head_Bed2_Upper": [
+      -41.3908991,
+      27.105,
+      59.7783701,
+      -29.105,
+      34.692,
+      69.66
+    ],
+    "Head_Bed3": [
+      13.105,
+      -32.895,
+      57.11,
+      18.895,
+      -27.105,
+      64.332
+    ],
+    "Head_Bed3_Upper": [
+      13.105,
+      -32.895,
+      64.332,
+      18.895,
+      -27.105,
+      69.66
+    ],
+    "Head_Bed4": [
+      13.105,
+      27.105,
+      57.11,
+      18.895,
+      32.895,
+      64.332
+    ],
+    "Head_Bed4_Upper": [
+      13.105,
+      27.105,
+      64.332,
+      18.895,
+      32.895,
+      69.66
+    ],
+    "CameraLug": [
+      41.57,
+      -12.0860832,
+      60.8418221,
+      44.05,
+      11.5810617,
+      76.6581779
+    ],
+    "CameraCore": [
+      39.53,
+      -8.0,
+      60.8418221,
+      40.23,
+      8.0,
+      76.6581779
+    ],
+    "MinusSeat": [
+      40.27,
+      -8.0,
+      63.25,
+      41.57,
+      -7.04,
+      74.25
+    ],
+    "MinusTape": [
+      40.23,
+      -8.0,
+      63.25,
+      40.27,
+      -7.04,
+      74.25
+    ],
+    "PlusSeat": [
+      40.27,
+      7.04,
+      63.25,
+      41.57,
+      8.0,
+      74.25
+    ],
+    "PlusTape": [
+      40.23,
+      7.04,
+      63.25,
+      40.27,
+      8.0,
+      74.25
+    ],
+    "CameraTail": [
+      13.58,
+      -4.775,
+      63.5575,
+      39.43,
+      4.775,
+      72.4325
+    ],
+    "CameraBond": [
+      39.43,
+      -4.625,
+      66.59,
+      39.53,
+      4.625,
+      68.9
+    ],
+    "C362_Body1": [
+      -12.5542898,
+      -1.75159,
+      85.2779999,
+      -12.26509,
+      -1.42519,
+      85.5289993
+    ],
+    "C362_Ends1": [
+      -12.5596905,
+      -1.8883901,
+      85.2699966,
+      -12.2596903,
+      -1.75159,
+      85.5389938
+    ],
+    "C362_Ends2": [
+      -12.5596905,
+      -1.42519,
+      85.2699966,
+      -12.2596903,
+      -1.28839,
+      85.5389938
+    ],
+    "C362_Joint1": [
+      -12.5450497,
+      -1.97129,
+      85.5389938,
+      -12.2743301,
+      -1.71749,
+      85.5929184
+    ],
+    "C362_Joint2": [
+      -12.5450497,
+      -1.45929,
+      85.5389938,
+      -12.2743301,
+      -1.20549,
+      85.5929184
+    ],
+    "C363_Body1": [
+      -12.0462904,
+      -1.75159,
+      85.2779999,
+      -11.7570896,
+      -1.42519,
+      85.5289993
+    ],
+    "C363_Ends1": [
+      -12.0516901,
+      -1.8883901,
+      85.2699966,
+      -11.7516899,
+      -1.75159,
+      85.5389938
+    ],
+    "C363_Ends2": [
+      -12.0516901,
+      -1.42519,
+      85.2699966,
+      -11.7516899,
+      -1.28839,
+      85.5389938
+    ],
+    "C363_Joint1": [
+      -12.0370502,
+      -1.97129,
+      85.5389938,
+      -11.7663298,
+      -1.71749,
+      85.5929184
+    ],
+    "C363_Joint2": [
+      -12.0370502,
+      -1.45929,
+      85.5389938,
+      -11.7663298,
+      -1.20549,
+      85.5929184
+    ],
+    "Study_Core": [
+      -36.6839981,
+      -1.98,
+      71.4629974,
+      -23.6100006,
+      11.1599998,
+      85.1949997
+    ],
+    "Study_Copper": [
+      -36.6959991,
+      -1.7914,
+      71.4509964,
+      -23.6100006,
+      10.9714003,
+      85.2070007
+    ],
+    "Study_Seal": [
+      -36.7060013,
+      -1.98,
+      71.4410019,
+      -26.1049995,
+      11.1599998,
+      85.2170029
+    ]
+  },
+  "registration": {
+    "parts": {
+      "C362": {
+        "initial": [
+          -12.39699,
+          -1.58839,
+          85.58
+        ],
+        "mounted": [
+          -12.40969,
+          -1.58839,
+          85.58
+        ],
+        "delta": [
+          -0.0127,
+          0.0,
+          0.0
+        ],
+        "shapes": [
+          "C362_Body1",
+          "C362_Ends1",
+          "C362_Ends2",
+          "C362_Joint1",
+          "C362_Joint2"
+        ],
+        "face": "B.Cu",
+        "value": "100n"
+      },
+      "C363": {
+        "initial": [
+          -11.91439,
+          -1.58839,
+          85.58
+        ],
+        "mounted": [
+          -11.90169,
+          -1.58839,
+          85.58
+        ],
+        "delta": [
+          0.0127,
+          0.0,
+          0.0
+        ],
+        "shapes": [
+          "C363_Body1",
+          "C363_Ends1",
+          "C363_Ends2",
+          "C363_Joint1",
+          "C363_Joint2"
+        ],
+        "face": "B.Cu",
+        "value": "100n"
+      }
+    },
+    "gap_mm": [
+      0.1826,
+      0.208
+    ],
+    "scope": "Only the two changed packages and their joints are advanced in this local review."
+  },
+  "bridge": {
+    "controls": [
+      [
+        -30.02,
+        5.47,
+        85.141
+      ],
+      [
+        -36.63,
+        5.47,
+        85.141
+      ],
+      [
+        -36.63,
+        5.47,
+        74.865
+      ],
+      [
+        -27.337,
+        3.71,
+        74.865
+      ],
+      [
+        -27.337,
+        3.71,
+        71.517
+      ],
+      [
+        -23.61,
+        3.71,
+        71.517
+      ]
+    ],
+    "pins": 28,
+    "pitch": 0.4,
+    "width": 11.38,
+    "gauges": [
+      0.106,
+      0.012,
+      0.01
+    ],
+    "span": 29.3383639,
+    "axis_angle": 0.0,
+    "station_error": {
+      "Head_Flex_Bridge": 0.0,
+      "Head_Flex_Bridge_Lanes": 0.0,
+      "Head_Flex_Bridge_Seal": 0.0
+    }
+  },
+  "pairs": [
+    {
+      "index": 0,
+      "net": "GND",
+      "JI": 28,
+      "JX": 1,
+      "CPU": [
+        -31.9,
+        0.002,
+        85.207,
+        -31.805,
+        0.138,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        -1.758,
+        71.451,
+        -25.415,
+        -1.622,
+        71.451
+      ]
+    },
+    {
+      "index": 1,
+      "net": "XUSB+",
+      "JI": 27,
+      "JX": 2,
+      "CPU": [
+        -31.9,
+        0.402,
+        85.207,
+        -31.805,
+        0.538,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        -1.358,
+        71.451,
+        -25.415,
+        -1.222,
+        71.451
+      ]
+    },
+    {
+      "index": 2,
+      "net": "XUSB-",
+      "JI": 26,
+      "JX": 3,
+      "CPU": [
+        -31.9,
+        0.802,
+        85.207,
+        -31.805,
+        0.938,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        -0.958,
+        71.451,
+        -25.415,
+        -0.822,
+        71.451
+      ]
+    },
+    {
+      "index": 3,
+      "net": "GND",
+      "JI": 25,
+      "JX": 4,
+      "CPU": [
+        -31.9,
+        1.202,
+        85.207,
+        -31.805,
+        1.338,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        -0.558,
+        71.451,
+        -25.415,
+        -0.422,
+        71.451
+      ]
+    },
+    {
+      "index": 4,
+      "net": "X_TX",
+      "JI": 24,
+      "JX": 5,
+      "CPU": [
+        -31.9,
+        1.602,
+        85.207,
+        -31.805,
+        1.738,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        -0.158,
+        71.451,
+        -25.415,
+        -0.022,
+        71.451
+      ]
+    },
+    {
+      "index": 5,
+      "net": "X_RX",
+      "JI": 23,
+      "JX": 6,
+      "CPU": [
+        -31.9,
+        2.002,
+        85.207,
+        -31.805,
+        2.138,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        0.242,
+        71.451,
+        -25.415,
+        0.378,
+        71.451
+      ]
+    },
+    {
+      "index": 6,
+      "net": "A3_NRST",
+      "JI": 22,
+      "JX": 7,
+      "CPU": [
+        -31.9,
+        2.402,
+        85.207,
+        -31.805,
+        2.538,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        0.642,
+        71.451,
+        -25.415,
+        0.778,
+        71.451
+      ]
+    },
+    {
+      "index": 7,
+      "net": "A3_BOOT",
+      "JI": 21,
+      "JX": 8,
+      "CPU": [
+        -31.9,
+        2.802,
+        85.207,
+        -31.805,
+        2.938,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        1.042,
+        71.451,
+        -25.415,
+        1.178,
+        71.451
+      ]
+    },
+    {
+      "index": 8,
+      "net": "GND",
+      "JI": 20,
+      "JX": 9,
+      "CPU": [
+        -31.9,
+        3.202,
+        85.207,
+        -31.805,
+        3.338,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        1.442,
+        71.451,
+        -25.415,
+        1.578,
+        71.451
+      ]
+    },
+    {
+      "index": 9,
+      "net": "A3_FSYNC",
+      "JI": 19,
+      "JX": 10,
+      "CPU": [
+        -31.9,
+        3.602,
+        85.207,
+        -31.805,
+        3.738,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        1.842,
+        71.451,
+        -25.415,
+        1.978,
+        71.451
+      ]
+    },
+    {
+      "index": 10,
+      "net": "GND",
+      "JI": 18,
+      "JX": 11,
+      "CPU": [
+        -31.9,
+        4.002,
+        85.207,
+        -31.805,
+        4.138,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        2.242,
+        71.451,
+        -25.415,
+        2.378,
+        71.451
+      ]
+    },
+    {
+      "index": 11,
+      "net": "HEAD_3V3",
+      "JI": 17,
+      "JX": 12,
+      "CPU": [
+        -31.9,
+        4.402,
+        85.207,
+        -31.805,
+        4.538,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        2.642,
+        71.451,
+        -25.415,
+        2.778,
+        71.451
+      ]
+    },
+    {
+      "index": 12,
+      "net": "HEAD_3V3",
+      "JI": 16,
+      "JX": 13,
+      "CPU": [
+        -31.9,
+        4.802,
+        85.207,
+        -31.805,
+        4.938,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        3.042,
+        71.451,
+        -25.415,
+        3.178,
+        71.451
+      ]
+    },
+    {
+      "index": 13,
+      "net": "GND",
+      "JI": 15,
+      "JX": 14,
+      "CPU": [
+        -31.9,
+        5.202,
+        85.207,
+        -31.805,
+        5.338,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        3.442,
+        71.451,
+        -25.415,
+        3.578,
+        71.451
+      ]
+    },
+    {
+      "index": 14,
+      "net": "HEAD_5V",
+      "JI": 14,
+      "JX": 15,
+      "CPU": [
+        -31.9,
+        5.602,
+        85.207,
+        -31.805,
+        5.738,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        3.842,
+        71.451,
+        -25.415,
+        3.978,
+        71.451
+      ]
+    },
+    {
+      "index": 15,
+      "net": "HEAD_5V",
+      "JI": 13,
+      "JX": 16,
+      "CPU": [
+        -31.9,
+        6.002,
+        85.207,
+        -31.805,
+        6.138,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        4.242,
+        71.451,
+        -25.415,
+        4.378,
+        71.451
+      ]
+    },
+    {
+      "index": 16,
+      "net": "HEAD_5V",
+      "JI": 12,
+      "JX": 17,
+      "CPU": [
+        -31.9,
+        6.402,
+        85.207,
+        -31.805,
+        6.538,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        4.642,
+        71.451,
+        -25.415,
+        4.778,
+        71.451
+      ]
+    },
+    {
+      "index": 17,
+      "net": "HEAD_5V",
+      "JI": 11,
+      "JX": 18,
+      "CPU": [
+        -31.9,
+        6.802,
+        85.207,
+        -31.805,
+        6.938,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        5.042,
+        71.451,
+        -25.415,
+        5.178,
+        71.451
+      ]
+    },
+    {
+      "index": 18,
+      "net": "GND",
+      "JI": 10,
+      "JX": 19,
+      "CPU": [
+        -31.9,
+        7.202,
+        85.207,
+        -31.805,
+        7.338,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        5.442,
+        71.451,
+        -25.415,
+        5.578,
+        71.451
+      ]
+    },
+    {
+      "index": 19,
+      "net": "GND",
+      "JI": 9,
+      "JX": 20,
+      "CPU": [
+        -31.9,
+        7.602,
+        85.207,
+        -31.805,
+        7.738,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        5.842,
+        71.451,
+        -25.415,
+        5.978,
+        71.451
+      ]
+    },
+    {
+      "index": 20,
+      "net": "GND",
+      "JI": 8,
+      "JX": 21,
+      "CPU": [
+        -31.9,
+        8.002,
+        85.207,
+        -31.805,
+        8.138,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        6.242,
+        71.451,
+        -25.415,
+        6.378,
+        71.451
+      ]
+    },
+    {
+      "index": 21,
+      "net": "GND",
+      "JI": 7,
+      "JX": 22,
+      "CPU": [
+        -31.9,
+        8.402,
+        85.207,
+        -31.805,
+        8.538,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        6.642,
+        71.451,
+        -25.415,
+        6.778,
+        71.451
+      ]
+    },
+    {
+      "index": 22,
+      "net": "A3_EN",
+      "JI": 6,
+      "JX": 23,
+      "CPU": [
+        -31.9,
+        8.802,
+        85.207,
+        -31.805,
+        8.938,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        7.042,
+        71.451,
+        -25.415,
+        7.178,
+        71.451
+      ]
+    },
+    {
+      "index": 23,
+      "net": "ISP_OK",
+      "JI": 5,
+      "JX": 24,
+      "CPU": [
+        -31.9,
+        9.202,
+        85.207,
+        -31.805,
+        9.338,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        7.442,
+        71.451,
+        -25.415,
+        7.578,
+        71.451
+      ]
+    },
+    {
+      "index": 24,
+      "net": "GND",
+      "JI": 4,
+      "JX": 25,
+      "CPU": [
+        -31.9,
+        9.602,
+        85.207,
+        -31.805,
+        9.738,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        7.842,
+        71.451,
+        -25.415,
+        7.978,
+        71.451
+      ]
+    },
+    {
+      "index": 25,
+      "net": "XCLK_OUT",
+      "JI": 3,
+      "JX": 26,
+      "CPU": [
+        -31.9,
+        10.002,
+        85.207,
+        -31.805,
+        10.138,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        8.242,
+        71.451,
+        -25.415,
+        8.378,
+        71.451
+      ]
+    },
+    {
+      "index": 26,
+      "net": "GND",
+      "JI": 2,
+      "JX": 27,
+      "CPU": [
+        -31.9,
+        10.402,
+        85.207,
+        -31.805,
+        10.538,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        8.642,
+        71.451,
+        -25.415,
+        8.778,
+        71.451
+      ]
+    },
+    {
+      "index": 27,
+      "net": "CARD_DET",
+      "JI": 1,
+      "JX": 28,
+      "CPU": [
+        -31.9,
+        10.802,
+        85.207,
+        -31.805,
+        10.938,
+        85.207
+      ],
+      "ISP": [
+        -25.51,
+        9.042,
+        71.451,
+        -25.415,
+        9.178,
+        71.451
+      ]
+    }
+  ],
+  "paths": {
+    "rows": 316,
+    "original": 224,
+    "new": 89,
+    "unique": 313,
+    "aliases": [
+      [
+        "power_good",
+        "ready"
+      ],
+      [
+        "mmc.0",
+        "memory"
+      ],
+      [
+        "mmc.CLK",
+        "mclk"
+      ]
+    ],
+    "crossing": [
+      "return.Sensor.JF.1",
+      "return.ISP.JX.1",
+      "image",
+      "osc",
+      "isp.+",
+      "isp.-",
+      "card"
+    ],
+    "source": "9713868394c90b263af8c8dd7ccb29bdd26f062a431765e2ca07572846565e4c",
+    "reversed": {
+      "fault": "straight pin numbering",
+      "reason": "wrong bridge link CPU.JI.2 ISP.JX.27"
+    },
+    "missing": {
+      "fault": "missing alias",
+      "reason": "broken alias"
+    }
+  },
+  "nominal_centre_allowance_mm": 0.0334,
+  "old_profile": [
+    [
+      -30.02,
+      5.47,
+      85.141
+    ],
+    [
+      -33.5233,
+      5.47,
+      85.141
+    ],
+    [
+      -34.472569444444446,
+      5.47,
+      85.05470277777778
+    ],
+    [
+      -35.24924444444444,
+      5.47,
+      84.79581111111112
+    ],
+    [
+      -35.853325000000005,
+      5.47,
+      84.36432500000001
+    ],
+    [
+      -36.28481111111111,
+      5.47,
+      83.76024444444445
+    ],
+    [
+      -36.54370277777778,
+      5.47,
+      82.98356944444446
+    ],
+    [
+      -36.63,
+      5.47,
+      82.0343
+    ],
+    [
+      -36.63,
+      5.47,
+      79.31035155911205
+    ],
+    [
+      -36.508674722222224,
+      5.4470222222222215,
+      77.95204969382782
+    ],
+    [
+      -36.14469888888889,
+      5.378088888888889,
+      76.8407118040498
+    ],
+    [
+      -35.538072500000006,
+      5.263199999999999,
+      75.97633788977801
+    ],
+    [
+      -34.68879555555556,
+      5.1023555555555555,
+      75.35892795101245
+    ],
+    [
+      -33.59686805555556,
+      4.895555555555555,
+      74.9884819877531
+    ],
+    [
+      -32.26229,
+      4.642799999999999,
+      74.865
+    ],
+    [
+      -28.883076537751453,
+      4.00281122419483,
+      74.865
+    ],
+    [
+      -28.410664262327398,
+      3.9133411279130765,
+      74.82128999999999
+    ],
+    [
+      -28.024145127889536,
+      3.840138321864369,
+      74.69015999999999
+    ],
+    [
+      -27.723519134437865,
+      3.7832028060487075,
+      74.47161
+    ],
+    [
+      -27.508786281972384,
+      3.742534580466092,
+      74.16564
+    ],
+    [
+      -27.379946570493097,
+      3.7181336451165232,
+      73.77225
+    ],
+    [
+      -27.337,
+      3.71,
+      73.29144
+    ],
+    [
+      -27.337,
+      3.71,
+      73.09056
+    ],
+    [
+      -27.29329,
+      3.71,
+      72.60974999999999
+    ],
+    [
+      -27.16216,
+      3.71,
+      72.21636
+    ],
+    [
+      -26.94361,
+      3.71,
+      71.91038999999999
+    ],
+    [
+      -26.63764,
+      3.71,
+      71.69184
+    ],
+    [
+      -26.24425,
+      3.71,
+      71.56071
+    ],
+    [
+      -25.76344,
+      3.71,
+      71.517
+    ],
+    [
+      -23.61,
+      3.71,
+      71.517
+    ]
+  ],
+  "geometry": {
+    "width": 0.2028,
+    "legacy": [
+      {
+        "radius": 2.1967686,
+        "inner": 2.1307686,
+        "station": 0.5
+      },
+      {
+        "radius": 3.1150415,
+        "inner": 3.0490415,
+        "station": 0.508809
+      },
+      {
+        "radius": 1.1026585,
+        "inner": 1.0406585,
+        "station": 0.491191
+      },
+      {
+        "radius": 1.1126749,
+        "inner": 1.0466749,
+        "station": 0.5
+      }
+    ],
+    "settings": {
+      "x": -27.703,
+      "r": 1.477,
+      "min_inside": 1.28,
+      "slack": 0.121,
+      "x_sd": -27.9,
+      "x_mouth": -26.105,
+      "outer": 0.076
+    },
+    "variants": {
+      "facing": {
+        "length": 29.338363905378152,
+        "stations": [
+          [
+            -30.02,
+            5.47,
+            85.141
+          ],
+          [
+            -33.5233,
+            5.47,
+            85.141
+          ],
+          [
+            -34.472569444444446,
+            5.47,
+            85.05470277777778
+          ],
+          [
+            -35.24924444444444,
+            5.47,
+            84.79581111111112
+          ],
+          [
+            -35.853325000000005,
+            5.47,
+            84.36432500000001
+          ],
+          [
+            -36.28481111111111,
+            5.47,
+            83.76024444444445
+          ],
+          [
+            -36.54370277777778,
+            5.47,
+            82.98356944444446
+          ],
+          [
+            -36.63,
+            5.47,
+            82.0343
+          ],
+          [
+            -36.63,
+            5.47,
+            79.31035155911205
+          ],
+          [
+            -36.508674722222224,
+            5.4470222222222215,
+            77.95204969382782
+          ],
+          [
+            -36.14469888888889,
+            5.378088888888889,
+            76.8407118040498
+          ],
+          [
+            -35.538072500000006,
+            5.263199999999999,
+            75.97633788977801
+          ],
+          [
+            -34.68879555555556,
+            5.1023555555555555,
+            75.35892795101245
+          ],
+          [
+            -33.59686805555556,
+            4.895555555555555,
+            74.9884819877531
+          ],
+          [
+            -32.26229,
+            4.642799999999999,
+            74.865
+          ],
+          [
+            -28.883076537751453,
+            4.00281122419483,
+            74.865
+          ],
+          [
+            -28.410664262327398,
+            3.9133411279130765,
+            74.82128999999999
+          ],
+          [
+            -28.024145127889536,
+            3.840138321864369,
+            74.69015999999999
+          ],
+          [
+            -27.723519134437865,
+            3.7832028060487075,
+            74.47161
+          ],
+          [
+            -27.508786281972384,
+            3.742534580466092,
+            74.16564
+          ],
+          [
+            -27.379946570493097,
+            3.7181336451165232,
+            73.77225
+          ],
+          [
+            -27.337,
+            3.71,
+            73.29144
+          ],
+          [
+            -27.337,
+            3.71,
+            73.09056
+          ],
+          [
+            -27.29329,
+            3.71,
+            72.60974999999999
+          ],
+          [
+            -27.16216,
+            3.71,
+            72.21636
+          ],
+          [
+            -26.94361,
+            3.71,
+            71.91038999999999
+          ],
+          [
+            -26.63764,
+            3.71,
+            71.69184
+          ],
+          [
+            -26.24425,
+            3.71,
+            71.56071
+          ],
+          [
+            -25.76344,
+            3.71,
+            71.517
+          ],
+          [
+            -23.61,
+            3.71,
+            71.517
+          ]
+        ]
+      },
+      "slot": {
+        "bends": [
+          {
+            "centre": [
+              -34.03,
+              5.47,
+              82.54100000000001
+            ],
+            "r": 2.6,
+            "inside": 2.548
+          },
+          {
+            "centre": [
+              -34.03,
+              5.47,
+              77.46499999999999
+            ],
+            "r": 2.6,
+            "inside": 2.548
+          },
+          {
+            "centre": [
+              -29.477,
+              3.71,
+              73.38799999999999
+            ],
+            "r": 1.477,
+            "inside": 1.401
+          },
+          {
+            "centre": [
+              -26.523,
+              3.71,
+              72.994
+            ],
+            "r": 1.477,
+            "inside": 1.425
+          }
+        ],
+        "length": 30.1344517,
+        "copper": 30.3228875,
+        "between_contacts": 26.6378875,
+        "tip_offsets": [
+          1.8325,
+          1.8525
+        ],
+        "equivalent_length": 27.0679617,
+        "min_width_factor": 0.8659875,
+        "embedded": [
+          2.474999999999998,
+          2.495000000000001
+        ],
+        "straight": [
+          4.010000000000003,
+          2.9130000000000003
+        ],
+        "past_mouth": [
+          1.535,
+          0.418
+        ],
+        "input_controls": [
+          [
+            -30.02,
+            5.47,
+            85.141
+          ],
+          [
+            -36.63,
+            5.47,
+            85.141
+          ],
+          [
+            -36.63,
+            5.47,
+            74.865
+          ],
+          [
+            -28.0,
+            3.71,
+            74.865
+          ],
+          [
+            -28.0,
+            3.71,
+            71.517
+          ],
+          [
+            -23.61,
+            3.71,
+            71.517
+          ]
+        ],
+        "chord_error": 0.00254696
+      },
+      "coarse": {
+        "bends": [
+          {
+            "centre": [
+              -34.03,
+              5.47,
+              82.54100000000001
+            ],
+            "r": 2.6,
+            "inside": 2.548
+          },
+          {
+            "centre": [
+              -34.03,
+              5.47,
+              77.46499999999999
+            ],
+            "r": 2.6,
+            "inside": 2.548
+          },
+          {
+            "centre": [
+              -29.18,
+              3.71,
+              73.38799999999999
+            ],
+            "r": 1.477,
+            "inside": 1.401
+          },
+          {
+            "centre": [
+              -26.226,
+              3.71,
+              72.994
+            ],
+            "r": 1.477,
+            "inside": 1.425
+          }
+        ],
+        "length": 30.1070172,
+        "copper": 30.2953782,
+        "between_contacts": 26.6103782,
+        "tip_offsets": [
+          1.8325,
+          1.8525
+        ],
+        "equivalent_length": 27.0104976,
+        "min_width_factor": 0.8801666,
+        "embedded": [
+          2.474999999999998,
+          2.495000000000001
+        ],
+        "straight": [
+          4.010000000000003,
+          2.6159999999999997
+        ],
+        "past_mouth": [
+          1.535,
+          0.121
+        ],
+        "input_controls": [
+          [
+            -30.02,
+            5.47,
+            85.141
+          ],
+          [
+            -36.63,
+            5.47,
+            85.141
+          ],
+          [
+            -36.63,
+            5.47,
+            74.865
+          ],
+          [
+            -27.703,
+            3.71,
+            74.865
+          ],
+          [
+            -27.703,
+            3.71,
+            71.517
+          ],
+          [
+            -23.61,
+            3.71,
+            71.517
+          ]
+        ],
+        "chord_error": 0.00572952
+      },
+      "candidate": {
+        "bends": [
+          {
+            "centre": [
+              -34.03,
+              5.47,
+              82.54100000000001
+            ],
+            "r": 2.6,
+            "inside": 2.548
+          },
+          {
+            "centre": [
+              -34.03,
+              5.47,
+              77.46499999999999
+            ],
+            "r": 2.6,
+            "inside": 2.548
+          },
+          {
+            "centre": [
+              -29.18,
+              3.71,
+              73.38799999999999
+            ],
+            "r": 1.477,
+            "inside": 1.401
+          },
+          {
+            "centre": [
+              -26.226,
+              3.71,
+              72.994
+            ],
+            "r": 1.477,
+            "inside": 1.425
+          }
+        ],
+        "length": 30.1169328,
+        "copper": 30.3054134,
+        "between_contacts": 26.6204134,
+        "tip_offsets": [
+          1.8325,
+          1.8525
+        ],
+        "equivalent_length": 27.0226618,
+        "min_width_factor": 0.878517,
+        "embedded": [
+          2.474999999999998,
+          2.495000000000001
+        ],
+        "straight": [
+          4.010000000000003,
+          2.6159999999999997
+        ],
+        "past_mouth": [
+          1.535,
+          0.121
+        ],
+        "input_controls": [
+          [
+            -30.02,
+            5.47,
+            85.141
+          ],
+          [
+            -36.63,
+            5.47,
+            85.141
+          ],
+          [
+            -36.63,
+            5.47,
+            74.865
+          ],
+          [
+            -27.703,
+            3.71,
+            74.865
+          ],
+          [
+            -27.703,
+            3.71,
+            71.517
+          ],
+          [
+            -23.61,
+            3.71,
+            71.517
+          ]
+        ],
+        "stations": [
+          [
+            -30.02,
+            5.47,
+            85.141
+          ],
+          [
+            -32.495,
+            5.47,
+            85.141
+          ],
+          [
+            -34.03,
+            5.47,
+            85.141
+          ],
+          [
+            -34.14341040714987,
+            5.47,
+            85.13852537611284
+          ],
+          [
+            -34.25660493114391,
+            5.47,
+            85.13110621503854
+          ],
+          [
+            -34.36936809977214,
+            5.47,
+            85.11875663957191
+          ],
+          [
+            -34.48148526193402,
+            5.47,
+            85.10150015783175
+          ],
+          [
+            -34.59274299623907,
+            5.47,
+            85.07936961851183
+          ],
+          [
+            -34.702929517266554,
+            5.47,
+            85.05240714835158
+          ],
+          [
+            -34.81183507871111,
+            5.47,
+            85.02066407194539
+          ],
+          [
+            -34.91925237264674,
+            5.47,
+            84.98420081404336
+          ],
+          [
+            -35.024976924149236,
+            5.47,
+            84.94308678452936
+          ],
+          [
+            -35.12880748052582,
+            5.47,
+            84.89740024629529
+          ],
+          [
+            -35.23054639441109,
+            5.47,
+            84.84722816626338
+          ],
+          [
+            -35.330000000000005,
+            5.47,
+            84.79266604983954
+          ],
+          [
+            -35.426978981701744,
+            5.47,
+            84.7338177591135
+          ],
+          [
+            -35.52129873451272,
+            5.47,
+            84.67079531515138
+          ],
+          [
+            -35.612779715422676,
+            5.47,
+            84.60371868475721
+          ],
+          [
+            -35.701247785185004,
+            5.47,
+            84.53271555210935
+          ],
+          [
+            -35.78653453980072,
+            5.47,
+            84.45792107570632
+          ],
+          [
+            -35.86847763108503,
+            5.47,
+            84.37947763108502
+          ],
+          [
+            -35.94692107570633,
+            5.47,
+            84.29753453980072
+          ],
+          [
+            -36.02171555210935,
+            5.47,
+            84.21224778518501
+          ],
+          [
+            -36.092718684757216,
+            5.47,
+            84.12377971542269
+          ],
+          [
+            -36.15979531515138,
+            5.47,
+            84.03229873451272
+          ],
+          [
+            -36.222817759113504,
+            5.47,
+            83.93797898170175
+          ],
+          [
+            -36.281666049839544,
+            5.47,
+            83.84100000000001
+          ],
+          [
+            -36.33622816626338,
+            5.47,
+            83.74154639441109
+          ],
+          [
+            -36.386400246295295,
+            5.47,
+            83.63980748052582
+          ],
+          [
+            -36.432086784529346,
+            5.47,
+            83.53597692414924
+          ],
+          [
+            -36.473200814043366,
+            5.47,
+            83.43025237264675
+          ],
+          [
+            -36.509664071945394,
+            5.47,
+            83.32283507871112
+          ],
+          [
+            -36.54140714835158,
+            5.47,
+            83.21392951726656
+          ],
+          [
+            -36.56836961851183,
+            5.47,
+            83.10374299623908
+          ],
+          [
+            -36.59050015783174,
+            5.47,
+            82.99248526193402
+          ],
+          [
+            -36.60775663957191,
+            5.47,
+            82.88036809977214
+          ],
+          [
+            -36.62010621503854,
+            5.47,
+            82.76760493114392
+          ],
+          [
+            -36.627525376112835,
+            5.47,
+            82.65441040714988
+          ],
+          [
+            -36.63,
+            5.47,
+            82.54100000000001
+          ],
+          [
+            -36.63,
+            5.47,
+            77.46499999999999
+          ],
+          [
+            -36.627525376112835,
+            5.47,
+            77.35158959285012
+          ],
+          [
+            -36.62010621503854,
+            5.47,
+            77.23839506885608
+          ],
+          [
+            -36.60775663957191,
+            5.47,
+            77.12563190022786
+          ],
+          [
+            -36.59050015783174,
+            5.47,
+            77.01351473806598
+          ],
+          [
+            -36.56836961851183,
+            5.47,
+            76.90225700376092
+          ],
+          [
+            -36.54140714835158,
+            5.47,
+            76.79207048273344
+          ],
+          [
+            -36.509664071945394,
+            5.47,
+            76.68316492128889
+          ],
+          [
+            -36.473200814043366,
+            5.47,
+            76.57574762735325
+          ],
+          [
+            -36.432086784529346,
+            5.47,
+            76.47002307585076
+          ],
+          [
+            -36.386400246295295,
+            5.47,
+            76.36619251947418
+          ],
+          [
+            -36.33622816626338,
+            5.47,
+            76.26445360558891
+          ],
+          [
+            -36.281666049839544,
+            5.47,
+            76.16499999999999
+          ],
+          [
+            -36.222817759113504,
+            5.47,
+            76.06802101829825
+          ],
+          [
+            -36.15979531515138,
+            5.47,
+            75.97370126548728
+          ],
+          [
+            -36.092718684757216,
+            5.47,
+            75.88222028457731
+          ],
+          [
+            -36.02171555210935,
+            5.47,
+            75.79375221481499
+          ],
+          [
+            -35.94692107570633,
+            5.47,
+            75.70846546019928
+          ],
+          [
+            -35.86847763108503,
+            5.47,
+            75.62652236891498
+          ],
+          [
+            -35.78653453980072,
+            5.47,
+            75.54807892429368
+          ],
+          [
+            -35.701247785185004,
+            5.47,
+            75.47328444789065
+          ],
+          [
+            -35.612779715422676,
+            5.47,
+            75.40228131524279
+          ],
+          [
+            -35.52129873451272,
+            5.47,
+            75.33520468484862
+          ],
+          [
+            -35.426978981701744,
+            5.47,
+            75.2721822408865
+          ],
+          [
+            -35.330000000000005,
+            5.47,
+            75.21333395016046
+          ],
+          [
+            -35.23054639441109,
+            5.47,
+            75.15877183373662
+          ],
+          [
+            -35.12880748052582,
+            5.47,
+            75.10859975370471
+          ],
+          [
+            -35.024976924149236,
+            5.47,
+            75.06291321547064
+          ],
+          [
+            -34.91925237264674,
+            5.47,
+            75.02179918595664
+          ],
+          [
+            -34.81183507871111,
+            5.47,
+            74.98533592805461
+          ],
+          [
+            -34.702929517266554,
+            5.47,
+            74.95359285164842
+          ],
+          [
+            -34.59274299623907,
+            5.47,
+            74.92663038148817
+          ],
+          [
+            -34.48148526193402,
+            5.47,
+            74.90449984216825
+          ],
+          [
+            -34.36936809977214,
+            5.47,
+            74.88724336042809
+          ],
+          [
+            -34.25660493114391,
+            5.47,
+            74.87489378496146
+          ],
+          [
+            -34.14341040714987,
+            5.47,
+            74.86747462388716
+          ],
+          [
+            -34.03,
+            5.47,
+            74.865
+          ],
+          [
+            -33.89527777777778,
+            5.466001371742112,
+            74.865
+          ],
+          [
+            -33.760555555555555,
+            5.454307270233196,
+            74.865
+          ],
+          [
+            -33.62583333333333,
+            5.43537037037037,
+            74.865
+          ],
+          [
+            -33.49111111111111,
+            5.409643347050754,
+            74.865
+          ],
+          [
+            -33.35638888888889,
+            5.3775788751714675,
+            74.865
+          ],
+          [
+            -33.221666666666664,
+            5.33962962962963,
+            74.865
+          ],
+          [
+            -33.08694444444445,
+            5.296248285322359,
+            74.865
+          ],
+          [
+            -32.952222222222225,
+            5.2478875171467765,
+            74.865
+          ],
+          [
+            -32.8175,
+            5.194999999999999,
+            74.865
+          ],
+          [
+            -32.68277777777778,
+            5.138038408779149,
+            74.865
+          ],
+          [
+            -32.54805555555556,
+            5.077455418381344,
+            74.865
+          ],
+          [
+            -32.413333333333334,
+            5.013703703703704,
+            74.865
+          ],
+          [
+            -32.27861111111111,
+            4.947235939643347,
+            74.865
+          ],
+          [
+            -32.14388888888889,
+            4.878504801097393,
+            74.865
+          ],
+          [
+            -32.009166666666665,
+            4.8079629629629625,
+            74.865
+          ],
+          [
+            -31.874444444444446,
+            4.736063100137174,
+            74.865
+          ],
+          [
+            -31.739722222222223,
+            4.663257887517147,
+            74.865
+          ],
+          [
+            -31.605,
+            4.59,
+            74.865
+          ],
+          [
+            -31.470277777777778,
+            4.516742112482853,
+            74.865
+          ],
+          [
+            -31.335555555555555,
+            4.443936899862825,
+            74.865
+          ],
+          [
+            -31.200833333333335,
+            4.372037037037037,
+            74.865
+          ],
+          [
+            -31.066111111111113,
+            4.3014951989026065,
+            74.865
+          ],
+          [
+            -30.93138888888889,
+            4.232764060356653,
+            74.865
+          ],
+          [
+            -30.796666666666667,
+            4.166296296296296,
+            74.865
+          ],
+          [
+            -30.661944444444444,
+            4.102544581618655,
+            74.865
+          ],
+          [
+            -30.52722222222222,
+            4.041961591220851,
+            74.865
+          ],
+          [
+            -30.3925,
+            3.985,
+            74.865
+          ],
+          [
+            -30.25777777777778,
+            3.9321124828532232,
+            74.865
+          ],
+          [
+            -30.123055555555556,
+            3.883751714677641,
+            74.865
+          ],
+          [
+            -29.988333333333333,
+            3.84037037037037,
+            74.865
+          ],
+          [
+            -29.85361111111111,
+            3.8024211248285322,
+            74.865
+          ],
+          [
+            -29.71888888888889,
+            3.7703566529492454,
+            74.865
+          ],
+          [
+            -29.58416666666667,
+            3.74462962962963,
+            74.865
+          ],
+          [
+            -29.449444444444445,
+            3.725692729766804,
+            74.865
+          ],
+          [
+            -29.314722222222223,
+            3.7139986282578876,
+            74.865
+          ],
+          [
+            -29.18,
+            3.71,
+            74.865
+          ],
+          [
+            -29.1155741648614,
+            3.71,
+            74.8635942232764
+          ],
+          [
+            -29.05127096796171,
+            3.71,
+            74.8593795690815
+          ],
+          [
+            -28.987212814090984,
+            3.71,
+            74.85236406024912
+          ],
+          [
+            -28.923521641585943,
+            3.71,
+            74.84256105119903
+          ],
+          [
+            -28.860318690213422,
+            3.71,
+            74.82998920251613
+          ],
+          [
+            -28.797724270383576,
+            3.71,
+            74.81467244542895
+          ],
+          [
+            -28.735857534132187,
+            3.71,
+            74.79663993625513
+          ],
+          [
+            -28.674836248307987,
+            3.71,
+            74.77592600090078
+          ],
+          [
+            -28.614776570396764,
+            3.71,
+            74.75257006951917
+          ],
+          [
+            -28.555792827408986,
+            3.71,
+            74.72661660145313
+          ],
+          [
+            -28.497997298251853,
+            3.71,
+            74.69811500060423
+          ],
+          [
+            -28.441499999999998,
+            3.71,
+            74.66711952138961
+          ],
+          [
+            -28.38640847847174,
+            3.71,
+            74.63368916546563
+          ],
+          [
+            -28.332827603509504,
+            3.71,
+            74.59788756941484
+          ],
+          [
+            -28.28085936935412,
+            3.71,
+            74.55978288361015
+          ],
+          [
+            -28.23060270049298,
+            3.71,
+            74.51944764248672
+          ],
+          [
+            -28.18215326335167,
+            3.71,
+            74.47695862646854
+          ],
+          [
+            -28.135603284187468,
+            3.71,
+            74.43239671581253
+          ],
+          [
+            -28.091041373531446,
+            3.71,
+            74.38584673664832
+          ],
+          [
+            -28.04855235751327,
+            3.71,
+            74.33739729950702
+          ],
+          [
+            -28.008217116389844,
+            3.71,
+            74.28714063064588
+          ],
+          [
+            -27.970112430585157,
+            3.71,
+            74.23517239649048
+          ],
+          [
+            -27.93431083453437,
+            3.71,
+            74.18159152152825
+          ],
+          [
+            -27.900880478610382,
+            3.71,
+            74.1265
+          ],
+          [
+            -27.869884999395765,
+            3.71,
+            74.07000270174814
+          ],
+          [
+            -27.841383398546867,
+            3.71,
+            74.012207172591
+          ],
+          [
+            -27.81542993048083,
+            3.71,
+            73.95322342960323
+          ],
+          [
+            -27.792073999099213,
+            3.71,
+            73.89316375169201
+          ],
+          [
+            -27.77136006374487,
+            3.71,
+            73.8321424658678
+          ],
+          [
+            -27.753327554571044,
+            3.71,
+            73.77027572961642
+          ],
+          [
+            -27.73801079748386,
+            3.71,
+            73.70768130978658
+          ],
+          [
+            -27.725438948800967,
+            3.71,
+            73.64447835841405
+          ],
+          [
+            -27.715635939750882,
+            3.71,
+            73.58078718590902
+          ],
+          [
+            -27.70862043091849,
+            3.71,
+            73.51672903203828
+          ],
+          [
+            -27.704405776723597,
+            3.71,
+            73.4524258351386
+          ],
+          [
+            -27.703,
+            3.71,
+            73.38799999999999
+          ],
+          [
+            -27.703,
+            3.71,
+            72.994
+          ],
+          [
+            -27.701594223276402,
+            3.71,
+            72.92957416486139
+          ],
+          [
+            -27.69737956908151,
+            3.71,
+            72.8652709679617
+          ],
+          [
+            -27.690364060249117,
+            3.71,
+            72.80121281409097
+          ],
+          [
+            -27.68056105119903,
+            3.71,
+            72.73752164158594
+          ],
+          [
+            -27.66798920251614,
+            3.71,
+            72.67431869021341
+          ],
+          [
+            -27.652672445428955,
+            3.71,
+            72.61172427038358
+          ],
+          [
+            -27.63463993625513,
+            3.71,
+            72.54985753413219
+          ],
+          [
+            -27.613926000900786,
+            3.71,
+            72.48883624830799
+          ],
+          [
+            -27.59057006951917,
+            3.71,
+            72.42877657039676
+          ],
+          [
+            -27.56461660145313,
+            3.71,
+            72.36979282740899
+          ],
+          [
+            -27.536115000604234,
+            3.71,
+            72.31199729825185
+          ],
+          [
+            -27.505119521389616,
+            3.71,
+            72.2555
+          ],
+          [
+            -27.47168916546563,
+            3.71,
+            72.20040847847174
+          ],
+          [
+            -27.43588756941484,
+            3.71,
+            72.14682760350951
+          ],
+          [
+            -27.397782883610155,
+            3.71,
+            72.09485936935411
+          ],
+          [
+            -27.35744764248673,
+            3.71,
+            72.04460270049297
+          ],
+          [
+            -27.314958626468552,
+            3.71,
+            71.99615326335167
+          ],
+          [
+            -27.27039671581253,
+            3.71,
+            71.94960328418746
+          ],
+          [
+            -27.22384673664833,
+            3.71,
+            71.90504137353145
+          ],
+          [
+            -27.17539729950702,
+            3.71,
+            71.86255235751327
+          ],
+          [
+            -27.12514063064588,
+            3.71,
+            71.82221711638984
+          ],
+          [
+            -27.073172396490495,
+            3.71,
+            71.78411243058515
+          ],
+          [
+            -27.01959152152826,
+            3.71,
+            71.74831083453437
+          ],
+          [
+            -26.9645,
+            3.71,
+            71.71488047861038
+          ],
+          [
+            -26.908002701748146,
+            3.71,
+            71.68388499939576
+          ],
+          [
+            -26.850207172591013,
+            3.71,
+            71.65538339854686
+          ],
+          [
+            -26.791223429603235,
+            3.71,
+            71.62942993048082
+          ],
+          [
+            -26.731163751692012,
+            3.71,
+            71.60607399909921
+          ],
+          [
+            -26.670142465867812,
+            3.71,
+            71.58536006374486
+          ],
+          [
+            -26.608275729616423,
+            3.71,
+            71.56732755457104
+          ],
+          [
+            -26.545681309786577,
+            3.71,
+            71.55201079748386
+          ],
+          [
+            -26.482478358414056,
+            3.71,
+            71.53943894880096
+          ],
+          [
+            -26.418787185909014,
+            3.71,
+            71.52963593975088
+          ],
+          [
+            -26.35472903203829,
+            3.71,
+            71.5226204309185
+          ],
+          [
+            -26.2904258351386,
+            3.71,
+            71.5184057767236
+          ],
+          [
+            -26.226,
+            3.71,
+            71.517
+          ],
+          [
+            -26.105,
+            3.71,
+            71.517
+          ],
+          [
+            -23.61,
+            3.71,
+            71.517
+          ]
+        ],
+        "chord_error": 0.00063682
+      },
+      "fine": {
+        "bends": [
+          {
+            "centre": [
+              -34.03,
+              5.47,
+              82.54100000000001
+            ],
+            "r": 2.6,
+            "inside": 2.548
+          },
+          {
+            "centre": [
+              -34.03,
+              5.47,
+              77.46499999999999
+            ],
+            "r": 2.6,
+            "inside": 2.548
+          },
+          {
+            "centre": [
+              -29.18,
+              3.71,
+              73.38799999999999
+            ],
+            "r": 1.477,
+            "inside": 1.401
+          },
+          {
+            "centre": [
+              -26.226,
+              3.71,
+              72.994
+            ],
+            "r": 1.477,
+            "inside": 1.425
+          }
+        ],
+        "length": 30.1178634,
+        "copper": 30.3063553,
+        "between_contacts": 26.6213553,
+        "tip_offsets": [
+          1.8325,
+          1.8525
+        ],
+        "equivalent_length": 27.0238044,
+        "min_width_factor": 0.8783621,
+        "embedded": [
+          2.474999999999998,
+          2.495000000000001
+        ],
+        "straight": [
+          4.010000000000003,
+          2.6159999999999997
+        ],
+        "past_mouth": [
+          1.535,
+          0.121
+        ],
+        "input_controls": [
+          [
+            -30.02,
+            5.47,
+            85.141
+          ],
+          [
+            -36.63,
+            5.47,
+            85.141
+          ],
+          [
+            -36.63,
+            5.47,
+            74.865
+          ],
+          [
+            -27.703,
+            3.71,
+            74.865
+          ],
+          [
+            -27.703,
+            3.71,
+            71.517
+          ],
+          [
+            -23.61,
+            3.71,
+            71.517
+          ]
+        ],
+        "chord_error": 0.00015921
+      }
+    }
+  },
+  "flex_checks": {
+    "legacy": {
+      "contacts": {
+        "CPU": {
+          "count": 0,
+          "min_mm": 0.1100006,
+          "max_mm": 0.1100006,
+          "adjacent_mm": 0.2554921
+        },
+        "ISP": {
+          "count": 0,
+          "min_mm": 0.1100006,
+          "max_mm": 0.1100006,
+          "adjacent_mm": 0.2554921
+        }
+      },
+      "collisions": [],
+      "closest": [
+        0.1139984,
+        "Core",
+        "PCB_ISP_JX_Case"
+      ],
+      "sd_mm": 0.6290357,
+      "min_inside": 1.040658,
+      "probe": {
+        "Core": {
+          "PCB_CPU_Core": [
+            0.4199905,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.4495904,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.4418608,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4180069,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.4480729,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.4405204,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1159973,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.3379974,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.0039978,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.1139984,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.3366809,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.0040054,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.6290357,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.9963574,
+            0.0
+          ]
+        },
+        "Copper": {
+          "PCB_CPU_Core": [
+            0.5259933,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.6567158,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.6544354,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.5240021,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.655351,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.6532033,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.2220001,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.3259964,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.1100006,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.2199936,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.3247317,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.1100006,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.7344648,
+            0.0
+          ]
+        },
+        "Seal": {
+          "PCB_CPU_Core": [
+            0.5379944,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.5444559,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.5286732,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.5360031,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.5427783,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.5271018,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.2340012,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.3159943,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.1220016,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.2230015,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.3147727,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.1220016,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.7464011,
+            0.0
+          ]
+        }
+      }
+    },
+    "facing": {
+      "contacts": {
+        "CPU": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        },
+        "ISP": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        }
+      },
+      "collisions": [],
+      "closest": [
+        0.0999985,
+        "Seal",
+        "PCB_ISP_JX_Case"
+      ],
+      "sd_mm": 0.6151105,
+      "min_inside": 1.026658,
+      "probe": {
+        "Core": {
+          "PCB_CPU_Core": [
+            0.4279938,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.4557268,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.4472973,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4260025,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.4541889,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.4459323,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1240005,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.3299942,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.121994,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.3287125,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.6369931,
+            0.0
+          ]
+        },
+        "Copper": {
+          "PCB_CPU_Core": [
+            0.4159927,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.5867999,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.5928789,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4140015,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.58563,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.5918903,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1119995,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.435997,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.109993,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.4342592,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.6250583,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.9923746,
+            0.0
+          ]
+        },
+        "Seal": {
+          "PCB_CPU_Core": [
+            0.4059906,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.4390007,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.4327936,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.404007,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.4375102,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.4312379,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1019974,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.447998,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.0041514,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.0999985,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.4462079,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.0012086,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.6151105,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.9824165,
+            0.0
+          ]
+        }
+      }
+    },
+    "slot": {
+      "contacts": {
+        "CPU": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        },
+        "ISP": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        }
+      },
+      "collisions": [
+        {
+          "layer": "Core",
+          "object": "PCB_ISP_JS_Case",
+          "mm3": 0.00078735
+        },
+        {
+          "layer": "Copper",
+          "object": "PCB_ISP_JS_Case",
+          "mm3": 0.00054252
+        },
+        {
+          "layer": "Seal",
+          "object": "PCB_ISP_JS_Case",
+          "mm3": 0.00126426
+        }
+      ],
+      "closest": [
+        0.0,
+        "Copper",
+        "PCB_ISP_JS_Case"
+      ],
+      "sd_mm": 0.0,
+      "min_inside": 1.401,
+      "probe": {
+        "Core": {
+          "PCB_CPU_Core": [
+            0.4279938,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.4557268,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.4472973,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4260025,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.4541889,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.4459323,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1240005,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.3299942,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.121994,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.3320007,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.0,
+            0.00078735
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.335228,
+            0.0
+          ]
+        },
+        "Copper": {
+          "PCB_CPU_Core": [
+            0.4159927,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.5867999,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.5928789,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4140015,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.58563,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.5918903,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1119995,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.435997,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.109993,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.4380035,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.0,
+            0.00054252
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.3232402,
+            0.0
+          ]
+        },
+        "Seal": {
+          "PCB_CPU_Core": [
+            0.4059906,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.584211,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.6395026,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.404007,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.5830849,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.5894182,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1019974,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.5371574,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.2665814,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.0999985,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.5388819,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.2663714,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.0,
+            0.00126426
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.3132495,
+            0.0
+          ]
+        }
+      }
+    },
+    "coarse": {
+      "contacts": {
+        "CPU": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        },
+        "ISP": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        }
+      },
+      "collisions": [],
+      "closest": [
+        0.0999985,
+        "Seal",
+        "PCB_ISP_JX_Case"
+      ],
+      "sd_mm": 0.2491962,
+      "min_inside": 1.401,
+      "probe": {
+        "Core": {
+          "PCB_CPU_Core": [
+            0.4279938,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.4557268,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.4472973,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4260025,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.4541889,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.4459323,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1240005,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.3299942,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.121994,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.3320007,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.2711503,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.6319562,
+            0.0
+          ]
+        },
+        "Copper": {
+          "PCB_CPU_Core": [
+            0.4159927,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.5867999,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.5928789,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4140015,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.58563,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.5918903,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1119995,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.435997,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.109993,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.4380035,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.2591753,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.6199659,
+            0.0
+          ]
+        },
+        "Seal": {
+          "PCB_CPU_Core": [
+            0.4059906,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.584211,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.6395026,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.404007,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.5830849,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.6386208,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1019974,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.5371574,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.2665814,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.0999985,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.5388819,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.2663714,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.2491962,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.6099733,
+            0.0
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "contacts": {
+        "CPU": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        },
+        "ISP": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        }
+      },
+      "collisions": [],
+      "closest": [
+        0.0999985,
+        "Seal",
+        "PCB_ISP_JX_Case"
+      ],
+      "sd_mm": 0.2462413,
+      "min_inside": 1.401,
+      "probe": {
+        "Core": {
+          "PCB_CPU_Core": [
+            0.4279938,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.4557268,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.4472973,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4260025,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.4541889,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.4459323,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1240005,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.3299942,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.121994,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.3320007,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.2682363,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.6318736,
+            0.0
+          ]
+        },
+        "Copper": {
+          "PCB_CPU_Core": [
+            0.4159927,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.5867999,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.5928789,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4140015,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.58563,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.5918903,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1119995,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.435997,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.109993,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.4380035,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.2562388,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.619877,
+            0.0
+          ]
+        },
+        "Seal": {
+          "PCB_CPU_Core": [
+            0.4059906,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.584211,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.6395026,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.404007,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.5830849,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.6386208,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1019974,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.5371574,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.2665814,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.0999985,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.5388819,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.2663714,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.2462413,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.6098795,
+            0.0
+          ]
+        }
+      }
+    },
+    "fine": {
+      "contacts": {
+        "CPU": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        },
+        "ISP": {
+          "count": 28,
+          "min_mm": 0.0,
+          "max_mm": 0.0,
+          "adjacent_mm": 0.2305994
+        }
+      },
+      "collisions": [],
+      "closest": [
+        0.0999985,
+        "Seal",
+        "PCB_ISP_JX_Case"
+      ],
+      "sd_mm": 0.2459031,
+      "min_inside": 1.401,
+      "probe": {
+        "Core": {
+          "PCB_CPU_Core": [
+            0.4279938,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.4557268,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.4472973,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4260025,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.4541889,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.4459323,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1240005,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.3299942,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.121994,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.3320007,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.012001,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.2679012,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.6317245,
+            0.0
+          ]
+        },
+        "Copper": {
+          "PCB_CPU_Core": [
+            0.4159927,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.5867999,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.5928789,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.4140015,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.58563,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.5918903,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1119995,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.435997,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.109993,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.4380035,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.0,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.2559027,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.6197256,
+            0.0
+          ]
+        },
+        "Seal": {
+          "PCB_CPU_Core": [
+            0.4059906,
+            0.0
+          ],
+          "PCB_CPU_Set_B_joint_Wet_Pattern": [
+            0.584211,
+            0.0
+          ],
+          "PCB_CPU_Set_B_term_Term": [
+            0.6395026,
+            0.0
+          ],
+          "PCB_ISP_Core": [
+            0.404007,
+            0.0
+          ],
+          "PCB_ISP_Set_F_joint_Wet_Pattern": [
+            0.5830849,
+            0.0
+          ],
+          "PCB_ISP_Set_F_term_Term": [
+            0.6386208,
+            0.0
+          ],
+          "PCB_CPU_JI_Case": [
+            0.1019974,
+            0.0
+          ],
+          "PCB_CPU_JI_Latch": [
+            0.5371574,
+            0.0
+          ],
+          "PCB_CPU_JI_Fingers": [
+            0.2665814,
+            0.0
+          ],
+          "PCB_ISP_JX_Case": [
+            0.0999985,
+            0.0
+          ],
+          "PCB_ISP_JX_Latch": [
+            0.5388819,
+            0.0
+          ],
+          "PCB_ISP_JX_Fingers": [
+            0.2663714,
+            0.0
+          ],
+          "PCB_ISP_JS_Case": [
+            0.2459031,
+            0.0
+          ],
+          "PCB_ISP_JS_Cover": [
+            0.6097257,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "after_reopen": {
+    "CPU": {
+      "count": 28,
+      "min_mm": 0.0,
+      "max_mm": 0.0,
+      "adjacent_mm": 0.2305994
+    },
+    "ISP": {
+      "count": 28,
+      "min_mm": 0.0,
+      "max_mm": 0.0,
+      "adjacent_mm": 0.2305994
+    }
+  },
+  "tool": {
+    "driver": [
+      {
+        "screw": "Head_Post1_M2",
+        "start": 87.86,
+        "end": 102.0,
+        "radius": 1.0,
+        "obstacles": {
+          "Head_Cowl_Dorsal": 4.45926449
+        }
+      },
+      {
+        "screw": "Head_Post2_M2",
+        "start": 87.86,
+        "end": 102.0,
+        "radius": 1.0,
+        "obstacles": {
+          "Head_Cowl_Dorsal": 4.45926449
+        }
+      },
+      {
+        "screw": "Head_Post3_M2",
+        "start": 87.86,
+        "end": 102.0,
+        "radius": 1.0,
+        "obstacles": {
+          "Head_Cowl_Dorsal": 4.46127681
+        }
+      },
+      {
+        "screw": "Head_Post4_M2",
+        "start": 87.86,
+        "end": 102.0,
+        "radius": 1.0,
+        "obstacles": {
+          "Head_Cowl_Dorsal": 4.46127681
+        }
+      }
+    ],
+    "grips": {
+      "CPU_P50": {
+        "thumb": {
+          "Head_RF1_Cable": 16.72185345,
+          "Head_Cowl_Dorsal": 459.3015204
+        },
+        "index": {
+          "Head_FanLead0": 1.9371449,
+          "Head_FanLead1": 1.93714254,
+          "Head_FanLead2": 1.93714735,
+          "Head_FanLead3": 1.93714598,
+          "Head_FanConductor": 1.28078341,
+          "PCB_ISP_JS_Case": 2.62826624,
+          "PCB_ISP_JS_Cover": 6.51682634,
+          "Head_Cowl_Dorsal": 140.18894669,
+          "Head_MicroSD_Card": 18.85719814
+        }
+      },
+      "CPU_P95": {
+        "thumb": {
+          "Head_RF1_Cable": 18.01942704,
+          "Head_Cowl_Dorsal": 511.81713106
+        },
+        "index": {
+          "Head_FanLead0": 2.09989983,
+          "Head_FanLead1": 2.10203167,
+          "Head_FanLead2": 2.10203687,
+          "Head_FanLead3": 2.1020354,
+          "Head_FanConductor": 1.38964726,
+          "PCB_ISP_Core": 9.25773415,
+          "PCB_ISP_Set_F_joint_Wet_Pattern": 0.1766314,
+          "PCB_ISP_Set_F_R_Case_Pattern": 0.16127605,
+          "PCB_ISP_Set_F_R_Cap_Pattern": 0.13917043,
+          "PCB_ISP_Set_F_term_Term": 0.08572295,
+          "PCB_ISP_JS_Case": 17.37796652,
+          "PCB_ISP_JS_Cover": 11.20359396,
+          "Head_Cowl_Dorsal": 158.81166071,
+          "Head_MicroSD_Card": 47.80460978
+        }
+      },
+      "ISP_P50": {
+        "thumb": {
+          "Head_FanLead0": 3.15504374,
+          "Head_FanLead1": 3.15503978,
+          "Head_FanLead2": 3.15504739,
+          "Head_FanLead3": 3.15504554,
+          "Head_FanConductor": 2.08352827,
+          "PCB_CPU_Core": 81.69210728,
+          "PCB_CPU_U3_Substrate": 5.19448975,
+          "PCB_CPU_U3_Case": 14.5369424,
+          "PCB_CPU_Set_F_joint_Wet_Pattern": 0.11182703,
+          "PCB_CPU_Set_F_C_Case_Pattern": 0.53483177,
+          "PCB_CPU_Set_F_C_Cap_Pattern": 0.48466556,
+          "PCB_CPU_Set_B_joint_Wet_Pattern": 0.29438432,
+          "PCB_CPU_Set_F_R_Cap_Pattern": 4.385e-05,
+          "PCB_CPU_Set_F_U3_Spheres_Pattern": 0.16484002,
+          "PCB_CPU_Set_F_U3_CapLand_Pattern": 0.00806632,
+          "PCB_CPU_Set_B_term_Term": 0.17789346,
+          "PCB_CPU_JI_Case": 19.86530583,
+          "PCB_CPU_JI_Latch": 6.7851964,
+          "PCB_CPU_JI_Fingers": 0.95425859,
+          "PCB_ISP_JS_Case": 9.93110516,
+          "PCB_ISP_JS_Contacts": 0.29474371,
+          "PCB_ISP_JS_Cover": 21.41366891,
+          "Head_Cowl_Dorsal": 301.20718935,
+          "Head_MicroSD_Card": 84.58558037,
+          "Head_MicroSD_Fingers": 0.19189385
+        },
+        "index": {
+          "PCB_ISP_Core": 90.89352553,
+          "PCB_ISP_Set_F_joint_Wet_Pattern": 0.12348062,
+          "PCB_ISP_Set_F_term_Term": 0.06085246,
+          "PCB_ISP_JS_Case": 18.71086696,
+          "Head_Cowl_Dorsal": 33.46580622,
+          "Head_Cowl_Ventral": 183.0576117
+        }
+      },
+      "ISP_P95": {
+        "thumb": {
+          "Head_FanLead0": 3.60283729,
+          "Head_FanLead1": 3.60283285,
+          "Head_FanLead2": 3.60284158,
+          "Head_FanLead3": 3.60283942,
+          "Head_FanConductor": 2.37915431,
+          "PCB_CPU_Core": 109.59981514,
+          "PCB_CPU_U3_Substrate": 7.46006301,
+          "PCB_CPU_U3_Case": 23.86684291,
+          "PCB_CPU_Set_F_joint_Wet_Pattern": 0.14883436,
+          "PCB_CPU_Set_F_C_Case_Pattern": 0.53483177,
+          "PCB_CPU_Set_F_C_Cap_Pattern": 0.48466556,
+          "PCB_CPU_Set_B_joint_Wet_Pattern": 0.40531731,
+          "PCB_CPU_Set_F_R_Case_Pattern": 0.16293697,
+          "PCB_CPU_Set_F_R_Cap_Pattern": 0.13820206,
+          "PCB_CPU_Set_F_U3_Spheres_Pattern": 0.53194244,
+          "PCB_CPU_Set_F_U3_CapLand_Pattern": 0.0298071,
+          "PCB_CPU_Set_B_term_Term": 0.24460984,
+          "PCB_CPU_JI_Case": 23.36275806,
+          "PCB_CPU_JI_Latch": 6.88503053,
+          "PCB_CPU_JI_Fingers": 1.01135194,
+          "PCB_ISP_JS_Case": 9.82394075,
+          "PCB_ISP_JS_Contacts": 0.21484008,
+          "PCB_ISP_JS_Cover": 21.49969671,
+          "Head_Cowl_Dorsal": 386.83512281,
+          "Head_MicroSD_Card": 84.54564641,
+          "Head_MicroSD_Fingers": 0.14769225
+        },
+        "index": {
+          "PCB_ISP_Core": 95.97050094,
+          "PCB_ISP_Set_F_joint_Wet_Pattern": 0.15176302,
+          "PCB_ISP_Set_F_term_Term": 0.08009651,
+          "PCB_ISP_JS_Case": 19.65834918,
+          "Head_Cowl_Dorsal": 33.13184797,
+          "Head_Cowl_Ventral": 235.24897564
+        }
+      }
+    },
+    "scope": "Local interference witnesses. No driver engagement or full hand reach."
+  },
+  "hand": {
+    "geometry": {
+      "credit": "河内まき子、2012　AIST日本人の手の寸法データ",
+      "source": "https://www.airc.aist.go.jp/dhrt/hand/index.html",
+      "data": "https://www.airc.aist.go.jp/dhrt/hand/data/",
+      "male_n": 327,
+      "years": [
+        18,
+        64
+      ],
+      "units": "mm",
+      "thumb": [
+        "L09",
+        "N11",
+        "B05",
+        "D01"
+      ],
+      "index": [
+        "L10",
+        "N12",
+        "B07",
+        "D03",
+        "B06",
+        "D02"
+      ],
+      "palm": [
+        "B03",
+        "L04"
+      ],
+      "cases": {
+        "P50": {
+          "thumb": [
+            60.5,
+            17.4,
+            20.1,
+            17.2
+          ],
+          "index": [
+            71.1,
+            14.0,
+            15.5,
+            13.0,
+            18.0,
+            16.8
+          ],
+          "palm": [
+            83.1,
+            103.2
+          ]
+        },
+        "P95": {
+          "thumb": [
+            66.3,
+            19.4,
+            22.0,
+            19.1
+          ],
+          "index": [
+            77.2,
+            15.6,
+            17.1,
+            14.4,
+            19.4,
+            18.5
+          ],
+          "palm": [
+            89.5,
+            111.7
+          ]
+        }
+      },
+      "approximation": "Independent marginal measurements. Straight finger volume, no tissue compression or reach claim. Joint stations at 0.24 / 0.53 length are design assumptions. Palm thickness 30 is a fixture allowance."
+    },
+    "positions": {
+      "CPU": {
+        "x": -33.495,
+        "y": 5.47,
+        "z": 85.141
+      },
+      "ISP": {
+        "x": -27.105,
+        "y": 3.71,
+        "z": 71.517
+      }
+    },
+    "spin_deg": 90,
+    "grip_back_mm": 1.0
+  },
+  "straight": {
+    "PCB_CPU_JI": {
+      "depth": 2.474999,
+      "height": 0.118,
+      "section": 3.474999,
+      "steps": [
+        {
+          "mm": 0.0,
+          "collides": {}
+        },
+        {
+          "mm": 0.2475,
+          "collides": {}
+        },
+        {
+          "mm": 0.495,
+          "collides": {}
+        },
+        {
+          "mm": 0.7425,
+          "collides": {}
+        },
+        {
+          "mm": 0.99,
+          "collides": {}
+        },
+        {
+          "mm": 1.237499,
+          "collides": {}
+        },
+        {
+          "mm": 1.484999,
+          "collides": {}
+        },
+        {
+          "mm": 1.732499,
+          "collides": {}
+        },
+        {
+          "mm": 1.979999,
+          "collides": {}
+        },
+        {
+          "mm": 2.227499,
+          "collides": {}
+        },
+        {
+          "mm": 2.474999,
+          "collides": {}
+        }
+      ],
+      "swept": {},
+      "latch_sweep": null,
+      "stiffener": null,
+      "force": null
+    },
+    "PCB_ISP_JX": {
+      "depth": 2.495,
+      "height": 0.118,
+      "section": 3.495,
+      "steps": [
+        {
+          "mm": 0.0,
+          "collides": {
+            "PCB_ISP_JS_Case": 0.93940854,
+            "PCB_ISP_JS_Contacts": 0.05402868,
+            "PCB_ISP_JS_Cover": 0.01348461
+          }
+        },
+        {
+          "mm": 0.2495,
+          "collides": {
+            "PCB_ISP_JS_Case": 0.88920418,
+            "PCB_ISP_JS_Cover": 0.00963127
+          }
+        },
+        {
+          "mm": 0.499,
+          "collides": {
+            "PCB_ISP_JS_Case": 0.83899983,
+            "PCB_ISP_JS_Cover": 0.00577794
+          }
+        },
+        {
+          "mm": 0.7485,
+          "collides": {
+            "PCB_ISP_JS_Case": 0.63442751,
+            "PCB_ISP_JS_Cover": 0.00192461
+          }
+        },
+        {
+          "mm": 0.998,
+          "collides": {
+            "PCB_ISP_JS_Case": 0.36648308
+          }
+        },
+        {
+          "mm": 1.2475,
+          "collides": {
+            "PCB_ISP_JS_Case": 0.09856579
+          }
+        },
+        {
+          "mm": 1.497,
+          "collides": {
+            "PCB_ISP_JS_Case": 0.03014454
+          }
+        },
+        {
+          "mm": 1.7465,
+          "collides": {}
+        },
+        {
+          "mm": 1.996,
+          "collides": {}
+        },
+        {
+          "mm": 2.2455,
+          "collides": {}
+        },
+        {
+          "mm": 2.495,
+          "collides": {}
+        }
+      ],
+      "swept": {
+        "PCB_ISP_JS_Case": 0.93940854,
+        "PCB_ISP_JS_Contacts": 0.05402868,
+        "PCB_ISP_JS_Cover": 0.01348461
+      },
+      "latch_sweep": null,
+      "stiffener": null,
+      "force": null
+    }
+  },
+  "guide": {
+    "length_mm": 5.3300662,
+    "initial_straight": 0.121,
+    "r_mm": 1.477,
+    "inside_mm": 1.425,
+    "feed_states": [
+      {
+        "label": "advance0",
+        "advance": 0.0,
+        "start": [
+          -27.703,
+          3.71,
+          75.883
+        ],
+        "tip": [
+          -26.105,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 2.374,
+        "sd_gap_mm": 0.2559063
+      },
+      {
+        "label": "advance1",
+        "advance": 0.2495,
+        "start": [
+          -27.703,
+          3.71,
+          75.6335
+        ],
+        "tip": [
+          -25.8555,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 2.1245,
+        "sd_gap_mm": 0.2559063
+      },
+      {
+        "label": "advance2",
+        "advance": 0.499,
+        "start": [
+          -27.703,
+          3.71,
+          75.384
+        ],
+        "tip": [
+          -25.605999999999998,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 1.875,
+        "sd_gap_mm": 0.2459074
+      },
+      {
+        "label": "advance3",
+        "advance": 0.7485,
+        "start": [
+          -27.703,
+          3.71,
+          75.1345
+        ],
+        "tip": [
+          -25.356499999999997,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 1.6255,
+        "sd_gap_mm": 0.2459074
+      },
+      {
+        "label": "advance4",
+        "advance": 0.998,
+        "start": [
+          -27.703,
+          3.71,
+          74.885
+        ],
+        "tip": [
+          -25.107,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 1.376,
+        "sd_gap_mm": 0.2459074
+      },
+      {
+        "label": "advance5",
+        "advance": 1.2475,
+        "start": [
+          -27.703,
+          3.71,
+          74.6355
+        ],
+        "tip": [
+          -24.857499999999998,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 1.1265,
+        "sd_gap_mm": 0.2459074
+      },
+      {
+        "label": "advance6",
+        "advance": 1.497,
+        "start": [
+          -27.703,
+          3.71,
+          74.386
+        ],
+        "tip": [
+          -24.607999999999997,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 0.877,
+        "sd_gap_mm": 0.2459074
+      },
+      {
+        "label": "advance7",
+        "advance": 1.7465,
+        "start": [
+          -27.703,
+          3.71,
+          74.1365
+        ],
+        "tip": [
+          -24.358499999999996,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 0.6275,
+        "sd_gap_mm": 0.2459074
+      },
+      {
+        "label": "advance8",
+        "advance": 1.996,
+        "start": [
+          -27.703,
+          3.71,
+          73.887
+        ],
+        "tip": [
+          -24.108999999999998,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 0.378,
+        "sd_gap_mm": 0.2459074
+      },
+      {
+        "label": "advance9",
+        "advance": 2.2455,
+        "start": [
+          -27.703,
+          3.71,
+          73.6375
+        ],
+        "tip": [
+          -23.859499999999997,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 0.1285,
+        "sd_gap_mm": 0.2459074
+      },
+      {
+        "label": "advance10",
+        "advance": 2.495,
+        "start": [
+          -27.703,
+          3.71,
+          73.388
+        ],
+        "tip": [
+          -23.609999999999996,
+          3.71,
+          71.517
+        ],
+        "section": 5.3299627,
+        "bent_exposed": 0.0,
+        "sd_gap_mm": 0.2459074
+      }
+    ],
+    "angle_deg": 90.0,
+    "stiffener_allowed_mm": 0.121,
+    "release": false,
+    "min_sd_mm": 0.2459074,
+    "constraint": "Local 90 degree path without stiffener. Tip material traverses bend. No latch, tooling, strain, pressure or fatigue proof."
+  },
+  "power": {
+    "engine": "** ngspice-47 : Circuit level simulation program",
+    "embedded": "stdout ** ngspice-47 shared library",
+    "rho_ohm_m": 1.7241e-08,
+    "section_mm": [
+      0.2028,
+      0.012
+    ],
+    "stripe_mOhm": 191.443833,
+    "returns": [
+      28,
+      25,
+      20,
+      18,
+      15,
+      10,
+      9,
+      8,
+      7,
+      4,
+      2
+    ],
+    "sensitivity": {
+      "full": {
+        "feed": [
+          14,
+          13,
+          12,
+          11
+        ],
+        "round_trip_mOhm": 65.264943,
+        "outgoing_mOhm": 47.860958,
+        "return_mOhm": 17.403985
+      },
+      "lost_stripe": {
+        "feed": [
+          13,
+          12,
+          11
+        ],
+        "round_trip_mOhm": 81.218596,
+        "outgoing_mOhm": 63.814611,
+        "return_mOhm": 17.403985
+      },
+      "restored": {
+        "feed": [
+          14,
+          13,
+          12,
+          11
+        ],
+        "round_trip_mOhm": 65.264943,
+        "outgoing_mOhm": 47.860958,
+        "return_mOhm": 17.403985
+      }
+    },
+    "actual_current_A": null,
+    "contact_ohm": null,
+    "temperature_C": 20,
+    "scope": "Unit-current DC slope for uniform copper with ideal equal sharing. No contacts, boards, load rating or tolerance."
+  },
+  "negatives": [
+    {
+      "fault": "omit installed lift",
+      "reason": "installed datum CPU"
+    },
+    {
+      "fault": "legacy copper side",
+      "reason": "CPU open strip"
+    },
+    {
+      "fault": "mirror ISP contact order",
+      "reason": "ISP open strip"
+    },
+    {
+      "fault": "ignored ISP",
+      "reason": "missing terminal readback"
+    },
+    {
+      "fault": "reuse retired holes",
+      "reason": "retired mounting outside CameraCore H1"
+    },
+    {
+      "fault": "straight pin numbering",
+      "reason": "wrong bridge link CPU.JI.2 ISP.JX.27"
+    },
+    {
+      "fault": "missing alias",
+      "reason": "broken alias"
+    },
+    {
+      "fault": "H2 shifted towards H4",
+      "reason": "fixed shank conflict"
+    }
+  ],
+  "ready_to_fabricate": false
+}

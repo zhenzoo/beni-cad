@@ -1,0 +1,1183 @@
+{
+ "inputs": {
+  "trajectory_check.py": "2c27d40396922bd969852684a67f221731948a8496e900ce368774ca9e50c325",
+  "drive_limits.py": "e741f8ed102c7d4fcd986dfe663dd76940d1043f950175405f7cfd7c439be6f2",
+  "feature_load_path.py": "9e9c0e7ac2ffa3fc01e3419fe41b6f5e5a137aa725c80a218794b292567578ef",
+  "feature_margin.py": "aac46aac2331cce436f18ee4f15c750092c134ca3d651220cbb2d81b34a9ee3e"
+ },
+ "traces": [
+  {
+   "trace": "1cf68e64883f91dc44efd5da24ff5f48685ba12886295ccc542e9be66bebb8d4",
+   "case": "eco05",
+   "hz": 1800,
+   "mass_kg": 1.9063142450400001,
+   "height_m": 0.1999994831221052,
+   "samples": 2017,
+   "cases": [
+    {
+     "assumption": "recorded",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 45.0,
+      "voltage": 15.95,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.7,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.7,
+      "peak_A": 13.380714731526242,
+      "min_A": 0.26201893737083864,
+      "bus_V": 14.745042032891892,
+      "faults": {},
+      "margin_V": [
+       5.045756136823584,
+       1.8566695037391492,
+       2.5202469121087647
+      ],
+      "phase_A": [
+       14.419105538274291,
+       15.549862006182856,
+       12.98321784894648
+      ],
+      "flex_W": 5.340619330914287,
+      "above_15A": 0,
+      "above_trial": 0,
+      "unverified_charging": 0
+     },
+     "deviation_A": 0.0,
+     "peak_time_s": 0.29900147928994064,
+     "above15_ms": 0.0,
+     "margin_A": 1.6192852684737584,
+     "rms_A": 5.255662198188504,
+     "violations": []
+    },
+    {
+     "assumption": "winding_65",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 65.0,
+      "voltage": 15.95,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.7,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.7,
+      "peak_A": 14.871703464976873,
+      "min_A": 0.35346853342962953,
+      "bus_V": 14.610775755694691,
+      "faults": {},
+      "margin_V": [
+       4.822299058673192,
+       1.7094045362933041,
+       1.9265834659921799
+      ],
+      "phase_A": [
+       14.419105538274291,
+       15.549862006182856,
+       12.98321784894648
+      ],
+      "flex_W": 6.585769401273336,
+      "above_15A": 0,
+      "above_trial": 10,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.719836468472599,
+     "above15_ms": 0.0,
+     "margin_A": 0.12829653502312688,
+     "rms_A": 5.568477482674374,
+     "violations": [
+      "trial_cap"
+     ]
+    },
+    {
+     "assumption": "cell_21",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 45.0,
+      "voltage": 15.95,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.7,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.7,
+      "peak_A": 13.605596100175552,
+      "min_A": 0.26208837892933756,
+      "bus_V": 14.50710151451227,
+      "faults": {},
+      "margin_V": [
+       4.917084428228428,
+       1.7286956293989384,
+       2.3796029138242334
+      ],
+      "phase_A": [
+       14.419105538274291,
+       15.549862006182856,
+       12.98321784894648
+      ],
+      "flex_W": 5.5458083586004845,
+      "above_15A": 0,
+      "above_trial": 0,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.29900147928994064,
+     "above15_ms": 0.0,
+     "margin_A": 1.3944038998244483,
+     "rms_A": 5.3291993999364795,
+     "violations": []
+    },
+    {
+     "assumption": "both",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 65.0,
+      "voltage": 15.95,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.7,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.7,
+      "peak_A": 15.219543875587012,
+      "min_A": 0.35359484985368833,
+      "bus_V": 14.33593938507294,
+      "faults": {
+       "above_15A_design_envelope": 10
+      },
+      "margin_V": [
+       4.684524575908988,
+       1.5774313650545082,
+       1.7576899837588362
+      ],
+      "phase_A": [
+       14.419105538274291,
+       15.549862006182856,
+       12.98321784894648
+      ],
+      "flex_W": 6.899520044936382,
+      "above_15A": 10,
+      "above_trial": 23,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.719836468472599,
+     "above15_ms": 5.5405405405405395,
+     "margin_A": -0.2195438755870125,
+     "rms_A": 5.653199509573788,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "reduced_ocv",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 65.0,
+      "voltage": 14.4,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.7,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.7,
+      "peak_A": 18.17580956247064,
+      "min_A": 0.3920050436617417,
+      "bus_V": 12.472421972759879,
+      "faults": {
+       "above_15A_design_envelope": 232
+      },
+      "margin_V": [
+       3.693294258945082,
+       0.5798105291816453,
+       0.5626618346345866
+      ],
+      "phase_A": [
+       14.419105538274291,
+       15.549862006182856,
+       12.98321784894648
+      ],
+      "flex_W": 9.970178869595593,
+      "above_15A": 232,
+      "above_trial": 237,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.719836468472599,
+     "above15_ms": 128.66089276996806,
+     "margin_A": -3.17580956247064,
+     "rms_A": 6.465484914036484,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "common",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 45.0,
+      "voltage": 15.95,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.7,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.7,
+      "peak_A": 13.380714731526242,
+      "min_A": 0.26201893737083864,
+      "bus_V": 14.745042032891892,
+      "faults": {},
+      "margin_V": [
+       5.045756136823584,
+       1.8566695037391492,
+       2.5202469121087647
+      ],
+      "phase_A": [
+       14.419105538274291,
+       15.549862006182856,
+       12.98321784894648
+      ],
+      "flex_W": 5.340619330914287,
+      "above_15A": 0,
+      "above_trial": 0,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.29900147928994064,
+     "above15_ms": 0.0,
+     "margin_A": 1.6192852684737584,
+     "rms_A": 5.255662198188504,
+     "violations": []
+    }
+   ]
+  },
+  {
+   "trace": "6937a2307088a9f2ce9dae57bcc33019d0fa0cde9b5f622ac25de31db26b6af5",
+   "case": "retime02",
+   "hz": 1800,
+   "mass_kg": 1.9063142450400001,
+   "height_m": 0.20799948246427083,
+   "samples": 2035,
+   "cases": [
+    {
+     "assumption": "recorded",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 45.0,
+      "voltage": 15.95,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.55,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.55,
+      "peak_A": 14.908637921013613,
+      "min_A": 0.2441115145339145,
+      "bus_V": 14.607449740010535,
+      "faults": {},
+      "margin_V": [
+       4.760527701403131,
+       1.5619821476308404,
+       2.2389625552605947
+      ],
+      "phase_A": [
+       14.53866310654775,
+       16.11341657434667,
+       13.291032365605567
+      ],
+      "flex_W": 6.1552715949295855,
+      "above_15A": 0,
+      "above_trial": 4,
+      "unverified_charging": 0
+     },
+     "deviation_A": 0.0,
+     "peak_time_s": 0.30011094674556194,
+     "above15_ms": 0.0,
+     "margin_A": 0.09136207898638737,
+     "rms_A": 5.60881059454001,
+     "violations": [
+      "trial_cap"
+     ]
+    },
+    {
+     "assumption": "winding_65",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 65.0,
+      "voltage": 15.95,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.55,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.55,
+      "peak_A": 16.650598582785342,
+      "min_A": 0.32882178561820935,
+      "bus_V": 14.450582979160657,
+      "faults": {
+       "above_15A_design_envelope": 124
+      },
+      "margin_V": [
+       4.52355270278672,
+       1.4024204215568137,
+       1.6122335355846173
+      ],
+      "phase_A": [
+       14.53866310654775,
+       16.11341657434667,
+       13.291032365605567
+      ],
+      "flex_W": 7.63592957933213,
+      "above_15A": 124,
+      "above_trial": 208,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.729607996897072,
+     "above15_ms": 68.76264411272476,
+     "margin_A": -1.6505985827853422,
+     "rms_A": 5.951330398659896,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "cell_21",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 45.0,
+      "voltage": 15.95,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.55,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.55,
+      "peak_A": 15.196920797417713,
+      "min_A": 0.2441718496744828,
+      "bus_V": 14.338338604113929,
+      "faults": {
+       "above_15A_design_envelope": 2
+      },
+      "margin_V": [
+       4.615169899473081,
+       1.4171532261318642,
+       2.078921214870613
+      ],
+      "phase_A": [
+       14.53866310654775,
+       16.11341657434667,
+       13.291032365605567
+      ],
+      "flex_W": 6.4280038045364245,
+      "above_15A": 2,
+      "above_trial": 141,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.30011094674556194,
+     "above15_ms": 1.1094674556213213,
+     "margin_A": -0.19692079741771273,
+     "rms_A": 5.698894774808086,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "both",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 65.0,
+      "voltage": 15.95,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.55,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.55,
+      "peak_A": 17.11070528666431,
+      "min_A": 0.3289311151755668,
+      "bus_V": 14.135378239808524,
+      "faults": {
+       "above_15A_design_envelope": 186
+      },
+      "margin_V": [
+       4.367789017698005,
+       1.2527148654194358,
+       1.4177280926762137
+      ],
+      "phase_A": [
+       14.53866310654775,
+       16.11341657434667,
+       13.291032365605567
+      ],
+      "flex_W": 8.062516495119771,
+      "above_15A": 186,
+      "above_trial": 218,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.729607996897072,
+     "above15_ms": 103.14690172984936,
+     "margin_A": -2.1107052866643095,
+     "rms_A": 6.055822421045086,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "reduced_ocv",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 65.0,
+      "voltage": 14.4,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.55,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.55,
+      "peak_A": 20.740580039318772,
+      "min_A": 0.36466770995008424,
+      "bus_V": 12.200423347383953,
+      "faults": {
+       "above_15A_design_envelope": 241
+      },
+      "margin_V": [
+       3.3541007651605748,
+       0.23081178810565905,
+       0.14911569541362457
+      ],
+      "phase_A": [
+       14.53866310654775,
+       16.11341657434667,
+       13.291032365605567
+      ],
+      "flex_W": 12.051679983000229,
+      "above_15A": 241,
+      "above_trial": 246,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.729607996897072,
+     "above15_ms": 133.6360493635637,
+     "margin_A": -5.740580039318772,
+     "rms_A": 6.96566999426166,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "common",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 45.0,
+      "voltage": 15.95,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 14.55,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 14.55,
+      "peak_A": 14.908637921013613,
+      "min_A": 0.2441115145339145,
+      "bus_V": 14.607449740010535,
+      "faults": {},
+      "margin_V": [
+       4.760527701403131,
+       1.5619821476308404,
+       2.2389625552605947
+      ],
+      "phase_A": [
+       14.53866310654775,
+       16.11341657434667,
+       13.291032365605567
+      ],
+      "flex_W": 6.1552715949295855,
+      "above_15A": 0,
+      "above_trial": 4,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.30011094674556194,
+     "above15_ms": 0.0,
+     "margin_A": 0.09136207898638737,
+     "rms_A": 5.60881059454001,
+     "violations": [
+      "trial_cap"
+     ]
+    }
+   ]
+  },
+  {
+   "trace": "3f06e76b52cd0f7b3be6d2301985248bbd5da19412f634a4871fe53bdaad3078",
+   "case": "take20",
+   "hz": 1800,
+   "mass_kg": 1.9063142450400001,
+   "height_m": 0.2499997542431848,
+   "samples": 2123,
+   "cases": [
+    {
+     "assumption": "recorded",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 35.0,
+      "voltage": 16.22,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 28.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 28.0,
+      "peak_A": 25.77514544701609,
+      "min_A": 0.18100216248107176,
+      "bus_V": 13.898900755086215,
+      "faults": {
+       "above_15A_design_envelope": 180
+      },
+      "margin_V": [
+       3.1310172013211774,
+       0.5819643254290021,
+       1.6472770932017564
+      ],
+      "phase_A": [
+       19.79998203356434,
+       18.810780781420842,
+       13.039136228156757
+      ],
+      "flex_W": 5.625314866359969,
+      "above_15A": 180,
+      "above_trial": 0,
+      "unverified_charging": 0
+     },
+     "deviation_A": 0.0,
+     "peak_time_s": 0.3117603550295856,
+     "above15_ms": 99.82136327433,
+     "margin_A": -10.77514544701609,
+     "rms_A": 7.177048687560632,
+     "violations": [
+      "bus",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "winding_65",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 65.0,
+      "voltage": 16.22,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 28.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 28.0,
+      "peak_A": 28.882781835911576,
+      "min_A": 0.21985160265483494,
+      "bus_V": 13.619052383694505,
+      "faults": {
+       "above_15A_design_envelope": 196
+      },
+      "margin_V": [
+       2.5593476356741975,
+       0.21780313537608986,
+       0.9817761175322195
+      ],
+      "phase_A": [
+       19.79998203356434,
+       18.810780781420842,
+       13.039136228156757
+      ],
+      "flex_W": 8.019901425247584,
+      "above_15A": 196,
+      "above_trial": 2,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.3117603550295856,
+     "above15_ms": 108.69098053320661,
+     "margin_A": -13.882781835911576,
+     "rms_A": 7.905174940839886,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "cell_21",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 35.0,
+      "voltage": 16.22,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 28.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 28.0,
+      "peak_A": 26.858061597252092,
+      "min_A": 0.18103469361745944,
+      "bus_V": 13.371653178848137,
+      "faults": {
+       "above_15A_design_envelope": 183
+      },
+      "margin_V": [
+       2.8540284376695872,
+       0.30052052238618376,
+       1.462080554813876
+      ],
+      "phase_A": [
+       19.79998203356434,
+       18.810780781420842,
+       13.039136228156757
+      ],
+      "flex_W": 5.972885800065924,
+      "above_15A": 183,
+      "above_trial": 0,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.3117603550295856,
+     "above15_ms": 101.48488478400536,
+     "margin_A": -11.858061597252092,
+     "rms_A": 7.396023067671179,
+     "violations": [
+      "bus",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "both",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 65.0,
+      "voltage": 16.22,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 28.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 28.0,
+      "peak_A": 30.363968772182954,
+      "min_A": 0.21989957916662772,
+      "bus_V": 12.999845276002702,
+      "faults": {
+       "above_15A_design_envelope": 197,
+       "Left_Knee:modulation": 13
+      },
+      "margin_V": [
+       2.237735487837183,
+       -0.08826787168369865,
+       0.7664168276268697
+      ],
+      "phase_A": [
+       19.79998203356434,
+       18.810780781420842,
+       13.039136228156757
+      ],
+      "flex_W": 8.782825641575867,
+      "above_15A": 197,
+      "above_trial": 8,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.3117603550295856,
+     "above15_ms": 109.24502926497628,
+     "margin_A": -15.363968772182954,
+     "rms_A": 8.187084643108467,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "margin",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "reduced_ocv",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 65.0,
+      "voltage": 14.4,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 28.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 28.0,
+      "peak_A": 39.8225668669437,
+      "min_A": 0.24789861889205028,
+      "bus_V": 10.176743554822599,
+      "faults": {
+       "above_15A_design_envelope": 219,
+       "Left_Wheel:modulation": 30,
+       "Right_Wheel:modulation": 29,
+       "Left_Knee:modulation": 78,
+       "Right_Knee:modulation": 71
+      },
+      "margin_V": [
+       0.6741137267443449,
+       -1.6344793259746222,
+       -0.9981142860135721
+      ],
+      "phase_A": [
+       19.79998203356434,
+       18.810780781420842,
+       13.039136228156757
+      ],
+      "flex_W": 18.14781178264732,
+      "above_15A": 219,
+      "above_trial": 139,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.3117603550295856,
+     "above15_ms": 121.44303292386368,
+     "margin_A": -24.822566866943703,
+     "rms_A": 10.257435691862474,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "margin",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "common",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 45.0,
+      "voltage": 15.95,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 28.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 28.0,
+      "peak_A": 29.835942928160776,
+      "min_A": 0.22568271588146438,
+      "bus_V": 13.263218474588207,
+      "faults": {
+       "above_15A_design_envelope": 199
+      },
+      "margin_V": [
+       2.504166225182729,
+       0.2535996099789015,
+       0.9839984799500616
+      ],
+      "phase_A": [
+       20.524371620158156,
+       19.49898007830209,
+       13.516177797479568
+      ],
+      "flex_W": 8.664032824768611,
+      "above_15A": 199,
+      "above_trial": 4,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.3117603550295856,
+     "above15_ms": 110.353817046841,
+     "margin_A": -14.835942928160776,
+     "rms_A": 8.13998889486998,
+     "violations": [
+      "bus",
+      "trial_cap",
+      "channels"
+     ]
+    }
+   ]
+  },
+  {
+   "trace": "ee96bc7b1a58e20530b94ea8df75575d58632d03489c38cf0592e0fda572de02",
+   "case": "retime03",
+   "hz": 1800,
+   "mass_kg": 1.9063142450400001,
+   "height_m": 0.24999936590337238,
+   "samples": 2117,
+   "cases": [
+    {
+     "assumption": "recorded",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 35.0,
+      "voltage": 16.22,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 25.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 25.0,
+      "peak_A": 24.080665800162716,
+      "min_A": 0.03754928718601547,
+      "bus_V": 14.051491763230786,
+      "faults": {
+       "above_15A_design_envelope": 248
+      },
+      "margin_V": [
+       3.4965044177190867,
+       0.37961702190336766,
+       0.3401099664245937
+      ],
+      "phase_A": [
+       18.21167957072528,
+       18.375450306055196,
+       15.461258701573902
+      ],
+      "flex_W": 12.962763381895327,
+      "above_15A": 248,
+      "above_trial": 0,
+      "unverified_charging": 0
+     },
+     "deviation_A": 0.0,
+     "peak_time_s": 0.3117603550295856,
+     "above15_ms": 137.6325956014701,
+     "margin_A": -9.080665800162716,
+     "rms_A": 7.984482577942699,
+     "violations": [
+      "traction",
+      "moment",
+      "bus",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "winding_65",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 65.0,
+      "voltage": 16.22,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 25.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 25.0,
+      "peak_A": 29.968587685715,
+      "min_A": 0.05131028445635877,
+      "bus_V": 13.521273570252601,
+      "faults": {
+       "above_15A_design_envelope": 261,
+       "Left_Wheel:modulation": 55,
+       "Right_Wheel:modulation": 49
+      },
+      "margin_V": [
+       2.979151189513435,
+       0.03305203890507524,
+       -0.5063010340369098
+      ],
+      "phase_A": [
+       18.21167957072528,
+       18.375450306055196,
+       15.461258701573902
+      ],
+      "flex_W": 19.992135163469467,
+      "above_15A": 261,
+      "above_trial": 70,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.7771651899124856,
+     "above15_ms": 144.8519461274254,
+     "margin_A": -14.968587685715,
+     "rms_A": 8.905007627936145,
+     "violations": [
+      "traction",
+      "moment",
+      "bus",
+      "trial_cap",
+      "margin",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "cell_21",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 35.0,
+      "voltage": 16.22,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 25.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 25.0,
+      "peak_A": 24.99796108003452,
+      "min_A": 0.037550712905396355,
+      "bus_V": 13.568920259201459,
+      "faults": {
+       "above_15A_design_envelope": 250
+      },
+      "margin_V": [
+       3.241545011224537,
+       0.11885981408562252,
+       0.04322683549346085
+      ],
+      "phase_A": [
+       18.21167957072528,
+       18.375450306055196,
+       15.461258701573902
+      ],
+      "flex_W": 14.225381491330163,
+      "above_15A": 250,
+      "above_trial": 0,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.3117603550295856,
+     "above15_ms": 138.74280364222986,
+     "margin_A": -9.997961080034521,
+     "rms_A": 8.235187506184229,
+     "violations": [
+      "traction",
+      "moment",
+      "bus",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "both",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 65.0,
+      "voltage": 16.22,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 25.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 25.0,
+      "peak_A": 32.96096134764313,
+      "min_A": 0.051312928103240285,
+      "bus_V": 12.724429437816383,
+      "faults": {
+       "above_15A_design_envelope": 263,
+       "Left_Wheel:modulation": 65,
+       "Right_Wheel:modulation": 59,
+       "Left_Knee:modulation": 9,
+       "Right_Knee:modulation": 7
+      },
+      "margin_V": [
+       2.687313725973567,
+       -0.2469976117984114,
+       -1.073141250318968
+      ],
+      "phase_A": [
+       18.21167957072528,
+       18.375450306055196,
+       15.461258701573902
+      ],
+      "flex_W": 24.09176578455873,
+      "above_15A": 263,
+      "above_trial": 147,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.7771651899124856,
+     "above15_ms": 145.96297599593007,
+     "margin_A": -17.960961347643128,
+     "rms_A": 9.269461540123721,
+     "violations": [
+      "traction",
+      "moment",
+      "bus",
+      "trial_cap",
+      "margin",
+      "channels"
+     ]
+    },
+    {
+     "assumption": "reduced_ocv",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.85,
+      "temp": 65.0,
+      "voltage": 14.4,
+      "cell": 0.021,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 25.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": false,
+      "faults": {
+       "above_15A_design_envelope": 220,
+       "Left_Wheel:modulation": 32,
+       "Right_Wheel:modulation": 31,
+       "DC_equilibrium_unavailable": 62,
+       "Left_Knee:modulation": 71,
+       "Right_Knee:modulation": 65
+      }
+     },
+     "violations": [
+      "traction",
+      "moment",
+      "electrical"
+     ]
+    },
+    {
+     "assumption": "common",
+     "spec": {
+      "modelled": "coil01",
+      "field": 0.82,
+      "temp": 45.0,
+      "voltage": 15.95,
+      "cell": 0.017,
+      "load": 10.0,
+      "bus_temp": 50.0,
+      "limit": 25.0,
+      "flux_factor": 1.0,
+      "mu": 0.655
+     },
+     "recalculated": {
+      "known": true,
+      "design_A": 25.0,
+      "peak_A": 31.714525421590324,
+      "min_A": 0.05326652700935741,
+      "bus_V": 13.094048666566334,
+      "faults": {
+       "above_15A_design_envelope": 264,
+       "Left_Wheel:modulation": 56,
+       "Right_Wheel:modulation": 50
+      },
+      "margin_V": [
+       2.9218795125414223,
+       0.08279655033846467,
+       -0.5995000205319538
+      ],
+      "phase_A": [
+       18.877960530629863,
+       19.047722878227944,
+       16.02691450772905
+      ],
+      "flex_W": 22.415659985504778,
+      "above_15A": 264,
+      "above_trial": 133,
+      "unverified_charging": 0
+     },
+     "peak_time_s": 0.7771651899124856,
+     "above15_ms": 146.51845030887915,
+     "margin_A": -16.714525421590324,
+     "rms_A": 9.196714294599275,
+     "violations": [
+      "traction",
+      "moment",
+      "bus",
+      "trial_cap",
+      "margin",
+      "channels"
+     ]
+    }
+   ]
+  }
+ ]
+}

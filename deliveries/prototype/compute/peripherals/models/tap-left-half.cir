@@ -1,0 +1,10 @@
+Normalized modal step at the trunk tap. Unitless linear model.
+.options reltol=1e-7 abstol=1p vntol=1n method=gear
+Vwave src 0 PULSE(0 2 1n 1.25n 1.25n 25.0n 72.0n)
+Rin src tee 120
+Rmain tee 0 120
+Tbranch tee 0 tap 0 Z0=120 TD=0.4429236422488n
+Rinlet tap 0 1000000000.0
+.save v(tee) v(tap)
+.tran 0.001n 18.0n 0 0.001n
+.end

@@ -1,0 +1,332 @@
+{
+  "code": "A01",
+  "name": "A01-engineering-loops.mp4",
+  "bytes": 138727319,
+  "sha256": "d3f945be8835a49ae4a09783ca6c7c85791b06f6d17182d3a1b2b115871eda4f",
+  "input": "fcb9657ace8fa742a2a781aa9433c6d078f8db7820110f13351cded97be22abe",
+  "seconds": 234.5,
+  "fps": 24,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "intro": 132,
+  "outro": 5484,
+  "motion": {
+    "stages": {
+      "cover": 132,
+      "modules": 716,
+      "drive": 861,
+      "graph": 463,
+      "loops": 2774,
+      "method": 538,
+      "closing": 144
+    },
+    "camera": {
+      "az": [
+        3.324379,
+        0.141607
+      ],
+      "el": [
+        0.969294,
+        0.042878
+      ],
+      "log_span": [
+        0.0606178,
+        0.0076481
+      ],
+      "cx": [
+        0.002369,
+        0.00021
+      ],
+      "cy": [
+        0.000592,
+        0.000052
+      ]
+    }
+  },
+  "negative": {
+    "overlap": 0,
+    "crop": 0,
+    "brand": 0,
+    "duration": -1,
+    "camera": 145,
+    "picture": 0,
+    "mark-pixels": 0,
+    "dark": 0,
+    "cut": 3,
+    "abrupt": 3
+  },
+  "picture": {
+    "decoded": 5628,
+    "max_color_error": 2.6145,
+    "logo_min": 134,
+    "scene_peak_min": 89,
+    "change_p50_p95_p99_peak": [
+      0.6182,
+      3.9253,
+      6.2073,
+      11.3697
+    ],
+    "busiest_frame": 2188,
+    "isolated_max": 6.6692,
+    "isolated_frame": 4077
+  },
+  "sound": {
+    "rate": 48000,
+    "padding_samples": 0,
+    "rms_db": -25,
+    "peak_db": -11.32
+  },
+  "content": {
+    "declared": 18,
+    "edges": 120,
+    "invalid": [
+      1
+    ],
+    "baseline": [],
+    "one_way": [],
+    "both_removed": [
+      "Knee_Drive_Link_Left > Knee_Link_Output_Bush_Left"
+    ],
+    "restored": [],
+    "checks": {
+      "a_to_b": true,
+      "b_to_a": true
+    },
+    "left": [
+      [
+        "Hip_Rotor_Cup_Left",
+        "Hip_Drive_Shaft_Left",
+        "Hip_Pinion_Left",
+        "Hip_Timing_Belt_Teeth_Left",
+        "Hip_Driven_Pulley_Left",
+        "Hip_Journal_Left",
+        "Hip_Flange_Left",
+        "Thigh_Carrier_Left"
+      ],
+      [
+        "Knee_Hollow_Spindle_Left",
+        "Knee_Drive_Crank_Left",
+        "Knee_Crank_Pin_Left",
+        "Knee_Link_Input_Bush_Left",
+        "Knee_Drive_Link_Left",
+        "Knee_Link_Output_Bush_Left",
+        "Knee_Control_Pin_Left",
+        "Knee_Rocker_Left",
+        "Shin_Metal_Link_Left",
+        "Wheel_Hub_Shaft_Left"
+      ],
+      [
+        "Thigh_Carrier_Left",
+        "Knee_Spring_Pin_Left",
+        "Knee_Big_End_Bush_Left",
+        "Knee_Spring_Suspension_Left",
+        "Knee_Coil_Left",
+        "Knee_Slider_Left",
+        "Knee_Small_End_Bush_Left",
+        "Knee_Rocker_Pin_Left",
+        "Knee_Rocker_Left"
+      ],
+      [
+        "Knee_Coaxial_Motor_Rotor_Left",
+        "Knee_Sun_Shaft_Left",
+        "Knee_Sun_Left",
+        "Knee_Planet1_Left",
+        "Knee_Gear_Bearings_Left",
+        "Knee_Carrier_Shafts_Left",
+        "Knee_Follower_Plate_Left",
+        "Knee_Hollow_Spindle_Left"
+      ],
+      [
+        "Knee_Coaxial_Motor_Rotor_Left",
+        "Knee_Sun_Shaft_Left",
+        "Knee_Sun_Left",
+        "Knee_Planet2_Left",
+        "Knee_Gear_Bearings_Left",
+        "Knee_Carrier_Shafts_Left",
+        "Knee_Follower_Plate_Left",
+        "Knee_Hollow_Spindle_Left"
+      ],
+      [
+        "Knee_Coaxial_Motor_Rotor_Left",
+        "Knee_Sun_Shaft_Left",
+        "Knee_Sun_Left",
+        "Knee_Planet3_Left",
+        "Knee_Gear_Bearings_Left",
+        "Knee_Carrier_Shafts_Left",
+        "Knee_Follower_Plate_Left",
+        "Knee_Hollow_Spindle_Left"
+      ],
+      [
+        "Knee_Coaxial_Motor_Rotor_Left",
+        "Knee_Sun_Shaft_Left",
+        "Knee_Sun_Left",
+        "Knee_Planet4_Left",
+        "Knee_Gear_Bearings_Left",
+        "Knee_Carrier_Shafts_Left",
+        "Knee_Follower_Plate_Left",
+        "Knee_Hollow_Spindle_Left"
+      ],
+      [
+        "Wheel_Hub_Rotor_Cup_Left",
+        "Wheel_Quick_Plate_Left",
+        "Wheel_Standard_Hub_Left",
+        "Wheel_Standard_Tire_Left",
+        "Wheel_Standard_Tread_Left"
+      ],
+      [
+        "Wheel_Hub_Rotor_Cup_Left",
+        "Wheel_Quick_Plate_Left",
+        "Wheel_OffRoad_Hub_Left",
+        "Wheel_OffRoad_Tire_Left",
+        "Wheel_OffRoad_Tread_Left"
+      ]
+    ],
+    "loops": [
+      [
+        "外壳轮廓",
+        "大腿下缘包过了实拍标点",
+        "拉长壳体，抬高下缘",
+        "投影误差  6.59 → 1.62 mm"
+      ],
+      [
+        "壳内干涉",
+        "加上拔模斜度后，叉耳顶住外壳",
+        "缩小叉耳，移低加强筋",
+        "每侧重叠  1.67 → 0 mm³"
+      ],
+      [
+        "同步带",
+        "旧中心距让带长多出约 11 mm",
+        "保留 16 齿与 88 齿，移开主动轮",
+        "中心距  40.804 → 47.335 mm"
+      ],
+      [
+        "膝部弹簧",
+        "旧曲线偏离公开模型",
+        "改线径、预压和力臂",
+        "最大偏差  0.429 → 0.020 N·m"
+      ],
+      [
+        "快拆轮",
+        "旧卡钩转向与实拍相反",
+        "按官方换轮动作修正转向",
+        "两种轮型各复查 87 个位置"
+      ],
+      [
+        "跨膝柔板",
+        "屈膝时，直连线短了 17.99 mm",
+        "把余量卷进膝轴旁的柔板",
+        "112 个姿态，最小半径 9.32 mm"
+      ],
+      [
+        "电池外形",
+        "按实拍校尺后，旧电池过宽",
+        "收窄主体，重新布置侧扣",
+        "含侧扣宽度  72.4 → 63 mm"
+      ],
+      [
+        "保护板",
+        "第一版引脚走不出来",
+        "错开焊盘出口，分层布线",
+        "6 层板，58 个网络"
+      ],
+      [
+        "泄压窗口",
+        "两处镍片遮住了电芯泄压口",
+        "重新绕开窗口布置采样支路",
+        "16 个窗口保留通道"
+      ],
+      [
+        "维修开口",
+        "维修时，插头会穿进旧壳",
+        "给 USB 插头让出空间",
+        "重叠体积  96.66 → 0 mm³"
+      ],
+      [
+        "机身线束",
+        "线束入壳后出现挤压",
+        "沿主架重排 16 路走线",
+        "挤压位置  10 → 0 处"
+      ],
+      [
+        "电调铜层",
+        "电感 L1 覆盖了同名铜层",
+        "分开命名，重开 CAD 读回铜区",
+        "3 块样板各读回 437 个铜区"
+      ],
+      [
+        "头部堆叠",
+        "三点安装改变了板卡空间",
+        "重排偏航板、天线和排线",
+        "消除 10 处碰撞，复查 1,524 对"
+      ],
+      [
+        "偏航驱动",
+        "高阻力工况超过候选限流值",
+        "调整霍尔安装角，降低峰速",
+        "峰值角速度  5 → 2.8 rad/s"
+      ],
+      [
+        "主摄通光",
+        "裸镜组通过，装壳却全被挡住",
+        "修正眼罩与内侧斜面",
+        "视场角落透过  0 → 89 条光线"
+      ],
+      [
+        "三麦声腔",
+        "缩短声孔只把共振移向高频",
+        "前移阻尼网，调整声阻",
+        "100 Hz 至 6 kHz 内最大偏差 0.92 dB"
+      ],
+      [
+        "收腿顺序",
+        "头部偏航 30° 时收腿会相碰",
+        "先把云台转回正中，再折叠",
+        "回中后再收腿，避开头壳"
+      ],
+      [
+        "膝板接线",
+        "单板通过，装入关节却挤住引线",
+        "改为沿法向入板，锡柱随动",
+        "8 对干涉消除，余隙仅 0.054 mm"
+      ],
+      [
+        "销轴支座",
+        "载荷相同，支座贴合程度不同",
+        "同网格下改变支承，重新加载",
+        "200 N 下位移  0.01934 → 0.00199 mm"
+      ],
+      [
+        "起跳功率",
+        "25 cm 轨迹超过 15 A 比较线",
+        "以同一电气条件复算 20 cm 跳跃",
+        "峰值  29.84 → 13.38 A"
+      ],
+      [
+        "护板抽离",
+        "沿斜线抽离时，护板穿过前壳",
+        "分段抽出，允许局部弯曲",
+        "343 个位置复查未再重叠"
+      ],
+      [
+        "髋部拆装",
+        "整条腿拔出时，皮带穿过压盖",
+        "拆腿时把带和髋轴留在机身",
+        "修正归属，重渲 337 帧"
+      ],
+      [
+        "镜头连续",
+        "同一姿态，轮轴在画面里跳了",
+        "统一相机瞄准点和地面纹理",
+        "接缝偏移  21.24 → 0.139 px"
+      ]
+    ]
+  },
+  "checks": {
+    "review.py": "5b8a971d4f484eb469ab53dc74278f9615c664b991dad4d86774a4557345b3e6",
+    "encode.py": "929a3c494bca75a428fdfd05e142c99cab9182b358abd2342195b409753844cc",
+    "score.py": "9036a17c4514894cd776b265c5fa7d86a94dc7df40967eccb140c4bc0d55992c"
+  }
+}

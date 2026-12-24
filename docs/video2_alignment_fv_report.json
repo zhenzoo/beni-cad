@@ -1,0 +1,330 @@
+{
+  "mode": "final_mp4",
+  "video": "deliveries/beni_video2_capabilities.mp4",
+  "meta": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "duration_sec": 38.0,
+    "size_mb": 17.29
+  },
+  "alignment_grid": "deliveries/video2_alignment_grid.jpg",
+  "format_1080p_duration_ok": true,
+  "shots_passed": 8,
+  "shots_total": 8,
+  "shot_results": [
+    {
+      "id": "shot_01_hero_reveal",
+      "ref_time": "00:14",
+      "eval_frame": 78,
+      "ref_bbox": {
+        "cx": 0.65,
+        "cy": 0.52,
+        "h": 0.42
+      },
+      "actual_bbox": {
+        "cx": 0.663,
+        "cy": 0.507,
+        "h": 0.437
+      },
+      "delta": {
+        "dcx": 0.013,
+        "dcy": 0.013,
+        "dh": 0.017
+      },
+      "tol": {
+        "pos": 0.08,
+        "h": 0.08
+      },
+      "image_metrics": {
+        "mean_luma": 164.4,
+        "border_luma": 159.1,
+        "green_grass_ratio": 0.0003,
+        "pip_mean_luma": 132.0,
+        "pip_std_luma": 24.9
+      },
+      "checks": {
+        "position_aligned": true,
+        "scale_aligned": true,
+        "no_ugly_green_grass": true,
+        "non_black_frame": true,
+        "ov50h_pip_live": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shot_02_high_speed_follow",
+      "ref_time": "00:22",
+      "eval_frame": 168,
+      "ref_bbox": {
+        "cx": 0.5,
+        "cy": 0.54,
+        "h": 0.52
+      },
+      "actual_bbox": {
+        "cx": 0.513,
+        "cy": 0.502,
+        "h": 0.508
+      },
+      "delta": {
+        "dcx": 0.013,
+        "dcy": 0.038,
+        "dh": 0.012
+      },
+      "tol": {
+        "pos": 0.08,
+        "h": 0.09
+      },
+      "image_metrics": {
+        "mean_luma": 151.1,
+        "border_luma": 156.2,
+        "green_grass_ratio": 0.0003,
+        "pip_mean_luma": 133.3,
+        "pip_std_luma": 25.7
+      },
+      "checks": {
+        "position_aligned": true,
+        "scale_aligned": true,
+        "no_ugly_green_grass": true,
+        "non_black_frame": true,
+        "ov50h_pip_live": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shot_03_jump_25cm_step",
+      "ref_time": "00:32",
+      "eval_frame": 294,
+      "ref_bbox": {
+        "cx": 0.59,
+        "cy": 0.56,
+        "h": 0.39
+      },
+      "actual_bbox": {
+        "cx": 0.575,
+        "cy": 0.591,
+        "h": 0.395
+      },
+      "delta": {
+        "dcx": 0.015,
+        "dcy": 0.031,
+        "dh": 0.005
+      },
+      "tol": {
+        "pos": 0.08,
+        "h": 0.08
+      },
+      "image_metrics": {
+        "mean_luma": 140.1,
+        "border_luma": 141.0,
+        "green_grass_ratio": 0.0003,
+        "pip_mean_luma": 132.9,
+        "pip_std_luma": 25.5
+      },
+      "checks": {
+        "position_aligned": true,
+        "scale_aligned": true,
+        "no_ugly_green_grass": true,
+        "non_black_frame": true,
+        "ov50h_pip_live": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shot_04_obstacle_dodge",
+      "ref_time": "00:36",
+      "eval_frame": 408,
+      "ref_bbox": {
+        "cx": 0.53,
+        "cy": 0.66,
+        "h": 0.22
+      },
+      "actual_bbox": {
+        "cx": 0.524,
+        "cy": 0.651,
+        "h": 0.216
+      },
+      "delta": {
+        "dcx": 0.006,
+        "dcy": 0.009,
+        "dh": 0.004
+      },
+      "tol": {
+        "pos": 0.08,
+        "h": 0.08
+      },
+      "image_metrics": {
+        "mean_luma": 135.2,
+        "border_luma": 137.4,
+        "green_grass_ratio": 0.0003,
+        "pip_mean_luma": 129.0,
+        "pip_std_luma": 31.0
+      },
+      "checks": {
+        "position_aligned": true,
+        "scale_aligned": true,
+        "no_ugly_green_grass": true,
+        "non_black_frame": true,
+        "ov50h_pip_live": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shot_05_self_recovery",
+      "ref_time": "00:48",
+      "eval_frame": 516,
+      "ref_bbox": {
+        "cx": 0.54,
+        "cy": 0.57,
+        "h": 0.38
+      },
+      "actual_bbox": {
+        "cx": 0.554,
+        "cy": 0.602,
+        "h": 0.384
+      },
+      "delta": {
+        "dcx": 0.014,
+        "dcy": 0.032,
+        "dh": 0.004
+      },
+      "tol": {
+        "pos": 0.08,
+        "h": 0.08
+      },
+      "image_metrics": {
+        "mean_luma": 170.0,
+        "border_luma": 169.1,
+        "green_grass_ratio": 0.0003,
+        "pip_mean_luma": 134.2,
+        "pip_std_luma": 26.0
+      },
+      "checks": {
+        "position_aligned": true,
+        "scale_aligned": true,
+        "no_ugly_green_grass": true,
+        "non_black_frame": true,
+        "ov50h_pip_live": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shot_06_dance_orbit",
+      "ref_time": "01:16",
+      "eval_frame": 648,
+      "ref_bbox": {
+        "cx": 0.34,
+        "cy": 0.7,
+        "h": 0.24
+      },
+      "actual_bbox": {
+        "cx": 0.327,
+        "cy": 0.7,
+        "h": 0.252
+      },
+      "delta": {
+        "dcx": 0.013,
+        "dcy": 0.0,
+        "dh": 0.012
+      },
+      "tol": {
+        "pos": 0.09,
+        "h": 0.09
+      },
+      "image_metrics": {
+        "mean_luma": 140.1,
+        "border_luma": 139.1,
+        "green_grass_ratio": 0.0003,
+        "pip_mean_luma": 132.8,
+        "pip_std_luma": 26.8
+      },
+      "checks": {
+        "position_aligned": true,
+        "scale_aligned": true,
+        "no_ugly_green_grass": true,
+        "non_black_frame": true,
+        "ov50h_pip_live": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shot_07_all_terrain_4axis",
+      "ref_time": "01:30",
+      "eval_frame": 768,
+      "ref_bbox": {
+        "cx": 0.57,
+        "cy": 0.57,
+        "h": 0.46
+      },
+      "actual_bbox": {
+        "cx": 0.545,
+        "cy": 0.556,
+        "h": 0.485
+      },
+      "delta": {
+        "dcx": 0.025,
+        "dcy": 0.014,
+        "dh": 0.025
+      },
+      "tol": {
+        "pos": 0.08,
+        "h": 0.08
+      },
+      "image_metrics": {
+        "mean_luma": 142.3,
+        "border_luma": 142.7,
+        "green_grass_ratio": 0.0003,
+        "pip_mean_luma": 139.4,
+        "pip_std_luma": 30.4
+      },
+      "checks": {
+        "position_aligned": true,
+        "scale_aligned": true,
+        "no_ugly_green_grass": true,
+        "non_black_frame": true,
+        "ov50h_pip_live": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shot_08_studio_endcard",
+      "ref_time": "02:38",
+      "eval_frame": 882,
+      "ref_bbox": {
+        "cx": 0.54,
+        "cy": 0.55,
+        "h": 0.29
+      },
+      "actual_bbox": {
+        "cx": 0.548,
+        "cy": 0.537,
+        "h": 0.296
+      },
+      "delta": {
+        "dcx": 0.008,
+        "dcy": 0.013,
+        "dh": 0.006
+      },
+      "tol": {
+        "pos": 0.08,
+        "h": 0.08
+      },
+      "image_metrics": {
+        "mean_luma": 211.5,
+        "border_luma": 220.0,
+        "green_grass_ratio": 0.0,
+        "pip_mean_luma": 207.3,
+        "pip_std_luma": 0.6
+      },
+      "checks": {
+        "position_aligned": true,
+        "scale_aligned": true,
+        "no_ugly_green_grass": true,
+        "non_black_frame": true,
+        "ov50h_pip_live": true
+      },
+      "pass": true
+    }
+  ],
+  "pass": true
+}

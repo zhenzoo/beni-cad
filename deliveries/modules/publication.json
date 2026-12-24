@@ -1,0 +1,252 @@
+{
+  "document_title": "Beni 多地形跟拍轮式机器人｜九支模组视频与完整拆解",
+  "revision": 93,
+  "posts": [
+    {
+      "id": "01-transmission",
+      "zh": {
+        "title": "Beni 髋关节+膝关节传动 逆向拆解",
+        "intro": "打开大腿检修盖，看轮腿怎么屈伸",
+        "bullets": [
+          "- 髋关节｜电机通过同步带带动大腿摆动",
+          "- 膝关节｜行星齿轮减速，连杆带动小腿屈伸",
+          "- 弹簧｜随膝关节屈伸压缩、回弹"
+        ]
+      },
+      "en": {
+        "title": "Beni Hip and Knee Drivetrain Teardown",
+        "intro": "How the leg bends and straightens under the thigh cover",
+        "bullets": [
+          "- Hip | A motor and timing belt swing the thigh",
+          "- Knee | Planetary gears and a linkage move the lower leg",
+          "- Spring | Compresses and rebounds as the knee moves"
+        ]
+      }
+    },
+    {
+      "id": "02-flex",
+      "zh": {
+        "title": "Beni 膝关节线束+柔性排线拆解",
+        "intro": "轮腿内部走线示意",
+        "bullets": [
+          "- 大腿｜电源线和信号线沿连杆下方走线",
+          "- 膝轴｜柔性排线绕轴收放",
+          "- 小腿｜线束沿小腿内侧通往轮毂"
+        ]
+      },
+      "en": {
+        "title": "Beni Knee Wiring and Flex Circuit",
+        "intro": "Wiring layout inside the leg",
+        "bullets": [
+          "- Thigh | Power and signal wires run beneath the linkage",
+          "- Knee | The flex circuit winds and unwinds around the pivot",
+          "- Lower leg | The wiring runs down the inside of the leg to the hub"
+        ]
+      }
+    },
+    {
+      "id": "02-leg",
+      "zh": {
+        "title": "Beni 轮毂电机+快拆轮组 逆向拆解",
+        "intro": "拆下车轮，驱动盘留在小腿上",
+        "bullets": [
+          "- 驱动板｜控制轮毂电机转动",
+          "- 轮毂电机｜定子绕组、外转子、磁钢",
+          "- 快拆拨片｜向内捏合，解锁车轮",
+          "- 换轮｜标准轮、越野轮共用驱动盘"
+        ]
+      },
+      "en": {
+        "title": "Beni Hub Motor and Quick-Release Wheel Teardown",
+        "intro": "The drive plate stays on the leg when the wheel comes off",
+        "bullets": [
+          "- Drive board | Controls the hub motor",
+          "- Hub motor | Stator windings and magnets on the outer rotor",
+          "- Release tabs | Pinch both tabs to unlock the wheel",
+          "- Wheel options | Standard and off-road wheels fit the same drive plate"
+        ]
+      }
+    },
+    {
+      "id": "03-battery",
+      "zh": {
+        "title": "Beni 电池包+保护板+快拆卡扣 逆向拆解",
+        "intro": "电池装在机身背部、云台下方",
+        "bullets": [
+          "- 快拆卡扣｜两侧同时按压解锁",
+          "- 电池包｜I0982A，4 串锂离子电池",
+          "- 电池规格｜14.4 V，2210 mAh，31.83 Wh",
+          "- 保护板｜监测电量，保护电芯",
+          "- 电量指示｜四颗指示灯显示剩余电量"
+        ]
+      },
+      "en": {
+        "title": "Beni Battery Pack, Protection Board and Latches",
+        "intro": "The battery sits below the gimbal on the back of the body",
+        "bullets": [
+          "- Latches | Squeeze both sides to release the pack",
+          "- Battery pack | I0982A, 4S lithium-ion",
+          "- Pack ratings | 14.4 V, 2,210 mAh, 31.83 Wh",
+          "- Protection board | Monitors charge and protects the cells",
+          "- Charge indicator | Four LEDs show the remaining charge"
+        ]
+      }
+    },
+    {
+      "id": "04-body",
+      "zh": {
+        "title": "Beni 机身外壳+双目相机+配电板 逆向拆解",
+        "intro": "前壳装双目，背部装电池",
+        "bullets": [
+          "- 前置双目｜两颗 640 × 480 全局快门相机，用于测距",
+          "- 电池仓｜导轨定位，左右卡扣固定电池",
+          "- 配电板｜连接电池和两侧轮腿线束",
+          "- 机身底部｜双目排线穿过支架，连接前置相机"
+        ]
+      },
+      "en": {
+        "title": "Beni Body, Stereo Cameras and Power Board Teardown",
+        "intro": "Stereo cameras at the front, battery at the back",
+        "bullets": [
+          "- Front stereo pair | Two 640 × 480 global-shutter cameras measure distance",
+          "- Battery bay | Guide rails position the pack and side latches secure it",
+          "- Power distribution board | Connects the battery to both leg harnesses",
+          "- Underbody | The stereo camera cable passes through the frame to the front cameras"
+        ]
+      }
+    },
+    {
+      "id": "05-boards",
+      "zh": {
+        "title": "Beni 头部主摄板+影像板+主控板 逆向拆解",
+        "intro": "主摄采集、影像处理、目标跟踪",
+        "bullets": [
+          "- 主摄板｜1/1.3 英寸 CMOS，5000 万像素",
+          "- 影像板｜A350 影像处理器，支持 4K 60 帧/秒录像",
+          "- 主控板｜地平线旭日 X5，算力 10 TOPS",
+          "- 板间连接｜柔性排线连接上下两层板卡",
+          "- 存储｜机身 32 GB，microSD 最大 1 TB"
+        ]
+      },
+      "en": {
+        "title": "Beni Camera, Imaging and Main Board Teardown",
+        "intro": "Image capture, processing and subject tracking",
+        "bullets": [
+          "- Camera board | 50 MP, 1/1.3-inch CMOS sensor",
+          "- Imaging board | A350 image processor for 4K recording at 60 fps",
+          "- Main board | Horizon Sunrise X5, 10 TOPS",
+          "- Board connection | A flex cable links the stacked boards",
+          "- Storage | 32 GB onboard and up to 1 TB on microSD"
+        ]
+      }
+    },
+    {
+      "id": "06-head",
+      "zh": {
+        "title": "Beni 头部主摄+麦克风+云台 逆向拆解",
+        "intro": "两侧是眼灯，主摄在正中间",
+        "bullets": [
+          "- 主摄｜1/1.3 英寸 CMOS，5000 万像素，155° 视场，f/2.8",
+          "- 录像｜横屏最高 4K 60 帧/秒",
+          "- 三麦阵列｜空间收音，48 kHz、16 bit",
+          "- 扬声器｜1 W，播放手机端的对讲语音",
+          "- 云台｜水平转动范围 ±270°"
+        ]
+      },
+      "en": {
+        "title": "Beni Camera, Microphones and Gimbal Teardown",
+        "intro": "The main camera sits between the two eye lights",
+        "bullets": [
+          "- Main camera | 50 MP, 1/1.3-inch CMOS sensor, 155° field of view, f/2.8",
+          "- Video | Up to 4K at 60 fps in landscape",
+          "- Three-mic array | Spatial audio at 48 kHz, 16-bit",
+          "- Speaker | 1 W for live voice playback from the phone",
+          "- Gimbal | Horizontal rotation of ±270°"
+        ]
+      }
+    },
+    {
+      "id": "07-motion",
+      "zh": {
+        "title": "Beni 起跳+冲刺+越野",
+        "intro": "标准轮跑平地，越野轮过草地和泥沙路",
+        "bullets": [
+          "- 起身｜轮腿展开，双轮差速转向",
+          "- 起跳｜屈腿、蹬地、腾空收腿",
+          "- 冲刺｜平地加速、减速停车",
+          "- 换轮｜捏合双拨片，换上越野轮",
+          "- 越野｜穿过草地和泥沙路，加速跃上路沿",
+          "- 复位｜触墙倒地，轮腿撑起机身"
+        ]
+      },
+      "en": {
+        "title": "Beni in Motion | Jumps, Sprints and Off-Road Driving",
+        "intro": "Standard wheels on pavement, off-road wheels on grass and dirt",
+        "bullets": [
+          "- Getting upright | The legs extend and the wheels turn at different speeds to steer",
+          "- Jump | The legs bend, push off and tuck in midair",
+          "- Sprint | Acceleration and braking on level ground",
+          "- Wheel swap | Quick-release tabs for switching to off-road wheels",
+          "- Off-road driving | Grass, dirt and a running jump onto a curb",
+          "- Recovery | The legs lift Beni upright after a fall against a wall"
+        ]
+      }
+    },
+    {
+      "id": "08-assembly",
+      "zh": {
+        "title": "Beni 整机拆解+复装+剖视",
+        "intro": "从背部电池拆到头部云台",
+        "bullets": [
+          "- 背部｜快拆电池、电池仓、配电板",
+          "- 轮腿｜左右轮腿与机身分离",
+          "- 头部｜两侧眼灯、中央主摄、底部云台",
+          "- 整机｜爆炸图、逐件复装",
+          "- 剖面｜头部板卡、膝关节齿轮、轮毂电机"
+        ]
+      },
+      "en": {
+        "title": "Beni Teardown, Reassembly and Cutaway",
+        "intro": "From the battery pack to the camera gimbal",
+        "bullets": [
+          "- Rear compartment | Removable battery, battery bay and power distribution board",
+          "- Legs | Both leg assemblies detach from the body",
+          "- Head | Two eye lights, a central camera and the gimbal underneath",
+          "- Full assembly | Exploded view and step-by-step reassembly",
+          "- Cutaway | Stacked boards in the head, knee gears and hub motors"
+        ]
+      }
+    },
+    {
+      "id": "beni_video1_teardown",
+      "zh": {
+        "title": "Beni 多地形跟拍轮式机器人 整机逆向拆解",
+        "intro": "从锁定跑者到换轮越野",
+        "bullets": [
+          "- 主摄｜155° 广角，支持 4K 60 帧/秒录像",
+          "- 感知与收音｜前置双目测距，三麦阵列拾音",
+          "- 头部板卡｜A350 处理影像，X5 跟踪目标",
+          "- 存储｜机身 32 GB，microSD 最大 1 TB",
+          "- 供电｜背部电池、配电板、轮腿线束",
+          "- 传动｜髋部同步带、膝部连杆、轮毂电机",
+          "- 动作｜冲刺起跳、换轮越野、倒地复位",
+          "- 整机拆装｜零件平铺、逐件装回"
+        ]
+      },
+      "en": {
+        "title": "Beni All-Terrain Tracking Robot Teardown",
+        "intro": "From tracking a runner to driving off-road",
+        "bullets": [
+          "- Main camera | 155° field of view and 4K video at 60 fps",
+          "- Sensing and audio | Front stereo cameras for depth and three microphones for sound",
+          "- Head electronics | A350 for image processing and X5 for subject tracking",
+          "- Storage | 32 GB onboard and up to 1 TB on microSD",
+          "- Power | Rear battery, power distribution board and leg wiring",
+          "- Drivetrain | Hip timing belts, knee linkages and hub motors",
+          "- Movement | Sprints, jumps, off-road wheel swaps and recovery after a fall",
+          "- Full teardown | Parts laid out and reassembled"
+        ]
+      }
+    }
+  ]
+}

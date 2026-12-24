@@ -1,0 +1,14 @@
+numpy>=2.0,<3
+scipy>=1.13,<2
+shapely>=2,<3
+z3-solver>=4.13,<6
+manifold3d==4.0.0
+sexpdata==1.0.2
+scikit-rf==2.3.0
+opencv-python>=4.10,<6
+Pillow>=10,<14
+beautifulsoup4>=4.12,<5
+ezdxf==1.4.3
+reportlab==4.4.7
+fonttools==4.61.1
+PyMuPDF==2.2

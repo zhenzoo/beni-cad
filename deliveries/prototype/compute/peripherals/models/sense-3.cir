@@ -1,0 +1,8 @@
+Voltage monitor only
+Vs v 0 16.8
+R145 v monitor 148500.0
+R146 monitor 0 15150.0
+C419 monitor 0 1e-08 ic=0
+.save v(monitor)
+.tran 500n 2m 0 500n uic
+.end

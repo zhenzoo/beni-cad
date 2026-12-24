@@ -1,0 +1,208 @@
+{
+  "erc": {},
+  "drc": {},
+  "causes": [],
+  "version": "10.0.9",
+  "inputs": {
+    "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+    "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+    "BeniPrototype.kicad_sym": "a1ea3128b01f8cd0a73d165d8df3317f495a224999c14b6202faf11ac84fe3f8",
+    "SenseC.kicad_sch": "d73d46deee0bd178ee9f10e5d3c5a59be767f11541f38a81b4be7d690e2e78ba",
+    "SenseC.kicad_pcb": "fcad06072ee7267a07f326c08422567dbce49e545af33838702c9e569f9a163c",
+    "SenseC.kicad_pro": "d53e0866607181afbc1d18aa7fe9e732f3d175626d4996cf6acaa6792f0c22f9",
+    "BeniPrototype.pretty/C_0805.kicad_mod": "fd1c9efcdc5cf670d7e073f6ff8e25f820a09c7c799de38e0635508d500420b7",
+    "BeniPrototype.pretty/R_0805.kicad_mod": "90a656523bf50abaac95876efc31d6e782fa74230581b44b8325c524af123cd0",
+    "BeniPrototype.pretty/R_0805_R.kicad_mod": "5090869e7de28715b4d84e4a81fd92d4015af3438103dc454d3a678fafb344da",
+    "BeniPrototype.pretty/R_1206.kicad_mod": "c353a252dcdf48dbe079fca065bb8b8b72ba175cd344218bb525883ca07d2f8b",
+    "BeniPrototype.pretty/SOD523_DYA.kicad_mod": "48547be29d5f2770262eeed032088712122a00431644f847d5390b1880ac07c6",
+    "BeniPrototype.pretty/SOD523_DYA_R.kicad_mod": "dfd6918bd1271d4804a2add06716dda95bc5a96756d8a0c599c99e42cf41efee",
+    "BeniPrototype.pretty/TP_100.kicad_mod": "e2a7f095caca21ec40476bc7ed91cbfc92ea824224d85cfa2bf06af963a6cbd8",
+    "BeniPrototype.pretty/USB4105.kicad_mod": "7501e1a23b9df4f9d5df2df4235c4be9a0cb78d3f465ba5b9ae1bc02297462c1",
+    "models/C_0805.step": "c96a10a908be19974f045fc96bdffa9ffd284e41e783b4da00ca5e529d9f1784",
+    "models/GCT.step": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+    "models/R_0805.step": "607b9c2bb05813ce86aacb0a6bed3586611c3f76885ced56cf5c8ef5dd57af62",
+    "models/R_1206.step": "97ddf7432b9f83f475c35ed64a066233803225640b4571782a1deae596c71421",
+    "models/SOD523_DYA.step": "e2c29a5a5ffd6abf900114d8652930e11f5cb2f22c5cf7ad9d43f20e7a221c94"
+  },
+  "board": "cec42951686082faefd59958e97b7035e473e4af05f48eb0083ba925f13aba42",
+  "exports": {
+    "operations": {
+      "gerber": [
+        "pcb",
+        "export",
+        "gerbers",
+        "-o",
+        "output/gbr/",
+        "--no-protel-ext",
+        "--use-drill-file-origin",
+        "--layers",
+        "F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+        "SenseC.kicad_pcb"
+      ],
+      "drill": [
+        "pcb",
+        "export",
+        "drill",
+        "-o",
+        "output/gbr/",
+        "--excellon-units",
+        "mm",
+        "--drill-origin",
+        "plot",
+        "--excellon-separate-th",
+        "SenseC.kicad_pcb"
+      ],
+      "testpoints": [
+        "pcb",
+        "export",
+        "ipcd356",
+        "-o",
+        "output/SenseC.d356",
+        "SenseC.kicad_pcb"
+      ],
+      "step": [
+        "pcb",
+        "export",
+        "step",
+        "--cut-vias-in-body",
+        "--board-only",
+        "--drill-origin",
+        "-o",
+        "output/SenseC.step",
+        "SenseC.kicad_pcb"
+      ],
+      "assembly": [
+        "pcb",
+        "export",
+        "step",
+        "--cut-vias-in-body",
+        "--drill-origin",
+        "-o",
+        "output/SenseC-installed.step",
+        "SenseC.kicad_pcb"
+      ],
+      "pdf": [
+        "pcb",
+        "export",
+        "pdf",
+        "--mode-multipage",
+        "--layers",
+        "F.Cu,B.Cu,F.Silkscreen",
+        "--common-layers",
+        "Edge.Cuts",
+        "--scale",
+        "4",
+        "-o",
+        "output/copper.pdf",
+        "SenseC.kicad_pcb"
+      ],
+      "pos": [
+        "pcb",
+        "export",
+        "pos",
+        "--format",
+        "csv",
+        "--units",
+        "mm",
+        "--use-drill-file-origin",
+        "-o",
+        "output/parts.csv",
+        "SenseC.kicad_pcb"
+      ],
+      "bom": [
+        "sch",
+        "export",
+        "bom",
+        "-o",
+        "output/materials.csv",
+        "SenseC.kicad_sch"
+      ],
+      "stack": [
+        "pcb",
+        "export",
+        "ipc2581",
+        "--units",
+        "mm",
+        "-o",
+        "output/stack.ipc2581",
+        "SenseC.kicad_pcb"
+      ],
+      "render": [
+        "pcb",
+        "render",
+        "--width",
+        "2048",
+        "--height",
+        "1536",
+        "--side",
+        "top",
+        "--quality",
+        "high",
+        "-o",
+        "output/top.png",
+        "SenseC.kicad_pcb"
+      ]
+    },
+    "sheet": {
+      "pages": [
+        {
+          "paths": 1006,
+          "mm": [
+            297.0,
+            210.01
+          ]
+        }
+      ],
+      "components": [
+        "C1",
+        "D1",
+        "D2",
+        "D3",
+        "J1",
+        "R1",
+        "R2",
+        "R3",
+        "TP1",
+        "TP2",
+        "TP3",
+        "TP4"
+      ],
+      "sha256": "756ec129a4ae3e5401e5d49c3df3fb3a376ff24002b6b04fe35953d095fed735"
+    },
+    "pdf_attempts": [
+      0
+    ]
+  },
+  "runtime_failures": [
+    {
+      "attempt": 1,
+      "crashes": [
+        [
+          "netlist.log.json",
+          3221226505
+        ]
+      ],
+      "sources": {
+        "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+        "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+        "BeniPrototype.kicad_sym": "a1ea3128b01f8cd0a73d165d8df3317f495a224999c14b6202faf11ac84fe3f8",
+        "SenseC.kicad_sch": "d73d46deee0bd178ee9f10e5d3c5a59be767f11541f38a81b4be7d690e2e78ba",
+        "SenseC.kicad_pcb": "fcad06072ee7267a07f326c08422567dbce49e545af33838702c9e569f9a163c",
+        "SenseC.kicad_pro": "d53e0866607181afbc1d18aa7fe9e732f3d175626d4996cf6acaa6792f0c22f9",
+        "BeniPrototype.pretty/C_0805.kicad_mod": "fd1c9efcdc5cf670d7e073f6ff8e25f820a09c7c799de38e0635508d500420b7",
+        "BeniPrototype.pretty/R_0805.kicad_mod": "90a656523bf50abaac95876efc31d6e782fa74230581b44b8325c524af123cd0",
+        "BeniPrototype.pretty/R_0805_R.kicad_mod": "5090869e7de28715b4d84e4a81fd92d4015af3438103dc454d3a678fafb344da",
+        "BeniPrototype.pretty/R_1206.kicad_mod": "c353a252dcdf48dbe079fca065bb8b8b72ba175cd344218bb525883ca07d2f8b",
+        "BeniPrototype.pretty/SOD523_DYA.kicad_mod": "48547be29d5f2770262eeed032088712122a00431644f847d5390b1880ac07c6",
+        "BeniPrototype.pretty/SOD523_DYA_R.kicad_mod": "dfd6918bd1271d4804a2add06716dda95bc5a96756d8a0c599c99e42cf41efee",
+        "BeniPrototype.pretty/TP_100.kicad_mod": "e2a7f095caca21ec40476bc7ed91cbfc92ea824224d85cfa2bf06af963a6cbd8",
+        "BeniPrototype.pretty/USB4105.kicad_mod": "7501e1a23b9df4f9d5df2df4235c4be9a0cb78d3f465ba5b9ae1bc02297462c1",
+        "models/C_0805.step": "c96a10a908be19974f045fc96bdffa9ffd284e41e783b4da00ca5e529d9f1784",
+        "models/GCT.step": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+        "models/R_0805.step": "607b9c2bb05813ce86aacb0a6bed3586611c3f76885ced56cf5c8ef5dd57af62",
+        "models/R_1206.step": "97ddf7432b9f83f475c35ed64a066233803225640b4571782a1deae596c71421",
+        "models/SOD523_DYA.step": "e2c29a5a5ffd6abf900114d8652930e11f5cb2f22c5cf7ad9d43f20e7a221c94"
+      }
+    }
+  ]
+}

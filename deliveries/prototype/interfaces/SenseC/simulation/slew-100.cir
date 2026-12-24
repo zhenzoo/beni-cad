@@ -1,0 +1,10 @@
+SenseC bench
+C1 vbus 0 2.2e-06
+R1 cc1 0 5100
+R2 cc2 0 5100
+R3 vbus 0 1000
+VIN src 0 PWL(0 0 0.0001 5 0.000113746563359 5)
+Rbench src vbus 0.25
+.options reltol=1e-7 vntol=1e-9
+.tran 6.87328167958e-08 0.000113746563359 0 6.87328167958e-08
+.end

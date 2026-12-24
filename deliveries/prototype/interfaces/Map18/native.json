@@ -1,0 +1,157 @@
+{
+  "erc": {},
+  "drc": {},
+  "causes": [],
+  "version": "10.0.9",
+  "inputs": {
+    "sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+    "fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+    "BeniPrototype.kicad_sym": "39370284d36c41061e39bc1e06c7ffa87c6f2ea6e2e502662db39b1a26bfc81f",
+    "Map18.kicad_sch": "6bffc751d754d8b7f2ac70e380174bf3dceb719ccaedf87c7f3f701efd6467fe",
+    "Map18.kicad_pcb": "5333ca84aeb2bdd3f0722dba21621dde4cd4ca61e4c4e81109c2a80b62717433",
+    "Map18.kicad_pro": "d6c14819d0fbb2101ec4f48475bccb67142b792794dffa322502f479076d1ea3",
+    "BeniPrototype.pretty/FH12_18.kicad_mod": "b5ca4035e4dd940b8570e75b17baa1e89a289c831630231be626511a26ce21ce",
+    "BeniPrototype.pretty/Probe_18.kicad_mod": "470e5f012b3cecf9e92ac84d135e5cf01ce8f24656978b2b80ea4289409096a8",
+    "models/FH12.step": "af0ce669553186be445c08bf0cb8e2165a5b7e80fe699ca37d8d7542f50462df"
+  },
+  "board": "289f6ce7a5241094db6d936f3f166cf2f5ed15d01b98d567d83ceda9eb564f8c",
+  "exports": {
+    "operations": {
+      "gerber": [
+        "pcb",
+        "export",
+        "gerbers",
+        "-o",
+        "output/gbr/",
+        "--no-protel-ext",
+        "--use-drill-file-origin",
+        "--layers",
+        "F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+        "Map18.kicad_pcb"
+      ],
+      "drill": [
+        "pcb",
+        "export",
+        "drill",
+        "-o",
+        "output/gbr/",
+        "--excellon-units",
+        "mm",
+        "--drill-origin",
+        "plot",
+        "--excellon-separate-th",
+        "Map18.kicad_pcb"
+      ],
+      "testpoints": [
+        "pcb",
+        "export",
+        "ipcd356",
+        "-o",
+        "output/Map18.d356",
+        "Map18.kicad_pcb"
+      ],
+      "step": [
+        "pcb",
+        "export",
+        "step",
+        "--cut-vias-in-body",
+        "--board-only",
+        "--drill-origin",
+        "-o",
+        "output/Map18.step",
+        "Map18.kicad_pcb"
+      ],
+      "assembly": [
+        "pcb",
+        "export",
+        "step",
+        "--cut-vias-in-body",
+        "--drill-origin",
+        "-o",
+        "output/Map18-installed.step",
+        "Map18.kicad_pcb"
+      ],
+      "pdf": [
+        "pcb",
+        "export",
+        "pdf",
+        "--mode-multipage",
+        "--layers",
+        "F.Cu,B.Cu,F.Silkscreen",
+        "--common-layers",
+        "Edge.Cuts",
+        "--scale",
+        "4",
+        "-o",
+        "output/copper.pdf",
+        "Map18.kicad_pcb"
+      ],
+      "pos": [
+        "pcb",
+        "export",
+        "pos",
+        "--format",
+        "csv",
+        "--units",
+        "mm",
+        "--use-drill-file-origin",
+        "-o",
+        "output/parts.csv",
+        "Map18.kicad_pcb"
+      ],
+      "bom": [
+        "sch",
+        "export",
+        "bom",
+        "-o",
+        "output/materials.csv",
+        "Map18.kicad_sch"
+      ],
+      "stack": [
+        "pcb",
+        "export",
+        "ipc2581",
+        "--units",
+        "mm",
+        "-o",
+        "output/stack.ipc2581",
+        "Map18.kicad_pcb"
+      ],
+      "render": [
+        "pcb",
+        "render",
+        "--width",
+        "2048",
+        "--height",
+        "1536",
+        "--side",
+        "top",
+        "--quality",
+        "high",
+        "-o",
+        "output/top.png",
+        "Map18.kicad_pcb"
+      ]
+    },
+    "sheet": {
+      "pages": [
+        {
+          "paths": 1303,
+          "mm": [
+            297.0,
+            210.01
+          ]
+        }
+      ],
+      "components": [
+        "J1",
+        "TP1"
+      ],
+      "sha256": "6d6be33666332f899f5b73317fcf196685e7098f2f8a04461f03f729546f434e"
+    },
+    "pdf_attempts": [
+      0
+    ]
+  },
+  "runtime_failures": []
+}

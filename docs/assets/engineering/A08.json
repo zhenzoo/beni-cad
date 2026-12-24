@@ -1,0 +1,458 @@
+{
+  "code": "A08",
+  "name": "A08-light-and-sound.mp4",
+  "bytes": 230745595,
+  "sha256": "87f3180ec13fe59f200f71c95df53095664b4b788bd87ca42b3c4d6d3e5b2c7d",
+  "input": "aae3ec05145a8644662e8834b7876fee5ba8d4d6f630883fa69cb0b7c95c616b",
+  "seconds": 392.5,
+  "fps": 24,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "intro": 132,
+  "outro": 9276,
+  "motion": {
+    "stages": {
+      "cover": 132,
+      "locate": 240,
+      "baseline": 312,
+      "pupil": 336,
+      "mount": 288,
+      "align": 336,
+      "phase": 360,
+      "load": 312,
+      "drive": 408,
+      "glass": 288,
+      "merit": 312,
+      "early": 312,
+      "move": 312,
+      "rim": 288,
+      "case": 312,
+      "tool": 336,
+      "balance": 288,
+      "again": 312,
+      "slack": 312,
+      "spot": 288,
+      "listen": 312,
+      "duct": 336,
+      "resonance": 312,
+      "crop": 312,
+      "screen": 336,
+      "band": 336,
+      "slots": 312,
+      "exit": 288,
+      "power": 336,
+      "finish": 312,
+      "closing": 144
+    },
+    "camera": {
+      "az": [
+        1.053705,
+        0.031431
+      ],
+      "el": [
+        0.985729,
+        0.030107
+      ],
+      "log_span": [
+        0.0403314,
+        0.0010836
+      ],
+      "cx": [
+        0.000527,
+        0.000018
+      ],
+      "cy": [
+        0.000156,
+        0.000006
+      ]
+    }
+  },
+  "negative": {
+    "overlap": 0,
+    "crop": 0,
+    "brand": 0,
+    "duration": -1,
+    "camera": 145,
+    "picture": 0,
+    "mark-pixels": 0,
+    "dark": 0,
+    "cut": 3,
+    "abrupt": 3
+  },
+  "picture": {
+    "decoded": 9420,
+    "max_color_error": 2.5134,
+    "logo_min": 134,
+    "scene_peak_min": 94,
+    "change_p50_p95_p99_peak": [
+      0.672,
+      3.7697,
+      4.9302,
+      6.3399
+    ],
+    "busiest_frame": 2565,
+    "isolated_max": 1.8304,
+    "isolated_frame": 2748
+  },
+  "sound": {
+    "rate": 48000,
+    "padding_samples": 0,
+    "rms_db": -25.15,
+    "peak_db": -8.62
+  },
+  "content": {
+    "upper": {
+      "cases": [
+        {
+          "name": "lens03",
+          "admit": 13650,
+          "upper": 0,
+          "internal": 10,
+          "blockers": {
+            "Head_Cowl_Dorsal": 79
+          },
+          "pass_internal": 2028,
+          "min_gap": -1.127991342044487,
+          "reversed_max_mm": 6.5331525070271446e-12,
+          "replay_mm": 0,
+          "corner_rms_um": 65.24179781670081
+        },
+        {
+          "name": "lens04",
+          "admit": 13812,
+          "upper": 72,
+          "internal": 0,
+          "blockers": {
+            "Head_Prime_Lip": 9,
+            "Head_Prime_Ferrule": 8
+          },
+          "pass_internal": 2047,
+          "min_gap": 0.013366402326155269,
+          "reversed_max_mm": 4.25578727302438e-12,
+          "replay_mm": 0,
+          "corner_rms_um": 2.1749870739254216
+        },
+        {
+          "name": "lens05",
+          "admit": 13884,
+          "upper": 89,
+          "internal": 0,
+          "blockers": {},
+          "pass_internal": 2047,
+          "min_gap": 0.01336640232612285,
+          "reversed_max_mm": 4.3016174679021584e-12,
+          "replay_mm": 0,
+          "corner_rms_um": 2.174987073902847
+        },
+        {
+          "name": "assembly01",
+          "admit": 13672,
+          "upper": 0,
+          "internal": 0,
+          "blockers": {
+            "Head_Cowl_Dorsal": 89
+          },
+          "pass_internal": 2047,
+          "min_gap": 0.01336640232612285,
+          "reversed_max_mm": 4.3016174679021584e-12,
+          "replay_mm": 0,
+          "corner_rms_um": 2.174987073902847
+        },
+        {
+          "name": "assembly02",
+          "admit": 13884,
+          "upper": 89,
+          "internal": 0,
+          "blockers": {},
+          "pass_internal": 2047,
+          "min_gap": 0.01336640232612285,
+          "reversed_max_mm": 4.3016174679021584e-12,
+          "replay_mm": 0,
+          "corner_rms_um": 2.174987073902847
+        }
+      ],
+      "displaced": 741,
+      "reference": [
+        "5b0d832c4c9e520655511aefa7b281cd4a54552cf00f974dbd92a974e8627080",
+        "00c13fe45fad742d3583d91d39d8f1e1a67254daf006b80f2043758a5035e3be",
+        "fe051b59f24b92a19f7062c6231843ba6347b4d3f81c2af18f34969a786b9432",
+        "fe051b59f24b92a19f7062c6231843ba6347b4d3f81c2af18f34969a786b9432",
+        "fe051b59f24b92a19f7062c6231843ba6347b4d3f81c2af18f34969a786b9432"
+      ],
+      "archive": "ad489d9b37eec66fafedcfb48e699363fe0ea592fa98a51f3e0c685c64d55b29"
+    },
+    "aperture": {
+      "lens03_Head_Prime_Ferrule": 3.990997314453125,
+      "lens03_Head_Prime_Lip": 4.50799628837032,
+      "lens04_Head_Prime_Ferrule": 4.070758909440322,
+      "lens04_Head_Prime_Lip": 4.6058233473844,
+      "lens05_Head_Prime_Ferrule": 4.348166348352122,
+      "lens05_Head_Prime_Lip": 4.610867321848183
+    },
+    "clearance": [
+      [
+        0,
+        0.16167892281509566,
+        0
+      ],
+      [
+        0.015,
+        0.0940182952601667,
+        0
+      ],
+      [
+        0.025,
+        0.04891121022354561,
+        0
+      ],
+      [
+        0.04,
+        -0.018749417331383356,
+        1
+      ],
+      [
+        0.08,
+        -0.1991777574778606,
+        8
+      ],
+      [
+        0.12,
+        -0.3796060976243396,
+        15
+      ]
+    ],
+    "cut": {
+      "version": [
+        "1",
+        "1",
+        "4"
+      ],
+      "source": "ad489d9b37eec66fafedcfb48e699363fe0ea592fa98a51f3e0c685c64d55b29",
+      "features": [
+        "Part::Feature",
+        "Part::Cone",
+        "Part::Cut"
+      ],
+      "clearance": [
+        0.4810159345526616,
+        0.4810159345526608
+      ],
+      "volumes": [
+        23056.458638726708,
+        23015.14952913006,
+        41.233857109685154
+      ],
+      "radius": 8.455,
+      "outside": 57.52000010000095,
+      "direct_residual": -0.07525248696401832,
+      "variant_mm3": 23016.107111635138,
+      "restored_mm3": 23015.14952913007
+    },
+    "integration": {
+      "kernel": "8.0.1.1.0",
+      "native": "b625b848df9114dbc3db44690137b8dc18a95f3a24c09b9cf78127e7dc053612",
+      "frozen": "01366c9e7fb6bad17bacf885be8b284da69aa252064ec7c3141f543445c6e0b5",
+      "history": [
+        {
+          "eps": 0.0001,
+          "volumes": [
+            23051.413783529766,
+            23010.1791253396,
+            41.234565114904306,
+            23010.179066085762
+          ],
+          "closure": 0.0000930752613399477
+        },
+        {
+          "eps": 0.000001,
+          "volumes": [
+            23051.41689389471,
+            23010.182415452433,
+            41.23456495928523,
+            23010.182357709975
+          ],
+          "closure": -0.00008651700674278118
+        },
+        {
+          "eps": 1e-8,
+          "volumes": [
+            23051.416883583795,
+            23010.182404559706,
+            41.234564959434664,
+            23010.182346811118
+          ],
+          "closure": -0.00008593534514034218
+        },
+        {
+          "eps": 1e-10,
+          "volumes": [
+            23051.416883606536,
+            23010.18240458361,
+            41.234564959434564,
+            23010.18234683508
+          ],
+          "closure": -0.00008593650919408446
+        }
+      ],
+      "conservative": 0.00008593650919408446,
+      "missing_tenth": 4.123370559434264
+    },
+    "stereo": {
+      "baseline": 60.06999969482422,
+      "cones": [
+        {
+          "equidistant_mm": 1.54,
+          "pupil_x_mm": 69.87,
+          "semiangle_deg": 55.7182776031179,
+          "footprint_mm": 3.755198522175982,
+          "border_mm": 1.8037224022810348,
+          "vignette": false
+        },
+        {
+          "equidistant_mm": 1.54,
+          "pupil_x_mm": 68.17,
+          "semiangle_deg": 55.7182776031179,
+          "footprint_mm": 6.249013848393959,
+          "border_mm": -0.6900929239369429,
+          "vignette": true
+        },
+        {
+          "equidistant_mm": 1.54,
+          "pupil_x_mm": 69.87,
+          "semiangle_deg": 55.7182776031179,
+          "footprint_mm": 3.755198522175982,
+          "border_mm": 1.8037224022810348,
+          "vignette": false
+        },
+        {
+          "equidistant_mm": 1.54,
+          "pupil_x_mm": 68.17,
+          "semiangle_deg": 55.7182776031179,
+          "footprint_mm": 6.249013848393959,
+          "border_mm": -0.6900929239369429,
+          "vignette": true
+        }
+      ],
+      "limits": [
+        "unsat",
+        "sat"
+      ],
+      "budget": 124.83072000000001
+    },
+    "motion": {
+      "angles": [
+        [
+          15,
+          29.184466108786054
+        ],
+        [
+          10.714285714285714,
+          109.1505526321393
+        ]
+      ],
+      "trajectory": {
+        "field_T": 0.19,
+        "drag": 0.0032825940769645916,
+        "V": 3.029176725735164,
+        "A": 0.9629999961736273,
+        "rms_A": 0.859751088609961,
+        "duration": 24.05551487262798,
+        "peak_rads": 2.797444539694913,
+        "peak_rads2": 1.3636057694968162,
+        "copper_J": 40.19550045721684
+      },
+      "inertia": 0.00029970963042626794,
+      "limit": 0.963,
+      "before": 1.36460711758495,
+      "torque": 0.0038331047485508788,
+      "reverse": -168.06664199358153,
+      "cases": 6,
+      "gate": "unsat",
+      "negative": "sat"
+    },
+    "acoustics": {
+      "ports": [
+        {
+          "board": "Mic1",
+          "top": [
+            21.44,
+            27.75,
+            99.44758520005912
+          ],
+          "screen": 93.5510025024414,
+          "depth_mm": 7.876586054551311
+        },
+        {
+          "board": "Mic1",
+          "top": [
+            21.44,
+            27.75,
+            99.02777316059014
+          ],
+          "screen": 96.9729995727539,
+          "depth_mm": 7.456774015082331
+        },
+        {
+          "board": "Mic2",
+          "top": [
+            21.44,
+            -27.75,
+            99.02777313260044
+          ],
+          "screen": 96.9729995727539,
+          "depth_mm": 7.456773987092632
+        },
+        {
+          "board": "Mic3",
+          "top": [
+            -31.87,
+            0,
+            97.66999816894531
+          ],
+          "screen": 95.24600219726562,
+          "depth_mm": 6.0989990234375
+        }
+      ],
+      "fit": {
+        "error": 1.7763568394002505e-14,
+        "perturbed": 5.078822843175288
+      },
+      "pdm": {
+        "slots": [
+          0,
+          1,
+          2
+        ],
+        "collision": [
+          0,
+          0,
+          2
+        ],
+        "logic": {
+          "slot": "unsat",
+          "missed_clock": "sat",
+          "muted": "unsat",
+          "can_record": "sat"
+        }
+      },
+      "uncapped": 1.3276003140625003,
+      "limit": 2.45,
+      "rated": 1,
+      "peak": 0.9950081640625003,
+      "nominal": 0.7281429016657559,
+      "samples": 210,
+      "max_abs_db": [
+        0.09539594802991733,
+        0.09539593633302612,
+        0.9227887897021291
+      ]
+    }
+  },
+  "checks": {
+    "review.py": "5b8a971d4f484eb469ab53dc74278f9615c664b991dad4d86774a4557345b3e6",
+    "encode.py": "929a3c494bca75a428fdfd05e142c99cab9182b358abd2342195b409753844cc",
+    "score.py": "9036a17c4514894cd776b265c5fa7d86a94dc7df40967eccb140c4bc0d55992c"
+  }
+}

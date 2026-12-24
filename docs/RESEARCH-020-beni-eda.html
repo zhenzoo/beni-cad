@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beni 头部三板、接口试板与 X5 启动验证 · 电路工具实测 · RESEARCH-020</title>
+<script type="application/json" id="document-metadata">
+{
+  "doc_type": "RESEARCH",
+  "doc_id": "RESEARCH-020",
+  "title": "Beni 头部三板、主摄排线、机身接口与 X5 独立载板验证",
+  "status": "active",
+  "url": "",
+  "purpose": "从首轮主摄试件到电池仓接口，比较电路设计、反例识别和机械读回。",
+  "owns": [
+    "头部主控、影像和主摄板的重建证据与原生图板复验",
+    "JF27 试板取样、工具试验和选型依据",
+    "18 路测绘、USB-C 识别试板和仿真结果",
+    "X5 载板的引脚、布局、供电、启动与试验边界"
+  ],
+  "does_not_own": [
+    "原厂网表、实物认证、采购和制造放行"
+  ],
+  "read_when": [
+    "选择电路设计工具、核针序或把板卡装回机械模型时"
+  ],
+  "last_reviewed": "2026-12-16"
+}
+</script>
+<link rel="stylesheet" href="assets/engineering/guide.css">
+<link rel="stylesheet" href="assets/engineering/jf27/view.css">
+<script src="assets/engineering/jf27/data.js" defer></script>
+<script src="assets/engineering/jf27/curve.js" defer></script>
+<script src="assets/engineering/jf27/view.js" defer></script>
+<link rel="stylesheet" href="assets/engineering/interfaces/view.css">
+<script src="assets/engineering/interfaces/data.js" defer></script>
+<script src="assets/engineering/interfaces/view.js" defer></script>
+<link rel="stylesheet" href="assets/engineering/compute/view.css">
+<script src="assets/engineering/compute/data.js" defer></script>
+<script src="assets/engineering/compute/view.js" defer></script>
+<link rel="stylesheet" href="assets/engineering/compute/peripherals.css">
+<script src="assets/engineering/compute/links.js" defer></script>
+<script src="assets/engineering/compute/landmarks.js" defer></script>
+<script src="assets/engineering/compute/peripherals.js" defer></script>
+<link rel="stylesheet" href="assets/engineering/compute/head.css">
+<link rel="stylesheet" href="assets/engineering/compute/head-signal.css">
+<link rel="stylesheet" href="assets/engineering/compute/head-fit.css">
+<script src="assets/engineering/compute/head-data.js" defer></script>
+<script src="assets/engineering/compute/head.js" defer></script>
+<script src="assets/engineering/compute/head-signal-data.js" defer></script>
+<script src="assets/engineering/compute/head-signal.js" defer></script>
+<script src="assets/engineering/compute/head-fit-data.js" defer></script>
+<script src="assets/engineering/compute/head-fit.js" defer></script>
+</head>
+<body id="top">
+<nav aria-label="研究入口">
+<a class="brand" href="../web/index.html"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><span>Beni</span></a>
+<div><a href="ARCH-010-beni-engineering-map.html#hardware">能力地图</a><a href="#reel13">A13 电路短片</a><a href="#head-boards">头部三板</a><a href="#head-signal">走线与仿真</a><a href="#head-fit">固定与排线</a><a href="#pairing">排线方向</a><a href="#test">工具比较</a><a href="#authoring">程序改板</a><a href="#body">板厚差异</a><a href="#solver">电路求解</a><a href="#interfaces">电池仓试板</a><a href="#attachment">正反插</a><a href="#x5">X5 载板</a><a href="#x5-power">逐针分流</a><a href="#x5-checks">启动条件</a><a href="#peripherals">外设逐点</a><a href="#board-stock">装配数量</a><a href="#lighting">灯板与三麦</a><a href="#actuator-bus">轮腿通信</a><a href="SOP-010-beni-engineering-replay.html#eda">复跑试板</a></div>
+</nav>
+<main>
+<header id="probe">
+<article>
+<div>
+<div class="eyebrow">RESEARCH 020　/　JF27</div>
+<h1>两脚接反了，<br>为什么还能通过？</h1>
+<p class="lead">把原理图和封装一起改错，两者仍然吻合。要发现这次错误，得回到修改前的针序。</p>
+<p>首选 <strong>KiCad</strong> 设计，用 <strong>LibrePCB</strong> 复核。图中铜线取自两套软件的实际输出。</p>
+</div>
+<div class="switch" role="group" aria-label="试板情景">
+<button type="button" data-scenario="reference">正常针序</button>
+<button type="button" data-scenario="swap" aria-pressed="true">互换两脚</button>
+<button type="button" data-scenario="resize">加宽 1 mm</button>
+</div>
+<div class="controls">
+<label for="contact" id="path-label">J1 第 13 针</label><output id="pair" for="contact"></output>
+<input id="contact" type="range" min="1" max="27" step="1" value="13">
+</div>
+<div id="verdict" aria-live="polite">
+<p id="focus-note"></p>
+<p class="fine" id="conclusion"></p>
+</div>
+</article>
+<figure>
+<svg id="tracks" viewBox="0 0 650 534" role="img" aria-label="主摄排线试板顶层铜图与两端编号"></svg>
+<figcaption>拖动滑杆或点一条铜线。橙色标出错配，青色标出选中的正确连接。</figcaption>
+</figure>
+</header>
+<section id="reel13">
+<div class="eyebrow">A13　/　FROM CAD TO PCB　·　02:16.5</div>
+<h2>从拆开一块板，到查出一根错线</h2>
+<div class="feature-program">
+<figure>
+<video id="circuitFilm" controls playsinline preload="metadata" aria-label="Beni 从模型到电路，旧版拆解、画板、故障注入与电流仿真" src="../deliveries/modules/A13-from-model-to-circuit.mp4"></video>
+<figcaption id="circuitContext">旧版能检查双板堆叠。新证据先改了排线座的判断，再把接线假设放到独立试板上验证。</figcaption>
+<div class="film-links"><a href="../deliveries/modules/A13-from-model-to-circuit.mp4">打开 A13 原片</a><a href="assets/engineering/A13.json">验证记录</a><a href="SOP-010-beni-engineering-replay.html#circuitReplay">复验与重拍</a><a href="#probe">动手试错脚 ↑</a></div>
+</figure>
+<div class="film-chapters" role="group" aria-label="A13 选段">
+<button type="button" data-seek="0" aria-pressed="true" aria-controls="circuitFilm"><time datetime="PT0S">00:00</time><span>上轮的头部双板</span><b>拆解</b></button>
+<button type="button" data-seek="15" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT15S">00:15</time><span>排线端有几排</span><b>实拍</b></button>
+<button type="button" data-seek="25" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT25S">00:25</time><span>从原理图到焊盘</span><b>KiCad</b></button>
+<button type="button" data-seek="33" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT33S">00:33</time><span>删掉再补回一条线</span><b>T14</b></button>
+<button type="button" data-seek="41" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT41S">00:41</time><span>两份图一起画错</span><b>错脚</b></button>
+<button type="button" data-seek="50" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT50S">00:50</time><span>主控到左灯板</span><b>数据线</b></button>
+<button type="button" data-seek="57" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT57S">00:57</time><span>换上拉电阻</span><b>时序</b></button>
+<button type="button" data-seek="67" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT67S">01:07</time><span>取出电池看小板</span><b>拆机</b></button>
+<button type="button" data-seek="79" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT79S">01:19</time><span>每芯引到独立测点</span><b>Map18</b></button>
+<button type="button" data-seek="89" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT89S">01:29</time><span>改变电源上升时间</span><b>SenseC</b></button>
+<button type="button" data-seek="99" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT99S">01:39</time><span>供电脚如何分流</span><b>X5Bench</b></button>
+<button type="button" data-seek="115" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT115S">01:55</time><span>检查回流脚</span><b>超限</b></button>
+<button type="button" data-seek="122" aria-pressed="false" aria-controls="circuitFilm"><time datetime="PT122S">02:02</time><span>放回装配里核方向</span><b>交接</b></button>
+</div>
+</div>
+</section>
+<section id="pairing">
+<div class="eyebrow">01　/　FROM THE MODEL</div>
+<h2>把 A07 里的排线展开</h2>
+<div class="pair">
+<figure>
+<video id="a07" controls playsinline preload="metadata" src="../deliveries/modules/A07-board-stack.mp4#t=100.4"></video>
+<figcaption id="clip-status">A07 原片　<button type="button" class="listen" data-scene="94">01:34 数触点</button>　<button type="button" class="listen" data-scene="104">01:44 核对折回方向</button></figcaption>
+</figure>
+<article>
+<h3>27 针之间有 26 个间隔</h3>
+<p>从重建的<a href="../cad/mfg_parts/head/Sensor.json">感光板</a>和<a href="../cad/mfg_parts/head/ISP.json">影像板</a>读取 JF 接口。两排触点中心距都是 <strong>0.40 mm</strong>，首尾跨距是 <strong>10.40 mm</strong>。排线折回后，感光板第 26 针对着影像板第 2 针。</p>
+<p>试板只继承针位、反序关系和 0.219 × 0.970 mm 焊盘。将每一对端点单独命名为 T01 至 T27，让原来共地的脚也能逐路检查。</p>
+<p class="fine">JF27 是上一轮的试验几何。<a href="RESEARCH-030-beni-evidence.html#socket">实拍接口特写</a>可见两排，每排 20 个触点。实际针序和间距待测。此处的 27 路只用于检验工具。</p>
+</article>
+</div>
+</section>
+<section id="test">
+<div class="eyebrow">02　/　THREE RUNS</div>
+<h2>两边都能找到断线，差别在怎样追到原因</h2>
+<p>用同一份输入独立生成两种可编辑工程。每轮各跑六种情形。电气规则检查（ERC）找原理图漏接，布线规则检查（DRC）找断线与间距不足。最后用独立的针脚对照表查两边一起犯的错。</p>
+<table class="jf-table">
+<thead><tr><th>检查对象</th><th id="kicad-name">KiCad</th><th id="librepcb-name">LibrePCB</th></tr></thead>
+<tbody>
+<tr><td>可编辑工程</td><td><a href="../deliveries/prototype/bench/kicad/JF27.kicad_pro">打开 KiCad 工程</a></td><td><a href="../deliveries/prototype/bench/librepcb/JF27.lpp">打开 LibrePCB 工程</a></td></tr>
+<tr><td>原理图读回</td><td><a href="assets/engineering/jf27/kicad.pdf">打开电路图</a></td><td><a href="assets/engineering/jf27/librepcb.pdf">打开电路图</a></td></tr>
+<tr><td>正常板</td><td>无新增告警</td><td>无新增告警</td></tr>
+<tr><td>删除第 14 路原理图连线</td><td id="kicad-erc"></td><td id="librepcb-erc"></td></tr>
+<tr><td>断开第 14 路铜线</td><td id="kicad-open"></td><td id="librepcb-open"></td></tr>
+<tr><td>走线加宽后间距不足</td><td id="kicad-clearance"></td><td id="librepcb-clearance"></td></tr>
+<tr><td>原理图与封装一起换脚</td><td>内检漏过</td><td>内检漏过</td></tr>
+<tr><td>外部针序对照</td><td>J2 第 14、15 脚</td><td>J2 第 14、15 脚</td></tr>
+<tr><td>三轮耗时</td><td id="kicad-times"></td><td id="librepcb-times"></td></tr>
+</tbody>
+</table>
+<p class="fine">耗时含每轮六个样本的生成、工具启动、规则检查、导出和读回。各轮用独立目录。计时受本机负载与导出项影响。查看<a href="assets/engineering/jf27/diagnostics.json">逐项诊断</a>。</p>
+<div class="native-tools" id="trace27">
+<h3>LibrePCB · 同一块 JF27，断线和错接的区别</h3>
+<div class="switch" role="group" aria-label="LibrePCB · 同一块 JF27，断线和错接的区别">
+<button type="button" data-screen="librepcb-jf27-board" data-readout="27 条线连接两排焊盘，左侧没有布线错误。" aria-controls="trace27-view" aria-pressed="true">正常板</button>
+<button type="button" data-screen="librepcb-jf27-open" data-readout="中间少了一条铜线。左侧 Missing connection 指向 J1 和 J2 的第 14 路。" aria-controls="trace27-view" aria-pressed="false">第 14 路断开</button>
+<button type="button" data-screen="librepcb-jf27-swap" data-readout="看中间交叉的两根线。故意交换 J2 的第 14、15 脚。" aria-controls="trace27-view" aria-pressed="false">对调原理图</button>
+<button type="button" data-screen="librepcb-jf27-swap-drc" data-readout="按错误定义生成的板仍与原理图一致。只有独立针表能指出这两脚接反。" aria-controls="trace27-view" aria-pressed="false">错脚板的检查结果</button>
+</div>
+<figure id="trace27-view">
+<a href="assets/engineering/screens/librepcb-jf27-board.png" target="_blank" rel="noopener"><img src="assets/engineering/screens/librepcb-jf27-board.png" loading="lazy" alt="LibrePCB · 同一块 JF27，断线和错接的区别 · 正常板"></a>
+<figcaption><span aria-live="polite">27 条线连接两排焊盘，左侧没有布线错误。</span><a href="assets/engineering/screens/librepcb-jf27-board.png" target="_blank" rel="noopener">查看原图 ↗</a></figcaption>
+</figure>
+</div>
+<article id="authoring">
+<div id="eda-choice">
+<div class="eyebrow">EDA　/　TOOL SELECTION</div>
+<h2>哪些工具能让程序自己找到改错的地方？</h2>
+<p class="lead">主工程沿用 KiCad。脚本写入参数，独立进程重新打开图板，按器件和引脚比对。另一套软件用于检验具体假设。一个错针若同时写进两套设计，两边都可能放过它。</p>
+<p>候选按任务筛选。优先看能否本地改参、导出、读回、发现指定故障、复原后再现。只看过公开接口的工具单列。没有遍历全市场，也没有给未运行的软件打分。</p>
+<div class="stack"><h3>画原理图与改板</h3><div>
+<p><a href="#sense-live">KiCad 10.0.9</a> 实跑。原理图由 Python 文件库修改，实时控制板图用 KiPy 0.9.3，需打开编辑器。命令行可独立查错。<a href="#trace27">LibrePCB 2.1.1</a> 实跑，用命令行检查同一接线题。两份工程独立生成，只共享输入。</p>
+<p><a href="#code-trials">代码生成</a>实测 tscircuit、Circuit-Synth、SKiDL 和 atopile。前三个跑相同的八件支路，最后一个在选件阶段受阻。<a href="https://github.com/diodeinc/pcb">Zener</a> 只查文档，Windows 原生支持仍标作实验性，生成布局仍需 KiCad。</p>
+</div></div>
+<div class="stack"><h3>布线与制板</h3><div>
+<p>实跑了 tscircuit 自动布线和本仓路由程序。用 <a href="https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html">KiCad 规则</a>检查线宽、间距、过孔和未接通。<a href="#senseEditor">SenseC 的 Gerber 和钻孔</a>已导出，<a href="#head-boards">头部三板</a>只供评审。</p>
+<p><a href="https://freerouting.org/freerouting/using-with-kicad">Freerouting</a> 只查接口。用 DSN 传出版图，导回 SES 布线结果后还需核层号、保留线路和整板规则。没有将三板交给外部路由服务。</p>
+</div></div>
+<div class="stack"><h3>电路与信号</h3><div>
+<p><a href="#solver">ngspice 47</a> 是独立电路求解器。实跑批处理程序和 KiCad 所带共享库，Python 负责交给它电路文件、读取数据和独立验算。<a href="#si-field">主摄时钟</a>用截面电场计算，再用 <a href="https://scikit-rf.readthedocs.io/en/latest/skrf/media/generated/skrf.media.mline.MLine.__init__.html">scikit-rf</a> 对照单线极限。<a href="#x5-checks">X5 载板</a>保留独立试验。<a href="https://fasterems.github.io/openEMS-Project/python/openEMS/Tutorials/MSL_NotchFilter.html">openEMS</a> 只核对微带滤波器算例，未做 Beni 整板电磁求解。</p>
+</div></div>
+<div class="stack"><h3>装配与排线</h3><div>
+<p>实跑 FreeCAD 实体与路径计算。<a href="https://www.kicad.org/external-tools/stepup/">KiCad StepUp</a> 可交换板图与机械模型，<a href="https://github.com/sargo-devel/Cables">Cables</a> 可在 FreeCAD 中布线。两项只查接口，还不能据此判断插头能插入、弯折能通过寿命测试。</p>
+</div></div>
+</div>
+<div class="eyebrow">SENSEC　/　LIVE EDIT</div>
+<h2 id="sense-live">让程序改板，再让另一套检查发现它改错了哪里</h2>
+<p class="lead">延续现有设计，优先用 Python 读写 KiCad。用 <a href="https://github.com/circuit-synth/kicad-sch-api">kicad-sch-api</a> 改原理图，用 <a href="https://dev-docs.kicad.org/en/apis-and-binding/ipc-api/for-addon-developers/">KiPy</a> 操作独立打开的 PCB 副本，再交给 <a href="https://docs.kicad.org/10.0/en/cli/cli.html">KiCad 命令行</a>重新读文件。10.0.9 版的实时接口只覆盖 PCB 编辑器。</p>
+<p><a href="#senseEditor">SenseC</a> 的原理图只有 12 个元件，范围限于 USB-C 输入。<a href="#x5Editor">X5Bench</a> 的原理图有 61 个元件，主要是现成核心板的外围。这两个数量取自 <a href="../deliveries/prototype/interfaces/SenseC/wiring.xml">SenseC 网表</a>和 <a href="../deliveries/prototype/compute/platform/X5Bench/wiring.xml">载板网表</a>，不能代替头部主控、影像和主摄三板的规模。</p>
+<p>先把原理图的负载 R3 从 1 kΩ 改成 2 kΩ。板上仍是 1 kΩ，跨图检查点名 R3。同步到板图后，阻值差异消失，34 段走线、44 个焊盘和 7 个过孔保持原位。再试一次只改位置。</p>
+<div class="edit-trial">
+<figure>
+<svg viewBox="20.8 12.75 15.4 13.7" role="img" aria-label="SenseC 输入支路顶层铜线和器件装配边界">
+<image id="native-copper" width="41.9862" height="35.9918" href="assets/engineering/screens/sensec-nominal.svg"></image>
+<g class="read-box" transform="translate(28.4625 16)">
+<rect x="-2.275" y="-1.125" width="4.55" height="2.25"></rect>
+</g>
+<g class="read-box cap" transform="translate(27.95 21.4)">
+<rect x="-1.7" y="-.975" width="3.4" height="1.95"></rect>
+</g>
+</svg>
+<figcaption><b>R3 装配边界</b>　<strong>C1 装配边界</strong>　<a id="native-full" href="assets/engineering/screens/sensec-nominal.svg" target="_blank" rel="noopener">打开整板 ↗</a></figcaption>
+</figure>
+<div>
+<div class="switch" role="group" aria-label="选择 R3 的位置">
+<button type="button" data-trial="matched" aria-pressed="true">原位</button>
+<button type="button" data-trial="overlap" aria-pressed="false">移到 C1</button>
+<button type="button" data-trial="restored" aria-pressed="false">复原</button>
+</div>
+<div id="native-verdict" aria-live="polite">
+<h3>R3 和 C1 分开</h3>
+<dl><dt>R3 板上坐标</dt><dd id="native-xy">128.4625 × 85 mm</dd>
+<dt>未接通项目</dt><dd>0 项</dd><dt>装配边界重叠</dt><dd id="native-space">0 处</dd></dl>
+<p>R3 和 C1 都跨接在 VBUS 与地之间。只检查通断，无法判断它们能否同时焊上去。</p>
+</div>
+</div>
+</div>
+<p>另一次试验只删去连接 TP2 的线。原理图检查发现悬空引脚，跨图检查指出网络不一致。原 CC2 网络含 J1.B5、D2.1、R2.1 和 TP2.1。删线后只剩前三个端点。</p>
+<p class="fine">三次从空目录开始，电阻值、连接和装配检查逐项相同。Windows 上 KiCad 命令偶发异常退出，分别重跑 2 次、1 次、0 次。仅在该退出码出现时，复制同一输入到新目录复跑一次。再失败就停，原始异常保留。根因未定位。</p>
+<h3 id="code-trials">从代码新画一条支路，谁能做到哪一步？</h3>
+<p>从 <a href="../deliveries/prototype/interfaces/SenseC/wiring.xml">SenseC 原网表</a>取 R1、R2、R3、C1 和四个测试点。三个生成器都要还原 4 条网络、12 个端点，改 R3 后读回阻值，再断开 R2。测试点代表输入边界，本题不含 USB-C 插座和保护器件。</p>
+<div class="stack row"><h3><a href="https://docs.tscircuit.com/intro/quickstart-cli">tscircuit</a><br>适合新电路试排</h3><div>
+<p>0.0.3365 版生成了原理图、自动布线的双层板和 Gerber。默认 16 段线宽 0.15 mm，都小于这次 KiCad 工程的 0.20 mm 最小值。把生成器最小线宽调到 0.22 mm，线宽错误从 16 处降到 0 处。</p>
+<p>复查仍有 2 个电源脚缺驱动来源，C1 丝印有 1 处间距告警，8 个封装缺少库关联。图板间的 20 处差异来自 8 处封装、8 处描述字段、4 处局部网络名称。按位号和脚号独立比对，12 个端点一致，改阻值后元件位置保持不变。</p>
+</div></div>
+<div class="stack"><h3><a href="https://github.com/circuit-synth/circuit-synth">Circuit-Synth</a><br>适合生成连接草稿</h3><div>
+<p>0.12.1 版用 Python 写出原理图与网表。Windows 上先将调试日志改写到试验目录，再加载 <a href="https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/9.0.5/power.kicad_sym">KiCad 电源符号</a>。12 个端点才全部读回，仍有 4 个层次标签连接错误和 2 个电源驱动错误。该安装包明确不提供 PCB 生成功能。</p>
+</div></div>
+<div class="stack"><h3>其他候选</h3><div>
+<p id="ato-result"><a href="https://github.com/atopile/atopile">atopile</a> 用声明式代码描述电路，可更新 KiCad 板图。Windows 上 0.15.9 版安装和依赖检查通过，在 Python 3.14.7 单独载入 pyzig 时进程异常退出。<a href="https://github.com/atopile/atopile/issues/1821">其他版本有相同退出码记录</a>，触发环节不同，根因未确认。</p>
+<p>隔离安装 0.12.5 版后能解析电路。把 5.1 kΩ、容差 1% 的电阻约束在 1 至 2 kΩ，程序判定矛盾。允许 5 至 5.2 kΩ 时走到选件服务，连接在 TLS 握手时中止。运行未产出可验板图。</p>
+<p><a href="https://devbisme.github.io/skidl/">SKiDL 3.0.0</a> 的原生网表正确读回 12 个端点及 R3 的阻值变化。断开 R2 后报出悬空的 R2 第 1 脚和孤立的 TP2。恢复后警告消失。脚本与输出跨盘时相对路径计算失败，放到同一试验目录可跑通。</p>
+<p>同一电路的 XML 导出报告零错误，独立解析却在第 12 行第 44 列遇到无效引号。试着直接生成 PCB 时，隔离环境找不到 pcbnew 模块。先将用途限定在接线检查。<a href="assets/engineering/screens/skidl-evidence.json">四轮回读</a>　<a href="../scripts/eda/authoring/skidl_sense.py">原始输入</a></p>
+<p><a href="https://docs.jitx.com/en/latest/getting-started/cli/export-reference.html">JITX</a> 的导出依赖本机插件。<a href="https://docs.flux.ai/Introduction/schematics--kicad-to-flux-">Flux</a> 要向平台提交工程。这两项只核了官方说明。下方另列 Allegro 的许可条件。</p>
+</div></div>
+<p class="fine"><a href="assets/engineering/screens/editor-evidence.json">三轮原生结果与两套支路读回</a>　<a href="../scripts/eda/editor_probe.py">实时编辑复验程序</a>　<a href="../scripts/eda/authoring_probe.py">代码生成对照程序</a>　<a href="../scripts/eda/authoring/sense.tsx">TypeScript 输入</a>　<a href="../scripts/eda/authoring/sense.py">Python 输入</a></p>
+<details><summary>在仓库根目录复跑</summary>
+<p>先按 <a href="SOP-010-beni-engineering-replay.html">工程复验规程</a>选择环境。每次指定一个不存在的输出目录。实时编辑会启动独立的板图编辑器，去掉 <code>--live</code> 只查文件。生成器用各自的 Python 环境，命令行参数由 <code>--help</code> 查阅。</p>
+<p><code>python scripts/eda/editor_probe.py --out run-editor --live</code></p>
+<p><code>python scripts/eda/authoring_probe.py --engine skidl --out run-skidl</code></p>
+<p><code>python scripts/eda/head_review.py --out run-head</code></p>
+</details>
+</article>
+<div class="stack row"><h3>为什么首选 KiCad</h3><div>
+<p>把中间一根 0.16 mm 的铜线加宽到 0.44 mm。两套工具都报出六处间距不足。KiCad 的 JSON 诊断还给出每一处对象和实际间距。程序可以区分近邻走线的 <strong>0.1000 mm</strong> 和焊盘附近的 <strong>0.0705 mm</strong>，分别追查。</p>
+<p>在焊盘旁，0.40 mm 中心距减去半个焊盘宽和半个走线宽，余下 0.40 − 0.219 ÷ 2 − 0.44 ÷ 2 = <strong>0.0705 mm</strong>。相对试板设定的 0.15 mm 下限还差 0.0795 mm。</p>
+<p>首版另有两处丝印字高告警。保留 0.80 mm 的下限，把 J1、J2 字高从 0.72 改到 0.90 mm 后复验。独立项目库、原理图 XML、PCB 对照和制造文件都能由<a href="https://docs.kicad.org/10.0/en/cli/cli.html">命令行</a>读回。</p>
+</div></div>
+<div class="stack"><h3>何时选 LibrePCB</h3><div>
+<p>做小型连接板，或需要另一套实现复核针脚和板框时，优先试 LibrePCB。这块试板三轮都更快。<a href="https://librepcb.org/docs/cli/open-project/">项目命令</a>一次调用可跑预设导出作业。当前版本的间距诊断给出对象和阈值，具体距离仍需从几何计算。</p>
+<p class="fine">项目字段和输出作业参考 <a href="https://github.com/LibrePCB/librepcb-test-data/tree/75e0fb8197dfd94d9a49149e55097a209c37a8bb/projects">LibrePCB 公开测试数据</a>。试板的元件、符号、针脚、走线与判据由本仓库生成。</p>
+</div></div>
+<div class="stack"><h3>Allegro 保留为候选</h3><div>
+<p><a href="https://www.cadence.com/en_US/home/training/all-courses/86099.html">Allegro 的 SKILL 接口</a>能读写设计数据库。本机未发现可用编辑器或许可。<a href="https://www.cadence.com/en_US/home/support/software-downloads.html">免费查看器</a>不能完成编辑试验。未核实有免许可的便携编辑器，本轮跳过。</p>
+</div></div>
+</section>
+<section id="body">
+<div class="eyebrow">03　/　CROSS-SECTION</div>
+<h2>同一块板，为什么差了 <span class="metric">0.09 mm</span>？</h2>
+<div class="pair">
+<figure class="stack-cut">
+<div><span></span><span>顶层阻焊</span><code data-layer="F.Mask">0.010 mm</code></div>
+<div class="cu"><span></span><span>顶层铜</span><code data-layer="F.Cu">0.035 mm</code></div>
+<div class="core"><span></span><span>绝缘板体</span><code data-layer="DIELECTRIC_1">1.510 mm</code></div>
+<div class="cu"><span></span><span>底层铜</span><code data-layer="B.Cu">0.035 mm</code></div>
+<div><span></span><span>底层阻焊</span><code data-layer="B.Mask">0.010 mm</code></div>
+<figcaption>KiCad 制造输出的五层厚度合计 1.600 mm。为便于辨认，薄层在图中放大。</figcaption>
+</figure>
+<article>
+<p><span id="step-reader"></span> 重新打开两个 STEP。LibrePCB 的板体厚 <strong id="libre-z"></strong>，KiCad 用 <code>--board-only</code> 导出的板体厚 <strong id="kicad-z"></strong>。</p>
+<p>在本次双层板上，<a href="https://github.com/KiCad/kicad-source-mirror/blob/10.0.9/pcbnew/exporters/step/step_pcb_model.cpp#L1726-L1736">KiCad 板体边界</a>取两层外铜的内侧。由 Gerber 作业和 IPC-2581 叠层分别读回，两面铜与阻焊合计正好 0.09 mm。</p>
+<p><strong>给壳体留空间时按标称叠层和公差设计。</strong>这 0.09 mm 不能算空隙。真实成板厚度、局部铜厚和器件高度还要与板厂和样件核实。</p>
+</article>
+</div>
+<p class="jf-note">把板宽从 20 改到 21 mm，板高保持 16 mm。两套输出的两孔中心都保持在 (2, 3) mm 与 (18, 12) mm。KiCad 的板体体积增加 <span id="kicad-delta"></span>，LibrePCB 增加 <span id="libre-delta"></span>，分别符合各自的导出厚度。</p>
+</section>
+<section id="solver">
+<div class="eyebrow">04　/　NGSPICE 47</div>
+<h2>少写一个零，充到九成要多久？</h2>
+<p id="rc-t90" class="lead"></p>
+<div class="pair">
+<figure>
+<svg id="charge" viewBox="0 0 520 306" role="img" aria-label="同一只 10 千欧电阻下，100 纳法和 10 纳法电容的充电曲线"></svg>
+<div class="controls">
+<label for="charge-time">观察时刻</label><output for="charge-time" id="clock-reading"></output>
+<input type="range" min="1" max="500" step="1" value="100" id="charge-time">
+</div>
+<figcaption>拖动时间线看两条实算曲线。读数在相邻采样点之间做线性插值，白圈为按设计值算出的参考电压。</figcaption>
+</figure>
+<article>
+<h3>同样接入 3.3 V，先看 1 ms</h3>
+<p>10 kΩ 与 100 nF 相乘，充电时间常数是 1 ms。此时电压应达到终值的约 63%。把电容写成 10 nF，时间常数就只剩 0.1 ms。两种电路都能求解，只有一种符合设计。</p>
+<div id="rc-values">
+<p><a href="../deliveries/prototype/bench/spice/rc.cir">设计值　100 nF</a><strong id="rc-right"></strong></p>
+<p><a href="../deliveries/prototype/bench/spice/wrong-C.cir">错值　10 nF</a><strong id="rc-wrong"></strong></p>
+</div>
+<p id="rc-error"></p>
+<p class="fine">本题用理想元件隔离工具误差。10 µV 是本次计算允许的误差，与元件制造公差、实物测量精度分开。</p>
+</article>
+</div>
+<div class="stack"><h3>警告也能否决结果</h3><div>
+<p>5 V 经过 56 kΩ 与 5.1 kΩ 分压。把下臂电阻错写为 510 Ω，节点读数从 <strong id="divider-ok"></strong> 降到 <strong id="divider-bad"></strong>。与独立分压公式比较后，这个结果被拒绝。</p>
+<p>再<a href="../deliveries/prototype/bench/spice/missing-R.cir">删掉上臂电阻的数值</a>。两个入口都返回成功码，却同时警告该电阻已被忽略。检查器读到警告就停止采信这一轮。恢复输入后，电压须回到第一次的值。</p>
+<p>KiCad 随附的 <a href="https://ngspice.sourceforge.io/shared.html">ngspice 共享库</a> 与独立命令行共用同一求解内核。逐点比对能查出调用和读取问题。独立判据来自分压公式与电容充电公式。<a href="../deliveries/prototype/bench/spice/readback.json">查看本轮数值和反例</a></p>
+</div></div>
+</section>
+<section id="interfaces">
+<div class="eyebrow">05　/　BATTERY BAY　·　P0</div>
+<h2>电池后面的 18 芯排线，能接 USB 吗？</h2>
+<p class="lead">还不能。<a href="RESEARCH-030-beni-evidence.html#assembly">拆机记录</a>把外露充电口和藏在电池后的接口分开了，线序和每根线的电压仍未知。先用一块板逐针测绘，另一块单独验证 USB-C。两块板互不相连。</p>
+<div class="port-strip">
+<div class="switch" aria-label="选择接口试板"><button type="button" data-pcb="Map18" aria-pressed="true">18 路断电测绘</button><button type="button" data-pcb="SenseC" aria-pressed="false">USB-C 识别</button></div>
+<div class="switch" aria-label="查看铜层或装配"><button type="button" data-port-view="trace" aria-pressed="true">逐线看铜层</button><button type="button" data-port-view="detail" aria-pressed="false">放大插座</button><button type="button" data-port-view="model" aria-pressed="false">看装件</button></div>
+</div>
+<div class="port-detail pair">
+<figure>
+<div class="port-space">
+<svg id="port-svg" role="img" aria-label="顶层铜线和焊盘，橙色为选中通路"></svg>
+<img id="port-render" hidden alt="KiCad 同版工程的顶部装件图">
+</div>
+<figcaption id="port-caption">试板设计顶视图，选中的铜线用橙色标出，插口朝下。</figcaption>
+</figure>
+<article>
+<div class="eyebrow" id="port-id"></div>
+<h3 id="port-name"></h3>
+<div id="map-scale" class="controls">
+<label for="map-pin">从连接器选一针</label><output for="map-pin" id="map-idx"></output>
+<input id="map-pin" type="range" min="1" max="18" step="1" value="9">
+</div>
+<div id="sense-traces" class="switch" hidden aria-label="选择 USB 测试点">
+<button type="button" data-port-net="CC1" aria-pressed="true">正插 CC1</button>
+<button type="button" data-port-net="CC2">反插 CC2</button>
+<button type="button" data-port-net="VBUS">5 V</button>
+<button type="button" data-port-net="GND">回流</button>
+</div>
+<p id="port-route" aria-live="polite"></p>
+<p id="port-limit"></p>
+<dl id="port-dims"></dl>
+<div class="port-files" id="port-open"></div>
+</article>
+</div>
+<p><a href="RESEARCH-030-beni-evidence.html?board=SenseC&amp;ref=D2#boardTransfer">核对 SenseC 的 D2 首脚与评审包 ↗</a>　原交换文件里 D2、D3、R2 复用反向封装，工程目录中的旧 IPC 仅用于复现错误。当前交换文件在评审包内。</p>
+<div class="native-tools" id="senseEditor">
+<h3>KiCad · 从 USB-C 输入支路到生产绘图</h3>
+<div class="switch" role="group" aria-label="KiCad · 从 USB-C 输入支路到生产绘图">
+<button type="button" data-screen="kicad-schematic" data-readout="SenseC 是独立输入试板。它验证接口、电阻和保护支路，不含主控和图像处理。" aria-controls="senseEditor-view" aria-pressed="true">整张原理图</button>
+<button type="button" data-screen="kicad-r3-c1" data-readout="追踪 VBUS 下的负载和输入电容。下一节将用同一电路计算电流。" aria-controls="senseEditor-view" aria-pressed="false">R3 与 C1</button>
+<button type="button" data-screen="kicad-routes" data-readout="回到实物坐标，看元件相对插座和板边的距离。" aria-controls="senseEditor-view" aria-pressed="false">板上走线</button>
+<button type="button" data-screen="kicad-plot" data-readout="按层输出铜、阻焊、锡膏、丝印和板框，原点决定这些层能否和钻孔对上。" aria-controls="senseEditor-view" aria-pressed="false">Gerber 设置</button>
+<button type="button" data-screen="kicad-drill" data-readout="钻孔坐标与铜层采用同一原点。长孔按原包的 G85 指令输出。" aria-controls="senseEditor-view" aria-pressed="false">孔与槽</button>
+<button type="button" data-screen="kicad-gerber" data-readout="重新载入输出的层和钻孔，对照焊盘与孔心。这里只验证所选图层的对应关系。" aria-controls="senseEditor-view" aria-pressed="false">制造层回读</button>
+</div>
+<figure id="senseEditor-view">
+<a href="assets/engineering/screens/kicad-schematic.png" target="_blank" rel="noopener"><img src="assets/engineering/screens/kicad-schematic.png" loading="lazy" alt="KiCad · 从 USB-C 输入支路到生产绘图 · 整张原理图"></a>
+<figcaption><span aria-live="polite">SenseC 是独立输入试板。它验证接口、电阻和保护支路，不含主控和图像处理。</span><a href="assets/engineering/screens/kicad-schematic.png" target="_blank" rel="noopener">查看原图 ↗</a></figcaption>
+</figure>
+</div>
+<div class="stack row"><h3>先认触点，再认网名</h3><div>
+<p>Map18 按 <a href="https://www.hirose.com/en/product/p/CL0586-0530-1-55">Hirose FH12-18S-0.5SH(55)</a> 做测试座，卧式、下接触，试验排线厚 0.30 mm、间距 0.50 mm。封装模型只有外形，18 个焊盘由原理图、铜层与电测网表交叉核对。</p>
+<p>先在两端脱离设备的排线上核厚度、露铜长度、间距、正反面和锁扣。条件不符就停。M01 到 M18 只作测试编号。1 号方环在左，针尖直径取 0.20 mm，落点从孔心朝连接器移 0.70 mm，余量约 <strong id="ring-margin"></strong>。这是名义几何，仍需核实夹具定位误差。</p>
+</div></div>
+<div class="stack"><h3>再看 USB-C 座能否装下</h3><div>
+<p>SenseC 选用卧式 <a href="https://gct.co/files/drawings/usb4105.pdf">GCT USB4105-GF-A</a> 作试验件。16 个触脚中，电源和地各有两对共用焊盘，实际占 12 处。装入后，封装 STEP 的 16 个触脚和 14 个小器件端面都落到对应的铜面。</p>
+<p>若直接套用首轮模型的前缘退距 2.36 mm，前固定槽会越界 0.46 mm。试板把座口对齐板边，槽端到板边留 <strong id="slot-edge"></strong>。整机还要核电池、挡件和壳体开口。</p>
+<p>第一版定位孔到前层铜面只有 <strong id="gap-old"></strong>，低于设计下限 0.25 mm。调整焊盘排位置和地焊盘圆角，背面再局部避铜，最小值变为 <strong id="gap-new"></strong>。焊盘排偏移 0.04 mm，原图给的布局公差为 ±0.05 mm。板厂尚需确认孔偏、蚀刻和套准余量。</p>
+</div></div>
+</section>
+<section id="attachment">
+<div class="eyebrow">06　/　USB-C　·　CC1 + CC2</div>
+<h2>插头翻面，两边都能被识别吗？</h2>
+<p>USB-C 用两根配置线识别插入方向。每根各接一只 5.1 kΩ 下拉电阻，电源端通过不同的上拉给出供电能力。试板只观察电压，接了 1 kΩ 负载和 2.2 µF 电容，未接电池、数据或快充控制器。</p>
+<div class="pair port-chart">
+<figure><svg viewBox="0 0 540 298" id="cc-svg" role="img" aria-label="三档配置线电压范围与示例检测区间"></svg>
+<figcaption>浅灰条是规范示例区间，橙色范围来自求解，白点为选中工况。</figcaption></figure>
+<article>
+<div class="switch" aria-label="插头方向"><button type="button" data-orient="cc1">正插 A5</button><button type="button" data-orient="cc2">反插 B5</button></div>
+<div class="switch" aria-label="电源端供电声明"><button type="button" data-offer="USB">默认</button><button type="button" data-offer="1A5">1.5 A</button><button type="button" data-offer="3A">3 A</button></div>
+<p class="port-reading" id="cc-readout" aria-live="polite"></p>
+<p id="cc-explain"></p>
+<p class="fine">共 432 组，覆盖 5 V、3.3 V 与恒流上拉，改变下拉阻值、源端偏差和漏电。电阻上拉另试 0 与 250 mV 地偏移。电流档位表示源端声明，板上没有对应的大电流负载。</p>
+</article>
+</div>
+<div class="stack row"><h3>少一个零会怎样？</h3><div>
+<p>反插时，电源为 5 V，经 56 kΩ 接到 CC2。正常分压为 5 × 5.1 ÷ (56 + 5.1) ≈ <strong id="cc-correct"></strong>。把 R2 改成 510 Ω，电压跌到 <strong id="cc-low"></strong>。去掉 R2，电压升到 <strong id="cc-open"></strong>。两种故障都超出默认档示例区间。</p>
+<p><a href="../deliveries/prototype/interfaces/SenseC/simulation/negative-low.cir">错值电路</a>　<a href="../deliveries/prototype/interfaces/SenseC/simulation/negative-restored.cir">复原电路</a>　<a href="../deliveries/prototype/interfaces/SenseC/simulation/corners.csv">全部直流工况</a></p>
+</div></div>
+<div class="pair port-chart">
+<figure><svg viewBox="0 0 540 304" id="slew-svg" role="img" aria-label="输入上升时间对峰值电流和稳定电流的影响"></svg><figcaption>曲线使用同一电流刻度。拖动时间查看源电流与电容端电压。</figcaption></figure>
+<article>
+<h3>同样是 5 V，起始电流差多少？</h3>
+<div class="switch" aria-label="电压上升时间"><button type="button" data-slew="0">100 µs 上升</button><button type="button" data-slew="1">1 ms 上升</button></div>
+<div class="controls"><label for="slew-at">观察时刻</label><output for="slew-at" id="slew-time"></output><input id="slew-at" type="range" min="0" value="0"></div>
+<p id="slew-readout" aria-live="polite"></p>
+<p class="fine">台架假设电源和线缆合计 0.25 Ω。电容充电越快，供电端瞬间提供的电流越大。未纳入实测接触电阻、直流偏压造成的容值变化及插拔抖动。</p>
+</article>
+</div>
+<div class="stack row"><h3>能用到哪一步</h3><div>
+<p>KiCad 内置共享库和独立命令行都用 ngspice 47。用分压与电容充电公式独立验算。三只保护器件按 <a href="https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf">TI TPD1E10B06 的 DYA 封装</a>布板。只借 <a href="https://www.ti.com/lit/zip/slvmea8">DPY 模型</a>考察标称点的变化。100 nA 是 5 V 条件下的漏电上界，用于灵敏度分析。</p>
+<p>检测区间取自 <a href="https://www.usb.org/document-library/usb-type-cr-cable-and-connector-specification-release-25">USB Type-C 2.5</a> 表 4-36，源端参数取表 4-27。输入电容和电阻按 <a href="https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71E225KA73-01.pdf">村田</a>、<a href="https://yageogroup.com/component-documentation/download/specsheet/RC0805FR-075K1L">国巨 0805</a> 与 <a href="https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL">国巨 1206</a> 核规格。</p>
+<p>仅供工程评审。实测插拔、静电防护、电磁兼容和整机充电仍未完成。两块试板均未送厂。</p>
+</div></div>
+<div class="stack"><h3>哪一项拦住了错误？</h3><div>
+<div id="fault-chooser" class="switch" aria-label="选择故障"></div>
+<p id="fault-label" aria-live="polite"></p>
+<p class="fine"><a href="../deliveries/prototype/interfaces/faults.json">原生告警与独立判据</a>　<a href="../deliveries/prototype/interfaces/SenseC/simulation/simulation.json">计算记录</a>　<a href="SOP-010-beni-engineering-replay.html#ports">复跑这两块板</a></p>
+<div class="native-tools" id="inrushEditor">
+<h3>ngspice 47 · 同一电路改变电源上升时间</h3>
+<div class="switch" role="group" aria-label="ngspice 47 · 同一电路改变电源上升时间">
+<button type="button" data-screen="ngspice-sensec-transient" data-readout="横轴为时间，纵轴为输入电流。橙线在 0.1 ms 升至 5 V，青线用 1 ms 升至 5 V。" aria-controls="inrushEditor-view" aria-pressed="true">电流波形</button>
+<button type="button" data-screen="ngspice-sensec-terminal" data-readout="底部两行给出两个峰值，快升为 114.94 mA，慢升为 15.99 mA。Python 组织批次，求解和绘图都由 ngspice 完成。" aria-controls="inrushEditor-view" aria-pressed="false">求解窗口</button>
+</div>
+<figure id="inrushEditor-view">
+<a href="assets/engineering/screens/ngspice-sensec-transient.png" target="_blank" rel="noopener"><img src="assets/engineering/screens/ngspice-sensec-transient.png" loading="lazy" alt="ngspice 47 · 同一电路改变电源上升时间 · 电流波形"></a>
+<figcaption><span aria-live="polite">横轴为时间，纵轴为输入电流。橙线在 0.1 ms 升至 5 V，青线用 1 ms 升至 5 V。</span><a href="assets/engineering/screens/ngspice-sensec-transient.png" target="_blank" rel="noopener">查看原图 ↗</a></figcaption>
+</figure>
+</div>
+<p class="fine">将<a href="assets/engineering/screens/SenseC.cir" download>绘图脚本</a>、<a href="../deliveries/prototype/interfaces/SenseC/simulation/slew-100.cir" download>快升输入</a>和<a href="../deliveries/prototype/interfaces/SenseC/simulation/slew-1000.cir" download>慢升输入</a>放在同一目录，从该目录执行 <code>ngspice -n SenseC.cir</code>。</p>
+</div></div>
+</section>
+<section id="head-boards" class="hd">
+<div class="eyebrow">BENI　/　HEAD ELECTRONICS</div>
+<h2>把头部三块板翻过来看</h2>
+<p>之前的整机影片显示了元件和走线。现在可以在 KiCad 逐个移动元件、追查信号，再把改动送回板图复查。这里沿用旧模型的板框和坐标。<strong>工程仅供评审，不能据此打样。</strong></p>
+<div id="hd-tabs" class="switch" aria-label="选择头部板卡">
+<button data-key="CPU" aria-pressed="true">主控板 · X5</button>
+<button data-key="ISP" aria-pressed="false">影像板 · A350</button>
+<button data-key="Sensor" aria-pressed="false">主摄板 · CMOS</button>
+</div>
+<article id="hd-overview" class="hd-paper">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span id="hd-film-ref"></span></div>
+<h3 id="hd-headline"></h3>
+<p id="hd-sum"></p>
+<div class="hd-triple">
+<figure><div class="hd-photo" id="hd-old"><img id="hd-still" alt="之前的拆解片" width="1920" height="1080" src="assets/engineering/screens/head-cpu-film.png"></div><figcaption><strong>上一轮　/　影片原帧</strong><span id="hd-side"></span></figcaption></figure>
+<figure><canvas id="hd-front" width="1080" height="984" aria-label="候选电路板正面"></canvas><figcaption><strong id="hd-front-count">正面器件</strong><span id="hd-front-info"></span></figcaption></figure>
+<figure><canvas id="hd-back" width="1080" height="984" aria-label="从正面透视电路板背面"></canvas><figcaption><strong id="hd-back-count">背面器件</strong><span id="hd-back-info"></span></figcaption></figure>
+</div>
+<p id="hd-delta" class="hd-keypoint"></p>
+<div class="hd-legend"><span>金色 · 电容</span><span>蓝色 · 电感</span><span>虚线框 · 未取得芯片球位</span><span>同一坐标看两面，背面未翻转</span></div>
+</article>
+<p>上图按候选板的工程坐标分层绘制，用颜色区分元件类别。下图是同一版 KiCad 编辑器实截。点击可看原尺寸。</p>
+<div class="hd-view">
+<figure><a id="hd-raw"><img id="hd-screen" width="1760" height="1030" alt="KiCad 板图实截" loading="lazy"></a><figcaption id="hd-caption">主控板叠层，KiCad 编辑器实截。</figcaption></figure>
+<article>
+<div class="switch" id="hd-layers" aria-label="选择实截图层">
+<button data-head-layer="layers" aria-pressed="true">叠层</button>
+<button data-head-layer="front" aria-pressed="false">正面</button>
+<button data-head-layer="back" aria-pressed="false">背面</button>
+<button data-head-layer="in2" aria-pressed="false">内层 In2</button>
+</div>
+<h3 id="hd-name"></h3>
+<dl id="hd-stats"></dl>
+<div class="x5-links"><a id="hd-project">KiCad 工程</a><a id="hd-sheet">原理图</a><a id="hd-layout">板图</a></div>
+</article>
+</div>
+<p id="hd-status" class="hd-status" aria-live="polite"></p>
+<details><summary>哪些引脚真的连了，哪些只知道功能？</summary>
+<p>三张原理图共有 3,104 个端点。2,753 个在板图有对应铜接触区，来自参考封装或重建。测试点、天线引出和固定耳也计在内。KiCad 状态栏的焊盘总数还包含每板 4 个非金属化安装孔。</p>
+<p>另有 351 个 U1 功能端点只知道信号名。板上用非铜标记占位。KiCad 报出 305 处走线或过孔悬空，都已匹配到同网络同层的标记范围。没有报悬空的端点仍缺原厂球位。</p>
+<p>单端网络按候选料号核对。178 处标为未接或保留，19 处有功能名，还有一处是影像板 U3 的底部金属区。原模型把它编号为 9，原理图改为 EP。<a href="https://datasheet.lcsc.com/datasheet/pdf/4fb5cc7d78699a7b24dee01e55144be9.pdf?productCode=C22399242#page=8">W25N02KV 的 ZE 封装引脚图</a>只定义 8 个电气端子。底部如何处理仍待确认。</p>
+<p>当前使用无源电气类型保留未核的信号方向，暂不输出焊膏。图板一致只能排除两份工程互相矛盾，不能证明供电脚驱动正确。内存、电源和闪存采用候选封装，原厂丝印、装机料号和真实网络待测。</p>
+<div class="x5-links"><a href="assets/engineering/screens/head-cpu-schematic.png">主控原理图实截</a><a href="../deliveries/prototype/compute/head-review/placements.csv">全部位号与来源</a><a href="../deliveries/prototype/compute/head-review/single-endpoints.csv">单端网络</a><a href="../deliveries/prototype/compute/head-review/boundary-warnings.csv">悬空位置</a><a href="../deliveries/prototype/compute/head-review/audit.json">读回和反例</a></div>
+</details>
+<article id="hd-shift" class="hd-paper">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>CPU　/　B.Cu　·　C362 + C363</span></div>
+<h3>两颗电容移开，为什么整块板反而更挤？</h3>
+<p>主控板背面 · 两颗 100 nF 电容。保持铜线、过孔和旁边器件不动，比较三次同尺度布局。图中尺寸单位为 mm。</p>
+<div class="hd-triple" id="hd-variants"></div>
+<div class="hd-legend"><span>金色 · 目标电容</span><span>白色小环 · 过孔</span><span>红色 · 原接地过孔已离开焊盘</span></div>
+<p class="hd-keypoint">各移开 0.0127 mm 时，另一对 C259 和 C280 也只剩 0.208 mm。继续移这两颗已无法增大整板最小间隙。</p>
+</article>
+<p>比较同一面上所有器件的矩形包络，正反两面共 51,463 对。间隙取最短边距。0.208 mm 是此模型的计算结果，能否量产还要看器件和贴装公差。改动仅保留在 KiCad 候选版，原始 CAD 未动。</p>
+<p>另一次返工发生在天线。原 CAD 用 0.398 mm 宽的矩形铜连接接地端和盲孔。只转换线段会漏掉它，KiCad 报 ANTB1 的第 2 焊盘断开。按原形状补铜后，这一项消失。天线阻抗仍未实测。</p>
+<div class="x5-links"><a href="../scripts/eda/head_spacing.py">间隙试算</a><a href="../scripts/eda/head_check.py">独立坐标与网络校验</a><a href="../scripts/eda/head_review.py">完整复验</a></div>
+<article id="hd-reality" class="hd-paper">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>主摄排线　/　PF00024-02</span></div>
+<h3>实拍能推翻什么？先看主摄排线</h3>
+<p>原片可以回到旧版本。实物照片只能证明拍到的位置和形状。</p>
+<div class="hd-triple">
+<figure><div class="hd-photo hd-sensor"><img src="assets/engineering/screens/head-sensor-film.png" alt="05 主摄板旧版单排座子"></div><figcaption><strong>05　/　旧模型</strong>单排 27 触点，按 0.4 mm 间距重建。</figcaption></figure>
+<figure><div class="hd-photo hd-real"><img id="hd-photo-detail" src="assets/engineering/screens/head-camera-frame.png" alt="A13 引用的原机排线实拍"></div><figcaption><strong>图 28　/　排线实拍</strong>金色接触区分为上下两排。</figcaption></figure>
+<figure><div class="hd-photo hd-scan"><img src="assets/engineering/screens/head-camera-frame.png" alt="原片中按实拍点位重绘的两排触点"></div><figcaption><strong>A13　/　按实拍重数</strong>两排各 20 个位置。信号和针距待测。</figcaption></figure>
+</div>
+<p class="hd-keypoint">旧座子保留在回归工程。确认配对方向、两排跨距、针序与通断前，不能套用 27 针接法。</p>
+</article>
+<p>这是主摄排线的证据。原机 X5 主控板及影像板缺少清晰的同面无遮挡照片。<a href="https://fccid.io/2BXIE-LZA5211">FCC 设备档案</a>中的内部照片目前只有目录项。芯片位置、正背器件数量和 12 层堆叠仍属工程候选。</p>
+<div class="x5-links"><button id="hd-sources" type="button">读取本机拆机原图 27、28</button><a href="RESEARCH-030-beni-evidence.html#socket">逐列复核触点</a><a href="../deliveries/prototype/compute/original/PF00024-02.csv">可见位置</a><a href="../deliveries/prototype/compute/original/chips.csv">芯片证据</a></div>
+<p id="hd-load" role="status"></p>
+<p>三板合计 815 个位号。与之分开的是 <a href="#authoring">SenseC 输入试板</a>和 <a href="#x5">X5Bench 独立载板</a>。前者用来测 Type-C 识别和供电，后者接现成核心板。它们都不能证明原机板的连接。</p>
+<p>在仓库使用 <code>scripts/eda/head_review.py --out &lt;新目录&gt;</code> 复核已交付工程。加 <code>--build</code> 可从 CAD 输入重建，命令与依赖见<a href="SOP-010-beni-engineering-replay.html#eda">工程规程</a>。</p>
+</section>
+<section id="head-signal" class="hd si">
+<div class="eyebrow">BENI　/　ROUTING &amp; SIGNAL INTEGRITY</div>
+<h2>改一段铜线，三次验收</h2>
+<p>先让铜线和过孔在板上放得下，再看信号怎样传，最后回到整块板查副作用。下面是从两份 KiCad 板图读回的主摄板。原机排线照片已推翻旧的单排插座假设，保留这份电路作方法验证。</p>
+<article id="si-copper" class="hd-paper">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>主摄板　/　8 层布线</span></div>
+<h3>过孔放大了，电源线得让路</h3>
+<p>放大原板过孔焊盘，KiCad 检出 <strong id="si-pad-count"></strong> 处间距错误。重布并拆分跨层孔后，按板厂的孔边间距再查。</p>
+<div class="hd-triple">
+<figure><canvas id="si-plan" width="1060" height="966" aria-label="候选主摄板顶层及放大位置"></canvas><figcaption><strong>主摄板正面　/　局部定位</strong><span id="si-position"></span></figcaption></figure>
+<figure class="hd-bad"><canvas id="si-prev" width="1060" height="966" aria-label="修正前的铜线与异网过孔"></canvas><figcaption><strong id="si-before"></strong><span id="si-off"></span></figcaption></figure>
+<figure class="hd-good"><canvas id="si-redo" width="1060" height="966" aria-label="相同端点的走线修正"></canvas><figcaption><strong id="si-after"></strong><span id="si-on"></span></figcaption></figure>
+</div>
+<div class="hd-legend"><span>黄圈　过孔焊盘</span><span>虚线　异网铜边保持距离</span><span>红色　避让不足</span><span>绿色　重算路径</span></div>
+<p class="hd-keypoint" id="si-gate"></p>
+<div id="si-edge-tabs" class="switch"></div>
+</article>
+<p>主摄板中间留空，是因为芯片 U1 只有功能端点，实物焊球位置未知。顶层图只显示走线、孔和已建焊盘，另两幅图单独放大有冲突的异网铜线与孔。</p>
+<p>按<a href="https://jlcpcb.com/pcb-fabrication/hdi-pcb">嘉立创 HDI 能力表</a>筛选，常规线宽、线距和单边孔环各以 3 mil（0.0762 mm）为下限。孔到异网线按 6 mil（0.1524 mm）保守地从焊盘铜边量到走线铜边，具体量法和工艺需板厂确认。这个条件比旧工程的 0.075 mm 线宽要求更严。</p>
+<div class="si-metrics" id="si-counters"></div>
+<details class="si-detail"><summary>从 28 处报错到同一位置的叠孔提示</summary>
+<p id="si-stack"></p>
+<p>激光孔按孔径 0.075 mm、焊盘直径 0.228 mm 试排。由两侧各两层向中间四层逐级连接，四处模拟电源抽头仍有多余孔段。需要板厂确认叠孔、填孔、层压和钻深，之后用切片、通断与热循环验证可靠性。</p>
+<p>15 处线端和 9 处过孔仍提示悬空。保留警告，未导出该候选的生产包。</p>
+</details>
+<article id="si-field" class="hd-paper">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>主摄时钟　/　截面与波形</span></div>
+<h3>加宽以后，为什么还要退回来？</h3>
+<p>线宽和间距改变阻抗。取同一段 <strong id="si-span"></strong> 直线，接 100 Ω 负载，比较首波电压。</p>
+<div class="si-two">
+<figure><canvas id="si-map" width="1260" height="760" aria-label="两种走线截面的归一化电位场"></canvas>
+<figcaption><strong>线宽与中心距　/　电位分布</strong>蓝、橙是负、正电位。底线是接地铜层。</figcaption></figure>
+<figure><canvas id="si-curve" width="1260" height="760" aria-label="ngspice 负载阶跃响应相对稳态的电压偏差"></canvas>
+<figcaption><strong>ngspice　/　到达后的电压偏差</strong>虚线对应稳态 666.67 mV。曲线放大首波到达后的区间。</figcaption></figure>
+</div>
+<div id="si-fields" class="si-readings" aria-live="polite"></div>
+<p class="hd-keypoint" id="si-explain"></p>
+<div id="si-tabs" class="switch" aria-label="选择与局部候选比较的试验"></div>
+<p class="si-note">理想无损线，1 V 阶跃，20 ps 上升时间，50 Ω 源，100 Ω 负载。连接器、芯片封装、排线和过孔不在这段计算内。</p>
+</article>
+<p>比较基准取自 <a href="https://www.st.com/content/st_com/en/technical-documents/AN5489.html">ST AN5489 表 25</a> 的同类接口，目标 100 Ω，参考带 90–110 Ω。Beni 还缺对应芯片和板厂给出的目标。原板的时钟阻抗已经在参考带内，触发重布的是工艺余量。</p>
+<details class="si-detail"><summary>怎么选线宽，结果对板材和计算方法有多敏感？</summary>
+<p id="si-choice"></p>
+<p id="si-tolerance"></p>
+<p id="si-check"></p>
+</details>
+<article id="si-return" class="hd-paper">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>主摄板　/　时钟换层</span></div>
+<h3>局部阻抗更接近目标，换层处还要复查</h3>
+<p>黄色和蓝色是时钟两线，红色部分的中心线在下一层没有地铜直接覆盖。放大到孔口，可以看到缺口落在什么位置。</p>
+<div class="hd-triple">
+<figure><canvas id="si-locate" width="1060" height="966" aria-label="标出时钟线的直线计算窗口和过孔位置"></canvas><figcaption><strong>候选板　/　表层时钟线</strong>绿框圈出仿真段，另一端进入红框内的过孔。</figcaption></figure>
+<figure><canvas id="si-gap1" width="1060" height="966" aria-label="基线时钟进入换层孔"></canvas><figcaption><strong id="si-basegap"></strong>原设计，线宽 0.075 mm。</figcaption></figure>
+<figure><canvas id="si-gap2" width="1060" height="966" aria-label="候选时钟进入换层孔"></canvas><figcaption><strong id="si-newgap"></strong>候选设计，线宽 0.077 mm。</figcaption></figure>
+</div>
+<p class="hd-keypoint">孔边本来就需要避让。红段只能定位回流风险，无法单凭长度判定回流中断。还需连同附近地孔、参考层和真实焊盘做三维仿真或实测。原板和候选均保留。</p>
+</article>
+<article id="si-pair" class="hd-paper">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>三板实读　/　逐对追线</span></div>
+<h3>两条线一样长，经过的铜层也一样吗？</h3>
+<p id="si-summary"></p>
+<label class="si-select">原版线路<select id="si-select" aria-label="选择板卡及差分对"></select></label>
+<div class="si-profile">
+<div><canvas id="si-path" width="1440" height="762" aria-label="从起点沿铜线累积的距离及各处层号"></canvas></div>
+<div id="si-legs"></div>
+</div>
+<p class="hd-keypoint" id="si-outcome"></p>
+</article>
+<h3>为什么还不能把新规则套到两块 12 层板？</h3>
+<div id="si-attempts" class="si-two"></div>
+<p>试排统一用 0.079 mm 线宽和 0.228 mm 激光孔焊盘。每轮优先布上轮没走通的线。影像板相同资源下漏接反而增加，停止这条排序路线。保留两块原板，回到芯片引脚、扇出空间和叠层约束重新分配。试排漏接数只描述试验副本。</p>
+<div class="x5-links"><a href="../deliveries/prototype/compute/head-review/Sensor/Sensor.kicad_pcb">原主摄板</a><a href="../deliveries/prototype/compute/head-routing/Sensor/Sensor.kicad_pcb">候选主摄板</a><a href="../deliveries/prototype/compute/head-routing/routing.json">布线与失效样本</a><a href="../deliveries/prototype/compute/head-routing/signal.json">模型与波形</a><a href="../scripts/eda/head_routing.py">生成与复查</a><a href="../scripts/eda/head_hdi.py">过孔与绕线</a><a href="../scripts/eda/head_signal.py">截面与仿真</a></div>
+</section>
+<section id="head-fit" class="hd">
+<div class="eyebrow">BENI　/　ECAD × MECHANICAL FIT</div>
+<h2>板上能连，装进去呢？</h2>
+<p>同一份 KiCad 工程，先查焊盘和走线，再把板放回原机的装配坐标。只要有一处装不上，即使电气规则没有报错，也保留这次失败。以下均为重建模型复查，尚未实测或放行加工。</p>
+<article class="hd-paper" id="ft-stack">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>头部板卡　/　装配关系</span></div>
+<h3>从主控板背面，一路追到影像板</h3>
+<p>顺着橙色排线看。上端插在主控板背面，下端绕过 microSD 卡槽，进入影像板正面的卧式插座。</p>
+<div class="ft-thirds">
+<figure><img src="assets/engineering/compute/fit-assembly.png" width="1380" height="1035" alt="头部两张水平电路板与右侧竖置主摄候选"><figcaption><strong>主控板在上，影像板在下</strong>四处螺钉穿过两板和隔套。右侧竖起的是主摄候选，独立贴合在两侧支座上。</figcaption></figure>
+<figure><img src="assets/engineering/compute/fit-bridge.png" width="1380" height="1035" alt="计算板到影像板之间的排线弯曲和连接器"><figcaption><strong>两端相反，针序也要反过来</strong><span id="ft-turn"></span></figcaption></figure>
+<figure><img src="assets/engineering/compute/fit-mouth.png" width="1380" height="1035" alt="为了观察下端插座移开近侧隔柱，露出卡槽与排线转弯处"><figcaption><strong>最难装的是卡槽旁的转弯</strong><span id="ft-sdgap"></span></figcaption></figure>
+</div>
+<div id="ft-rail" class="ft-rails"></div>
+<div class="ft-read">FreeCAD 装配副本与原有器件合成渲染。为看清铜线隐去保护膜，卡槽特写另隐去隔柱。尺寸取自工程数据。</div>
+</article>
+<details><summary>三块板怎样对齐？为什么不能直接沿用旧主摄板？</summary>
+<p id="ft-plane"></p><p id="ft-gauge"></p><p id="ft-camera"></p>
+<p>对照 <a href="#head-boards">主摄拆机图与旧版 PCB</a>。照片可见两排各 20 个位置。尚未核到器件型号、针距和定义，禁止借用旧 27 针 JF 的线序。主控到影像的 28 芯是另一条链路。</p></details>
+<article class="hd-paper" id="ft-hole">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>主控板 H2　/　定位与紧固</span></div>
+<h3>孔位偏了 0.25 mm，板内检查没报新错，螺杆却撞上了板</h3>
+<p>只在副本里移动一个非金属化安装孔。复查原理图、重铺铜、读回测试点，再由 FreeCAD 对导出的板和原位置螺杆求交。</p>
+<div class="ft-row">
+<figure><canvas class="ft-view" id="ft-axial" width="1100" height="748" aria-label="实际 STEP 中两块板、螺杆、隔套和铜柱的纵剖面"></canvas><figcaption><strong>同一根螺杆贯穿两块板</strong>复原后沿轴线剖开。下方是铜柱，上方是螺钉头，隔套决定板间距离。</figcaption></figure>
+<figure><canvas class="ft-view" id="ft-radial" width="1100" height="748" aria-label="H2 安装孔与 M2 螺杆的横截面对照"></canvas><figcaption id="ft-delta" aria-live="polite"></figcaption></figure>
+</div>
+<div id="ft-holes" class="ft-pick" role="group" aria-label="选择孔位副本"></div>
+<p class="ft-big" id="ft-pair"></p>
+<div class="ft-read" id="ft-shoulder"></div>
+</article>
+<details><summary>螺钉能伸进去，哪些条件还不能确认？</summary>
+<p id="ft-drive"></p><p>主控板仍有 40 条悬空线段与 125 个悬空过孔警告，均指向未取得实物焊盘位置的芯片。移动安装孔没有改变这些警告。</p>
+<p>螺纹、摩擦、材料、预紧力和防松试验尚未核实。参考 <a href="https://ntrs.nasa.gov/citations/19900009424">NASA Fastener Design Manual</a>，扭矩与夹紧力的换算要先确定连接副和摩擦条件。当前不写拧紧扭矩，也不据此宣称耐跌落或倒置不松动。</p></details>
+<article class="hd-paper" id="ft-ends">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>28 芯排线　/　接触与导通</span></div>
+<h3>两端网络名都对，铜线却碰不到簧片</h3>
+<p>沿同一个影像板触点剖开。旧模型把铜线放到了背面，保护膜也一直包到端部。候选把铜移到簧片一侧，在插入段露铜。</p>
+<div class="ft-row">
+<figure class="ft-bad"><canvas id="ft-old" class="ft-view" width="1100" height="620" aria-label="原始排线的铜面与簧片间存在间隙"></canvas><figcaption id="ft-old-text"></figcaption></figure>
+<figure class="ft-good"><canvas id="ft-new" class="ft-view" width="1100" height="620" aria-label="候选排线露铜端接触簧片"></canvas><figcaption id="ft-new-text"></figcaption></figure>
+</div>
+<div class="ft-trace">
+<div><canvas id="ft-wires" class="ft-view" width="1200" height="422" aria-label="主控与影像板两端 28 个触点的实际对应顺序"></canvas></div>
+<div><label for="ft-net" class="ft-label">按主控板针号追踪</label><select id="ft-net"></select><div id="ft-route" class="ft-read" aria-live="polite"></div></div>
+</div>
+</article>
+<article class="hd-paper" id="ft-feed">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>影像板 JX　/　插入动作</span></div>
+<h3>插到底时有间隙，刚开始插却会撞卡槽</h3>
+<p id="ft-explain"></p>
+<div class="ft-row">
+<figure class="ft-bad"><canvas class="ft-view" id="ft-flat" width="1100" height="720" aria-label="排线直推时与卡槽的交叠"></canvas><figcaption id="ft-flat-text"></figcaption></figure>
+<figure class="ft-good"><canvas class="ft-view" id="ft-guide" width="1100" height="720" aria-label="单次弯入试验及补强区限制"></canvas><figcaption id="ft-bend-text"></figcaption></figure>
+</div>
+<div class="ft-slider"><button type="button" id="ft-play">逐步插入</button><label for="ft-travel">进给量</label><input id="ft-travel" type="range" min="0" value="0" step="1"><output id="ft-readout" for="ft-travel"></output></div>
+<p id="ft-alert" class="ft-big"></p>
+<div class="ft-read" id="ft-grip"></div>
+</article>
+<details><summary>弯曲半径和避让距离从哪里来？</summary>
+<p id="ft-bend-source"></p>
+<p><a href="https://www.we-online.com/files/pdf1/design-rules-pureflex-cbt-en.pdf#page=1">Würth PURE.flex</a> 给出一至两层铜、单次固定安装且每道弯不超过 90° 的参考值。<a href="https://www.protoexpress.com/blog/flex-pcb-design-guidelines-for-manufacturing/">Sierra Circuits</a> 的单层固定、反复动态弯曲建议分别为 6 倍和 100 倍总厚。本处按固定安装的 10 倍初筛。滑动送入涉及端部弯曲与展开，仍需厂商许可和实物检验。</p>
+<p id="ft-cover"></p><p>手指取 <a href="https://www.airc.aist.go.jp/dhrt/hand/index.html">河内まき子，2012，AIST 日本人手部尺寸</a> 中成年男性分项第 50 和第 95 百分位组合。只查直指、捏持点及指定方向，不推算有多少人能装。</p>
+<p>连接器候选也要逐项筛。<a href="https://www.hirose.com/en/product/p/CL0580-1300-9-10">Hirose FH33 28 针</a>间距为 0.5 mm，首尾相距 13.5 mm。<a href="https://www.hirose.com/en/product/p/CL0580-1319-7-10">FH33M 0.4 mm 型</a>只有 16 针。两者均不满足当前重建几何，未作为原厂器件。</p></details>
+<article class="hd-paper" id="ft-lead">
+<div class="hd-issue"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><b>妙动科技　Beni</b><span>供电路径　/　断线与复测</span></div>
+<h3>四条供电铜线断一条，电阻会增加多少？</h3>
+<p id="ft-ohm"></p>
+<div class="ft-trace"><canvas class="ft-view" id="ft-loop" width="1240" height="628" aria-label="板间供电与回流的并联铜线模型"></canvas>
+<div><h4>排线往返电阻</h4><div class="ft-bars" id="ft-bars"></div>
+<div class="ft-pick" id="ft-faults" role="group" aria-label="选择供电状态"></div>
+<p class="ft-big" id="ft-change" aria-live="polite"></p></div></div>
+<div class="ft-read" id="ft-limit"></div>
+</article>
+<details><summary>计算依据、边界与未完成的实测</summary><p id="ft-derived"></p>
+<p>假设 20 ℃ 退火铜。<a href="https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular31e2.pdf#page=34">NBS Copper Wire Tables</a> 给出电阻率。独立 ngspice 与 KiCad 内置引擎分别求解同一电路，再同并联公式对照。两条入口同属 ngspice。</p>
+<p>过孔、电源平面、接触电阻、电流不均、温升与高速回流均未计入。铜线算例不能判定整条链路能否点亮，更不能放行 EMC 或寿命。</p></details>
+<h3>哪些数字能算作一次闭环？</h3><p id="ft-count"></p>
+<p>孔位移动、实体干涉、恢复原位、重新求交，构成一次可复验的设计返工。排线贴合解决了几何接触，直插、手装及锁扣仍有待测项。断一条电源线的计算用于核检查器能否看到故障。</p>
+<p>现在采用 <a href="https://docs.kicad.org/10.0/en/cli/cli.html">KiCad 命令行导出</a>和 FreeCAD 实体回读，可以重复计算。<a href="https://www.kicad.org/external-tools/stepup/">StepUp</a> 留作交互对位工具，<a href="https://github.com/sargo-devel/Cables">Cables</a> 留作线束路径候选。两者本轮只查公开资料，未作本机通过项。</p>
+<div class="x5-links"><a href="../deliveries/prototype/compute/head-fit/HeadFit.FCStd">局部装配副本</a><a href="../deliveries/prototype/compute/head-fit/fit.json">孔位、排线和反例</a><a href="../deliveries/prototype/compute/peripherals/paths.csv">原始路径表</a><a href="RESEARCH-030-beni-evidence.html#headTransfer">首件核对与离板矩阵</a><a href="../scripts/eda/head_fit.py">跨板复验</a><a href="../scripts/eda/head_flex.py">弯曲与插接</a></div>
+</section>
+<section id="x5">
+<div class="eyebrow">07　/　RDK X5　·　独立台架</div>
+<h2>有了 X5、内存和存储，还差什么才能启动？</h2>
+<p>先用原厂核心板把调试链做出来。<a href="https://archive.d-robotics.cc/downloads/hardware/rdk_x5_module/drobotics_rdk_x5_module_zh_v1_2.pdf#page=5">RDKX5MD104032</a> 已集成旭日 5、4 GB LPDDR4 和 32 GB eMMC。下图是为它设计的四层载板，独立供电，预留串口和 USB 数据接口。<strong>尚未制板或通电，不接 Beni 电池。</strong></p>
+<p>原机先核软件线索。社区固件分析中，0300 指向 X5 和 eMMC 系统分区，0301 含 A350 相关标记、LPDDR5 引导文件和 SPI NAND 线索。</p>
+<p>首轮 X5 和 A350 图中分别有 186 和 138 个逻辑端口，焊膏层均为空。画出裸芯片的焊盘和等长线，还缺原厂球位、内存组织、时钟、电源次序和实板层叠。</p>
+<div class="x5-links"><a href="RESEARCH-030-beni-evidence.html#socket">拆机图 28</a><a href="../deliveries/prototype/compute/original/PF00024-02.csv">双排触点坐标</a><a href="../deliveries/prototype/compute/original/chips.csv">首轮芯片与封装</a><a href="../deliveries/prototype/compute/original/interconnects.csv">首轮排线两端</a><a href="../deliveries/prototype/compute/original/evidence.csv">实机待测项</a></div>
+<div class="pair x5-pair" id="x5-board">
+<figure><div class="x5-trans">
+<svg viewBox="0 0 1376 1152" id="x5-map" role="img" aria-label="X5 独立载板正面与当前引脚的板内走线">
+<image href="../deliveries/prototype/compute/platform/X5Bench/output/top.png" width="1376" height="1152"></image><g id="x5-tracks"></g></svg></div>
+<figcaption>板框 98 × 80 mm，左上为板坐标原点。用四个安装孔配准。橙色标出所选网络，绿色为同组另一根 USB 线。放大后可点选座子上的单个焊盘。</figcaption>
+</figure>
+<article>
+<div class="eyebrow" id="x5-range"></div>
+<h3 id="x5-name"></h3>
+<div class="x5-shift"><button type="button" id="x5-less" aria-label="前一针">−</button><div>
+<div class="controls"><label for="x5-number">模组引脚</label><output for="x5-number" id="x5-index"></output><input id="x5-number" type="range" min="1" max="260" value="105"></div>
+</div><button type="button" id="x5-more" aria-label="后一针">+</button></div>
+<div class="switch" aria-label="常用信号"><button data-x5-md="105">USB D+</button><button data-x5-md="68">串口接收</button><button data-x5-md="160">引导</button><button data-x5-md="92">复位</button><button data-x5-md="93">烧录</button><button data-x5-md="255">5 V 输入</button><button data-x5-md="72">相机时钟</button><button id="x5-zoom">放大接触排</button></div>
+<p class="fine" id="x5-description"></p>
+<p class="x5-read" aria-live="polite" id="x5-ends"></p>
+<p class="fine x5-block">MD 是原厂的连续引脚编号。J1 占 1–100，J2 占 101–200，J3 占 201–260。以 MD 105 为例，它对应 J2 第 5 脚。只连了 103 个模组触点，其余 157 个留空，另有 USB 插座 ID 脚留空。</p>
+</article>
+</div>
+<div class="x5-links"><a href="../deliveries/prototype/compute/platform/X5Bench/X5Bench.pdf">原理图</a><a href="../deliveries/prototype/compute/platform/X5Bench/output/copper.pdf">四层铜与顶面丝印</a><a href="../deliveries/prototype/compute/platform/device/pins.csv">260 针对照</a><a href="../deliveries/prototype/compute/platform/device/delay.csv">高速信号延时</a><a href="../deliveries/prototype/compute/platform/X5Bench/output/connectivity.csv">实连网络</a><a href="../deliveries/prototype/compute/platform/X5Bench/X5Bench.kicad_pro">KiCad 工程</a><a href="../deliveries/prototype/compute/platform/X5Bench/output/X5Stack.FCStd">FreeCAD 装配</a></div>
+<div class="native-tools" id="x5Editor">
+<h3>KiCad · 四层 X5Bench 调试载板</h3>
+<div class="switch" role="group" aria-label="KiCad · 四层 X5Bench 调试载板">
+<button type="button" data-screen="kicad-x5-carrier" data-readout="切到铺铜轮廓显示。编辑器读到 383 个焊盘、130 个过孔、368 段走线，未布线为 0。" aria-controls="x5Editor-view" aria-pressed="true">四层板走线</button>
+<button type="button" data-screen="kicad-x5-schematic" data-readout="大符号是核心板接口。核心板内部 X5、内存和存储之间的高速布线不在这张图中。" aria-controls="x5Editor-view" aria-pressed="false">载板原理图</button>
+</div>
+<figure id="x5Editor-view">
+<a href="assets/engineering/screens/kicad-x5-carrier.png" target="_blank" rel="noopener"><img src="assets/engineering/screens/kicad-x5-carrier.png" loading="lazy" alt="KiCad · 四层 X5Bench 调试载板 · 四层板走线"></a>
+<figcaption><span aria-live="polite">切到铺铜轮廓显示。编辑器读到 383 个焊盘、130 个过孔、368 段走线，未布线为 0。</span><a href="assets/engineering/screens/kicad-x5-carrier.png" target="_blank" rel="noopener">查看原图 ↗</a></figcaption>
+</figure>
+</div>
+<p><a href="RESEARCH-030-beni-evidence.html?board=X5Bench&amp;ref=D2#boardTransfer">查看 9 处首脚修正与载板评审包 ↗</a>　复验时请从包里读 IPC-2581，并对照真实焊盘核极性。USB 插座与三个板间座的配合仍须实测。</p>
+<div class="stack row"><h3>三个座子能否同时压合</h3><div>
+<p>在原厂 DXF 和 STEP 中复核焊盘与三个座子的位置。按 3 mm 板间距，底面器件在 R16 正上方，名义净空 <strong>1.70 mm</strong>。换成 1.5 mm 间距，只剩 0.20 mm，低于本次预留的 0.25 mm。支柱按 <a href="https://www.we-online.com/components/products/datasheet/960030010.pdf">3 ± 0.1 mm</a> 预评，螺柱、座子及焊点的总公差仍要量。</p>
+<p><a href="https://www.hirose.com/en/product/document?clcode=CL0684-4011-1-51&amp;documentid=0001442210&amp;documenttype=Guideline&amp;lang=en&amp;productname=DF40C-24DP-0.4V%2851%29&amp;series=DF40#page=5">Hirose 的 DF40 使用指南</a>建议避开同一板上多组刚性对接。<a href="https://archive.d-robotics.cc/downloads/hardware/rdk_x5_module/RDK%20X5%20Module%20Carrier%20Board%20V1P1.pdf">原厂载板</a>用了三组。即使中心位置与原厂模型相差不到 0.01 mm，实际贴片位置、共面度与插合力仍会叠加。</p>
+<p><strong>首次启动优先用原厂载板。</strong>自制板先向连接器厂和贴装厂确认配合方案。</p>
+<p><a href="../deliveries/prototype/compute/platform/verification/board.json">干涉、开孔与板文件回读</a>　<a href="../deliveries/prototype/compute/platform/device/review.csv">原厂清单的逐项处置</a>　<a href="../deliveries/prototype/compute/platform/X5Bench/output/order-review.csv">物料评审表</a></p>
+</div></div>
+</section>
+<section id="x5-power">
+<div class="eyebrow">08　/　POWER　·　逐针回流</div>
+<h2>3 A 分给 11 根针，为什么还有一根超限？</h2>
+<p><a href="https://archive.d-robotics.cc/downloads/hardware/rdk_x5_module/RDK%20X5%20Module%20Hardware%20Design%20Guide%20V1P1.pdf#page=10">硬件指南第 10 页</a>要求供电端具备至少 3 A 的能力，输入每针最多 300 mA。平均只有 273 mA，但路径短、接触电阻低的针会分走更多电流。按 <a href="https://www.hirose.com/en/product/p/CL0684-4151-0-51">DF40 额定值</a>同样检查回流针。</p>
+<div class="pair x5-pair">
+<figure><div class="x5-track"><svg id="x5-bars" viewBox="0 0 552 350" role="img" aria-label="各引脚最大电流与 300 mA 上限"></svg></div><figcaption id="x5-legend">在 3 A 负载下比较各针的电流峰值，橙色虚线为单针 300 mA 上限。</figcaption></figure>
+<article>
+<div class="switch" aria-label="供电对照"><button data-x5-case="ref">原布线</button><button data-x5-case="match">改后同条件</button><button data-x5-case="worst">供电最差组合</button></div>
+<div class="switch" aria-label="回流对照"><button data-x5-case="ten">地针 10 mΩ</button><button data-x5-case="fifteen">地针 15 mΩ</button><button data-x5-case="limit">15 mΩ 扩展检查</button></div>
+<p class="x5-stat" id="x5-peak"></p><p id="x5-limit" aria-live="polite"></p>
+<button id="x5-locate">在板上找出这根针 ↑</button>
+</article></div>
+<div class="stack row"><h3>改了哪里</h3><div>
+<p>座子出口保留 0.18 mm，过渡到 0.218 mm，再把 11 条支路的中段分别加宽到 0.24–0.33 mm。将 1 Ω、±0.5% 电阻换成 <a href="https://yageogroup.com/component-documentation/download/specsheet/RT1206BRD071R1L">1.1 Ω、±0.1%</a>。</p>
+<p>同为 3 A、70°C，两版均按各自的名义线宽计算，峰值从 <strong>301.05 mA 降到 293.69 mA</strong>。再引入温度和线宽偏差，峰值回升至 296.95 mA。</p>
+<p>同一铜面、20°C，假设一根地针 10 mΩ，其余 90 mΩ，峰值仍达 <strong>305.64 mA</strong>。把下界改为 15 mΩ 可降到 224.96 mA。厂家给出的上限无法保证下界，必须量实际连接器和模组地平面的分流。单根供电针断开也会导致其他针超限。</p>
+<details><summary>比较两种走线、四种电阻，查看损耗和余量</summary>
+<p>从成品铜层扣除钻孔，按两档网格求解直流电阻。扫描 −20、20、70、85°C，线宽偏差取 ±20%。供电触点按 0 与 90 mΩ 两个端点排列组合。回流按单点低阻和全高、全低取样，另改动铜面电阻。0 mΩ 是理想下界。各档温度用于敏感度分析。</p>
+<div class="x5-barlist" id="x5-trade"><strong>线宽与电阻</strong><strong>峰值 mA</strong><strong>余量 mV</strong></div>
+<p class="fine">余量按假设的 J8 输入 5.18 ± 0.015 V，取低端扣掉走线、接触及电阻压降后，再减 4.75 V。这个输入仅用于仿真。</p>
+<p>加宽后，1 Ω 方案距离单针上限只有 0.84 mA。1.2 Ω 比 1.1 Ω 多消耗约 0.082 W，电压余量还会少 27 mV。选 1.1 Ω 保留两边的余量。3 A 下电阻总损耗最高约 0.90 W，需实测集中发热与温升降额。</p>
+<p><a href="../deliveries/prototype/compute/platform/verification/power.json">完整扫描结果</a>　<a href="../deliveries/prototype/compute/platform/verification/copper.json">铜面等效阻抗</a>　<a href="../deliveries/prototype/compute/platform/verification/baseline.json">窄线对照</a></p>
+</details>
+</div></div>
+<div class="pair x5-pair row">
+<figure><div class="x5-track"><svg id="x5-wave" viewBox="0 0 552 330" role="img" aria-label="相同负载下两组电源引线参数对应的核心板输入电压"></svg></div>
+<figcaption>橙色为 50 mΩ、600 nH，绿色为 3 mΩ、20 nH。虚线标出 4.75 V。负载在 20 µs 开始上升，80 µs 开始回落。</figcaption>
+</figure>
+<article>
+<h3>同一块板，换测试线后还会掉压吗？</h3>
+<p>把 5.7 W 场景功耗换算成 5 V 下的 1.14 A。假设负载在 5 µs 内升至 3 A，电源引线参数改变后，核心板最低电压从 <strong class="hot">4.635 V</strong> 上升至 <strong class="cool">4.815 V</strong>。</p>
+<div class="controls"><label for="x5-seek">比较同一时刻</label><output for="x5-seek" id="x5-clock"></output><input id="x5-seek" type="range" min="0" value="0"></div>
+<div class="flex"><output class="hot" id="x5-v1"></output><output class="cool" id="x5-v2"></output></div>
+<p class="fine">电源 5.165 V，电容取标称值的 60%，模组等效电容假设为 22 µF，每个触点 90 mΩ。两条线均未外加大电容。极值取全时序数据，滑条每 0.4 µs 取一个点。</p>
+</article>
+</div>
+<details><summary>另外 64 组供电试验，哪些条件出现越界？</summary>
+<p>每组引线各跑 16 种组合。板上电容有效值取 25% 和 85%，模组等效电容取 1 和 100 µF，负载变化时间取 0.5 和 10 µs。低电压配高接触电阻，高电压配低接触电阻。检查模组欠压与过压、输入端峰值和供电单针过流。</p>
+<div class="grid">
+<article><h4>3 mΩ · 20 nH</h4><p>无附加电容</p><p class="num" id="x5-short"></p><span class="fine">越界工况</span></article>
+<article><h4>15 mΩ · 200 nH</h4><p>无附加电容</p><p class="num" id="x5-medium"></p><span class="fine">越界工况</span></article>
+<article><h4>15 mΩ · 200 nH</h4><p>另加 220 µF</p><p class="num" id="x5-fixture"></p><span class="fine">越界工况</span></article>
+<article><h4>50 mΩ · 600 nH</h4><p>另加 220 µF</p><p class="num" id="x5-long"></p><span class="fine">越界工况</span></article>
+</div>
+<p>同为 220 µF，换到电感更大的引线仍会越界。等效网络未包含稳压器控制环、封装寄生电感、插拔过程或实际负载波形。实测时需要在核心板端和电源端同时取样。</p>
+<p><a href="../deliveries/prototype/compute/platform/verification/logic.json">供电与控制时序</a>　<a href="../deliveries/prototype/compute/platform/verification/spice/">ngspice 电路</a>　<a href="../deliveries/prototype/compute/platform/verification/tests.json">双引擎对照</a></p>
+</details>
+</section>
+<section id="x5-checks">
+<div class="eyebrow">09　/　SIGNALS　·　数据与启动</div>
+<h2>USB 两根线一样长，就能识别设备吗？</h2>
+<div class="pair x5-pair">
+<figure>
+<div class="x5-track"><svg id="x5-link" viewBox="0 0 552 330" role="img" aria-label="USB 差分接收端七个码元时间内的极性变化"></svg></div>
+<figcaption>480 Mb/s 线模型，显示约 7 个码元。假设边沿 500 ps、两端各 45 Ω、保护器件 0.42 pF。尚无实测眼图和枚举记录。</figcaption>
+</figure>
+<article>
+<div class="switch" aria-label="USB 极性"><button data-x5-wave="normal">正确极性</button><button data-x5-wave="swapped">交换 D+ 和 D−</button></div>
+<p class="x5-label">采样极性错误</p>
+<p class="x5-stat" id="x5-errors"></p>
+<p id="x5-sense" aria-live="polite"></p>
+<p>两根线都长 56.034 mm，顶层直走，信号过孔为零，参考内层地。<a href="https://archive.d-robotics.cc/downloads/hardware/rdk_x5_module/RDK%20X5%20Module%20Hardware%20Design%20Guide%20V1P1.pdf#page=19">原厂建议</a>长度差在 0.635 mm 以内，并优先从内层布线。这版保留外层走线，需审回流与串扰。</p>
+</article>
+</div>
+<div class="stack row"><h3>阻抗与间距</h3><div>
+<p>按<a href="https://jlcpcb.com/impedance">板厂叠层 JLC04161H-3313</a>建二维截面。外铜 35 µm、介质 99.4 µm、相对介电常数 4.1，线宽 0.165 mm、间隙 0.235 mm。差分阻抗计算值 <strong>89.64 Ω</strong>，目标 90 Ω。</p>
+<p>固定中心距，线宽 ±15 µm、介质厚度 ±10%、介电常数 ±0.2 时为 <strong id="x5-sensitivity"></strong>。假设收窄到 ±5 µm、±4%、±0.1 时为 <strong id="x5-tighter"></strong>。须由板厂确认实际工艺并测阻抗测试条。</p>
+<p>主干到其他信号至少 1.115 mm，超过五倍线宽的 0.825 mm。插座附近受焊盘间距限制，最窄处只有 0.20 mm。两个接口过渡区、模组内走线及收发器模型仍要单独评估。</p>
+<p><a href="../deliveries/prototype/compute/platform/verification/section.json">截面扫描</a>　<a href="../deliveries/prototype/compute/platform/verification/usb.json">走线与波形</a>　<a href="../deliveries/prototype/compute/platform/verification/faults.json">断线与极性反例</a></p>
+</div></div>
+<div class="stack row"><h3>从供电到首帧</h3><div>
+<p><strong>先用原厂配套硬件建立基准。</strong>以下是独立载板的检验条件。三座插合、地针分流和电源瞬态未确认前，保留在无源检查阶段。</p>
+<ol>
+<li>核 J8 电源极性及对地电阻，查 J4 的 VBUS 未接入 VIN5。用假负载先验供电夹具，检查过冲、掉压和限流。核心板端需达到 4.75 V，且保持低于 5.25 V。</li>
+<li>确认参考电压与使能。TP1 为 GLOBAL_EN，TP3 和 TP4 为 3.3 V 与 1.8 V 参考，只用于测量。TP2 看复位输出。实板时钟、复位顺序和电源管理状态还需与原厂基准比对。</li>
+<li>核 TP5 与 MD 160。经 R12 的 4.7 kΩ 下拉选 eMMC，模型静态值 0.081 V。悬空选 NAND，原厂不允许直接接地。J6 在启动期控制烧录请求，J7 为硬复位，默认均断开。MD 216 暂按 0.9 V 分压，版本识别要核固件。</li>
+<li>查 J5 的 1.8 V 串口。1 脚接主机发送，2 脚地，3 脚接主机接收。先确认电平与方向，再观察启动日志。仿真用 921600 波特，3.3 V 适配器、两端争用和超大负载均被拒绝。</li>
+<li>用原厂镜像核内存训练、容量与 eMMC 识别。按 <a href="https://developer.d-robotics.cc/rdk_x_doc/Quick_start/install_os/rdk_x5_module/burn">XBurn 恢复流程</a>需串口引导和 USB 下发，先验证 J4 的枚举。未核镜像及备份前不写入。</li>
+<li>先在配套载板和已知相机上核时钟、控制总线应答、接收端差错计数及连续首帧。当前 X5Bench 未引出相机数据线。Beni 主摄座的两排触点还要逐针实测。</li>
+</ol>
+<p class="fine">复位模型假设 25 pF。1 µs 脉冲可拉至 0.018 V，5 ns 脉冲只降到 1.468 V。仿真采用 0.3 与 0.7 倍电源电压筛查逻辑电平。芯片的最短有效复位时间仍待确认。</p>
+</div></div>
+</section>
+<section id="peripherals">
+<div class="eyebrow">10　/　SIGNAL PATH　·　首轮模型</div>
+<h2>沿信号线找下一个测点</h2>
+<p class="lead">首轮模型有 <strong id="pn-count"></strong>。选择一条信号，再点沿途的焊盘，板图会显示它所在的位置，以及和它共网的器件。标有 BND 的位置只表示芯片逻辑端口，不能用作实物球位。</p>
+<div class="pn-head"><label>模块<select id="pn-scene"></select></label><label>路径<select id="pn-trace"></select></label><button id="pn-all" aria-pressed="false">全部路径</button></div>
+<div class="pair x5-pair pn-split">
+<article>
+<h3 id="pn-name"></h3>
+<div id="pn-journey" aria-label="沿途焊盘"></div>
+<p id="pn-basis" class="fine"></p>
+<p id="pn-note"></p>
+</article>
+<figure>
+<svg id="pn-board" viewBox="0 0 560 412" role="img" aria-label="选中焊盘在本板上的投影"></svg>
+<figcaption><span id="pn-position" aria-live="polite"></span><br>白圈标出当前焊盘，绿色为沿途其他焊盘，橙色为板内其余同网点。两面叠在同一本地坐标系，图中不显示实际走线。</figcaption>
+</figure>
+</div>
+<div class="pn-checks" id="pn-checks"><article><h3>样机先看哪里</h3><p id="pn-how"></p></article><article><h3>出现什么要停</h3><p id="pn-stop"></p></article></div>
+<div class="stack row"><h3>别把两处接口合起来</h3><div>
+<p>旧机身板 JC 一共有 18 个焊盘。其中 16 个是导体，另 2 个是固定脚。新资料附录 B 描述的是电池后挡件下的<strong>独立小板和 18P 线</strong>。两者是否相连、供电方向和协议都没有实测。</p>
+<p>主摄也保留两份证据。上图可追踪首轮 27 位排线。图 28 的上下两排各有 20 个可见位置，只进入<a href="#x5">测绘清单</a>，不沿用旧板线序。</p>
+<p><a href="../deliveries/prototype/compute/peripherals/inspection.csv">模块首检表</a>　<a href="../deliveries/prototype/compute/peripherals/hidden-observation.csv">18P 空白测量表</a>　<a href="../deliveries/prototype/compute/peripherals/paths.csv">全路径与别名</a>　<a href="../deliveries/prototype/compute/peripherals/pairs.csv">线束两端</a>　<a href="../deliveries/prototype/compute/peripherals/logical-lands.csv">逻辑焊盘</a></p>
+</div></div>
+</section>
+<section id="board-stock">
+<div class="eyebrow">11　/　BOARD STACK　·　装配口径</div>
+<h2>哪些焊位要留空？</h2>
+<p>按装机位置统计，首轮模型有 <strong id="pn-pcb-n"></strong>。髋和膝上都保留 R7 的两个焊盘，但这四块板不贴 R7。轮端的两块板则需贴上 R7。选取不同部位，可以直接看板体、焊盘和厚度分配。</p>
+<div class="pair x5-pair">
+<figure>
+<svg id="pn-layers" viewBox="0 0 560 412" role="img" aria-label="单板的焊盘分布与实厚比例叠层截面"></svg>
+<figcaption id="pn-layer-caption">左图为单板的焊盘分布，右图为铜箔、介质和阻焊的厚度比例。</figcaption>
+</figure>
+<article>
+<label class="pn-label">按装机位置查看<select id="pn-card"></select></label>
+<h3 id="pn-cardname"></h3>
+<p id="pn-stocknum" class="pn-num"></p>
+<p id="pn-board-info"></p>
+<p id="pn-fastening"></p>
+<p id="pn-hold" class="highlight"></p>
+</article>
+</div>
+<div class="stack row"><h3>三种数量如何对账</h3><div>
+<p id="pn-ledger"></p>
+<p>板芯厚度包含内部铜层和绝缘层。加两侧外铜及阻焊才得到模型成板厚度。板层数按实际启用铜层统计，原材料条目的通用工艺名称不能替代叠层数据。</p>
+<p>各板的可见位置、尺寸和规格均来自重建，独立连接器和结构件还要按装配模型核。<strong>这份清单供比对，不能用于采购或投产。</strong></p>
+<p><a href="../deliveries/prototype/compute/peripherals/boards.csv">装机位置与板厚</a>　<a href="../deliveries/prototype/compute/peripherals/model-bom.csv">贴装与不装位</a>　<a href="../deliveries/prototype/compute/peripherals/stack.json">板形与叠层</a></p>
+</div></div>
+</section>
+<section id="lighting">
+<div class="eyebrow">12　/　SENSING　·　边沿与量程</div>
+<h2>灯板电阻越小，通信就越稳吗？</h2>
+<div class="pair x5-pair">
+<figure>
+<svg id="pn-rc" viewBox="0 0 560 350" role="img" aria-label="两组上拉电阻的上升波形与门限"></svg>
+<figcaption>在 1.8 V、无附加漏电时，从电源的 30% 上升到 70% 所需时间。曲线来自 ngspice。虚线之间是计时区。</figcaption>
+</figure>
+<article>
+<div id="pn-cap" class="switch" aria-label="每条线的假定电容"></div>
+<p id="pn-rise" class="pn-num"></p>
+<p id="pn-rise-note" aria-live="polite"></p>
+<p>左灯和右灯共用两根控制线，首轮地址分别为 0x14、0x15。按候选 <a href="https://www.ti.com/lit/ds/symlink/lp5009.pdf#page=9">LP5009 的时序</a>，电容越大，拉高越慢，阻值也得跟着选。</p>
+</article>
+</div>
+<div class="stack row"><h3>为什么先不换料</h3><div>
+<p id="pn-envelope"></p>
+<p>试算每条线释放 1.5 µs，再拉低 1.5 µs。两颗灯驱动器合计漏电按 ±2 µA，上拉电源 1.71 V 或 1.89 V，电阻 ±1%。检查达到 1.4 V 后能否保持至少 600 ns，并核下拉电流。</p>
+<p>实物先确认地址脚和上拉电源，再量总电容、低电平、下降沿和时钟。对这款候选器件，首次访问应在使能拉高至少 500 µs 后。控制器驱动能力仍缺资料。</p>
+<p><a href="https://www.ti.com/lit/an/slva689a/slva689a.pdf">上拉计算方法</a>　<a href="../deliveries/prototype/compute/peripherals/alternatives.csv">R133 与 R134 换料条件</a>　<a href="../deliveries/prototype/compute/peripherals/simulation.json">仿真轨迹</a></p>
+</div></div>
+<div class="stack row"><h3>三只麦克风，两根数据线</h3><div>
+<p>以 <a href="https://d17t6iyxenbwp1.cloudfront.net/s3fs-public/2026-01/DS-000383-T5838-Datasheet-v1.2.pdf#page=7">T5838</a> 为候选。Mic1 和 Mic2 分别在 PDM0 的上升沿和下降沿采样。Mic3 占用 PDM1 上升沿。两只麦克风若在同一根线的同一边沿驱动，会发生冲突。</p>
+<p id="pn-pdm"></p>
+<p>功放另走数字音频总线。按 <a href="https://uploadcdn.oneyac.com/upload/document/1753847259659_6838.pdf#page=3">AW88166 引脚表</a>，F3 和 F5 都是放大输出，扬声器回路用差分方式检查。<a href="https://www.silicontra.com/Uploads/litpic/product125/68b934a2e8f753.17423763.pdf#page=10">MK8000 的 12、13 脚</a>可作通用输入输出，单看板图不能确定测距模块的通信方式。</p>
+</div></div>
+<div class="stack row"><h3>电池检测和供电分开看</h3><div>
+<p>首轮主电源穿过云台板到 CPU.JHV。电压检测走 60 位排线的第 58、59 位。它们在下游共源，不能在上层板内直接把两条网合并。</p>
+<p id="pn-sense"></p>
+<p><a href="../deliveries/prototype/compute/peripherals/graph.json">板间网络与时序约束</a>　<a href="../deliveries/prototype/compute/peripherals/witnesses.json">故障对照</a>　<a href="../deliveries/prototype/compute/peripherals/sources.json">候选器件资料</a></p>
+</div></div>
+</section>
+<section id="actuator-bus">
+<div class="eyebrow">13　/　ACTUATOR BUS　·　轮腿通信</div>
+<h2>测到 60 Ω，能确认电阻装对了吗？</h2>
+<p class="lead">把末端电阻从轮端挪到膝板，静态读数仍然相同。检查必须同时记录<strong>电阻装在哪块板上</strong>。切换装法，对照每侧收发器看到的负载。</p>
+<div class="pair x5-pair">
+<figure>
+<svg id="pn-bus" viewBox="0 0 560 305" role="img" aria-label="上层板到髋、膝、轮驱动器的双线总线和终端电阻"></svg>
+<figcaption>首轮重建网络。电阻跨接两根信号线，有圆点处相连。图中仅计算并联终端，不含收发器输入、偏置电路和线阻。</figcaption>
+</figure>
+<article>
+<div id="pn-side" class="switch" aria-label="左右腿"></div>
+<div class="switch" id="pn-load" aria-label="终端电阻安装方式"></div>
+<p id="pn-load-value" class="pn-num"></p>
+<p id="pn-load-note"></p>
+<p>候选 <a href="https://www.ti.com/lit/ds/symlink/thvd1450.pdf#page=9">THVD1450</a> 要求差分负载不低于 54 Ω。少装一颗也可能让负载读数高于下限，故还须检查位置。</p>
+</article>
+</div>
+<div class="pair x5-pair row">
+<figure>
+<svg id="pn-echo" viewBox="0 0 560 350" role="img" aria-label="支路模型在主干和髋端的反射波形"></svg>
+<figcaption>主干假定两端匹配，特性阻抗 120 Ω。按 0.7 倍光速、3 ns 上升沿计算，幅度以无支路稳态值归一化。只改变髋部支线的条件。</figcaption>
+</figure>
+<article>
+<h3>髋部支线会把信号反射回来</h3>
+<div class="switch" id="pn-scenario" aria-label="髋端支线的独立对照"></div>
+<p id="pn-offset" class="pn-num"></p>
+<p id="pn-line"></p>
+<p id="pn-response"></p>
+</article>
+</div>
+<details><summary>模型如何约束支线，实物还要测什么</summary>
+<p>把串联驱动和主干化为匹配源，在分支点接入一根无损传输线。只计髋部两根线的模型平均长度，未计板内路径、接头、收发器输入电容及其他支路。理想短支线给出方向，不能直接拿来裁线。</p>
+<p id="pn-delay"></p>
+<p>应先量原机速率、边沿、支线的实际往返延时和加载后的差分波形。若速率允许，再比较缓边沿收发器。还要检查使能延迟、封装、电平、抗扰和时钟偏差。</p>
+<p><a href="https://www.ti.com/lit/ds/symlink/thvd1450.pdf#page=11">快慢边沿与测试负载</a>　<a href="https://www.ti.com/lit/ds/symlink/thvd1450.pdf#page=23">分支与回波</a>　<a href="../deliveries/prototype/compute/peripherals/models/tap-right-3.cir">右侧传输线电路</a></p>
+</details>
+</section>
+<section id="resume">
+<div class="eyebrow">14　/　REPLAY</div>
+<h2>换台机器，怎样知道结果还能用？</h2>
+<p>按<a href="SOP-010-beni-engineering-replay.html#eda">试板复跑步骤</a>运行。每次保留工程、检查报告、制造文件与读回数据。独立对照表来自两端原始焊盘，保留试板前的方向约束。</p>
+<ul>
+<li>中途停止后，恢复运行只补另一套工具。指定不存在的程序时，该项记为不可用，独立项目照常运行。</li>
+<li>把 21 mm 的 STEP 放进 20 mm 的结果副本，原记录失效。重新运行受影响的试板，另一套工具可以复用。</li>
+<li>重复端点、让焊盘宽度偏差 0.01 mm 或拿旧板框验新图，都会被相应检查拒绝。</li>
+<li>在 KiCad 的 IPC-2581 副本中对调顶层铜和阻焊的厚度，总厚度仍为 1.600 mm。对照 Gerber 作业的每一层，能发现调换。</li>
+<li>两端点在告警里互换次序，问题仍然相同。若把 J2 的漏接换成重复的 J1，即使告警总数没变，逐项复核也会拒绝。</li>
+</ul>
+<p>补齐字体后，KiCad 导出 PDF 仍发生过两次进程异常。重放同一图纸 36 次均成功，直接原因未明。现在只对这类进程中断，用隔离配置重试一次。输入变化、空页、缺位号和第二次失败都会挡住交付。</p>
+<p>原机仍缺实板号、逐针实测表和完整物料。载板的阻抗与供电为模型筛查，电磁兼容、启动与影像链仍待实机验证。所有试板均未送厂。</p>
+</section>
+</main>
+<footer><span>RESEARCH-020　·　Beni　/　电路设计工具</span><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>

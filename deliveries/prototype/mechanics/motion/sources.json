@@ -1,0 +1,148 @@
+{
+  "before": {
+    "case": "eco05",
+    "seed": "seed",
+    "seed_sha": "bba7c5e01ef14debc7aab6f2dd32f2d1efa07967e6a8f248119b2d66c8a2522d",
+    "inputs": {
+      "decision.json": "f0ec64ed10b7d3864a3a77af2d2231cd478d2723ead772ea9fcb4f423be5faf7",
+      "motion.json": "705ac12f889cef8e45268e48006194cdb0e07a31e392c49dfadae34ea89837b6",
+      "motion.npz": "71f6b434fb897837e55e79e910dc11de35bd20dd5373a73ba88ec0e1da721f9b",
+      "seed.npz": "bba7c5e01ef14debc7aab6f2dd32f2d1efa07967e6a8f248119b2d66c8a2522d"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 20
+  },
+  "lower": {
+    "case": "eco05",
+    "seed": "before",
+    "seed_sha": "71f6b434fb897837e55e79e910dc11de35bd20dd5373a73ba88ec0e1da721f9b",
+    "inputs": {
+      "decision.json": "a6f4d760d4f7275caf9b3767dcf95c739d574ec45f7a4ec28643ebff982227c1",
+      "motion.json": "646911329d388eb004fa10b9135e3a64368c6da434c973d2ef26f3d52fd1b2de",
+      "motion.npz": "2ea3df17b3a7f794fda20d7b0a40595a1379c76f4d2e1ee22da0026329033bca"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 20
+  },
+  "switch": {
+    "case": "eco05",
+    "seed": "before",
+    "seed_sha": "71f6b434fb897837e55e79e910dc11de35bd20dd5373a73ba88ec0e1da721f9b",
+    "inputs": {
+      "decision.json": "dcc090ff6b75526cc6e6934486cb07670c56efe6c7191c7da44aadb800a156ae",
+      "motion.json": "472438ff84c5f56e7d91ab45ddc01219aed6d95a3d5cd4bf8f713d39385d3022",
+      "motion.npz": "07170068787b73f2d79abe4bdf495e33a85a7309f834de47047927fe3ea2ef9e"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 20
+  },
+  "hot": {
+    "case": "eco05",
+    "seed": "switch",
+    "seed_sha": "07170068787b73f2d79abe4bdf495e33a85a7309f834de47047927fe3ea2ef9e",
+    "inputs": {
+      "decision.json": "2e5c636286b6971c9d9c72cf391196e0f228e73e10dea6d404e00363aeb9d6c1",
+      "motion.json": "13b67d9db6df1c58eaeedc1fe16b2a69e3e226c9fbc43d7e40d301f0a9042301",
+      "motion.npz": "e92b2be7b85349dd11c613e95c6491dcfa763864dc4abbf6ec00b2c71f866df1"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 20
+  },
+  "brake": {
+    "case": "eco05",
+    "seed": "hot",
+    "seed_sha": "e92b2be7b85349dd11c613e95c6491dcfa763864dc4abbf6ec00b2c71f866df1",
+    "inputs": {
+      "decision.json": "32b2ee8ff55b893877008cb7b2f3983aa607984f41ffb41c150f859199dd67fe",
+      "motion.json": "4246ce220bb566a0b1fe7ea01ccb8a22b3152e4b897e6a69c3814e6ead402c04",
+      "motion.npz": "28b307439e00e0326a3f1d78a6cb96777bf40def5c71f77ce14b851271f975e4"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 20
+  },
+  "margin": {
+    "case": "eco05",
+    "seed": "brake",
+    "seed_sha": "28b307439e00e0326a3f1d78a6cb96777bf40def5c71f77ce14b851271f975e4",
+    "inputs": {
+      "decision.json": "51d049af95591333450a6c5bec76ab1dc8c02145abd14429c5dda6fb4c600576",
+      "motion.json": "d31afc1f3ec17d3bc9e3bdaa8045bec83d91c0506b367b4b0805778dfef1d3a5",
+      "motion.npz": "555f5bfec476a3f26f87f9dde2dbd58ce168435d9e5cab255ca11bd4b2207843"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 20
+  },
+  "air": {
+    "case": "eco05",
+    "seed": "brake",
+    "seed_sha": "28b307439e00e0326a3f1d78a6cb96777bf40def5c71f77ce14b851271f975e4",
+    "inputs": {
+      "decision.json": "3a5f3cef2db439104d48386a697943324d3e87102fe66f90d27cf473eade89e2",
+      "motion.json": "5b1ca5b009d17405adb73cda2952acd9fb11dcf3a3314871dc82a3e00c46e465",
+      "motion.npz": "ca2c598dda33705a887e088041e24688de1dd7c468cd60599f7b6a724ad06961"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 20
+  },
+  "nominal": {
+    "case": "eco05",
+    "seed": "seed",
+    "seed_sha": "c379eca4696d4fe1704d8625c6b0db841e0df80e6544728da14c258d1c3e457d",
+    "inputs": {
+      "decision.json": "bb9d8afd6d0327f67ccf8a6860e611d4a90c7b0176eff065dbefc3a708e0410e",
+      "motion.json": "d3293c96905d85297ecaaee5fa44006f4470415a2ff867dc05d41ae7d66b5307",
+      "motion.npz": "0894ffdb0babcc7c731a73f692863260d0b8d3162be1cf25e85c1c82ee67be70",
+      "seed.npz": "c379eca4696d4fe1704d8625c6b0db841e0df80e6544728da14c258d1c3e457d"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 21
+  },
+  "edge": {
+    "case": "eco05",
+    "seed": "seed",
+    "seed_sha": "9ffe130897b01c093ce3eff1c6acd9cdf02e90cfb9c7feb7e120d28122ea618d",
+    "inputs": {
+      "decision.json": "5682d7739f0e7aca9179d2c7809d8972f267334b65fff02900c85385876c3fdc",
+      "motion.json": "12f33de81968901886425da23a19a53ef734d64eb2ed9984485d1fc1bd811723",
+      "motion.npz": "69e2450da64d5ba687d4d4cf27179c408d7212e9deae366e30b7bba353c1afcf",
+      "seed.npz": "9ffe130897b01c093ce3eff1c6acd9cdf02e90cfb9c7feb7e120d28122ea618d"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 21.5
+  },
+  "reserve": {
+    "case": "eco05",
+    "seed": "edge",
+    "seed_sha": "69e2450da64d5ba687d4d4cf27179c408d7212e9deae366e30b7bba353c1afcf",
+    "inputs": {
+      "decision.json": "26c5774fa8576429083b80278b89f76a861ff5e0c4178ce7191f11d36063f579",
+      "motion.json": "9863f7fff7389ab99a155ed85dec21695e5475cbff1da52cb6c2718fd44a00ce",
+      "motion.npz": "3b3fa28ce4535b695588ef4758d10e108233133f83d91cc3918218f5b6a9beff"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 21.5
+  },
+  "higher": {
+    "case": "eco05",
+    "seed": "edge",
+    "seed_sha": "69e2450da64d5ba687d4d4cf27179c408d7212e9deae366e30b7bba353c1afcf",
+    "inputs": {
+      "decision.json": "1505ec4ff6e5df0dfbc0771a39ee847dded1e33f077c041bd93727fe14aaadc5"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 22
+  },
+  "control": {
+    "case": "take20",
+    "seed": "seed",
+    "seed_sha": "cad3370a79428d0ed4e3896a77b23f3716b9d0a333acbad1bf74e3b01ac2c181",
+    "inputs": {
+      "decision.json": "59a87a2813a01f038a182c43f4f1837a23da5646666e508930efbc42464f3f93",
+      "motion.json": "19691b3b6a85e84c3d2bee58a15f4d2d41a4b4eadc94006f7bbff8a62320cc9d",
+      "motion.npz": "770236cd1948bedc4e8e6ab5b58cacd3b7651f54e7cadfa06810d24dd9add4e3",
+      "seed.npz": "cad3370a79428d0ed4e3896a77b23f3716b9d0a333acbad1bf74e3b01ac2c181"
+    },
+    "parts": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+    "height_cm": 25
+  }
+}

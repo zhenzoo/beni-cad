@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>SenseC.kicad_sch</source>
+    <date>2026-12-16T05:09:12</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>USB-C sink   /   5 V bench load only</title>
+        <company>Beni   /   BENCH ONLY</company>
+        <rev>P0</rev>
+        <date/>
+        <source>SenseC.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>2u2</value>
+      <footprint>BeniPrototype:C_0805</footprint>
+      <fields>
+        <field name="MPN">GRM21BR71E225KA73L</field>
+        <field name="Footprint">BeniPrototype:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="capacitor_C_0805" description=""/>
+      <property name="MPN" value="GRM21BR71E225KA73L"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9eb3bc88-f93c-4f11-a0ef-6016f4ef0cd3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>TVS</value>
+      <footprint>BeniPrototype:SOD523_DYA_R</footprint>
+      <fields>
+        <field name="MPN">TPD1E10B06DYAR</field>
+        <field name="Footprint">BeniPrototype:SOD523_DYA_R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="bidir_SOD523_DYA_R" description=""/>
+      <property name="MPN" value="TPD1E10B06DYAR"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28584378-17aa-4bf5-a7d5-a7dfc069f9d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>TVS</value>
+      <footprint>BeniPrototype:SOD523_DYA</footprint>
+      <fields>
+        <field name="MPN">TPD1E10B06DYAR</field>
+        <field name="Footprint">BeniPrototype:SOD523_DYA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="bidir_SOD523_DYA" description=""/>
+      <property name="MPN" value="TPD1E10B06DYAR"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23c14162-0991-4e09-9e58-bd112c7d944d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>TVS</value>
+      <footprint>BeniPrototype:SOD523_DYA</footprint>
+      <fields>
+        <field name="MPN">TPD1E10B06DYAR</field>
+        <field name="Footprint">BeniPrototype:SOD523_DYA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="bidir_SOD523_DYA" description=""/>
+      <property name="MPN" value="TPD1E10B06DYAR"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55461015-7f0d-426e-aab4-90636cb792ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB4105-GF-A</value>
+      <footprint>BeniPrototype:USB4105</footprint>
+      <fields>
+        <field name="MPN">USB4105-GF-A</field>
+        <field name="Footprint">BeniPrototype:USB4105</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="USB_C" description=""/>
+      <property name="MPN" value="USB4105-GF-A"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>edb342a6-1a34-4e39-bbe2-8b554cc3246d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A4"/>
+            <pin num="A9"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5k1</value>
+      <footprint>BeniPrototype:R_0805_R</footprint>
+      <fields>
+        <field name="MPN">RC0805FR-075K1L</field>
+        <field name="Footprint">BeniPrototype:R_0805_R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="resistor_R_0805_R" description=""/>
+      <property name="MPN" value="RC0805FR-075K1L"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db573fe8-62db-4def-a197-3f0559df4cbd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5k1</value>
+      <footprint>BeniPrototype:R_0805</footprint>
+      <fields>
+        <field name="MPN">RC0805FR-075K1L</field>
+        <field name="Footprint">BeniPrototype:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="resistor_R_0805" description=""/>
+      <property name="MPN" value="RC0805FR-075K1L"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2887d84a-9e4d-4986-8f0f-558e8614dd0a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>1k</value>
+      <footprint>BeniPrototype:R_1206</footprint>
+      <fields>
+        <field name="MPN">RC1206FR-071KL</field>
+        <field name="Footprint">BeniPrototype:R_1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="resistor_R_1206" description=""/>
+      <property name="MPN" value="RC1206FR-071KL"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>551d5574-81d5-4209-80c1-744b688555a1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>CC1</value>
+      <footprint>BeniPrototype:TP_100</footprint>
+      <fields>
+        <field name="MPN">PCB TEST PAD</field>
+        <field name="Footprint">BeniPrototype:TP_100</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="TP" description=""/>
+      <property name="MPN" value="PCB TEST PAD"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f6a9a648-2b3e-440e-8d30-116f87b35dfe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>CC2</value>
+      <footprint>BeniPrototype:TP_100</footprint>
+      <fields>
+        <field name="MPN">PCB TEST PAD</field>
+        <field name="Footprint">BeniPrototype:TP_100</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="TP" description=""/>
+      <property name="MPN" value="PCB TEST PAD"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f81d4d6-1662-4271-bcdc-00dd73de14ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>VBUS</value>
+      <footprint>BeniPrototype:TP_100</footprint>
+      <fields>
+        <field name="MPN">PCB TEST PAD</field>
+        <field name="Footprint">BeniPrototype:TP_100</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="TP" description=""/>
+      <property name="MPN" value="PCB TEST PAD"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d9ccf2e-f594-4903-a836-09c879504628</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>GND</value>
+      <footprint>BeniPrototype:TP_100</footprint>
+      <fields>
+        <field name="MPN">PCB TEST PAD</field>
+        <field name="Footprint">BeniPrototype:TP_100</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BeniPrototype" part="TP" description=""/>
+      <property name="MPN" value="PCB TEST PAD"/>
+      <property name="Sheetname" value="SenseC"/>
+      <property name="Sheetfile" value="SenseC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9721b850-f3e1-4016-9ebb-69d420f3506f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="BeniPrototype" part="TP">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">TP</field>
+        <field name="Footprint">BeniPrototype:TP_100</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BeniPrototype" part="USB_C">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C</field>
+        <field name="Footprint">BeniPrototype:USB4105</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="DP1" type="passive"/>
+        <pin num="A7" name="DN1" type="passive"/>
+        <pin num="A8" name="SBU1" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="DP2" type="passive"/>
+        <pin num="B7" name="DN2" type="passive"/>
+        <pin num="B8" name="SBU2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BeniPrototype" part="bidir_SOD523_DYA">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">bidir_SOD523_DYA</field>
+        <field name="Footprint">BeniPrototype:SOD523_DYA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BeniPrototype" part="bidir_SOD523_DYA_R">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">bidir_SOD523_DYA_R</field>
+        <field name="Footprint">BeniPrototype:SOD523_DYA_R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BeniPrototype" part="capacitor_C_0805">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">capacitor_C_0805</field>
+        <field name="Footprint">BeniPrototype:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BeniPrototype" part="resistor_R_0805">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">resistor_R_0805</field>
+        <field name="Footprint">BeniPrototype:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BeniPrototype" part="resistor_R_0805_R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">resistor_R_0805_R</field>
+        <field name="Footprint">BeniPrototype:R_0805_R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BeniPrototype" part="resistor_R_1206">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">resistor_R_1206</field>
+        <field name="Footprint">BeniPrototype:R_1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="BeniPrototype">
+      <uri>${KIPRJMOD}/BeniPrototype.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/CC1" class="Default">
+      <node ref="D1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/CC2" class="Default">
+      <node ref="D2" pin="1" pintype="passive"/>
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pintype="passive"/>
+      <node ref="D2" pin="2" pintype="passive"/>
+      <node ref="D3" pin="2" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/VBUS" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="unconnected-(J1-DN1-PadA7)" class="Default">
+      <node ref="J1" pin="A7" pinfunction="DN1_A7" pintype="passive+no_connect"/>
+    </net>
+    <net code="6" name="unconnected-(J1-DN2-PadB7)" class="Default">
+      <node ref="J1" pin="B7" pinfunction="DN2_B7" pintype="passive+no_connect"/>
+    </net>
+    <net code="7" name="unconnected-(J1-DP1-PadA6)" class="Default">
+      <node ref="J1" pin="A6" pinfunction="DP1_A6" pintype="passive+no_connect"/>
+    </net>
+    <net code="8" name="unconnected-(J1-DP2-PadB6)" class="Default">
+      <node ref="J1" pin="B6" pinfunction="DP2_B6" pintype="passive+no_connect"/>
+    </net>
+    <net code="9" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="10" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

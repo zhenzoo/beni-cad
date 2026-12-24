@@ -1,0 +1,6 @@
+-r ../requirements-engineering.txt
+moderngl>=5.12,<6
+skia-python==144.1
+PyMuPDF>=1.24,<3
+casadi==3.8.2
+cadquery-ocp-novtk==8.0.1.1.0

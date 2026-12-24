@@ -1,0 +1,171 @@
+{
+  "sheets": {
+    "AS": {
+      "arrows": 18,
+      "marks": 773,
+      "characters": 294,
+      "counts": {
+        "BN_F_01": 87,
+        "BN_F_04": 76,
+        "BN_T_01": 59,
+        "BN_T_04": 106,
+        "BN_L_01": 48,
+        "BN_L_04": 106,
+        "BN_R_01": 72,
+        "BN_R_04": 87
+      },
+      "native_dimensions": 7,
+      "native_repairs": 0,
+      "id": "BN-M-100",
+      "name": "维护口量规定位",
+      "size_mm": [
+        30.6,
+        10.9,
+        7.97
+      ],
+      "ratio": 5.0,
+      "holes": 0,
+      "directions": [
+        "F",
+        "T",
+        "L",
+        "R"
+      ],
+      "section": false
+    },
+    "BX": {
+      "arrows": 19,
+      "marks": 243,
+      "characters": 257,
+      "counts": {
+        "BN_F_01": 28,
+        "BN_F_04": 0,
+        "BN_T_01": 8,
+        "BN_T_04": 24,
+        "BN_L_01": 15,
+        "BN_L_04": 10
+      },
+      "native_dimensions": 7,
+      "native_repairs": 0,
+      "id": "BN-M-101",
+      "name": "开窗压板",
+      "size_mm": [
+        23.8,
+        9.11,
+        1.43
+      ],
+      "ratio": 10.0,
+      "holes": 2,
+      "directions": [
+        "F",
+        "T",
+        "L"
+      ],
+      "section": true
+    },
+    "BT": {
+      "arrows": 24,
+      "marks": 328,
+      "characters": 306,
+      "counts": {
+        "BN_F_01": 48,
+        "BN_F_04": 0,
+        "BN_T_01": 16,
+        "BN_T_04": 16,
+        "BN_L_01": 14,
+        "BN_L_04": 14
+      },
+      "native_dimensions": 9,
+      "native_repairs": 0,
+      "id": "BN-M-102",
+      "name": "背夹底孔试件",
+      "size_mm": [
+        30.6,
+        10.9,
+        6.15
+      ],
+      "ratio": 5.0,
+      "holes": 8,
+      "directions": [
+        "F",
+        "T",
+        "L"
+      ],
+      "section": true
+    },
+    "PC": {
+      "arrows": 16,
+      "marks": 186,
+      "characters": 375,
+      "counts": {
+        "BN_F_01": 33,
+        "BN_F_04": 0,
+        "BN_T_01": 8,
+        "BN_T_04": 12,
+        "BN_L_01": 8,
+        "BN_L_04": 10
+      },
+      "native_dimensions": 7,
+      "native_repairs": 0,
+      "id": "BN-M-103",
+      "name": "维护口小板孔位",
+      "size_mm": [
+        30.6,
+        10.9,
+        0.64
+      ],
+      "ratio": 5.0,
+      "holes": 10,
+      "directions": [
+        "F",
+        "T",
+        "L"
+      ],
+      "section": false
+    }
+  },
+  "projection": "first-angle",
+  "controls": {
+    "omit_arrow": "missing arrow",
+    "omit_line": "missing stroke",
+    "missing_number": "glyph count",
+    "wrong_value": "PDF text",
+    "override": "DXF label",
+    "reversed": "view geometry",
+    "inch": "drawing unit",
+    "missing": "missing bore",
+    "weight": "lineweight",
+    "witness": "DXF measurement",
+    "12_as_11.82": "DXF label",
+    "wrong_depth": "seat depth",
+    "third_angle": "projection",
+    "back_leader": "off-member leader",
+    "wrong_file": "dependency",
+    "manufacturing": "release"
+  },
+  "inputs": {
+    "assembly/ServiceBezel.FCStd": "79a92d70fb5efafcd067631e74a4621ef1c1360af469cb5be41997a007745916",
+    "assembly/ServiceBezel.step": "57f2269a6bc84ec182dddc5736182b08778f4150715db37e5f6b9bad17ae4c07",
+    "assembly/TapBlank.FCStd": "faefaa962f354136f57dfa8f740dce4710e4bf053d5a3a56ac265b590f084821",
+    "assembly/TapBlank.step": "1c8c20881cf6b71001f52034091ea0ddbbcd1a43510dba9055febf379ba032d6",
+    "Service/Service.FCStd": "0340c47ca18716040bf65067687763a6193e203db244eca01d3767752b1cb0a8",
+    "Service/Service.step": "81bed7b9d916bf2a03bcb99eaa1aafc057bd39e16aade34fde643c6954cccd7b",
+    "assembly/Insertion.FCStd": "93860b2a30f132c1dc7f8fd0542bc8f3c68b1dfb830aa6b93ce3edeb3188425c",
+    "assembly/Insertion.step": "740988c4b3127e702d037027adb23de70e58a9fd2f2ba7574e83558aaa32a2e8"
+  },
+  "files": {
+    "AS.FCStd": "fc6aed0f5d942d3b25e3661c8ec8a9e8a18222098f8baf63d0dfdc2eb3d9264e",
+    "AS.dxf": "b4ad1621cc388b8f136924bd7392fa4042352ede5421fd436dd40b8f5bc7bf0f",
+    "AS.step": "6c9c823cea0bad054b164380743263f7453fed6f4c88e6166f3e88fc3867da2d",
+    "BT.dxf": "171bf211d92ab92cc2143f947b15251e0bb1ca4896960f6d7781494c8ae2eb18",
+    "BX.dxf": "b47d0ae14e46ff224696080484a5ec7b726c93b7794f6d7d32f0f554b11edd2b",
+    "Beni-port-A3.pdf": "1959673280b4f1dc81239cb73a17b7f3055edb118bea45e2ebc6206774860cd5",
+    "PC.dxf": "450fae6a63b0f87bfa3f4db919902a96fcd05ce77d976c13ad243bbc5a9b6cde",
+    "PC.step": "20cadc66fdf0396b9d7ca9056d6e06020e651bd944f6ba0e5aeea37d6953ca6f",
+    "features.csv": "42748d603466b7c27c09987115e1a4820f8b39e53d81650f3de6b766454289c5",
+    "geometry.json": "ed23c06bc1e08974397824dc6453aaee179ba2672eedd5f531c5f3aabd7de52c"
+  },
+  "release": false,
+  "inspected_hardware": false,
+  "full_standard_review": false
+}

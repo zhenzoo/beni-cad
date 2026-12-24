@@ -1,0 +1,741 @@
+{
+ "source": "ecd2c0bd7c2a792c0822cdf68478af6900a2521e281853d0db170c563411aed7",
+ "take": "cf9bcae1fda4a6e5ada39b876383574b2384edca33238efd26c4395ab70471d1",
+ "schedule": "4136b9f02ba967a7c77e8545af00272e18fe68be0d88ff602ae16429c40707ce",
+ "fasteners": {
+  "Thigh_Service_Screw_Left": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 5.0,
+   "length_mm": 25.0,
+   "finish": 0.74272,
+   "worst_axial_error": 4.0181439199822553e-13,
+   "members": [
+    "Thigh_Service_Screw_Left"
+   ]
+  },
+  "Thigh_Service_Screw_Right": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 5.0,
+   "length_mm": 25.0,
+   "finish": 0.74272,
+   "worst_axial_error": 4.0181439199822553e-13,
+   "members": [
+    "Thigh_Service_Screw_Right"
+   ]
+  },
+  "Fastener_Motor_Deck_1": {
+   "pitch_mm": 0.45,
+   "thread_motion_mm": 6.0,
+   "length_mm": 19.0,
+   "finish": 0.47166,
+   "worst_axial_error": 6.020030151412785e-14,
+   "members": [
+    "Fastener_Motor_Deck_1"
+   ]
+  },
+  "Fastener_Motor_Deck_2": {
+   "pitch_mm": 0.45,
+   "thread_motion_mm": 6.0,
+   "length_mm": 19.0,
+   "finish": 0.47166,
+   "worst_axial_error": 6.020030151412785e-14,
+   "members": [
+    "Fastener_Motor_Deck_2"
+   ]
+  },
+  "Fastener_Motor_Deck_3": {
+   "pitch_mm": 0.45,
+   "thread_motion_mm": 6.0,
+   "length_mm": 19.0,
+   "finish": 0.47166,
+   "worst_axial_error": 6.020030151412785e-14,
+   "members": [
+    "Fastener_Motor_Deck_3"
+   ]
+  },
+  "Fastener_Motor_Deck_4": {
+   "pitch_mm": 0.45,
+   "thread_motion_mm": 6.0,
+   "length_mm": 19.0,
+   "finish": 0.47166,
+   "worst_axial_error": 6.020030151412785e-14,
+   "members": [
+    "Fastener_Motor_Deck_4"
+   ]
+  },
+  "Fastener_Base_1_Left": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 4.5,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 8.03556079216646e-14,
+   "members": [
+    "Fastener_Base_1_Left"
+   ]
+  },
+  "Fastener_Base_2_Left": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 5.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 8.055109901830003e-14,
+   "members": [
+    "Fastener_Base_2_Left"
+   ]
+  },
+  "Fastener_Base_3_Left": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 6.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 1.0049143706046261e-13,
+   "members": [
+    "Fastener_Base_3_Left"
+   ]
+  },
+  "Fastener_Base_4_Left": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 8.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 1.0045930352416036e-13,
+   "members": [
+    "Fastener_Base_4_Left"
+   ]
+  },
+  "Fastener_Front_Side_Left": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 6.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 1.0049143706046261e-13,
+   "members": [
+    "Fastener_Front_Side_Left"
+   ]
+  },
+  "Fastener_Rear_Side_Left": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 6.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 8.041081027849442e-14,
+   "members": [
+    "Fastener_Rear_Side_Left"
+   ]
+  },
+  "Fastener_Base_1_Right": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 4.5,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 8.03556079216646e-14,
+   "members": [
+    "Fastener_Base_1_Right"
+   ]
+  },
+  "Fastener_Base_2_Right": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 5.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 8.055109901830003e-14,
+   "members": [
+    "Fastener_Base_2_Right"
+   ]
+  },
+  "Fastener_Base_3_Right": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 6.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 1.0049143706046261e-13,
+   "members": [
+    "Fastener_Base_3_Right"
+   ]
+  },
+  "Fastener_Base_4_Right": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 8.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 1.0045930352416036e-13,
+   "members": [
+    "Fastener_Base_4_Right"
+   ]
+  },
+  "Fastener_Front_Side_Right": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 6.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 1.0049143706046261e-13,
+   "members": [
+    "Fastener_Front_Side_Right"
+   ]
+  },
+  "Fastener_Rear_Side_Right": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 6.0,
+   "length_mm": 32.0,
+   "finish": 0.31068,
+   "worst_axial_error": 8.041081027849442e-14,
+   "members": [
+    "Fastener_Rear_Side_Right"
+   ]
+  },
+  "Fastener_PDB_1": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 5.0,
+   "length_mm": 22.0,
+   "finish": 0.56752,
+   "worst_axial_error": 8.040747621177714e-14,
+   "members": [
+    "Fastener_PDB_1"
+   ]
+  },
+  "Fastener_PDB_2": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 5.0,
+   "length_mm": 22.0,
+   "finish": 0.56752,
+   "worst_axial_error": 8.040747621177714e-14,
+   "members": [
+    "Fastener_PDB_2"
+   ]
+  },
+  "Fastener_PDB_3": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 5.0,
+   "length_mm": 22.0,
+   "finish": 0.56752,
+   "worst_axial_error": 8.040747621177714e-14,
+   "members": [
+    "Fastener_PDB_3"
+   ]
+  },
+  "Fastener_Dock_1": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 8.0,
+   "length_mm": 28.0,
+   "finish": 0.23268,
+   "worst_axial_error": 8.05334997636253e-14,
+   "members": [
+    "Fastener_Dock_1"
+   ]
+  },
+  "Fastener_Dock_2": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 8.0,
+   "length_mm": 28.0,
+   "finish": 0.23268,
+   "worst_axial_error": 8.05334997636253e-14,
+   "members": [
+    "Fastener_Dock_2"
+   ]
+  },
+  "Fastener_Dock_3": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 8.0,
+   "length_mm": 28.0,
+   "finish": 0.23268,
+   "worst_axial_error": 8.05334997636253e-14,
+   "members": [
+    "Fastener_Dock_3"
+   ]
+  },
+  "Fastener_Dock_4": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 8.0,
+   "length_mm": 28.0,
+   "finish": 0.23268,
+   "worst_axial_error": 8.05334997636253e-14,
+   "members": [
+    "Fastener_Dock_4"
+   ]
+  },
+  "Fastener_Yaw_1": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 8.0,
+   "length_mm": 26.0,
+   "finish": 0.39614,
+   "worst_axial_error": 8.049721785936793e-14,
+   "members": [
+    "Fastener_Yaw_1"
+   ]
+  },
+  "Fastener_Yaw_2": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 8.0,
+   "length_mm": 26.0,
+   "finish": 0.39614,
+   "worst_axial_error": 8.049721785936793e-14,
+   "members": [
+    "Fastener_Yaw_2"
+   ]
+  },
+  "Fastener_Yaw_3": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 8.0,
+   "length_mm": 26.0,
+   "finish": 0.39614,
+   "worst_axial_error": 8.049721785936793e-14,
+   "members": [
+    "Fastener_Yaw_3"
+   ]
+  },
+  "Head_Bed1_Screw": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 7.0,
+   "length_mm": 23.0,
+   "finish": 0.75798,
+   "worst_axial_error": 7.034015138641421e-13,
+   "members": [
+    "Head_Bed1_Screw"
+   ]
+  },
+  "Head_Bed2_Screw": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 7.0,
+   "length_mm": 23.0,
+   "finish": 0.75798,
+   "worst_axial_error": 5.025678953409321e-13,
+   "members": [
+    "Head_Bed2_Screw"
+   ]
+  },
+  "Head_FinR_Spindle": {
+   "pitch_mm": 0.7,
+   "thread_motion_mm": 4.29,
+   "length_mm": 29.0,
+   "finish": 0.65982,
+   "worst_axial_error": 5.030106756110183e-14,
+   "members": [
+    "Head_FinR_Spindle",
+    "Head_FinR_Grip"
+   ]
+  },
+  "Head_EyeR_Lock": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 6.0,
+   "length_mm": 27.0,
+   "finish": 0.69734,
+   "worst_axial_error": 8.041218985187269e-14,
+   "members": [
+    "Head_EyeR_Lock"
+   ]
+  },
+  "Head_FinL_Spindle": {
+   "pitch_mm": 0.7,
+   "thread_motion_mm": 4.29,
+   "length_mm": 29.0,
+   "finish": 0.65982,
+   "worst_axial_error": 5.030106756110183e-14,
+   "members": [
+    "Head_FinL_Spindle",
+    "Head_FinL_Grip"
+   ]
+  },
+  "Head_EyeL_Lock": {
+   "pitch_mm": 0.4,
+   "thread_motion_mm": 6.0,
+   "length_mm": 27.0,
+   "finish": 0.69734,
+   "worst_axial_error": 8.041218985187269e-14,
+   "members": [
+    "Head_EyeL_Lock"
+   ]
+  },
+  "Head_EyeL_Lower_M16": {
+   "pitch_mm": 0.35,
+   "thread_motion_mm": 3.0,
+   "length_mm": 18.0,
+   "finish": 0.7310800000000001,
+   "worst_axial_error": 9.042809131505364e-14,
+   "members": [
+    "Head_EyeL_Lower_M16"
+   ]
+  },
+  "Head_EyeL_Upper_M16": {
+   "pitch_mm": 0.35,
+   "thread_motion_mm": 3.0,
+   "length_mm": 18.0,
+   "finish": 0.7310800000000001,
+   "worst_axial_error": 9.042809131505364e-14,
+   "members": [
+    "Head_EyeL_Upper_M16"
+   ]
+  },
+  "Head_EyeR_Lower_M16": {
+   "pitch_mm": 0.35,
+   "thread_motion_mm": 3.0,
+   "length_mm": 18.0,
+   "finish": 0.7310800000000001,
+   "worst_axial_error": 9.042809131505364e-14,
+   "members": [
+    "Head_EyeR_Lower_M16"
+   ]
+  },
+  "Head_EyeR_Upper_M16": {
+   "pitch_mm": 0.35,
+   "thread_motion_mm": 3.0,
+   "length_mm": 18.0,
+   "finish": 0.7310800000000001,
+   "worst_axial_error": 9.042809131505364e-14,
+   "members": [
+    "Head_EyeR_Upper_M16"
+   ]
+  }
+ },
+ "intervals": {
+  "Thigh_Service_Screw_Left": [
+   0.74272,
+   0.77
+  ],
+  "Thigh_Service_Screw_Right": [
+   0.74272,
+   0.77
+  ],
+  "Fastener_Motor_Deck_1": [
+   0.47166,
+   0.674
+  ],
+  "Fastener_Motor_Deck_2": [
+   0.47166,
+   0.674
+  ],
+  "Fastener_Motor_Deck_3": [
+   0.47166,
+   0.674
+  ],
+  "Fastener_Motor_Deck_4": [
+   0.47166,
+   0.674
+  ],
+  "Fastener_Base_1_Left": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Base_2_Left": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Base_3_Left": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Base_4_Left": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Front_Side_Left": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Rear_Side_Left": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Base_1_Right": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Base_2_Right": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Base_3_Right": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Base_4_Right": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Front_Side_Right": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_Rear_Side_Right": [
+   0.31068,
+   0.404
+  ],
+  "Fastener_PDB_1": [
+   0.56752,
+   0.634
+  ],
+  "Fastener_PDB_2": [
+   0.56752,
+   0.634
+  ],
+  "Fastener_PDB_3": [
+   0.56752,
+   0.634
+  ],
+  "Fastener_Dock_1": [
+   0.23268,
+   0.241
+  ],
+  "Fastener_Dock_2": [
+   0.23268,
+   0.241
+  ],
+  "Fastener_Dock_3": [
+   0.23268,
+   0.241
+  ],
+  "Fastener_Dock_4": [
+   0.23268,
+   0.241
+  ],
+  "Fastener_Yaw_1": [
+   0.39614,
+   0.458
+  ],
+  "Fastener_Yaw_2": [
+   0.39614,
+   0.458
+  ],
+  "Fastener_Yaw_3": [
+   0.39614,
+   0.458
+  ],
+  "Head_Bed1_Screw": [
+   0.75798,
+   0.83
+  ],
+  "Head_Bed2_Screw": [
+   0.75798,
+   0.83
+  ],
+  "Head_FinR_Spindle": [
+   0.65982,
+   0.692
+  ],
+  "Head_EyeR_Lock": [
+   0.69734,
+   0.83
+  ],
+  "Head_FinL_Spindle": [
+   0.65982,
+   0.692
+  ],
+  "Head_EyeL_Lock": [
+   0.69734,
+   0.83
+  ],
+  "Head_EyeL_Lower_M16": [
+   0.7310800000000001,
+   0.739
+  ],
+  "Head_EyeL_Upper_M16": [
+   0.7310800000000001,
+   0.739
+  ],
+  "Head_EyeR_Lower_M16": [
+   0.7310800000000001,
+   0.739
+  ],
+  "Head_EyeR_Upper_M16": [
+   0.7310800000000001,
+   0.739
+  ],
+  "withdraw card after cap": [
+   0.704,
+   0.708
+  ],
+  "pack after latch": [
+   0.062,
+   0.066
+  ],
+  "squeeze before rim": [
+   0.46,
+   0.464
+  ],
+  "wire before leg": [
+   0.398,
+   0.403
+  ],
+  "wire before hip": [
+   0.398,
+   0.674
+  ],
+  "wire before head": [
+   0.398,
+   0.458
+  ],
+  "ribbon before stereo": [
+   0.402,
+   0.553
+  ],
+  "ribbon before eyes": [
+   0.73,
+   0.739
+  ],
+  "mic before cowl": [
+   0.798,
+   0.83
+  ]
+ },
+ "earlier_motion": "unsat",
+ "early_leg": "sat",
+ "endpoints": {
+  "Hip_Drop_A_Left": {
+   "plug": "PDB_Port_L_HIP_Crimp",
+   "remote": "Hip_Drop_Solder_Left",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 0.0,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Knee_Drop_A_Left": {
+   "plug": "PDB_Port_L_KNEE_Crimp",
+   "remote": "Knee_Drop_Solder_Left",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 1.4210854715202004e-14,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Hip_Drop_B_Left": {
+   "plug": "PDB_Port_L_HIP_Crimp",
+   "remote": "Hip_Drop_Solder_Left",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 0.0,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Knee_Drop_B_Left": {
+   "plug": "PDB_Port_L_KNEE_Crimp",
+   "remote": "Knee_Drop_Solder_Left",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 1.432144669219779e-14,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Hip_Drop_GND_Left": {
+   "plug": "PDB_Port_L_HIP_Crimp",
+   "remote": "Hip_Drop_Solder_Left",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 0.0,
+   "guide_length_delta_mm": 2.842170943040401e-14
+  },
+  "Knee_Drop_GND_Left": {
+   "plug": "PDB_Port_L_KNEE_Crimp",
+   "remote": "Knee_Drop_Solder_Left",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 8.881784197001252e-16,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Hip_Drop_VM_Left": {
+   "plug": "PDB_Port_L_HIP_Crimp",
+   "remote": "Hip_Drop_Solder_Left",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 0.0,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Knee_Drop_VM_Left": {
+   "plug": "PDB_Port_L_KNEE_Crimp",
+   "remote": "Knee_Drop_Solder_Left",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 1.432144669219779e-14,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Hip_Drop_A_Right": {
+   "plug": "PDB_Port_R_HIP_Crimp",
+   "remote": "Hip_Drop_Solder_Right",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 0.0,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Knee_Drop_A_Right": {
+   "plug": "PDB_Port_R_KNEE_Crimp",
+   "remote": "Knee_Drop_Solder_Right",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 1.4210854715202004e-14,
+   "guide_length_delta_mm": 7.105427357601002e-15
+  },
+  "Hip_Drop_B_Right": {
+   "plug": "PDB_Port_R_HIP_Crimp",
+   "remote": "Hip_Drop_Solder_Right",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 0.0,
+   "guide_length_delta_mm": 2.842170943040401e-14
+  },
+  "Knee_Drop_B_Right": {
+   "plug": "PDB_Port_R_KNEE_Crimp",
+   "remote": "Knee_Drop_Solder_Right",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 1.432144669219779e-14,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Hip_Drop_GND_Right": {
+   "plug": "PDB_Port_R_HIP_Crimp",
+   "remote": "Hip_Drop_Solder_Right",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 0.0,
+   "guide_length_delta_mm": 0.0
+  },
+  "Knee_Drop_GND_Right": {
+   "plug": "PDB_Port_R_KNEE_Crimp",
+   "remote": "Knee_Drop_Solder_Right",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 8.881784197001252e-16,
+   "guide_length_delta_mm": 7.105427357601002e-15
+  },
+  "Hip_Drop_VM_Right": {
+   "plug": "PDB_Port_R_HIP_Crimp",
+   "remote": "Hip_Drop_Solder_Right",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 0.0,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Knee_Drop_VM_Right": {
+   "plug": "PDB_Port_R_KNEE_Crimp",
+   "remote": "Knee_Drop_Solder_Right",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 1.432144669219779e-14,
+   "guide_length_delta_mm": 7.105427357601002e-15
+  },
+  "Gimbal_In_A": {
+   "plug": "PDB_Port_GIM_Crimp",
+   "remote": "Head_Yaw_Wire_In_A",
+   "plug_drift_mm": 2.864289338439558e-14,
+   "solder_drift_mm": 2.842170943040401e-14,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Gimbal_In_B": {
+   "plug": "PDB_Port_GIM_Crimp",
+   "remote": "Head_Yaw_Wire_In_B",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 2.842170943040401e-14,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Gimbal_In_GND": {
+   "plug": "PDB_Port_GIM_Crimp",
+   "remote": "Head_Yaw_Wire_In_GND",
+   "plug_drift_mm": 3.552713678800501e-15,
+   "solder_drift_mm": 2.842170943040401e-14,
+   "guide_length_delta_mm": 1.4210854715202004e-14
+  },
+  "Gimbal_In_VM": {
+   "plug": "PDB_Port_GIM_Crimp",
+   "remote": "Head_Yaw_Wire_In_VM",
+   "plug_drift_mm": 2.864289338439558e-14,
+   "solder_drift_mm": 2.842170943040401e-14,
+   "guide_length_delta_mm": 7.105427357601002e-15
+  }
+ },
+ "previous": {
+  "plug": "PDB_Port_GIM_Crimp",
+  "remote": "Head_Yaw_Wire_In_A",
+  "plug_drift_mm": 2.864289338439558e-14,
+  "solder_drift_mm": 21.650922646396566,
+  "guide_length_delta_mm": 1.4210854715202004e-14
+ },
+ "plug_clearance_mm": {
+  "PDB_Port_L_HIP": 1.58499984741211,
+  "PDB_Port_L_KNEE": 1.58499984741211,
+  "PDB_Port_GIM": 1.58499984741211,
+  "PDB_Port_R_KNEE": 1.58499984741211,
+  "PDB_Port_R_HIP": 1.58499984741211
+ },
+ "return_max_mm": 0.0,
+ "members": 2280,
+ "groups": 174,
+ "scope": "Timing, kinematic references, routed control polygon, port axis boxes. No flexible strain proof or manufacturing clearance certificate."
+}

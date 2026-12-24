@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beni 工程能力地图 · ARCH-010</title>
+<script type="application/json" id="document-metadata">
+{
+  "doc_type": "ARCH",
+  "doc_id": "ARCH-010",
+  "title": "Beni 工程能力地图",
+  "status": "active",
+  "url": "",
+  "purpose": "从实物证据定位可执行程序、输入与判据，分清复验和实机结论。",
+  "owns": [
+    "仓库能力分层",
+    "案例、来源与依赖的映射"
+  ],
+  "does_not_own": [
+    "运行次序和恢复命令",
+    "单项规格和样件结论"
+  ],
+  "read_when": [
+    "选取重建、仿真或验证工具时",
+    "扩展新工况与实机采集时"
+  ],
+  "last_reviewed": "2026-12-17"
+}
+</script>
+<link rel="stylesheet" href="assets/engineering/guide.css">
+<script src="assets/engineering/catalog.js" defer></script>
+<script src="assets/engineering/guide.js" defer></script>
+</head>
+<body id="top">
+<nav aria-label="仓库入口">
+<a class="brand" href="../web/index.html"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><span>Beni</span></a>
+<div><a href="ARCH-010-beni-engineering-map.html" aria-current="page">能力地图</a><a href="#film">工程影片</a><a href="#hardware">试装与电路</a><a href="SOP-010-beni-engineering-replay.html">操作规程</a><a href="TASTE-010-beni-design-and-film.html">造型与运镜</a><a href="RESEARCH-010-beni-engineering-loops.md">七张复盘卡</a></div>
+</nav>
+<main>
+<header class="hero">
+<article>
+<div class="eyebrow">ARCH 010　/　ENGINEERING</div>
+<h1>Beni 工程<br>能力地图</h1>
+<p class="lead">改一块检修盖，怎么知道成片里动的就是它？</p>
+<p>FreeCAD 重建九个对象。Blender 读入同一份网格，把橙色盖板移出 37 mm。再从成像里量它走了多远。</p>
+<div class="switch" aria-label="比较同一网格的两次渲染">
+<button data-view="assembled" aria-label="盖板装回大腿壳体" data-text="装入位置 · 盖板与壳体的交叠体积为 0 mm³" aria-pressed="true">装入</button>
+<button data-view="removed" aria-label="盖板沿拆卸方向移出 37 毫米" data-text="移出 37 mm · 盖板在画面中向右约 64 px，向下约 63 px" aria-pressed="false">抽出 37 mm</button>
+</div>
+</article>
+<figure><img id="cover" src="assets/engineering/assembled.png" width="960" height="540" alt="盖板装回大腿壳体"><figcaption id="pose" aria-live="polite">装入位置 · 盖板与壳体的交叠体积为 0 mm³</figcaption></figure>
+</header>
+<section id="routes">
+<div class="eyebrow">01　/　ROUTING</div><h2>先找需要改变的结果</h2>
+<p>由 <a href="../.agents/skills/beni-engineering/SKILL.md">$beni-engineering</a> 选择案例。<a href="SOP-010-beni-engineering-replay.html#start">新机部署</a>与<a href="SOP-010-beni-engineering-replay.html#resume">断点恢复</a>共用同一份运行记录。需要判断采用哪套软件时，先看<a href="RESEARCH-020-beni-eda.html#authoring">工具实测与资料边界</a>。</p>
+<div class="grid">
+<article><div class="eyebrow">01　/　证据</div><h3>模型依据还成立吗</h3><p>用原图和独立尺度校准，留下另一视角或另一尺寸作检验。新拆机图推翻针数时，先撤回依赖旧针数的结论。</p><a href="RESEARCH-030-beni-evidence.html#socket">数主摄触点</a></article>
+<article><div class="eyebrow">02　/　局部设计</div><h3>哪个参数值得动</h3><p>固定边界，只改变有来源的量。先排除干涉、错针和工艺越界，再比较同一指标的残差。保留原解和失败样本。</p><a href="#head_signal">看线宽与阻抗</a></article>
+<article><div class="eyebrow">03　/　装回整机</div><h3>装回去还能工作吗</h3><p>把原生工程重新打开，联查固定、插拔、供电和运动。装配不成立就退回约束它的零件。成像不符时追到网格或镜头。</p><a href="#head_fit">对照孔柱与排线</a></article>
+</div>
+<ol class="routing">
+<li><b>真实世界输入</b><div>先从<a href="RESEARCH-010-beni-engineering-loops.md">原始材料与对照图</a>找观测角度、出处与单位。<a href="../scripts/extract_teardown_evidence.py">拆机取帧</a>要有原视频。型号、原片时间和版次对应后，用<a href="SOP-010-beni-engineering-replay.html#run">器件尺寸图与实拍</a>核对局部坐标。既有实拍与角点可直接交给 <a href="#profile">profile</a>。飞书新资料用 feishu 的 docio 读取，缺原图就保留缺项。</div></li>
+<li><b>设计变量</b><div>按照片的髋、膝轴定比例。再把轮廓站位、带长、弹簧、声孔截面分别交给 <a href="../cad/leg_shell.py">leg_shell</a>、<a href="../cad/kinematics.py">kinematics</a>、<a href="../cad/acoustic_bore.py">acoustic_bore</a>。机械侧登记长度、材料、质量、位置、关节角与速度。电路侧登记位号、针序、网名、层叠、铜厚和介质。每个量都带单位、来源和允许改变的范围。</div></li>
+<li><b>可执行模型</b><div><a href="../cad/beni_assembly.FCStd">FreeCAD 装配</a>给实体，<a href="../web/assets/models/parts_manifest.json">清单</a>给编号和质量，运动学给关节姿态。KiCad 原理图给出连接意图，板文件给出焊盘、线、孔和叠层。通过位号、针脚与坐标变换把电路装回实体。旧 CAD 铜层仅作比较基线。</div></li>
+<li><b>物理计算</b><div>给销轴相同载荷，用 CalculiX 解形变。供电用 <a href="../scripts/drive_limits.py">operating</a> 求母线平衡。声学用 <a href="../scripts/voice_line.py">calc</a> 算频响。走线先按所在层检查间距，再把<a href="../scripts/eda/head_signal.py">局部截面与端接</a>交给场计算和 ngspice。旧光线和草地轨迹可重新统计，改几何后须生成新的光路或运动记录。</div></li>
+<li><b>评价与否决</b><div><a href="../scripts/engineering_cases.py">逐案判据</a>读数值、几何和真实像素。Z3 在给定范围内找反例。先确认工况本身可达，再解释是否存在违例。LibrePCB 复建旧排线试板，独立针序表能抓出两套设计一起接错的脚。信号、供电、装配和实测分别记录。</div></li>
+<li><b>迭代与复用</b><div>记录第一个分叉和同输入旧读数。新增工况单独存放。<a href="../reference/engineering/snapshot.json">输入清单</a>保留原件摘要，<a href="../scripts/capture_loop_inputs.py">提取脚本</a>需旧工作区才能重建快照，日常复验无需它。</div></li>
+<li><b>成品验收</b><div>网格、材质和相机进入 <a href="../blender/engineering_preview.py">Blender</a>。让 <a href="#preview">preview</a> 查实际成像，再检查<a href="../web/index.html">网页</a>、<a href="SPEC-002-产品规格书.html">规格书</a>与原片。工程审美、镜头与配文按 <a href="TASTE-010-beni-design-and-film.html">TASTE</a> 复核。</div></li>
+<li><b>中断恢复</b><div>从 <a href="PLAN-021-beni-circuit-film.md">活动计划</a>找上次目标，再按 <a href="SOP-010-beni-engineering-replay.html#resume">SOP</a> 读回运行记录。输入、程序、引擎、父结果和输出逐项一致才可沿用，失败只向使用该结果的环节传播。</div></li>
+</ol>
+</section>
+<section id="cases">
+<div class="eyebrow">02　/　REPLAY</div><h2>按问题选择可复跑的案例</h2>
+<p>每组命令都会随选择更新。整套复验从仓库根目录直接启动。单项命令使用<a href="SOP-010-beni-engineering-replay.html#start">规程中准备好的 $py</a>，程序会补跑依赖项。每张卡把测量和能推翻它的样本放在一起。</p>
+<div class="switch" aria-label="案例预设">
+<button data-cases="all" data-suite="full" aria-pressed="true">整机与影片 · 12 项</button>
+<button data-cases="bench" data-suite="bench" aria-pressed="false">机电联查 · 17 项</button>
+<button data-cases="head_review head_routing head_signal head_fit" data-suite="head" aria-pressed="false">头部三板 · 4 项</button>
+<button data-cases="jf_kicad jf_librepcb" data-suite="eda" aria-pressed="false">排线试板 · 2 项</button>
+<button data-cases="inventory profile drive impact channels senses jump terrain" data-suite="core" aria-pressed="false">基础计算 · 8 项</button>
+<button data-cases="profile cad preview" aria-pressed="false">轮廓与造型</button>
+<button data-cases="inventory drive pin impact" aria-pressed="false">传动与承载</button>
+<button data-cases="channels senses" aria-pressed="false">电路与感知</button>
+<button data-cases="jump terrain" aria-pressed="false">起跳与地形</button>
+<button data-cases="preview release" aria-pressed="false">影片与规格</button>
+</div>
+<pre id="selected" aria-live="polite">powershell.exe -NoProfile -NonInteractive -File .\scripts\engineering_setup.ps1 -Suite full</pre>
+<details data-job="profile" id="profile">
+<summary><code>profile</code><span>大腿轮廓偏在哪一侧</span><small>影像校准</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>用髋膝 70 mm 轴距在两张照片上分别定尺。按台面 18 点、侧影 12 点到轮廓最近距离计算绝对均值，膝轮段留作核尺。</p></article><article><h4>读数与反例</h4><p>台面误差 6.59 → 1.62 mm，侧影 5.92 → 1.62 mm。给轮廓加 12 mm 错位，或把侧视变换转置，均能检出。拟合残差不能当作制造公差。</p></article></div>
+<div class="flex"><a href="../scripts/hood_projection.py">hood_projection.py</a><a href="../reference/engineering/profile.json">profile.json</a></div>
+</details>
+<details data-job="inventory" id="inventory">
+<summary><code>inventory</code><span>整机归属与传力是否闭合</span><small>装配清单</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>逐件核对唯一编号、装配分组、轮型、质量，再沿 18 条机械路径检查零件角色。标准轮与越野轮分开装配。</p></article><article><h4>读数与反例</h4><p>8 个装配组共 2,298 项，每次启用 2,280 项。去掉头部支座或调换轮毂角色会断链。标准轮模型比 1,800 g 标称值重 106.31 g，质量差仍需称重定位。</p></article></div>
+<div class="flex"><a href="../scripts/installed_fv.py">installed_fv.py</a><a href="../web/assets/models/parts_manifest.json">parts_manifest.json</a></div>
+</details>
+<details data-job="drive" id="drive">
+<summary><code>drive</code><span>传动、弹簧与销孔能否同走</span><small>运动学</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>保留 210 mm、105 齿带长，沿两轮外切线和包角反求中心距。用 1,003 个角度与弹簧势能导数复核力矩和销孔。</p></article><article><h4>读数与反例</h4><p>候选轴距 47.335 mm，力矩最大误差 0.429 → 0.0197 N·m。209 mm 的半齿带是假设扰动。固定销位置会脱孔。另一组齿数也能闭合，须靠实物区分。</p></article></div>
+<div class="flex"><a href="../cad/kinematics.py">kinematics.py</a><a href="../scripts/leg_calibration.py">leg_calibration.py</a></div>
+</details>
+<details data-job="pin" id="pin">
+<summary><code>pin</code><span>支撑少一段会怎样</span><small>CalculiX</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>用同一份销轴网格和 200 N 环载荷换两组约束。重算 9,013 个节点，核加载、反力、力矩、体积和探针位移。</p></article><article><h4>读数与反例</h4><p>松支撑的轴向投影 0.01934 mm，带导向时 0.00199 mm。只变端部约束就差 9.71 倍。线弹性静力不提供冲击和疲劳寿命。</p></article></div>
+<div class="flex"><a href="../scripts/mount_results.py">mount_results.py</a><a href="../reference/engineering/piloted.inp">piloted.inp</a></div>
+</details>
+<details data-job="impact" id="impact">
+<summary><code>impact</code><span>换成三个支点还够吗</span><small>Z3 与闭式计算</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>从同版头部对象求质量，按三点坐标分配偏心冲击。分别以封闭公式和约束反例搜索求越界条件。</p></article><article><h4>读数与反例</h4><p>0.25 m 等效工况下，3 mm 行程越限，3.5 mm 回到假定限值内。旧四点模型会掩盖超限。试件刚度、预紧和跌落寿命仍须实测。</p></article></div>
+<div class="flex"><a href="../scripts/frame_shock.py">frame_shock.py</a><a href="../reference/engineering/supports.json">supports.json</a></div>
+</details>
+<details data-job="channels" id="channels">
+<summary><code>channels</code><span>一根回线影响几块板</span><small>接线与时序</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>从 23 种板、27 个实例读端点，结合已存铜层连接重建 224 条路径。重跑 23 条时序主张与 7 项有界控制约束。</p></article><article><h4>读数与反例</h4><p>拔掉左膝一条共用回线，膝驱和车轮同时失去回路。用 10 个接线故障、12 个时序反例和 7 项控制变体分别检验。缺原理图、裸板和实机波形时不能判定 EMC。</p></article></div>
+<div class="flex"><a href="../scripts/flow_timing.py">flow_timing.py</a><a href="../web/assets/models/checks/installed_fv.json">installed_fv.json</a></div>
+</details>
+<details data-job="jf_kicad" id="jf_kicad" hidden>
+<summary><code>jf_kicad</code><span>影像板接头的针脚和间距对不对</span><small>KiCad · 电气、布线与层叠</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>把两排 27 针触点放到<a href="RESEARCH-020-beni-eda.html#pairing">主摄排线试板</a>上。用<a href="../scripts/eda/kicad.py">工程生成器</a>构建原理图、封装和布局。逐条读回规则诊断、制造网表、铜层和钻孔。</p></article><article><h4>读数与反例</h4><p>第 14 路走线加宽后离焊盘只剩 0.0705 mm，低于试板的 0.15 mm 下限。原理图和封装同时互换两脚，软件检查仍通过。用<a href="RESEARCH-020-beni-eda.html#probe">重建针序</a>找回两处错配。</p></article></div>
+</details>
+<details data-job="jf_librepcb" id="jf_librepcb" hidden>
+<summary><code>jf_librepcb</code><span>换一套软件还能得到同一块板吗</span><small>LibrePCB · 制造与机械复核</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>由同一组触点<a href="../scripts/eda/libre.py">生成独立工程</a>，跑相同六种情形。用<a href="SOP-010-beni-engineering-replay.html#eda">试板复跑命令</a>对照两套工具导出的焊盘、走线、孔位和板框。</p></article><article><h4>读数与反例</h4><p>板宽增加 1 mm，两孔不动。用 FreeCAD 重开 STEP，板体体积增加 25.60 mm³，KiCad 为 24.16 mm³。按<a href="RESEARCH-020-beni-eda.html#body">叠层截面</a>核对厚度差，别把铜和阻焊所占的空间留给外壳。</p></article></div>
+</details>
+<details data-job="head_review" id="head_review" hidden>
+<summary><code>head_review</code><span>原理图和板上的器件能逐个对上吗</span><small>KiCad · 三板原生数据</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>从主控 CPU、影像 ISP 和主摄 Sensor 三份装配记录，按位号、板面与局部原点比较原理图、封装和走线。原设计候选分别有 438、300、77 个位号。前两块为 12 层，主摄为 8 层。</p></article><article><h4>读数与反例</h4><p>三板共 815 个位号、6,356 段线、2,613 个过孔。删除过孔或给 U1 填造焊球必须被识别。351 个功能端点缺真实球位，保留 305 处线端或过孔悬空告警。零未连线项不能据此放行。</p></article></div>
+<div class="flex"><a href="RESEARCH-020-beni-eda.html#head-boards">实拍与同板对照</a><a href="../scripts/eda/head_review.py">读回程序</a><a href="../deliveries/prototype/compute/head-review/audit.json">逐板结果</a></div>
+</details>
+<details data-job="head_routing" id="head_routing" hidden>
+<summary><code>head_routing</code><span>主摄换层处，哪条线离异网铜太近</span><small>KiCad · 布线规则</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>在同样的主摄端点上比较原板与候选。逐层量孔焊盘铜边到异网走线铜边的最短距离，按 0.1524 mm 预筛。回查归属层、换层孔段、参考面投影和原生规则报告。</p></article><article><h4>读数与反例</h4><p>低于该间距的记录从 47 处降至 0 处。把 8 段线缩到 0.04 mm，KiCad 须报 8 处线宽错误。叠孔提示、悬空端点和回流缺口另列，需板厂确认层压与钻孔。</p></article></div>
+<div class="flex"><a href="RESEARCH-020-beni-eda.html#head-signal">看异网铜边</a><a href="../scripts/eda/head_routing.py">读回程序</a><a href="../deliveries/prototype/compute/head-routing/routing.json">各轮布线</a></div>
+</details>
+<details data-job="head_signal" id="head_signal" hidden>
+<summary><code>head_signal</code><span>线宽检查通过后，信号还会反射吗</span><small>截面计算 · ngspice · scikit-rf</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>取时钟差分线的 2.3065 mm 直段。输入铜厚、介质、线宽和间距求局部阻抗，再比较端接响应。用同类接口的 100 Ω 目标筛选，参考范围为 90–110 Ω。</p></article><article><h4>读数与反例</h4><p>原值 102.19 Ω，候选 100.26 Ω。加宽到 0.16 mm 只剩 68.73 Ω。收紧工艺限制还会淘汰最接近目标的候选。未覆盖过孔、排线、焊盘或真实收发器。</p></article></div>
+<div class="flex"><a href="RESEARCH-020-beni-eda.html#si-field">截面与反射波形</a><a href="../scripts/eda/head_signal.py">仿真程序</a><a href="../deliveries/prototype/compute/head-routing/signal.json">七组候选</a></div>
+</details>
+<details data-job="head_fit" id="head_fit" hidden>
+<summary><code>head_fit</code><span>排线能接对，板还能落回螺柱吗</span><small>FreeCAD · 板间接触 · 供电</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>用实际装配坐标重开局部试件，逐端核对 28 芯排线的两端铜面、邻针、反向编号、孔柱和 11 个引入姿态。再从连接记录查供电和回流。直推时会碰到存储卡座，捏持仍有干涉。</p></article><article><h4>读数与反例</h4><p>H2 孔向 H4 偏 0.25 mm，杆部重叠 0.21696 mm³。复位后径向余量 0.11 mm。少一路供电铜带，理想往返电阻由 65.26 增至 81.22 mΩ。恢复后重算回原值。</p></article></div>
+<div class="flex"><a href="RESEARCH-020-beni-eda.html#head-fit">机械与通断对照</a><a href="../scripts/eda/head_fit.py">联查程序</a><a href="../deliveries/prototype/compute/head-fit/fit.json">试装记录</a></div>
+</details>
+<details data-job="senses" id="senses">
+<summary><code>senses</code><span>装回外壳能否看见、听清</span><small>光线回读与声学重算</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>核两角相同的光线序列，统计存档的单色通光记录。另用导声道几何重算三只麦克风在 100 Hz 到 16 kHz 的传递函数。</p></article><article><h4>读数与反例</h4><p>边角通过数按轮次为 0 → 72 → 89 → 0 → 89。壳体遮挡能推翻裸镜结果。100 Hz 到 6 kHz 的最大绝对偏差 0.923 dB。真实噪声、膜片和色差待测。</p></article></div>
+<div class="flex"><a href="../scripts/voice_line.py">voice_line.py</a><a href="../web/assets/models/checks/pupil_clearance.json">pupil_clearance.json</a></div>
+</details>
+<details data-job="jump" id="jump">
+<summary><code>jump</code><span>能抬高轮底，供电跟得上吗</span><small>轨迹重放与电机求解</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>对两份 1,800 Hz 轨迹逐点读取关节转速和力矩，在同一电压、绕组温度、电芯内阻与负载下求六路电机和直流母线。</p></article><article><h4>读数与反例</h4><p>轮底抬高 25 cm 时为 29.84 A，越过 15 A 共 110.35 ms。20 cm 时为 13.38 A。把内阻和绕组温度同时调高会回到 15.22 A。15 A 只是比较值。</p></article></div>
+<div class="flex"><a href="../scripts/drive_limits.py">drive_limits.py</a><a href="../web/assets/models/checks/supply_window.json">supply_window.json</a></div>
+</details>
+<details data-job="terrain" id="terrain">
+<summary><code>terrain</code><span>草地上是谁稳住了重心</span><small>运动回读</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>用相同轮胎、地形下连续 87 帧的极差比较关节锁定与补偿。地形、轮轴和重心分列。</p></article><article><h4>读数与反例</h4><p>重心峰峰值 24.13 → 10.16 mm，降低 57.9%。交换基准后收益为负。该组比较隔离了关节补偿，无法单独证明轮胎优势。</p></article></div>
+<div class="flex"><a href="../scripts/trail_screen.py">trail_screen.py</a><a href="../web/assets/models/checks/film_program.json">film_program.json</a></div>
+</details>
+<details data-job="cad" id="cad" open>
+<summary><code>cad</code><span>重建后零件还能修改吗</span><small>FreeCAD</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>从放样、切除与实体布尔运算重建九个对象。修改壁厚、复算体积、重开原生文件并重新检查检修盖干涉。</p></article><article><h4>读数与反例</h4><p>壁厚 1.35 和 1.55 mm 的实体体积分别为 14,556 和 16,623 mm³。盖板错位 3 mm 产生 79.25 mm³ 干涉。1.35 mm 属于本次灵敏度试验。</p></article></div>
+<div class="flex"><a href="../scripts/engineering_cad.py">engineering_cad.py</a><a href="../cad/leg_shell.py">leg_shell.py</a></div>
+</details>
+<details data-job="preview" id="preview">
+<summary><code>preview</code><span>改动传到像素了吗</span><small>Blender · Cycles</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>读取上一项导出的网格与部件顺序，重开场景并渲染装入、移出两帧。物体移动量与画面色块重心分开核。</p></article><article><h4>读数与反例</h4><p>盖板位移 37 mm，橙色重心横移约 64 px、纵移约 63 px。把首帧重复两次会失败。两帧只能证明端点，连续拆装仍需扫查中间姿态。</p></article></div>
+<div class="flex"><a href="../blender/engineering_preview.py">engineering_preview.py</a><a href="assets/engineering/removed.png">removed.png</a></div>
+</details>
+<details data-job="release" id="release">
+<summary><code>release</code><span>视频、规格书和网页是一版吗</span><small>离线验收</small></summary>
+<div class="pair"><article><h4>输入与操作</h4><p>读取交付文件、装配与影片记录，运行两份原生自检。检查视频章节、来源、装配、规格、图示和本地链接。</p></article><article><h4>读数与反例</h4><p>原总片 3,108 帧，规格书 29 组共 193 项。缺少 A12、A13，改动原片内容或破坏图示关联都应被拦下。此处核已存影片与浏览器记录，新增镜头仍需重跑渲染和播放。</p></article></div>
+<div class="flex"><a href="../scripts/check_beni_release.py">check_beni_release.py</a><a href="../scripts/check_beni_spec.py">check_beni_spec.py</a></div>
+</details>
+</section>
+<section id="film">
+<div class="eyebrow">A00　/　ENGINEERING FILM</div>
+<h2>从实拍到重建，回看一次判断</h2>
+<p>全片 46 分 36.5 秒。点击章节从整机进入局部，也可打开独立分集。相邻章节保留同一机位。</p>
+<div class="feature-program">
+<figure>
+<video id="engineering-film" controls playsinline preload="metadata" src="../deliveries/modules/A00-engineering-reconstruction.mp4" aria-label="Beni 逆向工程全记录"></video>
+<figcaption><strong id="cue-title">总片封面</strong>　<span id="cue-note">从实拍标点到整机复验。</span></figcaption>
+<div class="film-links"><a id="episode-file" href="../deliveries/modules/A00-engineering-reconstruction.mp4">打开总片</a><a id="episode-proof" href="assets/engineering/A00.json">本章验证记录</a><a href="SOP-010-beni-engineering-replay.html#series">怎样复验</a><a href="../deliveries/modules/A11-behind-the-frames.mp4">A11 幕后短片</a><a href="../deliveries/modules/A12-inside-the-bay.mp4">A12 电池仓与主摄</a><a href="RESEARCH-030-beni-evidence.html#reel12">分段看装配</a><a href="assets/engineering/A12.json">A12 验证记录</a><a href="../deliveries/modules/A13-from-model-to-circuit.mp4">A13 从模型到电路</a><a href="RESEARCH-020-beni-eda.html#reel13">看画板与仿真</a><a href="assets/engineering/A13.json">A13 验证记录</a></div>
+</figure>
+<div class="film-chapters" role="group" aria-label="选择总片章节">
+<button type="button" data-begin="0" data-show="A00-engineering-reconstruction.mp4" data-record="A00" data-hint="从实拍标点到整机复验。" aria-pressed="true"><b>A00</b><span>总片封面</span><time datetime="PT0S">00:00</time></button>
+<button type="button" data-begin="5.5" data-show="A01-engineering-loops.mp4" data-record="A01" data-hint="撤掉左膝的一对配合，找出断开的那条传递路径。" aria-pressed="false"><b>A01</b><span>八个模组与纠偏回路</span><time datetime="PT5.5S">00:05.5</time></button>
+<button type="button" data-begin="228.5" data-show="A02-thigh-profile.mp4" data-record="A02" data-hint="把 18 个轮廓点和五版实体对齐，量出下缘该收多少。" aria-pressed="false"><b>A02</b><span>轮腿外形</span><time datetime="PT228.5S">03:48.5</time></button>
+<button type="button" data-begin="401.5" data-show="A03-drive-and-support.mp4" data-record="A03" data-hint="齿带能够闭合，为什么还得再找一次实拍证据？" aria-pressed="false"><b>A03</b><span>传动、弹簧与支承</span><time datetime="PT401.5S">06:41.5</time></button>
+<button type="button" data-begin="625.5" data-show="A04-wheel-and-flex.mp4" data-record="A04" data-hint="对照双拨片的真实动作，再看跨膝柔板如何弯折。" aria-pressed="false"><b>A04</b><span>快拆轮与柔性排线</span><time datetime="PT625.5S">10:25.5</time></button>
+<button type="button" data-begin="831.5" data-show="A05-battery-pack.mp4" data-record="A05" data-hint="从外壳还原到四串电芯，追一条保护板上的电流路径。" aria-pressed="false"><b>A05</b><span>电池与配电</span><time datetime="PT831.5S">13:51.5</time></button>
+<button type="button" data-begin="1075.5" data-show="A06-body-fit.mp4" data-record="A06" data-hint="装进支架、线束和双目之后，哪些间隙还在？" aria-pressed="false"><b>A06</b><span>机身与装配</span><time datetime="PT1075.5S">17:55.5</time></button>
+<button type="button" data-begin="1296.5" data-show="A07-board-stack.mp4" data-record="A07" data-hint="跟着焊盘和铜层找端点，再用错接与超时验证判断。" aria-pressed="false"><b>A07</b><span>双板堆叠与时序</span><time datetime="PT1296.5S">21:36.5</time></button>
+<button type="button" data-begin="1576.5" data-show="A08-light-and-sound.mp4" data-record="A08" data-hint="沿主摄追光线、沿声孔到振膜。保留三段同源试听。" aria-pressed="false"><b>A08</b><span>云台、光路与声孔</span><time datetime="PT1576.5S">26:16.5</time></button>
+<button type="button" data-begin="1957.5" data-show="A09-jump-envelope.mp4" data-record="A09" data-hint="用同一组电池条件，重算两条起跳轨迹。" aria-pressed="false"><b>A09</b><span>起跳与供电边界</span><time datetime="PT1957.5S">32:37.5</time></button>
+<button type="button" data-begin="2267.5" data-show="A10-ground-contact.mp4" data-record="A10" data-hint="同胎走同一段草地，再看越障、复位和折叠干涉。" aria-pressed="false"><b>A10</b><span>越野与整机复验</span><time datetime="PT2267.5S">37:47.5</time></button>
+<button type="button" data-begin="2617.5" data-show="A00-engineering-reconstruction.mp4" data-record="A00" data-hint="回到旧模型，按时间看失败如何改变下一版。" aria-pressed="false"><b>复盘</b><span>失败与改版时间轴</span><time datetime="PT2617.5S">43:37.5</time></button>
+</div>
+</div>
+<p class="fine">A08 声学对照可从总片 <button class="listen" type="button" data-audio="1852.5">30:52.5 原声道</button>、<button class="listen" type="button" data-audio="1865.5">31:05.5 缩短声道</button>、<button class="listen" type="button" data-audio="1878.5">31:18.5 调整阻尼</button> 分别试听。同一声源经过三组模型计算，未采集实机录音。</p>
+</section>
+<section id="sources">
+<div class="eyebrow">03　/　SOURCE INDEX</div><h2>从零件、函数或依赖找源码</h2>
+<p>索引覆盖 cad、scripts、blender 根层及 scripts/series、scripts/eda 的 Python 源文件。主题由文件名归类，函数及直接导入由语法树读取。历史脚本可能需要旧工作区，能独立运行的范围见上方案例。</p>
+<div class="tools">
+<input type="search" id="search" aria-label="搜索路径、函数、主题与依赖" placeholder="搜索 neck_check、leg_shell、bpy…">
+<select id="topic" aria-label="选择主题"><option value="">所有主题</option></select>
+<select id="context" aria-label="选择目录"><option value="">所有目录</option><option>cad</option><option>scripts</option><option>scripts/eda</option><option>scripts/series</option><option>blender</option></select>
+<button id="clear">清空</button><output id="count" class="count"></output>
+</div>
+<div class="browse" id="files"></div><button id="more">继续查看</button>
+</section>
+<section id="hardware">
+<div class="eyebrow">04　/　HARDWARE</div><h2>从逻辑端点走到实物</h2>
+<p><a href="RESEARCH-030-beni-evidence.html">按第二轮拆机证据核对结构</a>。图 28 的排线有两排各 20 个可见位置，旧 JF27 仅用于比较工具。现场针序和节距待测。</p>
+<p><a href="../deliveries/prototype/compute/peripherals/paths.csv">连接表</a>里有 316 行。把 3 个别名归回同一连接后，原 224 条与新增 89 条共 313 条路径。<strong>路径数不能当作独立闭环数。</strong> 每次改版按输入、能调的参数、失败证据和复测结果判断是否完成纠正。早期的<a href="RESEARCH-010-beni-engineering-loops.md">23 个复盘主题</a>与本页的复验案例也各有口径。</p>
+<div class="pair"><article><h3>从三板到装配</h3><p>在<a href="RESEARCH-020-beni-eda.html#head-boards">同一板面比较旧版与候选</a>，用<a href="RESEARCH-020-beni-eda.html#si-copper">主摄异网铜间距</a>筛走线，再看<a href="RESEARCH-020-beni-eda.html#si-return">回流层缺口</a>。按<a href="SOP-010-beni-engineering-replay.html#headReplay">头板规程</a>把端点、排线与固定孔放回同一坐标系。</p></article>
+<article><h3>用旧 JF27 验证工具</h3><p><a href="RESEARCH-020-beni-eda.html">互换两脚，看看哪里会报错</a>。建议 KiCad 负责原理图和布局，LibrePCB 复核。试板继承重建接口几何，测试网名单独定义。按<a href="SOP-010-beni-engineering-replay.html#eda">复跑规程</a>对照制造文件与三维板体。</p></article>
+<article><h3>两块电池仓试板</h3><p><a href="RESEARCH-020-beni-eda.html#interfaces">沿 18 路铜线查方向</a>，再切到独立 USB-C 试板，核对正反插与输入电流。<a href="SOP-010-beni-engineering-replay.html#ports">重开两个工程</a>后，按原理图、电测网表、铜层、钻孔、STEP 和仿真读数交叉检查。</p></article>
+<article><h3>X5 独立载板</h3><p><a href="RESEARCH-020-beni-eda.html#x5">查 260 针与四层载板</a>。从原厂针表定位到焊盘，沿铜面检查供电与地针分流。<a href="RESEARCH-020-beni-eda.html#x5-power">更换引线与触点条件</a>，再看复位与 USB 极性。按<a href="SOP-010-beni-engineering-replay.html#compute">独立载板复算步骤</a>核对原件和反例。</p></article>
+<article><h3>一条线经过哪些板</h3><p><a href="RESEARCH-020-beni-eda.html#peripherals">从模块定位焊盘</a>，沿线束查共网点，回到<a href="RESEARCH-020-beni-eda.html#board-stock">每块板的叠层与贴装</a>。同名网络仅在本板内有效。实物未测的触点停在观察表。</p></article>
+<article><h3>器件和线长怎样改判</h3><p>用<a href="RESEARCH-020-beni-eda.html#lighting">灯板上拉与三麦边沿</a>检查电气窗口，再用<a href="RESEARCH-020-beni-eda.html#actuator-bus">轮腿通信</a>验证终端位置，比较反射。按<a href="SOP-010-beni-engineering-replay.html#signals">外设复算步骤</a>检查错误接线和未测字段。</p></article>
+<article><h3>电池仓能否装回</h3><p>先看<a href="RESEARCH-030-beni-evidence.html#reel12">改版前后同一机位</a>。从<a href="../deliveries/prototype/mechanics/BeniStudy.FCStd">试装总成</a>核对竖板、压板和主摄。手指进退、线束弯曲、双侧解锁和工具撤出各自有路径。按<a href="SOP-010-beni-engineering-replay.html#fitReplay">试装复算</a>区分干涉和螺钉贴合。</p></article>
+<article><h3>起跳能否沿用原轨迹</h3><p><a href="RESEARCH-030-beni-evidence.html#handwork">加装支架和相机</a>后，先更新质量和惯量，再看力矩、回流、轮地接触和电压。原轨迹失败时重求带载轨迹。<a href="../scripts/pilot_payload.py">复查程序</a>把无解记录和已有轨迹超限分别保存。</p></article>
+<article><h3>怎样核图和制板包</h3><p>从<a href="RESEARCH-030-beni-evidence.html#handoff">四张图纸</a>反查实体孔、投影、尺寸和箭头。<a href="RESEARCH-030-beni-evidence.html#boardTransfer">按板切换</a>查看脚位、贴片坐标、层序、钻孔和可编辑工程。<a href="SOP-010-beni-engineering-replay.html#prototype">用成品复算</a>，查看漏层或插座反向导致的否决。</p></article>
+<article><h3>哪些读数会阻止通电</h3><p><a href="SOP-010-beni-engineering-replay.html#measure18">样线通断</a>核对全部同号与跨针组合。<a href="RESEARCH-030-beni-evidence.html?board=X5Bench#boardTrial">切换电阻测量误差</a>，看同一读数怎样跨过单针电流线。<a href="SOP-010-beni-engineering-replay.html#measureX5">逐脚复算</a>要求仪表、批次与补偿依据齐全。</p></article>
+<article><h3>实机还缺什么</h3><p>对接电源、串口、固件和相机时要绑定板卡版次、固件版本、时间基准与采样单位。先对照同步记录，再谈模型误差。当前样本没有实物公差、跌落寿命或电磁兼容合格结论。</p></article></div>
+</section>
+</main>
+<footer><span>ARCH-010　·　Beni 4K　/　多地形跟拍轮式机器人</span><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>

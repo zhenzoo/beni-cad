@@ -1,0 +1,607 @@
+--- PAGE 1 ---
+ 
+Prüfbericht - Produkte 
+Test Report - Products 
+Prüfbericht-Nr.: 
+Test report no.: 
+ 
+CN26BMHD 006 
+Auftrags-Nr.: 
+Order no.: 
+ 
+27228361 
+Seite 1 von 10 
+Page 1 of 10 
+Kunden-Referenz-Nr.: 
+Client reference no.: 
+ 
+N/A 
+Auftragsdatum: 
+Order date: 
+ 
+2026-04-09 
+Auftraggeber: 
+Client: 
+ 
+YuShu Technology Co., Ltd. 
+ 
+306 Room, Building 1, 88 Dongliu Rd, XiXing Street, Binjiang District, Hangzhou, 
+ZheJiang, China 
+Prüfgegenstand: 
+Test item: 
+ 
+Beni 
+Bezeichnung / Typ-Nr.: 
+Identification / Type no.: 
+ 
+LZA5211 
+Auftrags-Inhalt: 
+Order content: 
+ 
+Test Report 
+Prüfgrundlage: 
+Test specification: 
+ 
+CFR Title 47 FCC Part 2: Section 2.1091 
+RSS-102 Issue 6 December 2023 
+Wareneingangsdatum: 
+Date of sample receipt: 
+ 
+2026-07-15 
+Please refer to photo documents 
+Prüfmuster-Nr.: 
+Test sample no: 
+ 
+A004288251-001 
+A004329856-001~002 
+Prüfzeitraum: 
+Testing period: 
+ 
+2026-08-22 - 2026-09-08 
+Ort der Prüfung: 
+Place of testing: 
+ 
+TÜV Rheinland 
+(Shenzhen) Co., Ltd. 
+Prüflaboratorium: 
+Testing laboratory: 
+ 
+TÜV Rheinland 
+(Shenzhen) Co., Ltd. 
+Prüfergebnis*: 
+Test result*: 
+Pass 
+geprüft von: 
+tested by: 
+X
+Signed by: Bell Hu
+ 
+genehmigt von: 
+authorized by: 
+X
+Signed by: Jonathan Li
+ 
+Datum: 
+Date:    2026-09-11 
+Ausstellungsdatum: 
+Issue date:   2026-09-11 
+Stellung / Position: 
+Sachverständige(r)/Expert 
+Stellung / Position: 
+Sachverständige(r)/Expert 
+Sonstiges / 
+Other: 
+ 
+FCC ID: 2BXIE-LZA5211 
+IC: 36011-LZA5211                   HVIN: LZA5211 
+ 
+Zustand des Prüfgegenstandes bei Anlieferung: 
+Condition of the test item at delivery: 
+Prüfmuster vollständig und unbeschädigt  
+Test item complete and undamaged 
+* Legende: 
+P(ass) = entspricht o.g. Prüfgrundlage(n) 
+F(ail) = entspricht nicht o.g. Prüfgrundlage(n) 
+N/A = nicht anwendbar 
+N/T = nicht getestet 
+* Legend: 
+P(ass) = passed a.m. test specification(s) 
+F(ail) = failed a.m. test specification(s) 
+N/A = not applicable 
+N/T = not tested 
+Dieser Prüfbericht bezieht sich nur auf das o.g. Prüfmuster und darf ohne Genehmigung der Prüfstelle nicht 
+auszugsweise vervielfältigt werden. Dieser Bericht berechtigt nicht zur Verwendung eines Prüfzeichens. 
+This test report only relates to the above mentioned test sample. Without permission of the test center this test report is not 
+permitted to be duplicated in extracts. This test report does not entitle to carry any test mark. 
+TUV Rheinland (Shenzhen) Co., Ltd., 1601-1604, 1801-1804, Tower A Building 2, Shenzhen International Innovation Valley, Dashi 1st Road, 
+Xili Street, Xili Community, Nanshan District, Shenzhen, 518000 
+Mail: service-gc@tuv.com · Web: www.tuv.com 
+V101023GCNSR 
+ 
+ 
+
+--- PAGE 2 ---
+ 
+Prüfbericht - Produkte 
+Test Report - Products 
+Prüfbericht-Nr.: CN26BMHD 006 
+Test report no.: 
+ 
+Seite 2 von 10 
+Page 2 of 10 
+Anmerkungen 
+Remarks 
+ 
+ 
+1 
+Alle eingesetzten Prüfmittel waren zum angegebenen Prüfzeitraum gemäß eines festgelegten 
+Kalibrierungsprogramms unseres Prüfhauses kalibriert. Sie entsprechen den in den Prüfprogrammen 
+hinterlegten Anforderungen. Die Rückverfolgbarkeit der eingesetzten Prüfmittel ist durch die Einhaltung der 
+Regelungen unseres Managementsystems gegeben. 
+Detaillierte Informationen bezüglich Prüfkonditionen, Prüfequipment und Messunsicherheiten sind im Prüflabor 
+vorhanden und können auf Wunsch bereitgestellt werden. 
+ 
+The equipment used during the specified testing period was calibrated according to our test laboratory 
+calibration program. The equipment fulfils the requirements included in the relevant standards. The traceability 
+of the test equipment used is ensured by compliance with the regulations of our management system. 
+Detailed information regarding test conditions, equipment and measurement uncertainty is available in the test 
+laboratory and could be provided on request. 
+2 
+Wie vertraglich vereinbart, wurde dieses Dokument nur digital unterzeichnet. Der TÜV Rheinland hat nicht 
+überprüft, welche rechtlichen oder sonstigen diesbezüglichen Anforderungen für dieses Dokument gelten. 
+Diese Überprüfung liegt in der Verantwortung des Benutzers dieses Dokuments. Auf Verlangen des Kunden 
+kann der TÜV Rheinland die Gültigkeit der digitalen Signatur durch ein gesondertes Dokument bestätigen. 
+Diese Anfrage ist an unseren Vertrieb zu richten. Eine Umweltgebühr für einen solchen zusätzlichen Service 
+wird erhoben. Informationen zur Verifizierung der Authentizität unserer Dokumente erhalten Sie auf folgender 
+Webseite: go.tuv.com/digital-signature 
+ 
+As contractually agreed, this document has been signed digitally only. TUV Rheinland has not verified and 
+unable to verify which legal or other pertaining requirements are applicable for this document. Such verification 
+is within the responsibility of the user of this document. Upon request by its client, TUV Rheinland can confirm 
+the validity of the digital signature by a separate document. Such request shall be addressed to our Sales 
+department. An environmental fee for such additional service will be charged. For information on verifying the 
+authenticity of our documents, please visit the following website: go.tuv.com/digital-signature 
+3 
+Prüfklausel mit der Note * wurden an qualifizierte Unterauftragnehmer vergeben und sind unter der jeweiligen 
+Prüfklausel des Berichts beschrieben. 
+Abweichungen von Prüfspezifikation(en) oder Kundenanforderungen sind in der jeweiligen Prüfklausel im 
+Bericht aufgeführt. 
+ 
+Test clauses with remark of * are subcontracted to qualified subcontractors and descripted under the respective 
+test clause in the report. 
+Deviations of testing specification(s) or customer requirements are listed in specific test clause in the report. 
+4 
+Die Entscheidungsregel für Konformitätserklärungen basierend auf numerischen Messergebnisen in diesem 
+Prüfbericht basiert auf der "Null-Grenzwert-Regel" und der "Einfachen Akzeptanz" gemäß ILAC G8:2019 und 
+IEC Guide 115:2023, es sei denn, in der auf Seite 1 dieses Berichts genannten angewandten Norm ist etwas 
+anderes festgelegt oder vom Kunden gewünscht. Dies bedeutet, dass die Messunsicherheit nicht berücksichtigt 
+wird und daher auch nicht im Prüfbericht angegeben wird. Zu weiteren Informationen bezueglich des Risikos 
+durch diese Entscheidungsregel siehe ILAC G8:2019. 
+ 
+The decision rule for statements of conformity, based on numerical measurement results, in this test report is 
+based on the “Zero Guard Band Rule” and “Simple Acceptance” in accordance with ILAC G8:2019 and IEC 
+Guide 115:2023, unless otherwise specified in the applied standard mentioned on Page 1 of this report or 
+requested by the customer. This means that measurement uncertainty is not taken in account and hence also 
+not declared in the test report. For additional information to the resulting risk based of this decision rule please 
+refer to ILAC G8:2019. 
+ 
+ 
+
+--- PAGE 3 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 006 
+Seite 3 von 10 
+Page 3 of 10 
+ 
+Test Summary 
+3.1.1 
+RF EXPOSURE COMPLIANCE 
+RESULT: 
+Pass 
+ 
+ 
+ 
+ 
+
+--- PAGE 4 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 006 
+Seite 4 von 10 
+Page 4 of 10 
+ 
+ 
+Contents 
+1. 
+TEST SITES ........................................................................................................................................ 5 
+1.1 
+TEST FACILITIES................................................................................................................................. 5 
+1.2 
+TRACEABILITY .................................................................................................................................... 5 
+1.3 
+CALIBRATION ..................................................................................................................................... 5 
+1.4 
+LOCATION OF ORIGINAL DATA ............................................................................................................ 5 
+1.5 
+STATUS OF FACILITY USED FOR TESTING ............................................................................................ 5 
+2. 
+GENERAL PRODUCT INFORMATION ...................................................................................................... 6 
+2.1 
+PRODUCT FUNCTION AND INTENDED USE ............................................................................................ 6 
+2.2 
+RATING AND SYSTEM DETAILS ............................................................................................................ 6 
+3. 
+TEST RESULTS ................................................................................................................................... 7 
+3.1 
+RF EXPOSURE EVALUATION ............................................................................................................... 7 
+3.1.1 
+RF Exposure Compliance ............................................................................................................ 7 
+ 
+ 
+ 
+
+--- PAGE 5 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 006 
+Seite 5 von 10 
+Page 5 of 10 
+ 
+1. Test Sites 
+1.1 Test Facilities 
+TÜV Rheinland (Shenzhen) Co., Ltd. 
+2-3F, 101 & 102, No.2, Nuclear Power Industrial Park, Fuming Community, Fucheng Street, Longhua 
+District, Shenzhen 518000, People’s Republic of China 
+FCC Accreditation Designation No.: CN1260 
+ISED Wireless Device Testing Laboratory: 25069 
+ 
+1.2 Traceability 
+All measurement equipment calibrations are traceable to NIST or where calibration is performed outside 
+the United States, to equivalent nationally recognized standards organizations. 
+1.3 Calibration 
+Equipment requiring calibration is calibrated periodically by the manufacturer or according to 
+manufacturer’s specifications. Additionally all equipment is verified for proper performance on a regular 
+basics using in house standards or comparisons. 
+1.4 Location of Original Data 
+The original copies of all test data taken during actual testing were attached at Appendixes of this report 
+and delivered to the applicant. A copy has been retained in the TÜV Rheinland (Shenzhen) file for 
+certification follow-up purposes. 
+1.5 Status of Facility Used for Testing 
+The TÜV Rheinland (Shenzhen) Co., Ltd. Test facility located at 2-3F, 101 & 102, No.2, Nuclear Power 
+Industrial Park, Fuming Community, Fucheng Street, Longhua District, Shenzhen 518000, People’s 
+Republic of China is listed on the US Federal Communications Commission list of facilities approved to 
+perform measurements. 
+ 
+ 
+
+--- PAGE 6 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 006 
+Seite 6 von 10 
+Page 6 of 10 
+ 
+2. General Product Information 
+2.1 Product Function and Intended Use 
+The product is Beni, which supports Bluetooth, 2.4GHz Wi-Fi, 5GHz Wi-Fi and SRD  
+wireless technology. 
+ 
+For details refer to the User Manual, Technical Description and Circuit Diagram. 
+2.2 Rating and System details 
+Table 1: General Information of EUT 
+General Information of EUT 
+Value 
+Kind of Equipment: 
+Beni 
+Type Designation: 
+LZA5211 
+FCC ID: 
+2BXIE-LZA5211 
+IC: 
+36011-LZA5211 
+HVIN: 
+LZA5211 
+PMN: 
+Beni 
+Testing Voltage: 
+Fully charged battery 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 7 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 006 
+Seite 7 von 10 
+Page 7 of 10 
+ 
+3. Test Results 
+3.1 RF Exposure Evaluation 
+3.1.1 RF Exposure Compliance 
+RESULT: 
+Pass 
+Test standard 
+: 
+CFR Title 47 FCC Part 2.1091 
+ 
+ 
+KDB 447498 D01 General RF Exposure Guidance v06 
+ 
+ 
+RSS-102 Issue 6 
+Limit 
+: 
+Table 1 of CFR Title 47 FCC Part 1.1310 
+ 
+ 
+Section 6.6 of RSS-102 Issue 6 
+ 
+ 
+ 
+This device is mobile device, and the applicant declares that the minimum separation distance is greater 
+than 20cm. Therefore, MPE measurement or computational modelling should be used to determine 
+compliance. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 8 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 006 
+Seite 8 von 10 
+Page 8 of 10 
+ 
+3.1.1.1 RF Exposure Compliance Requirement for FCC 
+a) Radio Frequency Exposure Limit 
+ 
+ 
+b) Radio Frequency Exposure Calculation Formula 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 9 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 006 
+Seite 9 von 10 
+Page 9 of 10 
+ 
+c) RF Exposure Calculations for FCC, stand-alone mode 
+ 
+Operating 
+Mode 
+Max. EIRP  
+Including tune-up 
+(dBm) 
+Distance 
+(cm) 
+MPE 
+Pd (mW/cm2) 
+Limit 
+(mW/cm2) 
+Verdict 
+Bluetooth 
+10.00 
+20 
+0.002 
+1.0 
+Pass 
+2.4GHz Wi-Fi 
+27.00 
+20 
+0.100 
+1.0 
+Pass 
+5GHz Wi-Fi 
+28.50 
+20 
+0.141 
+1.0 
+Pass 
+6.5G WBT 
+-20  
+20 
+Less than 0.0001 
+1.0 
+Pass 
+Note: Refer to reports CN26BMHD 002~005 for power data. 
+ 
+ 
+d) RF Exposure Calculations for FCC, Simultaneous mode 
+Per KDB 447498 D01 v06, simultaneous transmission MPE test exclusion applies when the sum of the 
+MPE ratios for all simultaneous transmitting antennas incorporated in a host device, based on 
+calculated or measured field strengths or power density, is ≤ 1.0. 
+ 
+Co-location Worst-case Mode 
+Sum of the MPE Ratios 
+Limit 
+Verdict 
+Bluetooth+5GHz Wi-Fi+ 6.5G WBT 
+0.002/1.0+0.141/1.0+0.0001/1.0=0.143 
+1.0 
+Pass 
+Note: As the sum of MPE ratios for all simultaneous transmitting antennas is ≤ 1.0, simultaneous 
+transmission MPE test exclusion will be applied. 
+ 
+ 
+e) Conclusion 
+ 
+Therefore the maximum calculations result of above are meet the requirement of Radio Frequency 
+Exposure (MPE) limit. 
+ 
+ 
+
+--- PAGE 10 ---
+Prüfbericht - Produkte 
+Test Report - Products 
+ 
+ 
+Prüfbericht - Nr.: 
+Test Report No.: 
+CN26BMHD 006 
+Seite 10 von 10 
+Page 10 of 10 
+ 
+3.1.1.2 RSS-102 Exemption Limits for Routine Evaluation – RF Exposure 
+Evaluation 
+The EUT shall comply with the requirement of RSS-102 section 6.6. 
+Exemption from Routine Evaluation Limits – RF Exposure Evaluation 
+RF exposure evaluation is required if the separation distance between the user and/or bystander and the  
+device’s radiating element is greater than 20 cm, except when the device operates as follows: 
+ 
+at or above 300 MHz and below 6 GHz and the source-based, time-averaged maximum e.i.r.p. of the 
+device is equal to or less than 1.31 x 10-2 ƒ0.6834 W (adjusted for tune-up tolerance), where ƒ is in MHz; 
+ 
+In these cases, the information contained in the RF exposure technical brief may be limited to information 
+that demonstrates how the e.i.r.p. was derived. 
+ 
+ 
+a) RF Exposure Calculations for ISED, Stand-alone mode 
+ 
+Operating Mode 
+Max. EIRP incl. 
+tune-up (dBm) 
+Maximum EIRP 
+(W) 
+Distance  
+(cm) 
+Threshold power 
+(W) 
+Verdict 
+Bluetooth 
+10.00 
+0.010 
+20 
+2.68 
+Pass 
+2.4GHz Wi-Fi 
+27.00 
+0.501 
+20 
+2.68 
+Pass 
+5GHz Wi-Fi 
+28.50 
+0.708 
+20 
+4.53 
+Pass 
+6.5G WBT 
+-20  
+0.00001 
+20 
+5.0 
+Pass 
+Note: Note: Refer to reports CN26BMHD 002~005 for power data. 
+The maximum EIRP lower than the threshold power in section 6.6, thus compliant. 
+ 
+ 
+b) RF Exposure Calculations for ISED, Simultaneous mode 
+ 
+Co-location Worst-case Mode 
+Sum of the MPE Ratios 
+Limit 
+Verdict 
+Bluetooth+5GHz Wi-Fi+ 6.5G WBT 
+0.010/2.68+0.501/2.68+0.00001/5.0=0.191 
+1.0 
+Pass 
+ 
+ 
+c) Conclusion 
+“RF Radiation Exposure Statement Caution: This Transmitter must be installed to provide a separation 
+distance of at least 20 cm from all persons.” 
+ 

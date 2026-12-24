@@ -1,0 +1,13 @@
+X5Bench press
+.options reltol=1e-5 abstol=1p vntol=10n method=gear
+Vsrc ref 0 1.8
+Rint ref pin 100k
+R13 pin j 1000.0
+Cpad pin 0 25p
+Rbias j 0 1g
+Vpress p 0 PULSE(0 1.8 1u .1n .1n 1e-06 20u)
+S1 j 0 p 0 KEY
+.model KEY sw(Ron=.05 Roff=1e12 Vt=.9 Vh=.1)
+.save v(p) v(pin)
+.tran 1n 10u 0 1n
+.end

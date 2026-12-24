@@ -1,0 +1,559 @@
+{
+ "code": "A13",
+ "name": "A13-from-model-to-circuit.mp4",
+ "bytes": 82340288,
+ "sha256": "6864a7fa07b506f1eadb1a46570bd1ef81362869505bbf480478be0e06ecaadf",
+ "input": "2234c1ed348541bd5cb8bb56c9bafe5b868c3c141212214e0c591799814e39d1",
+ "seconds": 136.5,
+ "fps": 24,
+ "dimensions": [
+  1920,
+  1080
+ ],
+ "intro": 132,
+ "outro": 3108,
+ "motion": {
+  "stages": {
+   "cover": 132,
+   "past": 198,
+   "photo": 228,
+   "draft": 204,
+   "copper": 180,
+   "swap": 216,
+   "links": 180,
+   "rise": 240,
+   "bay": 276,
+   "map": 234,
+   "input": 246,
+   "carrier": 192,
+   "feeds": 198,
+   "ground": 168,
+   "files": 216,
+   "closing": 168
+  },
+  "camera": {
+   "az": [
+    2.459374,
+    0.128741
+   ],
+   "el": [
+    1.249713,
+    0.071201
+   ],
+   "log_span": [
+    0.0510385,
+    0.0020459
+   ],
+   "cx": [
+    0.001131,
+    5.2e-05
+   ],
+   "cy": [
+    0.00059,
+    2.9e-05
+   ]
+  }
+ },
+ "negative": {
+  "overlap": 0,
+  "crop": 0,
+  "brand": 0,
+  "duration": -1,
+  "camera": 145,
+  "picture": 0,
+  "mark-pixels": 0,
+  "dark": 0,
+  "cut": 3,
+  "abrupt": 3
+ },
+ "picture": {
+  "decoded": 3276,
+  "max_color_error": 3.6658,
+  "logo_min": 134,
+  "scene_peak_min": 89,
+  "change_p50_p95_p99_peak": [
+   0.9914,
+   6.8731,
+   10.4004,
+   18.848
+  ],
+  "busiest_frame": 1137,
+  "isolated_max": 7.4016,
+  "isolated_frame": 1137
+ },
+ "sound": {
+  "rate": 48000,
+  "padding_samples": 0,
+  "rms_db": -25.0,
+  "peak_db": -10.31
+ },
+ "content": {
+  "coupon": {
+   "fault": [
+    [
+     "J2",
+     14,
+     "T14",
+     "T13"
+    ],
+    [
+     "J2",
+     15,
+     "T13",
+     "T14"
+    ]
+   ],
+   "tracks": 27,
+   "tools": [
+    "kicad",
+    "librepcb"
+   ],
+   "signal": "T14"
+  },
+  "bus": {
+   "counts": {
+    "legacy": 224,
+    "unique": 313,
+    "new": 89,
+    "boards": 27,
+    "networks": 25,
+    "lands": 6118,
+    "physical": 6172,
+    "parts": 1486,
+    "vacant": 4,
+    "pairs": 300,
+    "decks": 74,
+    "selected": 81,
+    "fitted": 1482
+   },
+   "led": [
+    "CPU.U1.BND182",
+    "CPU:LED_SDA",
+    "CPU.JEL.3",
+    "EyeL.JE.3",
+    "EyeL:LED_SDA",
+    "EyeL.U1.17"
+   ],
+   "resistors": [
+    4700,
+    1600
+   ],
+   "ns": [
+    796.4599375746745,
+    271.13518001496357
+   ],
+   "fail": [
+    24,
+    0
+   ],
+   "trials": 40,
+   "stock": 17
+  },
+  "probe": {
+   "channels": 18,
+   "counts": 457,
+   "us": [
+    100,
+    1000
+   ],
+   "peak": [
+    114.94377093053743,
+    15.993252374197908
+   ]
+  },
+  "power": {
+   "rail": [
+    77,
+    79,
+    81,
+    83,
+    85,
+    87,
+    249,
+    251,
+    253,
+    255,
+    257
+   ],
+   "ground": [
+    1,
+    2,
+    7,
+    8,
+    13,
+    14,
+    22,
+    23,
+    32,
+    33,
+    42,
+    43,
+    52,
+    53,
+    59,
+    60,
+    65,
+    66,
+    71,
+    74,
+    98,
+    107,
+    108,
+    113,
+    114,
+    119,
+    120,
+    125,
+    126,
+    131,
+    132,
+    137,
+    138,
+    144,
+    150,
+    155,
+    156,
+    161,
+    162,
+    167,
+    168,
+    173,
+    174,
+    179,
+    180,
+    185,
+    186,
+    191,
+    192,
+    197,
+    198,
+    201,
+    202,
+    207,
+    208,
+    213,
+    214,
+    219,
+    220,
+    223,
+    226,
+    229,
+    232,
+    235,
+    244,
+    245,
+    247,
+    250,
+    254,
+    259,
+    260
+   ],
+   "hot": [
+    301.0501736429124,
+    293.6887398315222
+   ],
+   "scale": [
+    1.0,
+    1.1
+   ],
+   "bound": 296.95265272968226,
+   "overload": 260,
+   "return_ma": 305.6374746108753,
+   "trigger": [
+    0.01,
+    0.09
+   ]
+  },
+  "boards": {
+   "Map18": {
+    "tracks": 54,
+    "pads": 42,
+    "turns": 0
+   },
+   "SenseC": {
+    "tracks": 34,
+    "pads": 51,
+    "turns": 3
+   },
+   "X5Bench": {
+    "tracks": 368,
+    "pads": 513,
+    "turns": 9
+   }
+  },
+  "pending": {
+   "board-record.csv": 9,
+   "fit-record.csv": 15,
+   "first-article.csv": 25
+  },
+  "release": {
+   "order": false,
+   "energize": false,
+   "fit": false,
+   "firmware": false
+  },
+  "contacts": {
+   "old": 27,
+   "observed": [
+    2,
+    20
+   ],
+   "photo": "10fe29ea6da007973c9995b87da7825f56907967b927747e39751790114d44bd",
+   "assigned": false
+  }
+ },
+ "checks": {
+  "review.py": "5b8a971d4f484eb469ab53dc74278f9615c664b991dad4d86774a4557345b3e6",
+  "encode.py": "929a3c494bca75a428fdfd05e142c99cab9182b358abd2342195b409753844cc",
+  "score.py": "9036a17c4514894cd776b265c5fa7d86a94dc7df40967eccb140c4bc0d55992c",
+  "review_circuit.py": "a6f0c6113926a133ff5fa92908faf5107cacf068f0c0d0bb6d91d3479f831253"
+ },
+ "continuity": {
+  "pairs": {
+   "matrix": {
+    "frames": [
+     420,
+     492
+    ],
+    "states": [
+     0.0,
+     1.0
+    ],
+    "projection_error": 0.0
+   },
+   "open": {
+    "frames": [
+     870,
+     921
+    ],
+    "states": [
+     1.0,
+     0.0
+    ],
+    "projection_error": 0.0
+   },
+   "swapped": {
+    "frames": [
+     1068,
+     1116
+    ],
+    "states": [
+     1.0,
+     0.0
+    ],
+    "projection_error": 0.0
+   },
+   "taper": {
+    "frames": [
+     2568,
+     2664
+    ],
+    "states": [
+     0.0,
+     1.0
+    ],
+    "projection_error": 0.0
+   }
+  },
+  "signals": [
+   [
+    27,
+    1.0,
+    0.0
+   ],
+   [
+    26,
+    0.0,
+    0.0
+   ],
+   [
+    27,
+    1.0,
+    0.0
+   ],
+   [
+    27,
+    1.0,
+    1.0
+   ],
+   [
+    27,
+    1.0,
+    0.0
+   ]
+  ],
+  "pixels": {
+   "matrix": 217447,
+   "open": 10230,
+   "swapped": 2260,
+   "taper": 81684
+  }
+ },
+ "sync": {
+  "aligned": {
+   "past": 0.999998,
+   "photo": 0.999999,
+   "draft": 0.999992,
+   "copper": 0.999998,
+   "swap": 0.999999,
+   "links": 0.999983,
+   "rise": 0.999999,
+   "bay": 0.999993,
+   "map": 0.999999,
+   "input": 0.999994,
+   "carrier": 0.999995,
+   "feeds": 0.999999,
+   "ground": 0.999994,
+   "files": 0.999992,
+   "closing": 0.999996
+  },
+  "delayed_frame": 942,
+  "shifted": 0.16024,
+  "score": "073c29cde7e27ded2a339506db300b46435dbb04d3e77c06de08ee182fce8413"
+ },
+ "inputs": {
+  "scripts/series/take.py": "05a1e872d85576e2e4bd719d9056796c5c73f7a180520e9d04550de8eaa9d4cc",
+  "scripts/series/episode.py": "a2aea7458869b68eab699b7b24ebae755ea435fa8e4b53e8711601361b702862",
+  "scripts/series/stage_mesh.py": "d76f3c0b8c61ed93b03bb7fa5745858ead15a592eb31f3370991d0cbd264fbfa",
+  "scripts/series/studio_gl.py": "1f1da84889b21503e7e044403ed09fd26cc355d2dd8a77f3edaaa296ad3dd36f",
+  "scripts/series/studio_render.py": "f8ba4b64e501d7eb91255cc0e0530ae914a1718c4eef7d2abbbbba9a5fc7caf3",
+  "scripts/series/rig.py": "759c23bd3d43f464a8e9c1ecb65c4dbc8acf0e4abfa4d4c0ccbe21f1cf621ce7",
+  "scripts/series/lettering.py": "d522fabca8d14d050401a05e73a3316e8355da56a99d9b0c816c9f471ccad4ba",
+  "scripts/series/proof.py": "8e559ae2f5754d145f63052bd3233339d689ddaf11fe432e2329dfa7c3dc8bdd",
+  "scripts/series/unpack.cjs": "001daf9425a8de94c5867c8d7e99a2b7504a993e6f7eef6b6dc08cc4041489f0",
+  "scripts/series/a13.py": "ee55bbc903b4f3f6eec840829f7453deafe829bd252724cbc5c501b4cfce0c9e",
+  "cad/belt_motion.py": "2b52eaaa1f3a67ebeb2f5a13a8eb20255c17d1b38eaf9689caffb3da829ae5c7",
+  "cad/rig_motion.py": "0c01da5106cbd66e39ef5ef8817f5b57e1d56a82f2ef0ba095b43ea70a28cc25",
+  "cad/kinematics.py": "b254b7a7669799fc2454ef952d1d914c0b02db823954fa6cfaa7f1fa22a07921",
+  "cad/axis_ratio.py": "7a9b9d44ff983d9f051137daf1a27239b0777821ad4f27f38d3780e7e96365eb",
+  "scripts/film_brand.py": "4abe4fc3dc77e8b632d62945ec9378d17d99c1a03ea14c95e747bf3af2441fbb",
+  "blender/shot_type.py": "d02a11950e3a6922ff1e28503b27e9e5759c3f24f41bfb3b9a45bbec40f512bf",
+  "blender/fonts/mondo-robotics.svg": "6ee0d14e7f193ede221e875cccb4e402abbf98f096ce39cabcc6d1f6b7aab91c",
+  "docs/assets/engineering/replay.json": "b4ea541f34360ff9240d7ae8e0ff35c36be875c63b00bfbfed3d85813a48cfbf",
+  "scripts/series/revision_geometry.py": "b548a39aa7b4d20e6263bcf32a80055a098d4917e82313f3b617435adbeb1ab6",
+  "docs/assets/engineering/A12/sections.json": "93707541fbdbadac9e03de4e7d1d7d60adaf62cb53924c042d62867801a133f0",
+  "deliveries/prototype/mechanics/stack.json": "b33ce3964f648b7882e5b8727ee09dcd5165d985128c944be6403ac54975043c",
+  "deliveries/prototype/mechanics/BeniStudy.FCStd": "2009d9edc2b8a774e2198382b0a72ca2298974d02b49613d4c51df183922102e",
+  "deliveries/prototype/mechanics/checks/interfaces.json": "33ddb26f0b4dbdbc945356fa21eed4090179803b4327b8cdb04724c5ca311c2e",
+  "deliveries/prototype/mechanics/assembly/access.json": "432c8cb395f7f3c4e120eda73adb1ed303ef3fc77241025cc6f69c1d408bd214",
+  "deliveries/prototype/mechanics/assembly/Insertion.FCStd": "93860b2a30f132c1dc7f8fd0542bc8f3c68b1dfb830aa6b93ce3edeb3188425c",
+  "deliveries/prototype/mechanics/assembly/ServiceBezel.FCStd": "79a92d70fb5efafcd067631e74a4621ef1c1360af469cb5be41997a007745916",
+  "docs/assets/beni-evidence/prototype.js": "599cadff03ec7bd8bdea563bce464a1882bc8433fee77dd4708be2ed68a7124d",
+  "docs/assets/beni-evidence/fixtures.js": "ec293a637ec39e4a3e72e8c6184f4874e1723ec55ab6f95b4aa33d8b2087a54e",
+  "docs/assets/beni-evidence/research.js": "f9b5dc2d1d8e1a2abd09aa5ee7426fbf3e548daeeede4da6b72ac18929748f57",
+  "reference/beni-product-research/media/images/27-img12.jpg": "e51bba33c9548a61804d95acea96bdfdd4e44ca879dcecc7b4ad48a42334c00a",
+  "reference/beni-product-research/media/images/28-img14.jpg": "10fe29ea6da007973c9995b87da7825f56907967b927747e39751790114d44bd",
+  "cad/pilot_shots.py": "4288e3f36fc6af2eaa29be3ea22c0c5bb0b7dd938dc279cbc7ef5280a9b86d74",
+  "cad/pilot_access.py": "2db7b2ea8623037fef3c0d24851eed3dcff693b14c173f5bf3f636cb8bbc663f",
+  "deliveries/prototype/mechanics/Service/Service.FCStd": "0340c47ca18716040bf65067687763a6193e203db244eca01d3767752b1cb0a8",
+  "deliveries/prototype/mechanics/Camera/Camera.FCStd": "acc1ae60f55554d2e15e3fac1c9ad563b018e8b5302b1c45c9139f82896d18fc",
+  "deliveries/prototype/mechanics/Service/assembly.json": "572a1a81736bc748b4b3000b22f4a544a81c5f0be9a4f9896aa8ee370f2695fc",
+  "deliveries/prototype/mechanics/Camera/assembly.json": "ff98e53bc225fbb14958d1b24b4b7c5e8b1f6f2584c6507712ce8ff241d78d39",
+  "scripts/pilot_checks.py": "ca87d93be24142dfa2e617fd81f0006f6961d7e2fd9091fe72c9d9df5d9a344d",
+  "scripts/pilot_fit.py": "90ec60a8ee0e55631924de8600b73062fe58f626130e62ee5aa1ce713ede0f3d",
+  "scripts/pilot_interfaces.py": "f8d1c5614bd0d09ae2f1951688b6be5033f84234eddf570757bbdf88df7b0a60",
+  "scripts/pilot_assembly.py": "00ab741e0f5142058833803421c447ee9269f46eec5ba988ab4d338877ee4b95",
+  "scripts/product_evidence.py": "b6a7f418d8b1835269936a84503cabf28aa0f2719df4927402a59da52363fd64",
+  "deliveries/prototype/compute/platform/X5Bench/X5Bench.kicad_pcb": "1ee0d2fdc0fd1f3dae3eac62c0b40902c47d0b67333801db4c3b9813e0b04e88",
+  "deliveries/prototype/compute/platform/X5Bench/X5Bench.kicad_sch": "cd68fa29ae45d008224adbcf8a50047d871c6c473a5c315494f25c550ed92ea8",
+  "deliveries/prototype/compute/platform/X5Bench/models/C0805_at0.step": "cdd572fce76a50b7b8b9eaea558e128333369379b770d6a38aceb35d111eac97",
+  "deliveries/prototype/compute/platform/X5Bench/models/C0805_at90.step": "d913a329f35bdbf8a5a6123cbe6df301c4e0e46d3bf8d9985b187df96c87d6c7",
+  "deliveries/prototype/compute/platform/X5Bench/models/DF100.step": "717c039325432ef5922ba1d5bca312704b2f33c42194c88d7abd2b0c8f3dd9c1",
+  "deliveries/prototype/compute/platform/X5Bench/models/DF60.step": "c36ea3b12b723b34dde68f9b0acdd07b0148acc2f56aca965cb93d5c89df078e",
+  "deliveries/prototype/compute/platform/X5Bench/models/DPY_at0.step": "6eeb422052855ba6924e48603ea79bf33edbe19348f963e9a3873efaf5129881",
+  "deliveries/prototype/compute/platform/X5Bench/models/DPY_at180.step": "69c874cadb3ead4450e389e7cd74eb90f1c05530e1794176f9f3fdfc8147abb6",
+  "deliveries/prototype/compute/platform/X5Bench/models/DYA_at0.step": "9a973d687ed910a3152dddab692945d09f4a492993b4278098334fcb67b88838",
+  "deliveries/prototype/compute/platform/X5Bench/models/DYA_at180.step": "49bc82fffdfd64e735e463bee696e1fbcce8bd19f6bdaba93ef167324bc3a007",
+  "deliveries/prototype/compute/platform/X5Bench/models/R0805_at0.step": "748f163f4a05139b20c9213a3a6e495bd54fa4207f6dc5927facaafbec2278aa",
+  "deliveries/prototype/compute/platform/X5Bench/models/R0805_at180.step": "16f0d46e95c56d6ee08cdb72f6baadadc1b94a4110e5d99609993b89c535f849",
+  "deliveries/prototype/compute/platform/X5Bench/models/R0805_at270.step": "58922c94753f731e77482e5c6bd876c570aa875454253723f94f27cc282761dd",
+  "deliveries/prototype/compute/platform/X5Bench/models/R0805_at90.step": "0bb86e3b0a24ea2867a329a72d1a2fb8a3ddaba00840108b6be5869d22b7f091",
+  "deliveries/prototype/compute/platform/X5Bench/models/R1206_at180.step": "f136aa16f6a3ad2eec1729210f256f3412fa422cf48d4b6e0344e5243fe0e7de",
+  "deliveries/prototype/compute/platform/X5Bench/models/R1206_at270.step": "844685e574839373e49063f0b6cd471d9d5f0a18354e38afc726b7d06b90eaba",
+  "deliveries/prototype/compute/platform/X5Bench/models/TSW2.step": "740d524587af6bc19026fa1a8756e6a88772e44ae7815156138e48a33ffa3e16",
+  "deliveries/prototype/compute/platform/X5Bench/models/TSW3.step": "c106014599ab355843ad8a6a7ff281b0e7b8cc09933073ddf3d71fb96185543b",
+  "deliveries/prototype/compute/platform/X5Bench/models/USB3076.step": "7478fd0767a0cf1a16b93c0677faf4d9c88b7a6f8620a384f4b4466a1704e15d",
+  "deliveries/prototype/compute/platform/X5Bench/output/X5Bench-installed.step": "0fa9c1fc53623dff398ddeac8713a796ccb7ff666974b8c3f55fc4cd68b4b970",
+  "deliveries/prototype/compute/platform/X5Bench/output/X5Bench.d356": "69a7c45950e842698e969e920b317f06b633df9e34b9bc3f071c6d9508c809e8",
+  "deliveries/prototype/compute/platform/X5Bench/output/X5Bench.step": "51060429d859dfdf970ff0902ded34137cabe24f20a09469ee9aaf862eb3e53a",
+  "deliveries/prototype/compute/platform/X5Bench/output/gbr/X5Bench-F_Silkscreen.gbr": "a1a42443171967d401332b2a1fa36ba6b2178196bc2b429c1ea484f017c03378",
+  "deliveries/prototype/compute/platform/X5Bench/output/materials.csv": "dfe2f1f4123645534d1363934ffc767124bdbc66f4d0658494e732e8d7529b50",
+  "deliveries/prototype/compute/platform/X5Bench/output/parts.csv": "d18d086c268911aac7c3be4061cb29543ab768bc7f5dbab37dca15edf6220d6f",
+  "deliveries/prototype/compute/platform/X5Bench/output/stack.ipc2581": "7acd28928bff728d56f50a9d7ed737829760b015d2390e7333b15832578938bc",
+  "deliveries/prototype/compute/platform/X5Bench/wiring.xml": "aeb59adb66b7de283c72ac45388fce38e3a73d22f6d4e1c0efa4c9ff2ec4568b",
+  "deliveries/prototype/compute/platform/device/module.json": "ae55238e70a5d5a11d2988dca9a8ae28c9e994e446c0fbab615ac1104d10b5e6",
+  "deliveries/prototype/handoff/review.json": "e5a8070b1c77ceb407176a8e93cd957ff1948145eb7d85c080c1f6a4ab2780d5",
+  "deliveries/prototype/interfaces/Map18/Map18.kicad_pcb": "289f6ce7a5241094db6d936f3f166cf2f5ed15d01b98d567d83ceda9eb564f8c",
+  "deliveries/prototype/interfaces/Map18/Map18.kicad_sch": "6bffc751d754d8b7f2ac70e380174bf3dceb719ccaedf87c7f3f701efd6467fe",
+  "deliveries/prototype/interfaces/Map18/layout.json": "f0ca22e2656778fc83aee54a3c0396d2f9a2996e9a86ca82870406909e6314d7",
+  "deliveries/prototype/interfaces/Map18/models/FH12.step": "af0ce669553186be445c08bf0cb8e2165a5b7e80fe699ca37d8d7542f50462df",
+  "deliveries/prototype/interfaces/Map18/output/Map18-installed.step": "ff41c8d14e2a87bb6a07b7b92a93333b2cd14c897cd93a3783f8a53c869046a7",
+  "deliveries/prototype/interfaces/Map18/output/Map18.step": "72af6b75254007b00cf71b6ae4bfae828d20d7c229fdbd021bc203a2c772018b",
+  "deliveries/prototype/interfaces/Map18/output/gbr/Map18-F_Silkscreen.gbr": "288691a1cc82fdf6907c56c60130f5d65e258824ba7949ba16bfaceedbd759e7",
+  "deliveries/prototype/interfaces/Map18/wiring.xml": "e0c9bff81e0c3fed4a0f15f88a6fdcd27f8c16e1651993800431ba7b779ae80f",
+  "deliveries/prototype/interfaces/SenseC/SenseC.kicad_pcb": "cec42951686082faefd59958e97b7035e473e4af05f48eb0083ba925f13aba42",
+  "deliveries/prototype/interfaces/SenseC/SenseC.kicad_sch": "d73d46deee0bd178ee9f10e5d3c5a59be767f11541f38a81b4be7d690e2e78ba",
+  "deliveries/prototype/interfaces/SenseC/layout.json": "722df2394fe05d8a59dff4de0d370cd8f842d8c4f8972ef6f6d96551e3cfb183",
+  "deliveries/prototype/interfaces/SenseC/models/C_0805.step": "c96a10a908be19974f045fc96bdffa9ffd284e41e783b4da00ca5e529d9f1784",
+  "deliveries/prototype/interfaces/SenseC/models/GCT.step": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+  "deliveries/prototype/interfaces/SenseC/models/R_0805.step": "607b9c2bb05813ce86aacb0a6bed3586611c3f76885ced56cf5c8ef5dd57af62",
+  "deliveries/prototype/interfaces/SenseC/models/R_1206.step": "97ddf7432b9f83f475c35ed64a066233803225640b4571782a1deae596c71421",
+  "deliveries/prototype/interfaces/SenseC/models/SOD523_DYA.step": "e2c29a5a5ffd6abf900114d8652930e11f5cb2f22c5cf7ad9d43f20e7a221c94",
+  "deliveries/prototype/interfaces/SenseC/output/SenseC-installed.step": "8df4dc87fb6d45a1a1ac89a0b89f07c33f567c9e1daf4d013cbec0f1526d14a9",
+  "deliveries/prototype/interfaces/SenseC/output/SenseC.step": "2652811338d4d7c09ebbbe8de60446be96704bfc16b0585e2280c36f8c2cd08b",
+  "deliveries/prototype/interfaces/SenseC/output/gbr/SenseC-F_Silkscreen.gbr": "c4c8a851b540f37f62ca452927c5c2eef339712323663ea978099397aee541e5",
+  "deliveries/prototype/interfaces/SenseC/wiring.xml": "639a4c47de3fa53c3d3785bd622f36c3e8b9519db101ccbbb1f80b6f75a8ea76",
+  "docs/assets/engineering/jf27/data.js": "4f3991721cd056a22d0c83d0d1a5bf72b7cba8d777c9d44bf30428f336e402cd",
+  "docs/assets/engineering/A13/solids.json": "75b5af4286e03a37e54b7c83aa2cc31c801693b35cde9fef3d98cce13f6ee5c8",
+  "docs/assets/engineering/A13/artwork.json": "bdcd0ab9dbc58cb207cf75d465a78e345d52ac98d2c3f1d6e6cf65ef5e852328",
+  "scripts/series/circuit_geometry.py": "be55130cdc09a0d44852f261f313430349ab4406e3a19c167755db15b3b818e9",
+  "scripts/series/circuit_records.py": "845c6beaff49a582fbc399ad503361289567a85932a5ccf51eb07057bc411a25",
+  "scripts/series/circuit_graphics.py": "a9a68ed37c5b4c961db2d5093cde6078bc375212a7fa7b59ebe56220cded3a0a",
+  "cad/pilot_circuits.py": "29b98b6a6781e14d56e11fff1e7d497ea5bc3e7306aa47f0028685f57620c073",
+  "docs/assets/engineering/jf27/diagnostics.json": "209f533af1887797ba2af60e35003193a39d86c24ab224fa84a2db4ac67fc4f2",
+  "docs/assets/engineering/jf27/kicad.pdf": "f88ed470e2c4c13b7f58d9e455e6336c9b9a51b50c2c507c82497644bab7b3a7",
+  "docs/assets/engineering/jf27/librepcb.pdf": "1552bfbceb1cd2a799eb4dbbca7b388169557b5385a53305161b76048aa05513",
+  "deliveries/prototype/compute/platform/device/pins.csv": "cdf0ad014e6635ce4191f661bb96f3e0af017d00ea6fda4fc6759c7f212a8ecf",
+  "deliveries/prototype/compute/platform/verification/power.json": "63a74e74eb8b7b54afdde5d68fcb2fb4cc37de238ce0c157010bb5efc406294b",
+  "deliveries/prototype/compute/platform/verification/copper.json": "483927a15fdb310e0acf411ff1adf0aa06b551364c44fab526e388799bb214a2",
+  "deliveries/prototype/compute/platform/verification/baseline.json": "e0bf3bce6d47db43925b91714e6d23999cfbf86dbc2d18ea8015a2fe6efef79b",
+  "deliveries/prototype/compute/platform/verification/board.json": "7fc86b9a413a7e75ac30f1decc2e76c9dedb1cdf3e5f302a6aafdcabe7dac3c0",
+  "deliveries/prototype/interfaces/SenseC/SenseC.pdf": "756ec129a4ae3e5401e5d49c3df3fb3a376ff24002b6b04fe35953d095fed735",
+  "deliveries/prototype/interfaces/SenseC/simulation/simulation.json": "eacbd4df2626cb5a513e076b079b98e7ab9772f0071689e6e2fe72e13c72fe4c",
+  "deliveries/prototype/interfaces/Map18/Map18.pdf": "6d6be33666332f899f5b73317fcf196685e7098f2f8a04461f03f729546f434e",
+  "docs/assets/engineering/compute/links.js": "49f84e8a07b465f1fd83a50edcb014f0ffe050b474f3341aed96e3fc778aa602",
+  "deliveries/prototype/compute/peripherals/graph.json": "3695e601941e6545e66a2e90920e985eb8533ccca7e77b55e1885a76170307ca",
+  "deliveries/prototype/compute/peripherals/simulation.json": "3a85c806874ecba57c116c124a66b2057bc17a84adcf7da85e281976a093fbb4",
+  "deliveries/prototype/compute/peripherals/model-bom.csv": "f867c1fcce69cc9b208308772925486471c98ea8f7caf17f47fd116a5b66cc98",
+  "docs/assets/beni-evidence/handoff-data.js": "dbd88890e2f767457e6c8f49f3ae7852999c61e6a5f80dcc222e4df114f4a2be",
+  "scripts/eda/film_artwork.py": "8edcb8e34f044fc799272fadc63bb4d18e404d5c15d6f7429b5b8ee034952343",
+  "scripts/eda/x5_layout.py": "6fdc086901f6af92dba4961ad57320ba0541724231f28ce5761b97997f9fcd7f",
+  "scripts/eda/x5_artwork.py": "3dc1b58e29542da9ccb31ea3cb1cb41ea6a6d2f2ef15ad282da2be03d6cc9d6d",
+  "scripts/eda/copper.py": "06275af7155adae084e4b5e45796570ee7c5de076865d61b52a7ed0a1b28d5dc",
+  "scripts/eda/port_design.py": "4825f2e8946c2a1accd2b7463cc0807554a0d0c010103c43950bcf84f8966aaf",
+  "scripts/eda/kicad.py": "027a72b6eff69fef7bce48d85746602b439e32ad01f44f8a3f4b1c1320088a2b",
+  "scripts/eda/libre.py": "9f0e2270026b42695a42d162cf2436394d8271da022ece9254726808091835d1",
+  "scripts/eda/compare.py": "9aea0f249eb0099f70db9e9d2e546aeae22c6d01c9b69ebc8c3437176e7255df",
+  "scripts/eda/peripheral_review.py": "00b58458bdbc2a5dc61bd1a0c8d53963d7b8766f4eeb47af8c54e7e64c47b54e",
+  "scripts/eda/peripheral_signal.py": "9da14c2abaa8005859a6e0b7e0a34ff636c2ed4721d8d648825263c53fff10e4",
+  "scripts/eda/port_solve.py": "b760ba560ce550950fba7293044956be5b1f24c200d66e25214199889736c992",
+  "scripts/eda/x5_balance.py": "79cb154eecaeaedbbeddd6d988e79d5edf7f47af9ab8856bd6c29df173467361",
+  "scripts/eda/handoff.py": "4414ca63ac9e061777bb655f3c921720f6c5e9d18236a82888512b8e4f188156",
+  "scripts/series/chapters.py": "b8d854cd17fad3073b28a9106d62e0e5eb9fff9920734d3f80a70a78d79e80ba",
+  "scripts/series/exhibits.py": "07ea13f7fe4d1bba0412285249ae8a61608fb5d36c1a1255a30ccafbd3f8b57e"
+ },
+ "counterexamples": [
+  "boards",
+  "bus",
+  "contacts",
+  "copper",
+  "coupon",
+  "pixels",
+  "power",
+  "probe",
+  "release",
+  "source",
+  "sync",
+  "view"
+ ]
+}

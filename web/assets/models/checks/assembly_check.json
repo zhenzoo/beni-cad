@@ -1,0 +1,334 @@
+{
+ "model": {
+  "trunk02": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+  "esc03L": "3b4fbd54d9956611ce1f869a782bdc4c8b5b14f03e3eb832429aace6c3f8a5a7",
+  "esc02R": "5500ce497d4c6d53e68e41fe577ebdb936943d4f42f0db1da64aac480630fe59",
+  "planet01": "c3295cf7050661c631545e49d9075a244d770728174d6d5d0b18d016b866df9d",
+  "coil01": "05b3fd661e120c83566f8493995f013331ca9e34da71458b53d68ce505b2cea4",
+  "tails01": "c9de282b32f52c0fda34b4aa88ce93782f16fc1fd35ccecaabf9a987e1f40471",
+  "seat01": "d34c654aff1e802c396ca70e05705082e4e0532f84a6be88b68e951aabf4b0ef",
+  "nest03": "1a88703912608d503915e1eac66c3763f252edff6db3611164619be609b011f4",
+  "pocket01": "a1a551f9ac953ac53ab0bcaf8fa45101d10f8525fe2d6faef8072d4376280955",
+  "cap03": "e5bd36b877411244e98d30e52421a1ab00e0fcd09420826528125a0cb2fc84a0",
+  "visor03": "ca638c31cb422b28a5c148b43dfde3214d5b0de8cccf3b490df3aac581eeb878",
+  "lens05": "34883372a643d3a4f36f514b2d6ee1fc982e59389da878ee9cacdf628506b6f1",
+  "ears05": "fcbddb0eebcf56fcd6340ca44b4ae74a0300fc83fabcf1370f90dd79c920eea9",
+  "voice04": "b9a6d6f4bce089a21f6720ddf6cbf0f7291270552692f3102ef160bdf89271a6",
+  "roof04": "58512783e121b0d24580bc6b79d9d1ddd797c78cffd2095d673f3971d78bd1c0",
+  "swivel02": "9cbb5ac9ea4a9ddc281380f66736f8f347b0f9092d488df11a07a369fd26ecd4",
+  "swind01": "4da22719490c3ef2957b9f31658ef2eea83252b15999b9ecd314522bbc37ea55",
+  "yawpcb03": "92a15823d72e2ce8ed41e8ce3f4d3b27bd8b398752e872e34f88e919a420b64d",
+  "hall02": "701dda90f81165495550a7b0ce675c802d57ab560bf466437a57949705fa0d0e",
+  "yw03": "511bf5c99bf32d3f27b3fb704b3ee929a84d4166235d316ca7c5f59528a835ef",
+  "clock01": "02c62ce3c679141e1bf5ef9ae6ff0cc99e30de48e4be28a022b7326a70031573",
+  "pigtail01": "80f6dd17bb48cc0dcb40534c61c318250a941ced32b7309f8ec885ccfe17052e",
+  "recess01": "9f16f5ab441a785e7afaa0c55dbbe6956564fac4910db70d4d1fd9f03b19549d",
+  "brace03": "445cad7c614e6e68ce3fbe16a03347152509f579f411d80724fdeeeabb2e0dfa",
+  "second03": "aa569c6e13b3f134f342dbd564334a33bebe2f94cbc9389e1964a32ea16d95a5",
+  "anchor01": "3cd1623a5295524b946004e5abbe9b0aa96921f454ea07444f7f7b74f89d59a0",
+  "clear02": "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50",
+  "taps01": "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+  "gel01": "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f",
+  "term01": "69ab615a9477f629636d1e1b579a10762aa357ca388703386f88bf5ba3c077a9",
+  "iris01": "e02b2f089e1731971245f509983acc8e01177f0b48a90b4618124d3166a807d4"
+ },
+ "assembled_geometry": {
+  "trunk02": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+  "esc03L": "3b4fbd54d9956611ce1f869a782bdc4c8b5b14f03e3eb832429aace6c3f8a5a7",
+  "esc02R": "5500ce497d4c6d53e68e41fe577ebdb936943d4f42f0db1da64aac480630fe59",
+  "planet01": "c3295cf7050661c631545e49d9075a244d770728174d6d5d0b18d016b866df9d",
+  "coil01": "05b3fd661e120c83566f8493995f013331ca9e34da71458b53d68ce505b2cea4",
+  "tails01": "c9de282b32f52c0fda34b4aa88ce93782f16fc1fd35ccecaabf9a987e1f40471",
+  "seat01": "d34c654aff1e802c396ca70e05705082e4e0532f84a6be88b68e951aabf4b0ef",
+  "nest03": "1a88703912608d503915e1eac66c3763f252edff6db3611164619be609b011f4",
+  "pocket01": "a1a551f9ac953ac53ab0bcaf8fa45101d10f8525fe2d6faef8072d4376280955",
+  "cap03": "e5bd36b877411244e98d30e52421a1ab00e0fcd09420826528125a0cb2fc84a0",
+  "visor03": "ca638c31cb422b28a5c148b43dfde3214d5b0de8cccf3b490df3aac581eeb878",
+  "lens05": "34883372a643d3a4f36f514b2d6ee1fc982e59389da878ee9cacdf628506b6f1",
+  "ears05": "fcbddb0eebcf56fcd6340ca44b4ae74a0300fc83fabcf1370f90dd79c920eea9",
+  "voice04": "b9a6d6f4bce089a21f6720ddf6cbf0f7291270552692f3102ef160bdf89271a6",
+  "roof04": "58512783e121b0d24580bc6b79d9d1ddd797c78cffd2095d673f3971d78bd1c0",
+  "swivel02": "9cbb5ac9ea4a9ddc281380f66736f8f347b0f9092d488df11a07a369fd26ecd4",
+  "swind01": "4da22719490c3ef2957b9f31658ef2eea83252b15999b9ecd314522bbc37ea55",
+  "yawpcb03": "92a15823d72e2ce8ed41e8ce3f4d3b27bd8b398752e872e34f88e919a420b64d",
+  "hall02": "701dda90f81165495550a7b0ce675c802d57ab560bf466437a57949705fa0d0e",
+  "yw03": "511bf5c99bf32d3f27b3fb704b3ee929a84d4166235d316ca7c5f59528a835ef",
+  "clock01": "02c62ce3c679141e1bf5ef9ae6ff0cc99e30de48e4be28a022b7326a70031573",
+  "pigtail01": "80f6dd17bb48cc0dcb40534c61c318250a941ced32b7309f8ec885ccfe17052e",
+  "recess01": "9f16f5ab441a785e7afaa0c55dbbe6956564fac4910db70d4d1fd9f03b19549d",
+  "brace03": "445cad7c614e6e68ce3fbe16a03347152509f579f411d80724fdeeeabb2e0dfa",
+  "second03": "aa569c6e13b3f134f342dbd564334a33bebe2f94cbc9389e1964a32ea16d95a5",
+  "anchor01": "3cd1623a5295524b946004e5abbe9b0aa96921f454ea07444f7f7b74f89d59a0",
+  "clear02": "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50",
+  "taps01": "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+  "gel01": "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f",
+  "term01": "69ab615a9477f629636d1e1b579a10762aa357ca388703386f88bf5ba3c077a9",
+  "iris01": "e02b2f089e1731971245f509983acc8e01177f0b48a90b4618124d3166a807d4",
+  "fixture03": "5259893cb9c6c22b95298ea2c23cc5aceb1f601baf394864eeced7acf0e3c859",
+  "feedstand02": "86960b8ea87e724af838bb8bfe6cb0cc01bd3ed5e984794db44ea4b16d2d8750"
+ },
+ "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+ "records": 2298,
+ "moldelements": 52292,
+ "group_count": 83,
+ "tire_variants": {
+  "standard": 2280,
+  "offroad": 2282
+ },
+ "attached_groups": [
+  2298
+ ],
+ "fastener_entries": 53,
+ "materials": 59,
+ "checks": 27277,
+ "threshold_mm3": 0.0001,
+ "native_resolved": {
+  "solid intersection": 189,
+  "BRep paired full cylinders, cap planes and opposite material normals": 9
+ },
+ "previous": [
+  {
+   "mm3": 0,
+   "common": [],
+   "calls": 1,
+   "nodes": [
+    "Hip_Crown_Right",
+    "Gimbal_In_Sheath_A"
+   ],
+   "initial_mm3": 0.6841301359060046,
+   "ids": [
+    "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+    "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50"
+   ]
+  },
+  {
+   "mm3": 0,
+   "common": [],
+   "calls": 1,
+   "nodes": [
+    "Hip_Crown_Right",
+    "Gimbal_In_A"
+   ],
+   "initial_mm3": 0.2400299337783215,
+   "ids": [
+    "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+    "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50"
+   ]
+  },
+  {
+   "mm3": 0,
+   "common": [],
+   "calls": 1,
+   "nodes": [
+    "Hip_Crown_Right",
+    "Gimbal_In_Sheath_B"
+   ],
+   "initial_mm3": 0.06631474279263319,
+   "ids": [
+    "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+    "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50"
+   ]
+  },
+  {
+   "mm3": 0,
+   "common": [],
+   "calls": 1,
+   "nodes": [
+    "PDB_HVM4_Sleeve",
+    "PDB_HV_Bond"
+   ],
+   "initial_mm3": 0.05282039581088165,
+   "ids": [
+    "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+    "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f"
+   ]
+  },
+  {
+   "mm3": 0,
+   "common": [],
+   "calls": 1,
+   "nodes": [
+    "PDB_HVM2_Sleeve",
+    "PDB_HV_Bond"
+   ],
+   "initial_mm3": 0.04839451910731379,
+   "ids": [
+    "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+    "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f"
+   ]
+  },
+  {
+   "mm3": 0,
+   "common": [],
+   "calls": 1,
+   "nodes": [
+    "Hip_Crown_Right",
+    "Gimbal_In_B"
+   ],
+   "initial_mm3": 0.01081325299402255,
+   "ids": [
+    "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+    "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50"
+   ]
+  },
+  {
+   "mm3": 0,
+   "common": [],
+   "calls": 4,
+   "nodes": [
+    "Knee_ESC_Mask_Left",
+    "Knee_Transfer_Vias_Left"
+   ],
+   "initial_mm3": 0.00660609076648754,
+   "ids": [
+    "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+    "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614"
+   ]
+  },
+  {
+   "mm3": 0,
+   "common": [],
+   "calls": 4,
+   "nodes": [
+    "Knee_ESC_Mask_Right",
+    "Knee_Transfer_Vias_Right"
+   ],
+   "initial_mm3": 0.006606090766485094,
+   "ids": [
+    "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+    "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614"
+   ]
+  }
+ ],
+ "manifold_ambiguities_retested": 53,
+ "pose_shapes": [
+  "Hip_Timing_Belt_Teeth_Left",
+  "Hip_Timing_Belt_Teeth_Right",
+  "Knee_Coil_Left",
+  "Knee_Coil_Right",
+  "Knee_Drop_A_Cover_Left",
+  "Knee_Drop_A_Cover_Right",
+  "Knee_Drop_A_Left",
+  "Knee_Drop_A_Right",
+  "Knee_Drop_B_Cover_Left",
+  "Knee_Drop_B_Cover_Right",
+  "Knee_Drop_B_Left",
+  "Knee_Drop_B_Right",
+  "Knee_Drop_GND_Cover_Left",
+  "Knee_Drop_GND_Cover_Right",
+  "Knee_Drop_GND_Left",
+  "Knee_Drop_GND_Right",
+  "Knee_Drop_VM_Cover_Left",
+  "Knee_Drop_VM_Cover_Right",
+  "Knee_Drop_VM_Left",
+  "Knee_Drop_VM_Right",
+  "Knee_Spool_A_Left",
+  "Knee_Spool_A_Right",
+  "Knee_Spool_B_Left",
+  "Knee_Spool_B_Right",
+  "Knee_Spool_GND_Left",
+  "Knee_Spool_GND_Right",
+  "Knee_Spool_Inner_Left",
+  "Knee_Spool_Inner_Right",
+  "Knee_Spool_Outer_Left",
+  "Knee_Spool_Outer_Right",
+  "Knee_Spool_VM_Left",
+  "Knee_Spool_VM_Right"
+ ],
+ "upright": {
+  "joints_rad": [
+   0.23483854514560207,
+   0.577078999648219
+  ],
+  "members": 2280,
+  "kg": 1.9063142450399961,
+  "extents_mm": [
+   166.0,
+   214.81999969482422,
+   218.00233736344808
+  ],
+  "lo": [
+   -93.3499984741211,
+   -107.40999984741211,
+   -107.89847841569417
+  ],
+  "hi": [
+   72.6500015258789,
+   107.40999984741211,
+   110.1038589477539
+  ],
+  "extremes": [
+   "Battery_Pack_Housing",
+   "Wheel_Standard_Pivot_Right",
+   "Wheel_Standard_Tread_Left",
+   "Front_Torso_Shell",
+   "Wheel_Standard_Pivot_Left",
+   "Head_FinR"
+  ],
+  "center_above_floor_mm": [
+   -13.68163440771456,
+   -0.033694379820971246,
+   100.14305859945323
+  ],
+  "axle_mm": [
+   -13.658035602849331,
+   40.002337363448135
+  ],
+  "contacts": {
+   "Wheel_Standard_Tread_Left": [
+    -13.927581332059013,
+    -107.89847841569417
+   ],
+   "Wheel_Standard_Tread_Right": [
+    -13.927581332059013,
+    -107.89847841569417
+   ]
+  },
+  "wheel_clearance_mm": 0.0,
+  "cog_x_minus_axle_mm": -0.023598804865228473
+ },
+ "axis": {
+  "Left": {
+   "seated_mm": {
+    "crank": 3.972054645195637e-15,
+    "output": 3.1086244689504383e-15,
+    "anchor": 4.440892098500626e-16,
+    "tip": 7.944109290391274e-15,
+    "hinge": 0.0,
+    "Knee_Drop_A_Left": 0.0,
+    "Knee_Drop_B_Left": 0.0,
+    "Knee_Drop_GND_Left": 0.0,
+    "Knee_Drop_VM_Left": 0.0
+   },
+   "poses": 441,
+   "centerline_bend_mm": 1.6647921306597566,
+   "sleeve_to_part_mm": 0.053998,
+   "leads_mm": 0.14487960826469104,
+   "maximum_stretch_mm": 9.497686903614522e-08,
+   "wire_version": "d63271fea103201672234ebbcba65ef68710322a714d38bd5f7a9f2dcc94b808"
+  },
+  "Right": {
+   "seated_mm": {
+    "crank": 3.972054645195637e-15,
+    "output": 3.1086244689504383e-15,
+    "anchor": 4.440892098500626e-16,
+    "tip": 7.944109290391274e-15,
+    "hinge": 0.0,
+    "Knee_Drop_A_Right": 0.0,
+    "Knee_Drop_B_Right": 0.0,
+    "Knee_Drop_GND_Right": 0.0,
+    "Knee_Drop_VM_Right": 0.0
+   },
+   "poses": 441,
+   "centerline_bend_mm": 1.679982523542263,
+   "sleeve_to_part_mm": 0.053998,
+   "leads_mm": 0.10125020299089027,
+   "maximum_stretch_mm": 9.934423417234939e-08,
+   "wire_version": "635185ee1f5193e85e278d66a2da22d4c887345de947fe299cc2bafd1babb318"
+  }
+ },
+ "board_physical": 27,
+ "signals": 137,
+ "terminal_count": 180,
+ "scope": "Nominal neutral CAD. BRep pairs and opposed cylindrical surfaces for flagged mesh pairs only. Flexible spans sampled between -2.55 and 1.25 rad. Four solder contacts per side constrained normal to board. No measured tolerances or flex life."
+}

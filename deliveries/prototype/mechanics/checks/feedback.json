@@ -1,0 +1,200 @@
+{
+  "paths": {
+    "yaw": [
+      [
+        "Encoder.H1.2",
+        "Encoder.J4.1",
+        "Yaw.JH.1",
+        "Yaw.U1.19"
+      ],
+      [
+        "Encoder.H2.2",
+        "Encoder.J5.1",
+        "Yaw.JH.2",
+        "Yaw.U1.18"
+      ],
+      [
+        "Encoder.H3.2",
+        "Encoder.J6.1",
+        "Yaw.JH.3",
+        "Yaw.U1.7"
+      ]
+    ],
+    "leg_headers": {
+      "foc_8323_left.H1": [
+        "foc_8323_left.J3.2",
+        "foc_8323_left.U2.25"
+      ],
+      "foc_8323_left.H2": [
+        "foc_8323_left.J3.3",
+        "foc_8323_left.U2.26"
+      ],
+      "foc_8323_left.H3": [
+        "foc_8323_left.J3.4",
+        "foc_8323_left.U2.27"
+      ],
+      "foc_8323_right.H1": [
+        "foc_8323_right.J3.2",
+        "foc_8323_right.U2.25"
+      ],
+      "foc_8323_right.H2": [
+        "foc_8323_right.J3.3",
+        "foc_8323_right.U2.26"
+      ],
+      "foc_8323_right.H3": [
+        "foc_8323_right.J3.4",
+        "foc_8323_right.U2.27"
+      ],
+      "foc_knee_left.H1": [
+        "foc_knee_left.J3.2",
+        "foc_knee_left.U2.25"
+      ],
+      "foc_knee_left.H2": [
+        "foc_knee_left.J3.3",
+        "foc_knee_left.U2.26"
+      ],
+      "foc_knee_left.H3": [
+        "foc_knee_left.J3.4",
+        "foc_knee_left.U2.27"
+      ],
+      "foc_knee_right.H1": [
+        "foc_knee_right.J3.2",
+        "foc_knee_right.U2.25"
+      ],
+      "foc_knee_right.H2": [
+        "foc_knee_right.J3.3",
+        "foc_knee_right.U2.26"
+      ],
+      "foc_knee_right.H3": [
+        "foc_knee_right.J3.4",
+        "foc_knee_right.U2.27"
+      ],
+      "wheel_left.H1": [
+        "wheel_left.J3.2",
+        "wheel_left.U2.25"
+      ],
+      "wheel_left.H2": [
+        "wheel_left.J3.3",
+        "wheel_left.U2.26"
+      ],
+      "wheel_left.H3": [
+        "wheel_left.J3.4",
+        "wheel_left.U2.27"
+      ],
+      "wheel_right.H1": [
+        "wheel_right.J3.2",
+        "wheel_right.U2.25"
+      ],
+      "wheel_right.H2": [
+        "wheel_right.J3.3",
+        "wheel_right.U2.26"
+      ],
+      "wheel_right.H3": [
+        "wheel_right.J3.4",
+        "wheel_right.U2.27"
+      ]
+    },
+    "fitted_leg_sensor": null,
+    "leg_pullup_at_header": null,
+    "leg_inputs": [
+      "PA15",
+      "PB3",
+      "PB4"
+    ],
+    "single_timer_CH123": false,
+    "candidate": "Timestamp GPIO events on three distinct EXTI lines. Check actual pin mux, supply, IRQ load and phase order.",
+    "source": "STM32G431KBUx UFQFPN32 positions 25/26/27. Target-specific external Hall assembly unknown.",
+    "yaw_pull_ohm": 1000.0,
+    "yaw_cap_F": 1.5e-09,
+    "yaw_supply_V": 3.3,
+    "yaw_RC_s": 1.5e-06,
+    "equivalent": "DRV5013AD DBZ open drain. SS comparison only. No verified device marking on legs."
+  },
+  "synthetic": {
+    "Hip": {
+      "coil_turns": 12,
+      "poles": 12,
+      "edges_per_motor_rev": 36,
+      "edges_per_output_rev": 198.0,
+      "peak_source": "take20_trace",
+      "electrical_Hz": 155.00702246201072,
+      "peak_edges_s": 930.0421347720644,
+      "min_interval_us": 1075.2201030602564,
+      "sensor_min_bandwidth_Hz": 20000,
+      "peak_vs_bandwidth": 0.007750351123100536,
+      "initial_states": [
+        5,
+        1,
+        3,
+        2,
+        6,
+        4,
+        5
+      ],
+      "invalid_transitions": {
+        "skip_one": 1,
+        "exchange_ab": 36,
+        "stuck_a": 24
+      }
+    },
+    "Knee": {
+      "coil_turns": 16,
+      "poles": 14,
+      "edges_per_motor_rev": 42,
+      "edges_per_output_rev": 252.0,
+      "peak_source": "take20_trace",
+      "electrical_Hz": 380.3273799134116,
+      "peak_edges_s": 2281.9642794804695,
+      "min_interval_us": 438.21895416683213,
+      "sensor_min_bandwidth_Hz": 20000,
+      "peak_vs_bandwidth": 0.01901636899567058,
+      "initial_states": [
+        5,
+        1,
+        3,
+        2,
+        6,
+        4,
+        5
+      ],
+      "invalid_transitions": {
+        "skip_one": 1,
+        "exchange_ab": 42,
+        "stuck_a": 28
+      }
+    },
+    "Wheel": {
+      "coil_turns": 24,
+      "poles": 14,
+      "edges_per_motor_rev": 42,
+      "edges_per_output_rev": 42.0,
+      "peak_source": "sprint02",
+      "electrical_Hz": 224.1646104855045,
+      "peak_edges_s": 1344.9876629130272,
+      "min_interval_us": 743.5012435981462,
+      "sensor_min_bandwidth_Hz": 20000,
+      "peak_vs_bandwidth": 0.011208230524275225,
+      "initial_states": [
+        5,
+        1,
+        3,
+        2,
+        6,
+        4,
+        5
+      ],
+      "invalid_transitions": {
+        "skip_one": 1,
+        "exchange_ab": 42,
+        "stuck_a": 28
+      }
+    }
+  },
+  "comparison": "120 degree equivalent edge test. Phase labels arbitrary. No magnetic field trace, logic margin, propagation budget or hardware timing measured.",
+  "wheel": {
+    "matrices": 2610,
+    "error": 7.105427357601002e-14,
+    "ratio": 1.0,
+    "scope": "Rigid hub-to-tire assumption, no key fatigue test."
+  }
+}

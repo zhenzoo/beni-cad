@@ -1,0 +1,20 @@
+{
+  "tire": "standard",
+  "kg": 2.1014652863940477,
+  "spec": {
+    "modelled": "coil01",
+    "field": 0.82,
+    "temp": 65.0,
+    "voltage": 14.4,
+    "cell": 0.022,
+    "load": 10.0,
+    "bus_temp": 50.0,
+    "limit": 14.7,
+    "flux_factor": 1.0,
+    "mu": 0.655
+  },
+  "initial": 1.3,
+  "goal": 0.17,
+  "source": "1890e61ca16335675a005289bebec404e6637df36f7b0a8863a8d2ba5711c3be",
+  "status": "Solve_Succeeded"
+}

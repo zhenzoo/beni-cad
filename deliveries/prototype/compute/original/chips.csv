@@ -1,0 +1,14 @@
+﻿board,ref,package,label,model,basis,pads,paste,size_mm,assumption,fitted_part,approved_for_order
+CPU,U1,X5,X5,D-Robotics X5,{'boundary only': 186},186,0,"[16, 16, 1.21]","X5 grade and ball assignments unknown. Use taller mechanical envelope, no land pattern.",,False
+CPU,U2,LP4,LPDDR4,Micron LPDDR4 x32,{'datasheet candidate': 200},200,200,"[10, 14.5, 0.927]","Two channels, one rank DDP DS. Supplier and density open.",,False
+CPU,U3,EMMC,32 GB,Samsung KLMBG2JETD-B041,{'datasheet candidate': 153},153,153,"[11.5, 13.0, 0.93]",32 GB internal storage is published. Supplier and die stack not confirmed.,,False
+CPU,U4,HPU3501,HPU3501A,HPU3501A,{'datasheet candidate': 49},49,64,"[6, 6, 0.85]","X5 EVB circuit, candidate body and exposed pad. U15 reference only.",,False
+CPU,Y4,XTAL,32K,32K,{'reconstruction': 4},4,4,"[2.52, 2.0, 0.77]",model only,,False
+CPU,Y5,XTAL,40M,40M,{'reconstruction': 4},4,4,"[2.52, 2.0, 0.77]",model only,,False
+CPU,Y1,XTAL,24M,24M,{'reconstruction': 4},4,4,"[2.52, 2.0, 0.77]",model only,,False
+ISP,U1,A350,A350,ImVision A350,{'boundary only': 138},138,0,"[9, 10, 1.14]","Height, perimeter finish, thermal cap. Ball map unknown.",,False
+ISP,U2,LP5,LPDDR5,Micron LPDDR5 x32,{'datasheet candidate': 315},315,315,"[12.4, 15.0, 1.29]","315 ball, two channels DS. Supplier and density open.",,False
+ISP,U3,W25N,25N02,Winbond W25N02KVZE,{'datasheet candidate': 9},9,20,"[8.0, 6.0, 0.75]",2 Gbit 3.3 V option. Pinout of the ZE package. Capacity and manufacturer uncertain.,,False
+ISP,U4,ACT88760,ACT88760,Qorvo ACT88760,{'datasheet candidate': 81},81,81,"[3.85, 3.85, 0.62]",Height and solder standoff provisional. OTP variant and A350 rail voltages unavailable.,,False
+ISP,Y1,XTAL,24M,24M,{'reconstruction': 4},4,4,"[2.52, 2.0, 0.77]",model only,,False
+Sensor,U1,OV50H,OV50H,OmniVision OV50H,{'boundary only': 27},27,0,"[10.94, 8.48, 0.15]","Wafer-thinned option. Scribe streets, passivation, PCB placement and interconnect envelope estimated. Actual die pads not public.",,False

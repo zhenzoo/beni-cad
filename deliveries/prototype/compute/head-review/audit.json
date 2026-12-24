@@ -1,0 +1,647 @@
+{
+  "scope": "CAD reconstruction. Incomplete U1 interfaces. No production, power-on or fitted-part approval.",
+  "release": false,
+  "hardware_measured": false,
+  "kicad": "10.0.9",
+  "cards": {
+    "CPU": {
+      "name": "CPU",
+      "centroid_mm": [
+        -8.0,
+        0.0,
+        81.0
+      ],
+      "normal_axis": "Z",
+      "width_mm": 67.0,
+      "height_mm": 55.0,
+      "thickness_mm": 1.1,
+      "layers": 12,
+      "holes": 4,
+      "parts": 438,
+      "body": {
+        "min_mm": 0.208,
+        "pair": [
+          "C259",
+          "C280"
+        ],
+        "comparisons": 51463
+      },
+      "fronts": 158,
+      "backs": 280,
+      "parts_by_side": {
+        "F.Cu": {
+          "other": 28,
+          "L": 9,
+          "C": 64,
+          "FB": 2,
+          "R": 55
+        },
+        "B.Cu": {
+          "C": 254,
+          "other": 23,
+          "R": 3
+        }
+      },
+      "logical_u1": 186,
+      "single_net": 168,
+      "segments": 3478,
+      "vias": 1423,
+      "shared": [
+        "D4_CA0_A",
+        "D4_CA0_B",
+        "D4_CA1_A",
+        "D4_CA1_B",
+        "D4_CA2_A",
+        "D4_CA2_B",
+        "D4_CA3_A",
+        "D4_CA3_B",
+        "D4_CA4_A",
+        "D4_CA4_B",
+        "D4_CA5_A",
+        "D4_CA5_B",
+        "D4_CKE0_A",
+        "D4_CKE0_B",
+        "D4_CK_c_A",
+        "D4_CK_c_B",
+        "D4_CK_t_A",
+        "D4_CK_t_B",
+        "D4_CS0_A",
+        "D4_CS0_B",
+        "D4_DMI0_A",
+        "D4_DMI0_B",
+        "D4_DMI1_A",
+        "D4_DMI1_B",
+        "D4_DQ0_A",
+        "D4_DQ0_B",
+        "D4_DQ1_A",
+        "D4_DQ1_B",
+        "D4_DQ2_A",
+        "D4_DQ2_B",
+        "D4_DQ3_A",
+        "D4_DQ3_B",
+        "D4_DQ4_A",
+        "D4_DQ4_B",
+        "D4_DQ5_A",
+        "D4_DQ5_B",
+        "D4_DQ6_A",
+        "D4_DQ6_B",
+        "D4_DQ7_A",
+        "D4_DQ7_B",
+        "D4_DQ8_A",
+        "D4_DQ8_B",
+        "D4_DQ9_A",
+        "D4_DQ9_B",
+        "D4_DQ10_A",
+        "D4_DQ10_B",
+        "D4_DQ11_A",
+        "D4_DQ11_B",
+        "D4_DQ12_A",
+        "D4_DQ12_B",
+        "D4_DQ13_A",
+        "D4_DQ13_B",
+        "D4_DQ14_A",
+        "D4_DQ14_B",
+        "D4_DQ15_A",
+        "D4_DQ15_B",
+        "D4_DQS0_c_A",
+        "D4_DQS0_c_B",
+        "D4_DQS0_t_A",
+        "D4_DQS0_t_B",
+        "D4_DQS1_c_A",
+        "D4_DQS1_c_B",
+        "D4_DQS1_t_A",
+        "D4_DQS1_t_B",
+        "D4_ODT_CA_A",
+        "D4_ODT_CA_B",
+        "D4_RESET_n"
+      ],
+      "named": 411,
+      "physical_pairs": 118,
+      "logic_only": 0,
+      "terminals": 1708,
+      "pads": 1522,
+      "ipc_max_axis_delta_mm": 0.00127,
+      "issues": {
+        "erc": {
+          "warning.isolated_pin_label": 168
+        },
+        "drc": {
+          "warning.track_dangling": 40,
+          "warning.via_dangling": 125
+        },
+        "unconnected": 0,
+        "parity": {}
+      },
+      "boundary_warnings": 165,
+      "source": "380875a0aa649b0e2ff9a936f861020d9756763d29b7216ac265949969ef45b4",
+      "negative": [
+        {
+          "fault": "drift",
+          "reason": "track geometry or net"
+        },
+        {
+          "fault": "lost via",
+          "reason": "via geometry or net"
+        },
+        {
+          "fault": "fictional ball",
+          "reason": "invented U1 pads"
+        },
+        {
+          "fault": "edge drift",
+          "reason": "edge contour"
+        },
+        {
+          "fault": "lost copper plane",
+          "reason": "missing plane fill"
+        },
+        {
+          "fault": "wrong connector face",
+          "reason": "test-point side ('JI1', '1')"
+        },
+        {
+          "fault": "connector moved by 0.1016 mm",
+          "reason": "test-point position ('JI1', '1')"
+        }
+      ]
+    },
+    "ISP": {
+      "name": "ISP",
+      "centroid_mm": [
+        -11.8,
+        0.0,
+        65.45
+      ],
+      "normal_axis": "Z",
+      "width_mm": 67.0,
+      "height_mm": 60.6,
+      "thickness_mm": 1.0,
+      "layers": 12,
+      "holes": 4,
+      "parts": 300,
+      "body": {
+        "min_mm": 0.305,
+        "pair": [
+          "C291",
+          "C292"
+        ],
+        "comparisons": 23950
+      },
+      "fronts": 110,
+      "backs": 190,
+      "parts_by_side": {
+        "F.Cu": {
+          "other": 9,
+          "L": 7,
+          "C": 75,
+          "R": 19
+        },
+        "B.Cu": {
+          "C": 174,
+          "other": 16
+        }
+      },
+      "logical_u1": 138,
+      "single_net": 30,
+      "segments": 2593,
+      "vias": 1010,
+      "shared": [
+        "D5_CA0_A",
+        "D5_CA0_B",
+        "D5_CA1_A",
+        "D5_CA1_B",
+        "D5_CA2_A",
+        "D5_CA2_B",
+        "D5_CA3_A",
+        "D5_CA3_B",
+        "D5_CA4_A",
+        "D5_CA4_B",
+        "D5_CA5_A",
+        "D5_CA5_B",
+        "D5_CA6_A",
+        "D5_CA6_B",
+        "D5_CK_c_A",
+        "D5_CK_c_B",
+        "D5_CK_t_A",
+        "D5_CK_t_B",
+        "D5_CS0_A",
+        "D5_CS0_B",
+        "D5_CS1_A",
+        "D5_CS1_B",
+        "D5_DMI0_A",
+        "D5_DMI0_B",
+        "D5_DMI1_A",
+        "D5_DMI1_B",
+        "D5_DQ0_A",
+        "D5_DQ0_B",
+        "D5_DQ1_A",
+        "D5_DQ1_B",
+        "D5_DQ2_A",
+        "D5_DQ2_B",
+        "D5_DQ3_A",
+        "D5_DQ3_B",
+        "D5_DQ4_A",
+        "D5_DQ4_B",
+        "D5_DQ5_A",
+        "D5_DQ5_B",
+        "D5_DQ6_A",
+        "D5_DQ6_B",
+        "D5_DQ7_A",
+        "D5_DQ7_B",
+        "D5_DQ8_A",
+        "D5_DQ8_B",
+        "D5_DQ9_A",
+        "D5_DQ9_B",
+        "D5_DQ10_A",
+        "D5_DQ10_B",
+        "D5_DQ11_A",
+        "D5_DQ11_B",
+        "D5_DQ12_A",
+        "D5_DQ12_B",
+        "D5_DQ13_A",
+        "D5_DQ13_B",
+        "D5_DQ14_A",
+        "D5_DQ14_B",
+        "D5_DQ15_A",
+        "D5_DQ15_B",
+        "D5_RDQS0_c_A",
+        "D5_RDQS0_c_B",
+        "D5_RDQS0_t_A",
+        "D5_RDQS0_t_B",
+        "D5_RDQS1_c_A",
+        "D5_RDQS1_c_B",
+        "D5_RDQS1_t_A",
+        "D5_RDQS1_t_B",
+        "D5_RESET_N",
+        "D5_WCK0_c_A",
+        "D5_WCK0_c_B",
+        "D5_WCK0_t_A",
+        "D5_WCK0_t_B",
+        "D5_WCK1_c_A",
+        "D5_WCK1_c_B",
+        "D5_WCK1_t_A",
+        "D5_WCK1_t_B"
+      ],
+      "named": 183,
+      "physical_pairs": 54,
+      "logic_only": 0,
+      "terminals": 1199,
+      "pads": 1061,
+      "ipc_max_axis_delta_mm": 0.00126,
+      "issues": {
+        "erc": {
+          "warning.isolated_pin_label": 30
+        },
+        "drc": {
+          "warning.track_dangling": 44,
+          "warning.via_dangling": 72
+        },
+        "unconnected": 0,
+        "parity": {}
+      },
+      "boundary_warnings": 116,
+      "source": "3796fba6c3507688fa966626bdeb9761331785e8063fe326854322092e2f659c",
+      "negative": [
+        {
+          "fault": "drift",
+          "reason": "track geometry or net"
+        },
+        {
+          "fault": "lost via",
+          "reason": "via geometry or net"
+        },
+        {
+          "fault": "fictional ball",
+          "reason": "invented U1 pads"
+        },
+        {
+          "fault": "edge drift",
+          "reason": "edge contour"
+        },
+        {
+          "fault": "lost copper plane",
+          "reason": "missing plane fill"
+        },
+        {
+          "fault": "wrong connector face",
+          "reason": "test-point side ('JX1', '1')"
+        },
+        {
+          "fault": "connector moved by 0.1016 mm",
+          "reason": "test-point position ('JX1', '1')"
+        }
+      ]
+    },
+    "Sensor": {
+      "name": "Sensor",
+      "centroid_mm": [
+        39.88,
+        0.0,
+        68.75
+      ],
+      "normal_axis": "X",
+      "width_mm": 22.8,
+      "height_mm": 22.6,
+      "thickness_mm": 0.78,
+      "layers": 8,
+      "holes": 4,
+      "parts": 77,
+      "body": {
+        "min_mm": 0.5,
+        "pair": [
+          "C143",
+          "C144"
+        ],
+        "comparisons": 1716
+      },
+      "fronts": 22,
+      "backs": 55,
+      "parts_by_side": {
+        "F.Cu": {
+          "other": 1,
+          "C": 21
+        },
+        "B.Cu": {
+          "other": 10,
+          "C": 45
+        }
+      },
+      "logical_u1": 27,
+      "single_net": 0,
+      "segments": 285,
+      "vias": 180,
+      "shared": [
+        "AV_2V8",
+        "CAM_1V8",
+        "CAM_SCL",
+        "CAM_SDA",
+        "CLK+",
+        "CLK-",
+        "D0+",
+        "D0-",
+        "D1+",
+        "D1-",
+        "D2+",
+        "D2-",
+        "D3+",
+        "D3-",
+        "DV_1V2",
+        "MCLK",
+        "RST_N",
+        "STROBE"
+      ],
+      "named": 19,
+      "physical_pairs": 9,
+      "logic_only": 0,
+      "terminals": 197,
+      "pads": 170,
+      "ipc_max_axis_delta_mm": 0.00126,
+      "issues": {
+        "erc": {},
+        "drc": {
+          "warning.track_dangling": 15,
+          "warning.via_dangling": 9
+        },
+        "unconnected": 0,
+        "parity": {}
+      },
+      "boundary_warnings": 24,
+      "source": "24a380c55a66919575d8abe9bd4298cd1242387a63ed9ac5a8ab2e440c0c1c85",
+      "negative": [
+        {
+          "fault": "drift",
+          "reason": "track geometry or net"
+        },
+        {
+          "fault": "lost via",
+          "reason": "via geometry or net"
+        },
+        {
+          "fault": "fictional ball",
+          "reason": "invented U1 pads"
+        },
+        {
+          "fault": "edge drift",
+          "reason": "edge contour"
+        },
+        {
+          "fault": "lost copper plane",
+          "reason": "missing plane fill"
+        },
+        {
+          "fault": "wrong connector face",
+          "reason": "test-point side ('JF1', '1')"
+        },
+        {
+          "fault": "connector moved by 0.1016 mm",
+          "reason": "test-point position ('JF1', '1')"
+        }
+      ]
+    }
+  },
+  "spacing": {
+    "baseline": {
+      "dv_each_mm": 0,
+      "pair_gap_mm": 0.1826,
+      "body": {
+        "min_mm": 0.1826,
+        "pair": [
+          "C362",
+          "C363"
+        ],
+        "comparisons": 51463
+      },
+      "ground_annulus_inside_pad_mm": [
+        0.04989,
+        0.04989
+      ]
+    },
+    "overshoot": {
+      "dv_each_mm": 0.25,
+      "pair_gap_mm": 0.6826,
+      "body": {
+        "min_mm": 0.115815,
+        "pair": [
+          "C259",
+          "C363"
+        ],
+        "comparisons": 51463
+      },
+      "ground_annulus_inside_pad_mm": [
+        -0.18249,
+        -0.17111
+      ]
+    },
+    "selected": {
+      "dv_each_mm": 0.0127,
+      "pair_gap_mm": 0.208,
+      "body": {
+        "min_mm": 0.208,
+        "pair": [
+          "C259",
+          "C280"
+        ],
+        "comparisons": 51463
+      },
+      "ground_annulus_inside_pad_mm": [
+        0.04989,
+        0.04989
+      ]
+    },
+    "next_pair": [
+      "C259",
+      "C280"
+    ]
+  },
+  "trials": {
+    "omitted_return": {
+      "breaks": [
+        [
+          "Blind via [/GND] on F.Cu - In1.Cu",
+          "Pad 2 [/GND] of ANTB1 on F.Cu"
+        ]
+      ],
+      "warnings": {
+        "warning.track_dangling": 40,
+        "warning.via_dangling": 126
+      },
+      "body": {
+        "min_mm": 0.1826,
+        "pair": [
+          "C362",
+          "C363"
+        ],
+        "comparisons": 51463
+      }
+    },
+    "baseline": {
+      "breaks": [],
+      "warnings": {
+        "warning.track_dangling": 40,
+        "warning.via_dangling": 125
+      },
+      "body": {
+        "min_mm": 0.1826,
+        "pair": [
+          "C362",
+          "C363"
+        ],
+        "comparisons": 51463
+      }
+    },
+    "overshoot": {
+      "breaks": [
+        [
+          "Blind via [/GND] on In10.Cu - B.Cu",
+          "Pad 2 [/GND] of C362 on B.Cu"
+        ],
+        [
+          "Blind via [/GND] on In10.Cu - B.Cu",
+          "Pad 2 [/GND] of C363 on B.Cu"
+        ],
+        [
+          "Pad 1 [/CORE_0V8] of C362 on B.Cu",
+          "Track [/CORE_0V8] on B.Cu, length 0.5000 mm"
+        ]
+      ],
+      "warnings": {
+        "warning.track_dangling": 41,
+        "warning.via_dangling": 127
+      },
+      "body": {
+        "min_mm": 0.115815,
+        "pair": [
+          "C259",
+          "C363"
+        ],
+        "comparisons": 51463
+      }
+    }
+  },
+  "restarts": [],
+  "files": {
+    "CPU/BeniPrototype.kicad_sym": "cd12e293ae833909989ec30ecc04b10831a0db9cf2c7f97d4f5ce126d8922ad4",
+    "CPU/BeniPrototype.pretty/0201_309b5dfa7b.kicad_mod": "41a47dbea8d33351def2437e10475c89f962c96f31a0857048c3f4650801de41",
+    "CPU/BeniPrototype.pretty/0201_7419ab42c6.kicad_mod": "0c2106db6a1636edb70501840158303a6305b69ac2fa8a366be89f5d3a836f99",
+    "CPU/BeniPrototype.pretty/0201_e416acc056.kicad_mod": "5d52f1252ec8e2a3ebb46c7e510a13de72334a43c791c539ed06a7bb1327cebe",
+    "CPU/BeniPrototype.pretty/0402_21c28138af.kicad_mod": "35feb473d9e275a9e1406d0f227c364ce3ee2fe19d5c41179d59eb7804a918f8",
+    "CPU/BeniPrototype.pretty/0402_4cde6dd711.kicad_mod": "6e7701d83d8a6b6e245791ace3131622f88825953030b72fda4f4717676a1ab4",
+    "CPU/BeniPrototype.pretty/0402_9120766c30.kicad_mod": "618516f4cfd7172b6cfb935532a6520c2b6a28881a93937f87586ef830141236",
+    "CPU/BeniPrototype.pretty/0402_9234469966.kicad_mod": "c83e9f1cccb3102d1d64208616ae56cfdbbcfa8d36ae7ef8f185c94400e4ba22",
+    "CPU/BeniPrototype.pretty/0603_9133f5b3db.kicad_mod": "8bcd255b42792c2bb6b0a48d0c309bfd5abd9202cb0402af1abedd1c836b65ab",
+    "CPU/BeniPrototype.pretty/0603_dd7ad58b0d.kicad_mod": "744da3c07e67835fd02627263172bd4c304c8e484c211cd38d950733366c08ae",
+    "CPU/BeniPrototype.pretty/0805_31d2aad33e.kicad_mod": "6a41ffb7b423723970e165f8c8f657fdfc29ba206523148a11c579d3b9e00074",
+    "CPU/BeniPrototype.pretty/0805_6d75814bd4.kicad_mod": "384e3744de509c9883901983fd8903b09eb4ef34728c53a7538855911b3d7d51",
+    "CPU/BeniPrototype.pretty/0805_79fb0388b0.kicad_mod": "79c000a3f2010baa00ae225693267e2846984671d57e3a2c9dd1bd367dc4f295",
+    "CPU/BeniPrototype.pretty/0805_b85b08259d.kicad_mod": "4c383e40bd130dbb78c0ac782e403c187eccb51000b141bf1ea196407ff40277",
+    "CPU/BeniPrototype.pretty/AIC_e81997007f.kicad_mod": "63076f73ab84db3917985cae10fa782f6b3e9f7c288932c2401ec1beb4443161",
+    "CPU/BeniPrototype.pretty/AW88166_3c7407a28c.kicad_mod": "d7c11a2042d05bba853ce3492666de3817ad5e0b2606cc5674b41155fca7d5fc",
+    "CPU/BeniPrototype.pretty/DBV_3d321eff69.kicad_mod": "7f1ffafe959cbca736d1e898b6419fc517812041b781253323f265ec482dff8f",
+    "CPU/BeniPrototype.pretty/DIPLEX_b2e09e4416.kicad_mod": "53aed1d1307935f45cc6f7f58e99eb89a5a91adb29d85b9d30f4aea8eb60230f",
+    "CPU/BeniPrototype.pretty/EMMC_435e0b3201.kicad_mod": "a3d804f824350509d5296a69cb677466ed6178fac827c10253833e43621c826b",
+    "CPU/BeniPrototype.pretty/HPU3501_cb6d8472fc.kicad_mod": "c75d09f7da4f32ca623398f23b9a20194916ba4873dbbc8198609f6cb9f01f37",
+    "CPU/BeniPrototype.pretty/IFA_d41e5965bb.kicad_mod": "833b389d357a154ef594ff7c745d013eaaaae17b47bd5249920e8df7d1cbad7a",
+    "CPU/BeniPrototype.pretty/IPEX_3fd682921f.kicad_mod": "a24c43515ad639b2c62cf017c1c87d6a0a19f66d08c2ae283799fb4546a25bc2",
+    "CPU/BeniPrototype.pretty/L2518_07028b1691.kicad_mod": "9383933cef47cf8f642ce1ee5071a45fb1cd1fbc60a2e57f74b5efd3e9f7a413",
+    "CPU/BeniPrototype.pretty/L3225_68d3d9cfc5.kicad_mod": "7fc64a938057b50baa9a2423eab32db3c2ee091ab93015fd44df27c924103447",
+    "CPU/BeniPrototype.pretty/L3225_71f9a03fb6.kicad_mod": "e0a962ea104e6360504cb3734bf5e9fc1d475230400f87855020a2be1720adf7",
+    "CPU/BeniPrototype.pretty/LP4_2cdb2844ed.kicad_mod": "76951819812c354257a7dc8ed1d618f4f65d062b601a8dc58e314a3f067bb02f",
+    "CPU/BeniPrototype.pretty/OUTLINE_X5_6fa593f4df.kicad_mod": "b4a471b119e5cb9f56ace9364b5e6d15a2d78f791013baf7e0e3f586c80407d7",
+    "CPU/BeniPrototype.pretty/TAIL_ee57756834.kicad_mod": "2d791c1e0ccc702f1169dcd89f49db1cd78c3cd0fc60249870076c1261b4eddf",
+    "CPU/BeniPrototype.pretty/TP_af62a23601.kicad_mod": "dd1b6717de0d25418cc8c2eee41f0af20fbe2abbeec2d3e435e922425b2b29e4",
+    "CPU/BeniPrototype.pretty/TP_ce637cd6da.kicad_mod": "41af012472ea8f2d9f99cad6206b740b0760daae3975a05fc87afc2f202b50b7",
+    "CPU/BeniPrototype.pretty/TPSM_7382fe84b4.kicad_mod": "9ad416dea1b68c0c35a8d738a32ecd5a9b3f91144fbce0b8af0bbd3e90ce205d",
+    "CPU/BeniPrototype.pretty/TPSM_d7216f1cc6.kicad_mod": "a54a10a199accdb27287a34cc44301faf251def275adcca381c450c38071271c",
+    "CPU/BeniPrototype.pretty/VSON_06458d5d5b.kicad_mod": "e22cd8f4479a392b67d2a4fbbc145c3d9327243c10cb05232738cc11706ecf8d",
+    "CPU/BeniPrototype.pretty/WIRE_3e9de9fcfc.kicad_mod": "cc59a4fb5353a5b4ae20dbced7708af9ae8854f858ab8804a0a6a656738d1a56",
+    "CPU/BeniPrototype.pretty/WIRE_885ee9466c.kicad_mod": "3efe43143e08135dc844ce78da895f43b37972b3086b55638db09e7adf3c4746",
+    "CPU/BeniPrototype.pretty/WIRE_f3d0bc461e.kicad_mod": "147b479fcaeef2c3d71b2d7c4e664ee3deb956d33241c411c54433d6b48fa4fe",
+    "CPU/BeniPrototype.pretty/XTAL_9328a6d53e.kicad_mod": "e8d69c256f742783a87d7faea338f20381108b5b92935aa67d5a40c1211754e6",
+    "CPU/BeniPrototype.pretty/ZIF_17e89839c7.kicad_mod": "d83c8f6dd68b80b9db4b86171cacf9dfb9fee42a0091bb40f35235537b73cf63",
+    "CPU/BeniPrototype.pretty/ZIF_42d6190342.kicad_mod": "a9d62e3ec061cc18b62a7a325ff95711f35017d531a7a15061a57aee2ebed96a",
+    "CPU/BeniPrototype.pretty/ZIF_59d64f42cd.kicad_mod": "1367fbcf9372012971b72cff93a3c8ddee35667dd8ed2ee9f0abb6170f1e2a38",
+    "CPU/BeniPrototype.pretty/ZIF_668dbf7d8e.kicad_mod": "fd241de70766939e68df8904416f7be6d658f463f770999f9a40c7832dd38685",
+    "CPU/BeniPrototype.pretty/ZIF_6c9f368eab.kicad_mod": "6c1cecbfa9bcf7bd2339e14988b5e1c33948f6cf4f5ba186389887e43b3b55be",
+    "CPU/BeniPrototype.pretty/ZIF_f5010a520a.kicad_mod": "2ead5096f6b65989f2a324a4196832bb04a995ff31214c6132affe1856a00d97",
+    "CPU/CPU.kicad_pcb": "d22cda2c8e410138748d56eb4dddeea9eaff00372aef80c6493ba8717387060b",
+    "CPU/CPU.kicad_pro": "872b1c4c6df7d4caf5a76b5f6595d4bfc4d2612bf4a1cb010cc4c5e014af7f1c",
+    "CPU/CPU.kicad_sch": "b3fa515a55abc9548ee1a89ccab20aeb6bfb4041b66b29b09e3367ae6fd0feba",
+    "CPU/fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+    "CPU/sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+    "ISP/BeniPrototype.kicad_sym": "6df5743341b21518a4ae6616137e01c67e67a9427d1a75db05ea018a0ae0913b",
+    "ISP/BeniPrototype.pretty/0201_7419ab42c6.kicad_mod": "0c2106db6a1636edb70501840158303a6305b69ac2fa8a366be89f5d3a836f99",
+    "ISP/BeniPrototype.pretty/0201_e416acc056.kicad_mod": "5d52f1252ec8e2a3ebb46c7e510a13de72334a43c791c539ed06a7bb1327cebe",
+    "ISP/BeniPrototype.pretty/0402_21c28138af.kicad_mod": "35feb473d9e275a9e1406d0f227c364ce3ee2fe19d5c41179d59eb7804a918f8",
+    "ISP/BeniPrototype.pretty/0402_9120766c30.kicad_mod": "618516f4cfd7172b6cfb935532a6520c2b6a28881a93937f87586ef830141236",
+    "ISP/BeniPrototype.pretty/0603_dd7ad58b0d.kicad_mod": "744da3c07e67835fd02627263172bd4c304c8e484c211cd38d950733366c08ae",
+    "ISP/BeniPrototype.pretty/0805_b85b08259d.kicad_mod": "4c383e40bd130dbb78c0ac782e403c187eccb51000b141bf1ea196407ff40277",
+    "ISP/BeniPrototype.pretty/ACT88760_ec384bd2e7.kicad_mod": "81e6b04ff5b50e83b2052b8bd5ff1cdaea2f273f79336e11c624716c5f8500a8",
+    "ISP/BeniPrototype.pretty/ICM42670_7086a1b7c4.kicad_mod": "6287535042b0d5aca74aed30add6d1043029a85d1f8a37e88cb8ad283684c153",
+    "ISP/BeniPrototype.pretty/L2518_07028b1691.kicad_mod": "9383933cef47cf8f642ce1ee5071a45fb1cd1fbc60a2e57f74b5efd3e9f7a413",
+    "ISP/BeniPrototype.pretty/L2518_cb60b4b09f.kicad_mod": "338f3ef21857ba903a723f7a79e6bfc603d55bf4ad6007e8d439383175e156a3",
+    "ISP/BeniPrototype.pretty/LP5_b906944caa.kicad_mod": "085db95219f0f88fc180e4d5b175cca23384173087a7230309bdb6fe76061c8b",
+    "ISP/BeniPrototype.pretty/OUTLINE_A350_53746358ca.kicad_mod": "8d8018994d45a72ccfc6476c678ffe8ab6375bc272b389fd2da62010138d14cf",
+    "ISP/BeniPrototype.pretty/SD_bdf0f9885c.kicad_mod": "cf8ae42e55185fe1d21489dce9b63ba9bbca6bef406d97409e6a714a4901dca6",
+    "ISP/BeniPrototype.pretty/TP_af62a23601.kicad_mod": "dd1b6717de0d25418cc8c2eee41f0af20fbe2abbeec2d3e435e922425b2b29e4",
+    "ISP/BeniPrototype.pretty/W25N_6b0139b4d3.kicad_mod": "774941382e07fd03a36120f44ff298d61e4939edb744b756256add2ea3eb29ef",
+    "ISP/BeniPrototype.pretty/XTAL_9328a6d53e.kicad_mod": "e8d69c256f742783a87d7faea338f20381108b5b92935aa67d5a40c1211754e6",
+    "ISP/BeniPrototype.pretty/ZIF_625c01667b.kicad_mod": "5779e2b4f999055306526a65973d74d56cceb6647cf9cd8293cfebf1bdcb50e7",
+    "ISP/BeniPrototype.pretty/ZIF_c4fc6c6155.kicad_mod": "450dae5ca54c837b3dc3443c8fc95d9e2cc3b86ee3566607bd0275a95fcea72a",
+    "ISP/fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+    "ISP/ISP.kicad_pcb": "c40536832e648b2ab6d1b22424eaec5ed59d3c312efba591489746eec48d182e",
+    "ISP/ISP.kicad_pro": "9571abbd5fb7af44964831afecf4984f8c95ea3f7e0efce6b2df22e8043a4355",
+    "ISP/ISP.kicad_sch": "c8ecfb10a640656e8832a85ebde74e44179ef1746d4cf30929d2c51fa95d27b6",
+    "ISP/sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c",
+    "Sensor/BeniPrototype.kicad_sym": "7051f29ce1b77ca1601c0e48f20d8812abd5131ae9d9f114e16ae90e4dcd9807",
+    "Sensor/BeniPrototype.pretty/0402_21c28138af.kicad_mod": "35feb473d9e275a9e1406d0f227c364ce3ee2fe19d5c41179d59eb7804a918f8",
+    "Sensor/BeniPrototype.pretty/0402_9120766c30.kicad_mod": "618516f4cfd7172b6cfb935532a6520c2b6a28881a93937f87586ef830141236",
+    "Sensor/BeniPrototype.pretty/OUTLINE_OV50H_1493314c7c.kicad_mod": "faacfdbb36111c42687d7137d05cca002c93b3704faefb1a09c2f873848047f5",
+    "Sensor/BeniPrototype.pretty/TP_af62a23601.kicad_mod": "dd1b6717de0d25418cc8c2eee41f0af20fbe2abbeec2d3e435e922425b2b29e4",
+    "Sensor/BeniPrototype.pretty/ZIF_f8d469e01e.kicad_mod": "952721b56220ae7ee3dcfd78a216fea685606a0a89a79c3c02e42a0381d0f6c2",
+    "Sensor/fp-lib-table": "653ca927c77555bf539ef0cbad5d19c094feb9bb33eef5866918dce9dea6917f",
+    "Sensor/Sensor.kicad_pcb": "0ab83ed370b9c8e6df11548232f658a0e20081444e9cdafc2abc8aab95c35bef",
+    "Sensor/Sensor.kicad_pro": "a73e51b2b6148c31453a2941f651c111c4e9b752258cdc12a2a7ec46f12ae2c5",
+    "Sensor/Sensor.kicad_sch": "9b0b6382919a67c3652bd894f19492b7ba7f94407daf44ffa8701dc82b1bd6f3",
+    "Sensor/sym-lib-table": "e777dcfb5f1030e8809b22ae0efd3c503de406754e7c9003403741c03075566c"
+  }
+}

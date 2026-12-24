@@ -1,0 +1,221 @@
+{
+ "tails": [
+  {
+   "capsule": "Mic1",
+   "lane": 0,
+   "edge": 0,
+   "field": 0,
+   "select": "GND",
+   "tail_mm": 37.1032,
+   "pins": [
+    [
+     "CPU.JM1.1",
+     "Mic1.JP.1",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JM1.2",
+     "Mic1.JP.2",
+     "IO_1V8",
+     "IO_1V8"
+    ],
+    [
+     "CPU.JM1.3",
+     "Mic1.JP.3",
+     "PDM_CLK",
+     "PDM_CLK"
+    ],
+    [
+     "CPU.JM1.4",
+     "Mic1.JP.4",
+     "PDM0",
+     "PDM0"
+    ],
+    [
+     "CPU.JM1.5",
+     "Mic1.JP.5",
+     "GND",
+     "GND"
+    ]
+   ],
+   "host": "CPU.JM1.3",
+   "receiver": "CPU.JM1.4"
+  },
+  {
+   "capsule": "Mic2",
+   "lane": 0,
+   "edge": 1,
+   "field": 1,
+   "select": "IO_1V8",
+   "tail_mm": 37.1032,
+   "pins": [
+    [
+     "CPU.JM0.1",
+     "Mic2.JP.1",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JM0.2",
+     "Mic2.JP.2",
+     "IO_1V8",
+     "IO_1V8"
+    ],
+    [
+     "CPU.JM0.3",
+     "Mic2.JP.3",
+     "PDM_CLK",
+     "PDM_CLK"
+    ],
+    [
+     "CPU.JM0.4",
+     "Mic2.JP.4",
+     "PDM0",
+     "PDM0"
+    ],
+    [
+     "CPU.JM0.5",
+     "Mic2.JP.5",
+     "GND",
+     "GND"
+    ]
+   ],
+   "host": "CPU.JM0.3",
+   "receiver": "CPU.JM0.4"
+  },
+  {
+   "capsule": "Mic3",
+   "lane": 1,
+   "edge": 0,
+   "field": 2,
+   "select": "GND",
+   "tail_mm": 52.0199,
+   "pins": [
+    [
+     "CPU.JM2.1",
+     "Mic3.JP.1",
+     "GND",
+     "GND"
+    ],
+    [
+     "CPU.JM2.2",
+     "Mic3.JP.2",
+     "IO_1V8",
+     "IO_1V8"
+    ],
+    [
+     "CPU.JM2.3",
+     "Mic3.JP.3",
+     "PDM_CLK",
+     "PDM_CLK"
+    ],
+    [
+     "CPU.JM2.4",
+     "Mic3.JP.4",
+     "PDM1",
+     "PDM1"
+    ],
+    [
+     "CPU.JM2.5",
+     "Mic3.JP.5",
+     "GND",
+     "GND"
+    ]
+   ],
+   "host": "CPU.JM2.3",
+   "receiver": "CPU.JM2.4"
+  }
+ ],
+ "verification_hash": "929438ac67702af57d1db3437d36df6fba6b4d29cc70a0631b3ef9cc0a1d1efe",
+ "amp": {
+  "A1": "PA_CLK",
+  "A2": "PA_D",
+  "A3": "BCK",
+  "A4": "WCK",
+  "B5": "PA_DI",
+  "C1": "IO_1V8",
+  "C5": "PA_NRST",
+  "D1": "IO_1V8",
+  "D5": "HEAD_5V",
+  "D3": "GND",
+  "E2": "GND",
+  "E3": "GND",
+  "E4": "GND",
+  "E5": "GND",
+  "F1": "PA_LX",
+  "F2": "PA_B",
+  "F3": "SP_A",
+  "F4": "PA_B",
+  "F5": "SP_B"
+ },
+ "hashes": {
+  "CPU": "380875a0aa649b0e2ff9a936f861020d9756763d29b7216ac265949969ef45b4",
+  "Mic1": "f92fe643b11c9741e4bf09f9b964be1aaef08ad9d2f3fc22b9a1107cfac76ef5",
+  "Mic2": "29f01e3a9c42ea41f2452658992abbe54481d71dc76bf926fe81bb274985872a",
+  "Mic3": "b326c9232eac44f6ae6a8e4bd490af390e4dab1b3af1db5fcd6fda9b7c3bdec6"
+ },
+ "bus_address": "0x35",
+ "scope": "PDM and loudspeaker nets as routed. X5 boundaries logical. No claim on OEM ball functions or speaker polarity.",
+ "proof": {
+  "disabled": {
+   "status": "unsat"
+  },
+  "can_record": {
+   "status": "sat",
+   "example": "[sample_count = 1,\n noise = 0,\n rx = True,\n input = True,\n clock = True,\n enabled = True,\n tx = True,\n pack = True,\n bits = 32,\n frames = 1,\n arm = True,\n bt = False,\n media = True,\n select = False,\n record = True,\n mute = False]"
+  },
+  "no_media": {
+   "status": "unsat"
+  },
+  "muted": {
+   "status": "unsat"
+  },
+  "one_source": {
+   "status": "unsat"
+  },
+  "bluetooth": {
+   "status": "sat",
+   "example": "[sample_count = 1,\n noise = 0,\n rx = False,\n pack = True,\n bits = 32,\n frames = 1,\n arm = True,\n bt = True,\n media = True,\n select = True,\n input = True,\n enabled = True,\n tx = True,\n record = True,\n mute = False]"
+  },
+  "no_clock": {
+   "status": "unsat"
+  },
+  "trim_boundary": {
+   "status": "unsat"
+  },
+  "noise_0": {
+   "status": "sat",
+   "example": "[sample_count = 1,\n rx = True,\n input = True,\n clock = True,\n enabled = True,\n tx = True,\n noise = 0,\n bits = 32,\n pack = True,\n frames = 1,\n arm = True,\n bt = False,\n media = True,\n select = False,\n record = True,\n mute = False]"
+  },
+  "noise_1": {
+   "status": "sat",
+   "example": "[sample_count = 1,\n rx = True,\n input = True,\n clock = True,\n enabled = True,\n tx = True,\n noise = 1,\n bits = 32,\n pack = True,\n frames = 1,\n arm = True,\n bt = False,\n media = True,\n select = False,\n record = True,\n mute = False]"
+  },
+  "noise_2": {
+   "status": "sat",
+   "example": "[sample_count = 1,\n rx = True,\n input = True,\n clock = True,\n enabled = True,\n tx = True,\n noise = 2,\n bits = 32,\n pack = True,\n frames = 1,\n arm = True,\n bt = False,\n media = True,\n select = False,\n record = True,\n mute = False]"
+  },
+  "noise_3": {
+   "status": "sat",
+   "example": "[sample_count = 1,\n rx = True,\n input = True,\n clock = True,\n enabled = True,\n tx = True,\n noise = 3,\n bits = 32,\n pack = True,\n frames = 1,\n arm = True,\n bt = False,\n media = True,\n select = False,\n record = True,\n mute = False]"
+  },
+  "unintended_record": {
+   "status": "sat",
+   "example": "[sample_count = 1,\n noise = 0,\n pack = True,\n media = True,\n record = True,\n rx = False,\n input = False,\n bits = 32,\n frames = 1,\n arm = False,\n select = False,\n enabled = False,\n tx = True]"
+  },
+  "slot": {
+   "status": "unsat"
+  },
+  "missed_clock": {
+   "status": "sat",
+   "example": "[frame = 0, mic = 0, bit = 63]"
+  }
+ },
+ "faults": {
+  "phase": "drive conflict",
+  "cut": "('Mic2', 'JP.4', 'PDM0')",
+  "invert": "('CPU', 'U6.F5', 'SP_B')",
+  "pull": "bypass"
+ }
+}

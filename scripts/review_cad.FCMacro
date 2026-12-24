@@ -1,0 +1,48 @@
+import os
+from pathlib import Path
+import hashlib
+import json
+import FreeCAD as App
+import FreeCADGui as Gui
+
+source=Path(os.environ["BENI_REVIEW_CAD"])
+meta=json.loads(source.with_suffix(".json").read_text(encoding="utf8"))
+if hashlib.sha256(source.read_bytes()).hexdigest()!=meta["sha256"]:
+    raise RuntimeError("Different CAD object")
+matching=[j for j in App.listDocuments().values() if j.FileName and Path(j.FileName).resolve()==source.resolve()]
+doc=matching[0] if matching else App.openDocument(str(source))
+for g in doc.Objects:
+    if g.TypeId in ("App::Part","App::DocumentObjectGroup"):
+        g.Visibility=True
+ok=[]
+shown=[]
+for item in meta["parts"]:
+    o=doc.getObject(item["id"])
+    if o is None:
+        raise ValueError(item["id"])
+    style=o.ViewObject
+    code=item["cmf"]["hex"].strip("#")
+    rgb=tuple(int(code[i:i+2],16)/255. for i in (0,2,4))
+    style.ShapeColor=rgb
+    style.LineColor=(.13,.15,.17)
+    style.LineWidth=1.
+    style.DisplayMode="Shaded" if item["material_key"] not in ("PC_ABS_WHITE","PA6_NATURAL") else "Flat Lines"
+    style.Deviation=.19
+    style.AngularDeflection=13.5
+    o.Visibility=item.get("subsystem")!="wheel_offroad"
+    ok.append(o.Name)
+    if o.Visibility:
+        shown.append(o.Name)
+if not shown:
+    raise RuntimeError("No geometry in view")
+doc.recompute()
+Gui.updateGui()
+view=Gui.activeDocument().activeView()
+view.setCameraOrientation(App.Rotation(App.Vector(1.,-.42,0.),App.Vector(0,0,1),App.Vector(.42,1.,.38),"ZYX"))
+view.fitAll()
+review=source.with_name("Beni-Leg.FCStd")
+if not review.is_file():
+    doc.saveAs(str(review))
+Gui.updateGui()
+view.saveImage(str(source.with_name("cad_view.png")),1640,1060,"Current")
+source.with_name("cad_view.json").write_text(json.dumps(dict(sha256=meta["sha256"],count=len(ok),shown=shown,orientation=str(view.getCameraOrientation()))),encoding="utf8")

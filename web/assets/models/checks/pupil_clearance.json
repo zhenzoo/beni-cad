@@ -1,0 +1,91 @@
+{
+ "files": [
+  {
+   "job": "cap03",
+   "document": "e5bd36b877411244e98d30e52421a1ab00e0fcd09420826528125a0cb2fc84a0",
+   "volume_mm3": 23056.458638726708,
+   "faces": 183
+  },
+  {
+   "job": "iris01",
+   "document": "e02b2f089e1731971245f509983acc8e01177f0b48a90b4618124d3166a807d4",
+   "volume_mm3": 23015.139931315472,
+   "faces": 187
+  }
+ ],
+ "mass_loss_mm3": 41.318707411235664,
+ "inner_mm": [
+  0.4810159345526616,
+  0.4810159345526608
+ ],
+ "radii": {
+  "56": {
+   "r_max_mm": 8.293321077184904,
+   "radial_mm": 0.16167892281509566,
+   "normal_mm": 0.0348149953167368
+  },
+  "57.520000100000004": {
+   "r_max_mm": 15.149598453821945,
+   "radial_mm": 0.19860199967807546,
+   "normal_mm": 0.04276579512219006
+  }
+ },
+ "axis_sensitivity": [
+  [
+   0.0,
+   0.16167892281509566,
+   0
+  ],
+  [
+   0.015,
+   0.0940182952601667,
+   0
+  ],
+  [
+   0.025,
+   0.04891121022354561,
+   0
+  ],
+  [
+   0.04,
+   -0.018749417331383356,
+   1
+  ],
+  [
+   0.08,
+   -0.1991777574778606,
+   8
+  ],
+  [
+   0.12,
+   -0.3796060976243396,
+   15
+  ]
+ ],
+ "blocked_previous": {
+  "0.0": {},
+  "36.8699": {},
+  "-36.8699": {
+   "Head_Cowl_Dorsal": 106
+  },
+  "143.1301": {},
+  "216.8699": {
+   "Head_Cowl_Dorsal": 106
+  },
+  "90.0": {},
+  "180.0": {},
+  "270.0": {}
+ },
+ "blocked": {
+  "0.0": {},
+  "36.8699": {},
+  "-36.8699": {},
+  "143.1301": {},
+  "216.8699": {},
+  "90.0": {},
+  "180.0": {},
+  "270.0": {}
+ },
+ "rays": "fe051b59f24b92a19f7062c6231843ba6347b4d3f81c2af18f34969a786b9432",
+ "scope": "All azimuth rotations of sampled exit rays over the conical cut. Both ends bound the convex radial norm. Negative values lose this clearance guarantee, not necessarily transmission. Mold wall to inner lamp cavity excludes aperture edges."
+}

@@ -1,0 +1,5613 @@
+{
+  "same_track": {
+    "order": [
+      "Hip",
+      "Knee",
+      "Wheel"
+    ],
+    "source": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+    "hardware": "9a60ae71f60b90f29927ffa83379cde7b9a097899b54ff878b2425cb82cb8b96",
+    "transmission_changes": [
+      {
+        "id": "BayRevision",
+        "solver_id": "BayRevision",
+        "delta_g": -0.14412755738783645
+      },
+      {
+        "id": "BayGuard",
+        "solver_id": "BayGuard",
+        "delta_g": 0.4121900462954584
+      },
+      {
+        "id": "BayScrew1",
+        "solver_id": "BayScrew1",
+        "delta_g": 0.1828261684756578
+      },
+      {
+        "id": "BayScrew2",
+        "solver_id": "BayScrew2",
+        "delta_g": 0.18282616847565775
+      },
+      {
+        "id": "BayScrew3",
+        "solver_id": "BayScrew3",
+        "delta_g": 0.18282616847565775
+      },
+      {
+        "id": "BayScrew4",
+        "solver_id": "BayScrew4",
+        "delta_g": 0.18282616847565777
+      },
+      {
+        "id": "ServiceBoard",
+        "solver_id": "ServiceBoard",
+        "delta_g": 0.3381793813554274
+      },
+      {
+        "id": "ShieldLands",
+        "solver_id": "ShieldLands",
+        "delta_g": 0.0019316331361822483
+      },
+      {
+        "id": "ServiceLiner",
+        "solver_id": "ServiceLiner",
+        "delta_g": 0.02273855156775426
+      },
+      {
+        "id": "ServiceClamp",
+        "solver_id": "ServiceClamp",
+        "delta_g": 1.7861699980076746
+      },
+      {
+        "id": "ServiceShell",
+        "solver_id": "ServiceShell",
+        "delta_g": 0.21854451402864516
+      },
+      {
+        "id": "ServiceBody",
+        "solver_id": "ServiceBody",
+        "delta_g": 0.3691608470661569
+      },
+      {
+        "id": "ServiceAnchors",
+        "solver_id": "ServiceAnchors",
+        "delta_g": 0.004215449999999997
+      },
+      {
+        "id": "ServiceTongue",
+        "solver_id": "ServiceTongue",
+        "delta_g": 0.005539430399999459
+      },
+      {
+        "id": "ServiceFeet",
+        "solver_id": "ServiceFeet",
+        "delta_g": 0.00030105600000015516
+      },
+      {
+        "id": "ServicePads",
+        "solver_id": "ServicePads",
+        "delta_g": 0.002032127999999799
+      },
+      {
+        "id": "UpperTail",
+        "solver_id": "UpperTail",
+        "delta_g": 0.013763903999999931
+      },
+      {
+        "id": "UpperTracks",
+        "solver_id": "UpperTracks",
+        "delta_g": 0.00597445632000017
+      },
+      {
+        "id": "UpperFeet",
+        "solver_id": "UpperFeet",
+        "delta_g": 0.0012227604480000442
+      },
+      {
+        "id": "UpperWets",
+        "solver_id": "UpperWets",
+        "delta_g": 0.0003665586960000156
+      },
+      {
+        "id": "UpperFilm",
+        "solver_id": "UpperFilm",
+        "delta_g": 0.0021472128000000813
+      },
+      {
+        "id": "SeatBond",
+        "solver_id": "SeatBond",
+        "delta_g": 0.0036990293036505426
+      },
+      {
+        "id": "GuardFrame",
+        "solver_id": "GuardFrame",
+        "delta_g": 0.0956334405334001
+      },
+      {
+        "id": "ChangeSeal",
+        "solver_id": "ChangeSeal",
+        "delta_g": 0.004110032559611618
+      },
+      {
+        "id": "ChangeGlass",
+        "solver_id": "ChangeGlass",
+        "delta_g": 0.18382089530600115
+      },
+      {
+        "id": "PrimeTie1",
+        "solver_id": "PrimeTie1",
+        "delta_g": 0.13954175729098173
+      },
+      {
+        "id": "PrimeTie2",
+        "solver_id": "PrimeTie2",
+        "delta_g": 0.13954175729098173
+      },
+      {
+        "id": "CameraSeatFilm",
+        "solver_id": "CameraSeatFilm",
+        "delta_g": 0.002856671072432043
+      },
+      {
+        "id": "CameraLug",
+        "solver_id": "CameraLug",
+        "delta_g": -1.3761769362631386
+      },
+      {
+        "id": "CameraRegister",
+        "solver_id": "CameraRegister",
+        "delta_g": 2.2082361534491763
+      },
+      {
+        "id": "CameraCore",
+        "solver_id": "CameraCore",
+        "delta_g": -0.5630124178252942
+      },
+      {
+        "id": "MinusSeat",
+        "solver_id": "MinusSeat",
+        "delta_g": 0.03706559999999992
+      },
+      {
+        "id": "MinusTape",
+        "solver_id": "MinusTape",
+        "delta_g": 0.0005195519999999888
+      },
+      {
+        "id": "PlusSeat",
+        "solver_id": "PlusSeat",
+        "delta_g": 0.03706559999999992
+      },
+      {
+        "id": "PlusTape",
+        "solver_id": "PlusTape",
+        "delta_g": 0.0005195519999999888
+      },
+      {
+        "id": "CamAttach",
+        "solver_id": "CamAttach",
+        "delta_g": 0.02624877542151285
+      },
+      {
+        "id": "CamDieFoot",
+        "solver_id": "CamDieFoot",
+        "delta_g": 0.028867914545469615
+      },
+      {
+        "id": "CamPackage",
+        "solver_id": "CamPackage",
+        "delta_g": -0.0035586953445651444
+      },
+      {
+        "id": "CamPixel",
+        "solver_id": "CamPixel",
+        "delta_g": -0.0003220022250445384
+      },
+      {
+        "id": "CameraTail",
+        "solver_id": "CameraTail",
+        "delta_g": -0.030116638253407498
+      },
+      {
+        "id": "CameraBond",
+        "solver_id": "CameraBond",
+        "delta_g": 0.0026282025000000397
+      },
+      {
+        "id": "CameraBTB",
+        "solver_id": "CameraBTB",
+        "delta_g": -0.031399898199999984
+      },
+      {
+        "id": "CameraContacts",
+        "solver_id": "CameraContacts",
+        "delta_g": 0.01654284800000002
+      },
+      {
+        "id": "RevSun_Left",
+        "solver_id": "Knee_Sun_Left",
+        "delta_g": 3.656606128998874e-10
+      },
+      {
+        "id": "RevSun_Right",
+        "solver_id": "Knee_Sun_Right",
+        "delta_g": 3.656606128998874e-10
+      },
+      {
+        "id": "RevAnnulus_Left",
+        "solver_id": "Knee_Annulus_Left",
+        "delta_g": 5.436127841116649
+      },
+      {
+        "id": "RevAnnulus_Right",
+        "solver_id": "Knee_Annulus_Right",
+        "delta_g": 5.436127841116649
+      },
+      {
+        "id": "RevPlanet1_Left",
+        "solver_id": "Knee_Planet1_Left",
+        "delta_g": -0.8988601844015638
+      },
+      {
+        "id": "RevPlanet1_Right",
+        "solver_id": "Knee_Planet1_Right",
+        "delta_g": -0.8988601844015651
+      },
+      {
+        "id": "RevPlanet2_Left",
+        "solver_id": "Knee_Planet2_Left",
+        "delta_g": -0.8988601844015642
+      },
+      {
+        "id": "RevPlanet2_Right",
+        "solver_id": "Knee_Planet2_Right",
+        "delta_g": -0.8988601844015642
+      },
+      {
+        "id": "RevPlanet3_Left",
+        "solver_id": "Knee_Planet3_Left",
+        "delta_g": -0.8988601844015638
+      },
+      {
+        "id": "RevPlanet3_Right",
+        "solver_id": "Knee_Planet3_Right",
+        "delta_g": -0.8988601844015638
+      },
+      {
+        "id": "RevPlanet4_Left",
+        "solver_id": "Knee_Planet4_Left",
+        "delta_g": -0.8988601844015625
+      },
+      {
+        "id": "RevPlanet4_Right",
+        "solver_id": "Knee_Planet4_Right",
+        "delta_g": -0.8988601844015625
+      },
+      {
+        "id": "RevCowl_Left",
+        "solver_id": "RevCowl_Left",
+        "delta_g": 0.18493736468887523
+      },
+      {
+        "id": "RevCowl_Right",
+        "solver_id": "RevCowl_Right",
+        "delta_g": 0.18493736468887523
+      },
+      {
+        "id": "RevDriver_Left",
+        "solver_id": "RevDriver_Left",
+        "delta_g": 0.4999501963390536
+      },
+      {
+        "id": "RevDriver_Right",
+        "solver_id": "RevDriver_Right",
+        "delta_g": 0.4999501963390536
+      },
+      {
+        "id": "TravelRing_Left",
+        "solver_id": "TravelRing_Left",
+        "delta_g": 0.38440683222088046
+      },
+      {
+        "id": "TravelRing_Right",
+        "solver_id": "TravelRing_Right",
+        "delta_g": 0.38440683222088046
+      }
+    ],
+    "efficiency_assumed": 0.911,
+    "cases": {
+      "take20_trace": {
+        "tire": "standard",
+        "samples": 2123,
+        "input_sha": "3f06e76b52cd0f7b3be6d2301985248bbd5da19412f634a4871fe53bdaad3078",
+        "assumptions": {
+          "temp": 35.0,
+          "ocv": 16.22,
+          "field": 0.85,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "legacy": {
+          "kg": 1.9063142450400001,
+          "peak_torque_Nm": [
+            0.855167551560471,
+            2.9539120667520464,
+            0.5007469570862095
+          ],
+          "speed_rad_s": [
+            29.513268061907937,
+            56.89684298547754,
+            113.39527770625756
+          ],
+          "knee_motor_peak_rad_s": 284.4842149273877,
+          "peak_kinetic_J": 7.201570005684365,
+          "peak_cg_z_m": 0.31643272118995625,
+          "max_tread_bottom_m": 0.2499997542431848,
+          "residual_pitch_Nm": 0.03635504240552848,
+          "knee_URDF_margin_Nm": 0.6460879332479537,
+          "flexion_deg": [
+            -44.26615958960219,
+            63.94964998265735
+          ],
+          "flight_force_residual_N": 1.6909127720675666e-13,
+          "airtime_s": 0.3911584046294021,
+          "electrical": {
+            "pack_A": 25.77514544701609,
+            "minimum_pack_A": 0.18100216248107176,
+            "pack_peak_s": 0.3117603550295856,
+            "min_bus_V": 13.898900755086215,
+            "peak_phase_A": 18.810780781420842,
+            "phase_reserve_V": 0.5819643254290021,
+            "six_channel_voltage_reserve_V": 0.5819643254290021,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 99.82136327433,
+            "copper_J_per_knee": 10.990732266324478,
+            "issues": {
+              "above_15A_design_envelope": 180
+            },
+            "source_balance_W": 2.19387776212443e-06
+          },
+          "reproduced_error": {
+            "wrench": 0.0,
+            "tau": 0.0,
+            "T": 0.0,
+            "rate": 0.0,
+            "battery": 0.0,
+            "reported_peak": 0.0
+          }
+        },
+        "candidate": {
+          "kg": 1.9168281742720477,
+          "peak_torque_Nm": [
+            0.8584867107792654,
+            3.095945435664541,
+            0.5033548562589518
+          ],
+          "speed_rad_s": [
+            29.513268061907937,
+            56.89684298547754,
+            113.39527770625756
+          ],
+          "knee_motor_peak_rad_s": 341.38105791286523,
+          "peak_kinetic_J": 7.478068471554352,
+          "peak_cg_z_m": 0.3165044174982215,
+          "max_tread_bottom_m": 0.2499997542431848,
+          "residual_pitch_Nm": 0.056742996007790314,
+          "knee_URDF_margin_Nm": 0.5040545643354593,
+          "flexion_deg": [
+            -44.26615958960219,
+            63.94964998265735
+          ],
+          "flight_force_residual_N": 0.5525642997508314,
+          "airtime_s": 0.3911584046294021,
+          "electrical": {
+            "pack_A": 25.09729116230171,
+            "minimum_pack_A": -1.208887471143182,
+            "pack_peak_s": 0.3711168639053252,
+            "min_bus_V": 13.959942779917709,
+            "peak_phase_A": 16.42938516377943,
+            "phase_reserve_V": -0.3651658468703882,
+            "six_channel_voltage_reserve_V": -0.3651658468703882,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 85.96797290170885,
+            "copper_J_per_knee": 8.649732723158845,
+            "issues": {
+              "above_15A_design_envelope": 155,
+              "Left_Knee:modulation": 8,
+              "Right_Knee:modulation": 5,
+              "unverified_regen": 11
+            },
+            "source_balance_W": 1.9947356335592303e-06
+          },
+          "lewis_screen": {
+            "1": {
+              "tangential_N": [
+                161.82873010634788,
+                226.56022214888702
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                626.1277588696565,
+                622.4566687470709
+              ],
+              "peak_MPa": 626.1277588696565
+            },
+            "2": {
+              "tangential_N": [
+                80.91436505317394,
+                113.28011107444351
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                313.06387943482827,
+                311.22833437353546
+              ],
+              "peak_MPa": 313.06387943482827
+            },
+            "4": {
+              "tangential_N": [
+                40.45718252658697,
+                56.640055537221755
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                156.53193971741413,
+                155.61416718676773
+              ],
+              "peak_MPa": 156.53193971741413
+            }
+          }
+        }
+      },
+      "eco05_trace": {
+        "tire": "standard",
+        "samples": 2017,
+        "input_sha": "1cf68e64883f91dc44efd5da24ff5f48685ba12886295ccc542e9be66bebb8d4",
+        "assumptions": {
+          "temp": 45.0,
+          "ocv": 15.95,
+          "field": 0.82,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "legacy": {
+          "kg": 1.9063142450400001,
+          "peak_torque_Nm": [
+            0.7052064286795077,
+            2.355657825790877,
+            0.4810018726048162
+          ],
+          "speed_rad_s": [
+            25.981600612607313,
+            51.81986954868718,
+            115.20007667296025
+          ],
+          "knee_motor_peak_rad_s": 259.0993477434359,
+          "peak_kinetic_J": 5.8476458731453524,
+          "peak_cg_z_m": 0.26661101508560076,
+          "max_tread_bottom_m": 0.1999994831221052,
+          "residual_pitch_Nm": 0.03118153666016807,
+          "knee_URDF_margin_Nm": 1.2443421742091232,
+          "flexion_deg": [
+            -44.29935958415304,
+            63.90906732181241
+          ],
+          "flight_force_residual_N": 1.3181206002313615e-13,
+          "airtime_s": 0.33264727928341,
+          "electrical": {
+            "pack_A": 13.380714731526242,
+            "minimum_pack_A": 0.26201893737083864,
+            "pack_peak_s": 0.29900147928994064,
+            "min_bus_V": 14.745042032891892,
+            "peak_phase_A": 15.549862006182856,
+            "phase_reserve_V": 1.8566695037391492,
+            "six_channel_voltage_reserve_V": 1.8566695037391492,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 8.631551892723586,
+            "issues": {},
+            "source_balance_W": 1.189659021960665e-06
+          },
+          "reproduced_error": {
+            "wrench": 0.0,
+            "tau": 0.0,
+            "T": 0.0,
+            "rate": 0.0,
+            "battery": 0.0,
+            "reported_peak": 0.0
+          }
+        },
+        "candidate": {
+          "kg": 1.9168281742720477,
+          "peak_torque_Nm": [
+            0.6884581024809096,
+            2.462430416638552,
+            0.4827723498811293
+          ],
+          "speed_rad_s": [
+            25.981600612607313,
+            51.81986954868718,
+            115.20007667296025
+          ],
+          "knee_motor_peak_rad_s": 310.9192172921231,
+          "peak_kinetic_J": 6.0606094885418615,
+          "peak_cg_z_m": 0.26668285594187063,
+          "max_tread_bottom_m": 0.1999994831221052,
+          "residual_pitch_Nm": 0.0642096399047351,
+          "knee_URDF_margin_Nm": 1.137569583361448,
+          "flexion_deg": [
+            -44.29935958415304,
+            63.90906732181241
+          ],
+          "flight_force_residual_N": 0.5300544224666086,
+          "airtime_s": 0.33264727928341,
+          "electrical": {
+            "pack_A": 13.964632496398158,
+            "minimum_pack_A": -1.0197420359350944,
+            "pack_peak_s": 0.3722263313609465,
+            "min_bus_V": 14.692459164410238,
+            "peak_phase_A": 13.545562786232686,
+            "phase_reserve_V": 0.9743497758088884,
+            "six_channel_voltage_reserve_V": 0.9743497758088884,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.841601885180134,
+            "issues": {
+              "unverified_regen": 8
+            },
+            "source_balance_W": 1.165600687969004e-06
+          },
+          "lewis_screen": {
+            "1": {
+              "tangential_N": [
+                128.71415067892696,
+                180.19981095049772
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                498.0049132588882,
+                495.08502847153386
+              ],
+              "peak_MPa": 498.0049132588882
+            },
+            "2": {
+              "tangential_N": [
+                64.35707533946348,
+                90.09990547524886
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                249.0024566294441,
+                247.54251423576693
+              ],
+              "peak_MPa": 249.0024566294441
+            },
+            "4": {
+              "tangential_N": [
+                32.17853766973174,
+                45.04995273762443
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                124.50122831472206,
+                123.77125711788347
+              ],
+              "peak_MPa": 124.50122831472206
+            }
+          }
+        }
+      },
+      "sprint02": {
+        "tire": "standard",
+        "samples": 2620,
+        "input_sha": "555ea174dde93ea391a025cdda0d9f05ef57e973376d0e37717bb522e40173be",
+        "assumptions": {
+          "temp": 80.0,
+          "ocv": 15.95,
+          "field": 0.75,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "legacy": {
+          "kg": 1.9063142450400001,
+          "peak_torque_Nm": [
+            0.09141607091948627,
+            0.3648024789345788,
+            0.1756583843581469
+          ],
+          "speed_rad_s": [
+            0.926213174112601,
+            0.797074001496872,
+            201.20968385602242
+          ],
+          "knee_motor_peak_rad_s": 3.9853700074843603,
+          "peak_kinetic_J": 63.68008910910508,
+          "peak_cg_z_m": 0.10131868673562239,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.0027036109378937023,
+          "knee_URDF_margin_Nm": 3.2351975210654214,
+          "flexion_deg": [
+            18.236628706524666,
+            50.95007741423739
+          ],
+          "electrical": {
+            "pack_A": 7.910557944236527,
+            "minimum_pack_A": 0.9435787805200582,
+            "pack_peak_s": 2.1166666666666667,
+            "min_bus_V": 15.111070783443694,
+            "peak_phase_A": 2.6328414247425123,
+            "phase_reserve_V": 7.91396717223131,
+            "six_channel_voltage_reserve_V": 1.3869126145380894,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 2.0787762733102153,
+            "issues": {},
+            "source_balance_W": 7.103968373556313e-07
+          },
+          "reproduced_error": {
+            "wrench": 0.0,
+            "tau": 0.0,
+            "T": 0.0,
+            "rate": 0.0,
+            "battery": 0.0,
+            "reported_peak": 0.0
+          }
+        },
+        "candidate": {
+          "kg": 1.9168281742720477,
+          "peak_torque_Nm": [
+            0.09265589053970706,
+            0.36791991560808013,
+            0.17654210497149733
+          ],
+          "speed_rad_s": [
+            0.926213174112601,
+            0.797074001496872,
+            201.20968385602242
+          ],
+          "knee_motor_peak_rad_s": 4.782444008981232,
+          "peak_kinetic_J": 64.01653484453058,
+          "peak_cg_z_m": 0.10143037415505247,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.003547037107088702,
+          "knee_URDF_margin_Nm": 3.23208008439192,
+          "flexion_deg": [
+            18.236628706524666,
+            50.95007741423739
+          ],
+          "electrical": {
+            "pack_A": 7.938144100513402,
+            "minimum_pack_A": 0.9287578179599418,
+            "pack_peak_s": 2.1166666666666667,
+            "min_bus_V": 15.108145220842887,
+            "peak_phase_A": 2.212783745397826,
+            "phase_reserve_V": 7.964900607667969,
+            "six_channel_voltage_reserve_V": 1.3722345861043355,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 1.4809130974024556,
+            "issues": {},
+            "source_balance_W": 7.08423527839841e-07
+          },
+          "lewis_screen": {
+            "1": {
+              "tangential_N": [
+                19.231609200150547,
+                26.924252880210766
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                74.40856985057064,
+                73.9723001564953
+              ],
+              "peak_MPa": 74.40856985057064
+            },
+            "2": {
+              "tangential_N": [
+                9.615804600075274,
+                13.462126440105383
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                37.20428492528532,
+                36.98615007824765
+              ],
+              "peak_MPa": 37.20428492528532
+            },
+            "4": {
+              "tangential_N": [
+                4.807902300037637,
+                6.731063220052691
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                18.60214246264266,
+                18.493075039123823
+              ],
+              "peak_MPa": 18.60214246264266
+            }
+          }
+        }
+      },
+      "sprint19": {
+        "tire": "standard",
+        "samples": 2620,
+        "input_sha": "cedf4a6cef483809265bafa1a32b10c2fcc85a760cdea2d288ff0e85d8d61c62",
+        "assumptions": {
+          "temp": 80.0,
+          "ocv": 15.95,
+          "field": 0.75,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "legacy": {
+          "kg": 1.8,
+          "peak_torque_Nm": [
+            0.0876474524846236,
+            0.3395095135129578,
+            0.1662278528685665
+          ],
+          "speed_rad_s": [
+            0.9260821060969516,
+            0.7970424400667424,
+            201.20549161085353
+          ],
+          "knee_motor_peak_rad_s": 3.985212200333712,
+          "peak_kinetic_J": 60.12868061738898,
+          "peak_cg_z_m": 0.10131980561782995,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.002552080196179529,
+          "knee_URDF_margin_Nm": 3.2604904864870425,
+          "flexion_deg": [
+            18.20670806749375,
+            50.83999898189953
+          ],
+          "electrical": {
+            "pack_A": 7.347276754473838,
+            "minimum_pack_A": 0.9170939301603434,
+            "pack_peak_s": 2.118888888888889,
+            "min_bus_V": 15.17080778942477,
+            "peak_phase_A": 2.450297799186267,
+            "phase_reserve_V": 7.99623989049552,
+            "six_channel_voltage_reserve_V": 1.5672511152587987,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 1.6328480243788346,
+            "issues": {},
+            "source_balance_W": 5.195712744487935e-07
+          },
+          "reproduced_error": {
+            "wrench": 0.0,
+            "tau": 0.0,
+            "T": 0.0,
+            "rate": 0.0,
+            "battery": 0.0,
+            "reported_peak": 0.0
+          }
+        },
+        "candidate": {
+          "kg": 1.8,
+          "peak_torque_Nm": [
+            0.08823324001151621,
+            0.34042184067303605,
+            0.16618041441595743
+          ],
+          "speed_rad_s": [
+            0.9260821060969516,
+            0.7970424400667424,
+            201.20549161085353
+          ],
+          "knee_motor_peak_rad_s": 4.7822546404004544,
+          "peak_kinetic_J": 60.114810637064956,
+          "peak_cg_z_m": 0.10143149090764142,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.003299290308375835,
+          "knee_URDF_margin_Nm": 3.259578159326964,
+          "flexion_deg": [
+            18.20670806749375,
+            50.83999898189953
+          ],
+          "electrical": {
+            "pack_A": 7.325816186550756,
+            "minimum_pack_A": 0.9043333597853052,
+            "pack_peak_s": 2.118888888888889,
+            "min_bus_V": 15.17308372211643,
+            "peak_phase_A": 2.047401849325602,
+            "phase_reserve_V": 8.047001968029946,
+            "six_channel_voltage_reserve_V": 1.5698017624057998,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 1.1396300118555256,
+            "issues": {},
+            "source_balance_W": 5.203587907232077e-07
+          },
+          "lewis_screen": {
+            "1": {
+              "tangential_N": [
+                17.79425229590905,
+                24.91195321427267
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                68.84732583316328,
+                68.44366262824671
+              ],
+              "peak_MPa": 68.84732583316328
+            },
+            "2": {
+              "tangential_N": [
+                8.897126147954525,
+                12.455976607136336
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                34.42366291658164,
+                34.22183131412336
+              ],
+              "peak_MPa": 34.42366291658164
+            },
+            "4": {
+              "tangential_N": [
+                4.448563073977263,
+                6.227988303568168
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                17.21183145829082,
+                17.11091565706168
+              ],
+              "peak_MPa": 17.21183145829082
+            }
+          }
+        }
+      },
+      "sprint51": {
+        "tire": "offroad",
+        "samples": 2296,
+        "input_sha": "be6176bd6afdf32c59832a5bdba91d2c7576311f772636b3f45541dd32ea505e",
+        "assumptions": {
+          "temp": 80.0,
+          "ocv": 15.95,
+          "field": 0.75,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "legacy": {
+          "kg": 1.94751826574,
+          "peak_torque_Nm": [
+            0.09358240559472773,
+            0.3077020415189045,
+            0.21020788760361658
+          ],
+          "speed_rad_s": [
+            1.0176473001389708,
+            0.9659273555948671,
+            101.58048673166982
+          ],
+          "knee_motor_peak_rad_s": 4.829636777974335,
+          "peak_kinetic_J": 25.44324696349209,
+          "peak_cg_z_m": 0.11004543936084513,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.0021472667643682164,
+          "knee_URDF_margin_Nm": 3.2922979584810954,
+          "flexion_deg": [
+            17.85786069617988,
+            44.759851370563815
+          ],
+          "electrical": {
+            "pack_A": 7.1264812751587225,
+            "minimum_pack_A": 0.8788277803560736,
+            "pack_peak_s": 1.6866666666666668,
+            "min_bus_V": 15.194223556022619,
+            "peak_phase_A": 2.6030070288962635,
+            "phase_reserve_V": 8.021766339505433,
+            "six_channel_voltage_reserve_V": 3.1136853552570587,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 1.8535997080909061,
+            "issues": {},
+            "source_balance_W": 5.176737785106411e-07
+          },
+          "reproduced_error": {
+            "wrench": 0.0,
+            "tau": 0.0,
+            "T": 0.0,
+            "rate": 0.0,
+            "battery": 0.0,
+            "reported_peak": 0.0
+          }
+        },
+        "candidate": {
+          "kg": 1.9580321949720476,
+          "peak_torque_Nm": [
+            0.0946931460779197,
+            0.3108937068120047,
+            0.21125111428367252
+          ],
+          "speed_rad_s": [
+            1.0176473001389708,
+            0.9659273555948671,
+            101.58048673166982
+          ],
+          "knee_motor_peak_rad_s": 5.7955641335692025,
+          "peak_kinetic_J": 25.574671078892685,
+          "peak_cg_z_m": 0.11016216772726362,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.0034592079405594833,
+          "knee_URDF_margin_Nm": 3.2891062931879955,
+          "flexion_deg": [
+            17.85786069617988,
+            44.759851370563815
+          ],
+          "electrical": {
+            "pack_A": 7.164175500236039,
+            "minimum_pack_A": 0.8645069185426795,
+            "pack_peak_s": 1.6866666666666668,
+            "min_bus_V": 15.190226014137998,
+            "peak_phase_A": 2.191448995032574,
+            "phase_reserve_V": 8.066432530181126,
+            "six_channel_voltage_reserve_V": 3.0947029659340384,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 1.3216013299032268,
+            "issues": {},
+            "source_balance_W": 5.199475467954073e-07
+          },
+          "lewis_screen": {
+            "1": {
+              "tangential_N": [
+                16.250781810255848,
+                22.751094534358188
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                62.87552023703452,
+                62.50687071139888
+              ],
+              "peak_MPa": 62.87552023703452
+            },
+            "2": {
+              "tangential_N": [
+                8.125390905127924,
+                11.375547267179094
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                31.43776011851726,
+                31.25343535569944
+              ],
+              "peak_MPa": 31.43776011851726
+            },
+            "4": {
+              "tangential_N": [
+                4.062695452563962,
+                5.687773633589547
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                15.71888005925863,
+                15.62671767784972
+              ],
+              "peak_MPa": 15.71888005925863
+            }
+          }
+        }
+      },
+      "follow07": {
+        "tire": "standard",
+        "samples": 2836,
+        "input_sha": "df57ecdc96c75d10c44379eeb14c977efc3d80732f7a3c336abdaa5f6afd7d37",
+        "assumptions": {
+          "temp": 80.0,
+          "ocv": 15.95,
+          "field": 0.75,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "legacy": {
+          "kg": 1.9063142450400001,
+          "peak_torque_Nm": [
+            0.08924892184690517,
+            0.3247898387379827,
+            0.139033583405474
+          ],
+          "speed_rad_s": [
+            0.7970625343981933,
+            0.5646584774497698,
+            151.00944950628715
+          ],
+          "knee_motor_peak_rad_s": 2.8232923872488493,
+          "peak_kinetic_J": 35.82005012387162,
+          "peak_cg_z_m": 0.10105231686701087,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.0019751009911244677,
+          "knee_URDF_margin_Nm": 3.2752101612620175,
+          "flexion_deg": [
+            23.023112960308005,
+            46.964258913160236
+          ],
+          "electrical": {
+            "pack_A": 5.0498251906125375,
+            "minimum_pack_A": 0.8829037493912011,
+            "pack_peak_s": 2.3055555555555554,
+            "min_bus_V": 15.414456752510931,
+            "peak_phase_A": 2.7761430962225457,
+            "phase_reserve_V": 8.037787734817902,
+            "six_channel_voltage_reserve_V": 3.2748308002555637,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 2.487740285906275,
+            "issues": {},
+            "source_balance_W": 3.4725912834154826e-07
+          },
+          "reproduced_error": {
+            "wrench": 0.0,
+            "tau": 0.0,
+            "T": 0.0,
+            "rate": 0.0,
+            "battery": 0.0,
+            "reported_peak": 0.0
+          }
+        },
+        "candidate": {
+          "kg": 1.9168281742720477,
+          "peak_torque_Nm": [
+            0.09028136495074449,
+            0.3278284635780246,
+            0.1397367433840042
+          ],
+          "speed_rad_s": [
+            0.7970625343981933,
+            0.5646584774497698,
+            151.00944950628715
+          ],
+          "knee_motor_peak_rad_s": 3.387950864698619,
+          "peak_kinetic_J": 36.00930085004848,
+          "peak_cg_z_m": 0.10116400085206095,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.0029323108070589965,
+          "knee_URDF_margin_Nm": 3.2721715364219754,
+          "flexion_deg": [
+            23.023112960308005,
+            46.964258913160236
+          ],
+          "electrical": {
+            "pack_A": 5.050429036068764,
+            "minimum_pack_A": 0.8658405560197151,
+            "pack_peak_s": 2.3055555555555554,
+            "min_bus_V": 15.414392713589898,
+            "peak_phase_A": 2.3336015567400965,
+            "phase_reserve_V": 8.14268247648312,
+            "six_channel_voltage_reserve_V": 3.2645696903182513,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 1.7715078120079646,
+            "issues": {},
+            "source_balance_W": 3.455764350235313e-07
+          },
+          "lewis_screen": {
+            "1": {
+              "tangential_N": [
+                17.135981578486465,
+                23.99037420988105
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                66.30042597948176,
+                65.91169566767465
+              ],
+              "peak_MPa": 66.30042597948176
+            },
+            "2": {
+              "tangential_N": [
+                8.567990789243233,
+                11.995187104940525
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                33.15021298974088,
+                32.955847833837325
+              ],
+              "peak_MPa": 33.15021298974088
+            },
+            "4": {
+              "tangential_N": [
+                4.283995394621616,
+                5.997593552470263
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                16.57510649487044,
+                16.477923916918662
+              ],
+              "peak_MPa": 16.57510649487044
+            }
+          }
+        }
+      },
+      "rollin02": {
+        "tire": "standard",
+        "samples": 946,
+        "input_sha": "2976ed827ae9618740d359f3e952c38ebe81e45c168367026c1c1a7e6e6f291d",
+        "assumptions": {
+          "temp": 80.0,
+          "ocv": 15.95,
+          "field": 0.75,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "legacy": {
+          "kg": 1.9063142450400001,
+          "peak_torque_Nm": [
+            0.17351218838750856,
+            0.5422760061315451,
+            0.15578983002897503
+          ],
+          "speed_rad_s": [
+            4.593574934511752,
+            4.495781580783734,
+            36.323379482916884
+          ],
+          "knee_motor_peak_rad_s": 22.47890790391867,
+          "peak_kinetic_J": 1.681552353037306,
+          "peak_cg_z_m": 0.1124966778514967,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.012903076822456783,
+          "knee_URDF_margin_Nm": 3.057723993868455,
+          "flexion_deg": [
+            16.050836517982212,
+            47.79153479571806
+          ],
+          "electrical": {
+            "pack_A": 3.6772208410042007,
+            "minimum_pack_A": 0.7343196830642988,
+            "pack_peak_s": 0.6433333333333333,
+            "min_bus_V": 15.560023967842142,
+            "peak_phase_A": 4.7157476447245354,
+            "phase_reserve_V": 7.48569134010777,
+            "six_channel_voltage_reserve_V": 5.381349280457831,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 1.4301182906896908,
+            "issues": {},
+            "source_balance_W": 1.7657550321903415e-07
+          },
+          "reproduced_error": {
+            "wrench": 0.0,
+            "tau": 0.0,
+            "T": 0.0,
+            "rate": 0.0,
+            "battery": 0.0,
+            "reported_peak": 0.0
+          }
+        },
+        "candidate": {
+          "kg": 1.9168281742720477,
+          "peak_torque_Nm": [
+            0.1748347437653916,
+            0.5564521537796735,
+            0.15647434004102603
+          ],
+          "speed_rad_s": [
+            4.593574934511752,
+            4.495781580783734,
+            36.323379482916884
+          ],
+          "knee_motor_peak_rad_s": 26.974689484702402,
+          "peak_kinetic_J": 1.6904366232383863,
+          "peak_cg_z_m": 0.11263018630940133,
+          "max_tread_bottom_m": 0.0,
+          "residual_pitch_Nm": 0.01252529034337238,
+          "knee_URDF_margin_Nm": 3.0435478462203265,
+          "flexion_deg": [
+            16.050836517982212,
+            47.79153479571806
+          ],
+          "electrical": {
+            "pack_A": 3.6629466327234526,
+            "minimum_pack_A": 0.7270843404213341,
+            "pack_peak_s": 0.6433333333333333,
+            "min_bus_V": 15.561537773878877,
+            "peak_phase_A": 4.0325220366223125,
+            "phase_reserve_V": 7.643122908780724,
+            "six_channel_voltage_reserve_V": 5.37188719013413,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 1.0325890618575595,
+            "issues": {},
+            "source_balance_W": 1.988301346900201e-07
+          },
+          "lewis_screen": {
+            "1": {
+              "tangential_N": [
+                29.08641230357396,
+                40.72097722500355
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                112.53755830146747,
+                111.87773207136031
+              ],
+              "peak_MPa": 112.53755830146747
+            },
+            "2": {
+              "tangential_N": [
+                14.54320615178698,
+                20.360488612501776
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                56.268779150733735,
+                55.93886603568016
+              ],
+              "peak_MPa": 56.268779150733735
+            },
+            "4": {
+              "tangential_N": [
+                7.27160307589349,
+                10.180244306250888
+              ],
+              "factor": [
+                0.30769,
+                0.3551
+              ],
+              "lewis_MPa": [
+                28.134389575366868,
+                27.96943301784008
+              ],
+              "peak_MPa": 28.134389575366868
+            }
+          }
+        }
+      }
+    },
+    "retained_mass_override": {
+      "sprint19": 1.8
+    },
+    "plot_columns": [
+      "seconds",
+      "old_Nm",
+      "trial_Nm",
+      "joint_rad_s",
+      "pack_old_A",
+      "pack_trial_A",
+      "q_old_A",
+      "q_trial_A",
+      "old_margin_V",
+      "trial_margin_V",
+      "old_pitch_Nm",
+      "new_pitch_Nm"
+    ],
+    "limits": "Complete candidate mass update. Ring assigned to core. Same q,v,a, prior coils and efficiency. Prescribed motion at new inertia may not balance unaided. No hardware ratings."
+  },
+  "jump": {
+    "before": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.2,
+        "steps": 63,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2019,
+        "flight_s": 0.33339924667474835,
+        "primal": [
+          4.238299313414132,
+          7.987258296537902e-06
+        ],
+        "estimated_fraction": 0.9894217474857078,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.19999927959103528,
+        "cg_rise_m": 0.1287983761186001,
+        "min_vertical_support_N": 7.901130339770834,
+        "friction_violation_N": -3.055514936938885,
+        "pitch_residual_Nm": 0.03101272389587223,
+        "flight_residual_N": 1.7598114608381533e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -6.794168036867177,
+        "max_body_angle_deg": 6.862165270959444,
+        "torque_Nm": [
+          0.796049069215468,
+          2.5537981618753167,
+          0.49003189048015006
+        ],
+        "knee_rad_s": 51.48093178069993,
+        "power": {
+          "pack_A": 14.37344623975693,
+          "minimum_pack_A": 0.13349110260295827,
+          "pack_peak_s": 0.30011094674556194,
+          "min_bus_V": 12.818175810266059,
+          "peak_phase_A": 14.048166848210847,
+          "phase_reserve_V": 0.17142429448204943,
+          "six_channel_voltage_reserve_V": 0.17142429448204943,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 6.978780248168734,
+          "issues": {},
+          "source_balance_W": 1.2729883636097838e-06
+        },
+        "assumptions": {
+          "temp": 45.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.35,
+        "extra_minimum_W": null,
+        "elapsed_s": 191.922,
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 45.0,
+          "voltage": 14.4,
+          "cell": 0.022,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.35,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.2,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded"
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 199.99927959103528,
+            "samples": 2019,
+            "com_rise_mm": 128.7983761186001,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.708399246674749,
+            "velocity_m_s": [
+              1.382480965538484,
+              1.5893913597405316
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.5537981618753167,
+            "peak_kinetic_J": 6.066539794440945,
+            "torque_margin_Nm": [
+              0.578950930784532,
+              1.0462018381246834,
+              0.10996810951984992
+            ],
+            "velocity_margin_rad_s": [
+              183.21140641136915,
+              97.51906821930007,
+              285.2737042704199
+            ],
+            "pitch_residual_Nm": 0.03101272389587223,
+            "flight_force_N": 1.7598114608381533e-13,
+            "normal_N": [
+              7.901130339770834,
+              91.33956691869201
+            ],
+            "friction_margin_N": 3.055514936938885,
+            "e_pack_J": 57.148896567887945
+          },
+          "power": {
+            "pack_A": 14.37344623975693,
+            "minimum_pack_A": 0.13349110260295827,
+            "pack_peak_s": 0.30011094674556194,
+            "min_bus_V": 12.818175810266059,
+            "peak_phase_A": 14.048166848210847,
+            "phase_reserve_V": 0.17142429448204943,
+            "six_channel_voltage_reserve_V": 0.17142429448204943,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.978780248168734,
+            "issues": {},
+            "source_balance_W": 1.2729883636097838e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 199.99928342049557,
+            "samples": 8057,
+            "com_rise_mm": 128.79855442398244,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.708399246674749,
+            "velocity_m_s": [
+              1.382480965538484,
+              1.5893913597405316
+            ],
+            "com_flight_error_mm": 2.498001805406602e-13,
+            "knee_torque_Nm": 2.5555697112106115,
+            "peak_kinetic_J": 6.066542880925224,
+            "torque_margin_Nm": [
+              0.5545539205802033,
+              1.0444302887893886,
+              0.10999277906340077
+            ],
+            "velocity_margin_rad_s": [
+              183.19036301406896,
+              97.48742230863259,
+              285.27370491051556
+            ],
+            "pitch_residual_Nm": 0.031086873744367638,
+            "flight_force_N": 1.8893438368058568e-13,
+            "normal_N": [
+              1.9641507261173494,
+              91.3411164665477
+            ],
+            "friction_margin_N": 0.767684295307719,
+            "e_pack_J": 57.142006803165124
+          },
+          "power": {
+            "pack_A": 14.369144047896738,
+            "minimum_pack_A": 0.13188670599868213,
+            "pack_peak_s": 0.30013888888888873,
+            "min_bus_V": 12.81864927439149,
+            "peak_phase_A": 14.057911949062426,
+            "phase_reserve_V": 0.17190464450881393,
+            "six_channel_voltage_reserve_V": 0.17190464450881393,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.9799504628122735,
+            "issues": {},
+            "source_balance_W": 1.3705755712578593e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.3000113708738734,
+          "current_A": [
+            13.23408203734878,
+            14.389122639772532
+          ],
+          "knee_torque_Nm": [
+            -1.238190503352254,
+            -1.2381906656382244
+          ]
+        }
+      ],
+      "additional_samples": 209,
+      "with_events": {
+        "metrics": {
+          "pack_A": 14.389122639772532,
+          "minimum_pack_A": 0.13188670599868213,
+          "pack_peak_s": 0.3000113808738734,
+          "min_bus_V": 12.816450593617319,
+          "peak_phase_A": 14.063865226666755,
+          "phase_reserve_V": 0.16866541261910495,
+          "six_channel_voltage_reserve_V": 0.16866541261910495,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 6.980060541421887,
+          "issues": {},
+          "source_balance_W": 1.3705755712578593e-06
+        },
+        "reject": [
+          "bus"
+        ],
+        "conditions": {
+          "temp": 45.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 12.383589005540378,
+            "minimum_pack_A": 0.11878414675242388,
+            "pack_peak_s": 0.3000113808738734,
+            "min_bus_V": 14.834835038111882,
+            "peak_phase_A": 14.063865226666755,
+            "phase_reserve_V": 1.3038751879395356,
+            "six_channel_voltage_reserve_V": 1.3038751879395356,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.980060541421887,
+            "issues": {},
+            "source_balance_W": 1.10619448712157e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 12.621932719907694,
+            "minimum_pack_A": 0.11880219077561938,
+            "pack_peak_s": 0.3000113808738734,
+            "min_bus_V": 14.560933093949364,
+            "peak_phase_A": 14.063865226666755,
+            "phase_reserve_V": 1.1547972551287087,
+            "six_channel_voltage_reserve_V": 1.1547972551287087,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.980060541421887,
+            "issues": {},
+            "source_balance_W": 1.0999176431880642e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 14.027955350163744,
+            "minimum_pack_A": 0.13186196871762523,
+            "pack_peak_s": 0.3000113808738734,
+            "min_bus_V": 13.136756824985493,
+            "peak_phase_A": 14.063865226666755,
+            "phase_reserve_V": 0.34470049557860083,
+            "six_channel_voltage_reserve_V": 0.34470049557860083,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.980060541421887,
+            "issues": {},
+            "source_balance_W": 1.2799395747720155e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 14.389122639772532,
+            "minimum_pack_A": 0.13188670599868213,
+            "pack_peak_s": 0.3000113808738734,
+            "min_bus_V": 12.816450593617319,
+            "peak_phase_A": 14.063865226666755,
+            "phase_reserve_V": 0.16866541261910495,
+            "six_channel_voltage_reserve_V": 0.16866541261910495,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.980060541421887,
+            "issues": {},
+            "source_balance_W": 1.3705755712578593e-06
+          },
+          "reject": [
+            "bus"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 16.777172086297305,
+          "minimum_pack_A": 0.235390689650319,
+          "pack_peak_s": 0.7181148864851755,
+          "min_bus_V": 12.620750049035115,
+          "peak_phase_A": 14.063865226666755,
+          "phase_reserve_V": 0.07272016809698112,
+          "six_channel_voltage_reserve_V": 0.07272016809698112,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 19.768071313743917,
+          "copper_J_per_knee": 7.479612336146004,
+          "issues": {
+            "above_15A_design_envelope": 157
+          },
+          "source_balance_W": 1.6364962291959273e-06
+        },
+        "reject": [
+          "bus",
+          "15A",
+          "drive"
+        ],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "lower": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.2,
+        "steps": 55,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2019,
+        "flight_s": 0.3333788225337489,
+        "primal": [
+          4.622131691446086,
+          5.658894570714779e-06
+        ],
+        "estimated_fraction": 0.9981617349821655,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.19999927232648917,
+        "cg_rise_m": 0.12877856885067115,
+        "min_vertical_support_N": 7.908988269825539,
+        "friction_violation_N": -3.0580239864786765,
+        "pitch_residual_Nm": 0.031012440714399514,
+        "flight_residual_N": 1.1436653273304264e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -6.8179827531690345,
+        "max_body_angle_deg": 6.903497130623097,
+        "torque_Nm": [
+          0.7958424380032543,
+          2.553311408491039,
+          0.49019510543342487
+        ],
+        "knee_rad_s": 51.480220802835674,
+        "power": {
+          "pack_A": 14.367724489008015,
+          "minimum_pack_A": 0.12849167071444367,
+          "pack_peak_s": 0.30011094674556194,
+          "min_bus_V": 12.818805499457593,
+          "peak_phase_A": 14.045489270609629,
+          "phase_reserve_V": 0.17241724023459426,
+          "six_channel_voltage_reserve_V": 0.17241724023459426,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 6.979537067798833,
+          "issues": {},
+          "source_balance_W": 1.266937843524829e-06
+        },
+        "assumptions": {
+          "temp": 45.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.2,
+        "extra_minimum_W": null,
+        "elapsed_s": 143.437,
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 45.0,
+          "voltage": 14.4,
+          "cell": 0.022,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.2,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.2,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded"
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 199.99927232648918,
+            "samples": 2019,
+            "com_rise_mm": 128.77856885067115,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7083788225337466,
+            "velocity_m_s": [
+              1.3829898028945968,
+              1.589269172992392
+            ],
+            "com_flight_error_mm": 1.3877787807814457e-13,
+            "knee_torque_Nm": 2.553311408491039,
+            "peak_kinetic_J": 6.067557489586242,
+            "torque_margin_Nm": [
+              0.5791575619967457,
+              1.046688591508961,
+              0.1098048945665751
+            ],
+            "velocity_margin_rad_s": [
+              183.21213622430827,
+              97.51977919716433,
+              285.26980474682216
+            ],
+            "pitch_residual_Nm": 0.031012440714399514,
+            "flight_force_N": 1.1436653273304264e-13,
+            "normal_N": [
+              7.908988269825539,
+              91.2717761796513
+            ],
+            "friction_margin_N": 3.0580239864786765,
+            "e_pack_J": 57.197338243299185
+          },
+          "power": {
+            "pack_A": 14.367724489008015,
+            "minimum_pack_A": 0.12849167071444367,
+            "pack_peak_s": 0.30011094674556194,
+            "min_bus_V": 12.818805499457593,
+            "peak_phase_A": 14.045489270609629,
+            "phase_reserve_V": 0.17241724023459426,
+            "six_channel_voltage_reserve_V": 0.17241724023459426,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.979537067798833,
+            "issues": {},
+            "source_balance_W": 1.266937843524829e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 199.99927612883468,
+            "samples": 8057,
+            "com_rise_mm": 128.7787508537214,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7083788225337466,
+            "velocity_m_s": [
+              1.3829898028945968,
+              1.589269172992392
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.554885784636295,
+            "peak_kinetic_J": 6.067560521184272,
+            "torque_margin_Nm": [
+              0.5546413531685489,
+              1.045114215363705,
+              0.10983115995043502
+            ],
+            "velocity_margin_rad_s": [
+              183.19105767043936,
+              97.48815993741843,
+              285.2698056235164
+            ],
+            "pitch_residual_Nm": 0.03108685979097675,
+            "flight_force_N": 1.66671459827556e-13,
+            "normal_N": [
+              1.966082027791547,
+              91.27195697465912
+            ],
+            "friction_margin_N": 0.7683020046743237,
+            "e_pack_J": 57.1904134230765
+          },
+          "power": {
+            "pack_A": 14.36342380191595,
+            "minimum_pack_A": 0.12686411610927517,
+            "pack_peak_s": 0.30013888888888873,
+            "min_bus_V": 12.819278797980523,
+            "peak_phase_A": 14.054149743117042,
+            "phase_reserve_V": 0.17289692811829838,
+            "six_channel_voltage_reserve_V": 0.17289692811829838,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.980666552008283,
+            "issues": {},
+            "source_balance_W": 1.3769349145320575e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.3000113908621557,
+          "current_A": [
+            13.228471486944219,
+            14.38339184540273
+          ],
+          "knee_torque_Nm": [
+            -1.2381898508233613,
+            -1.238190014012246
+          ]
+        }
+      ],
+      "additional_samples": 209,
+      "with_events": {
+        "metrics": {
+          "pack_A": 14.38339184540273,
+          "minimum_pack_A": 0.12686411610927517,
+          "pack_peak_s": 0.3000114008621557,
+          "min_bus_V": 12.81708127807596,
+          "peak_phase_A": 14.060186465446995,
+          "phase_reserve_V": 0.1696621817377988,
+          "six_channel_voltage_reserve_V": 0.1696621817377988,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 6.98116143257706,
+          "issues": {},
+          "source_balance_W": 1.3769349145320575e-06
+        },
+        "reject": [
+          "bus"
+        ],
+        "conditions": {
+          "temp": 45.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 12.37894478535981,
+            "minimum_pack_A": 0.1142513407686837,
+            "pack_peak_s": 0.3000114008621557,
+            "min_bus_V": 14.835253258679307,
+            "peak_phase_A": 14.060186465446995,
+            "phase_reserve_V": 1.3047323614999584,
+            "six_channel_voltage_reserve_V": 1.3047323614999584,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.98116143257706,
+            "issues": {},
+            "source_balance_W": 1.1130146155835519e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 12.617088130185625,
+            "minimum_pack_A": 0.11426804641653254,
+            "pack_peak_s": 0.3000114008621557,
+            "min_bus_V": 14.561466249956899,
+            "peak_phase_A": 14.060186465446995,
+            "phase_reserve_V": 1.155721427913651,
+            "six_channel_voltage_reserve_V": 1.155721427913651,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.98116143257706,
+            "issues": {},
+            "source_balance_W": 1.1140021793920596e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 14.02254837776194,
+            "minimum_pack_A": 0.12684120598651827,
+            "pack_peak_s": 0.3000114008621557,
+            "min_bus_V": 13.137243732793051,
+            "peak_phase_A": 14.060186465446995,
+            "phase_reserve_V": 0.3456114699195183,
+            "six_channel_voltage_reserve_V": 0.3456114699195183,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.98116143257706,
+            "issues": {},
+            "source_balance_W": 1.2997338174614015e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 14.38339184540273,
+            "minimum_pack_A": 0.12686411610927517,
+            "pack_peak_s": 0.3000114008621557,
+            "min_bus_V": 12.81708127807596,
+            "peak_phase_A": 14.060186465446995,
+            "phase_reserve_V": 0.1696621817377988,
+            "six_channel_voltage_reserve_V": 0.1696621817377988,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.98116143257706,
+            "issues": {},
+            "source_balance_W": 1.3769349145320575e-06
+          },
+          "reject": [
+            "bus"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 16.774990011958124,
+          "minimum_pack_A": 0.23043404358173447,
+          "pack_peak_s": 0.7180944623441732,
+          "min_bus_V": 12.620981462031358,
+          "peak_phase_A": 14.060186465446995,
+          "phase_reserve_V": 0.07374856927030216,
+          "six_channel_voltage_reserve_V": 0.07374856927030216,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 19.9068461798963,
+          "copper_J_per_knee": 7.480792016324438,
+          "issues": {
+            "above_15A_design_envelope": 158
+          },
+          "source_balance_W": 1.6374611782055126e-06
+        },
+        "reject": [
+          "bus",
+          "15A",
+          "drive"
+        ],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "switch": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.2,
+        "steps": 65,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2019,
+        "flight_s": 0.3333828512912452,
+        "primal": [
+          4.616885168506506,
+          5.031604004557266e-07
+        ],
+        "estimated_fraction": 0.9895745891346832,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.1999992766555934,
+        "cg_rise_m": 0.12878547333417842,
+        "min_vertical_support_N": 7.904174674073882,
+        "friction_violation_N": -3.0562070171388065,
+        "pitch_residual_Nm": 0.031012577854604817,
+        "flight_residual_N": 1.0351984544712025e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -6.813999896844628,
+        "max_body_angle_deg": 6.88856223519655,
+        "torque_Nm": [
+          0.7959246021780568,
+          2.553219503645339,
+          0.49016281421586083
+        ],
+        "knee_rad_s": 51.480954087334375,
+        "power": {
+          "pack_A": 14.268902780757507,
+          "minimum_pack_A": 0.12942942986947703,
+          "pack_peak_s": 0.718355824264218,
+          "min_bus_V": 12.829681010171864,
+          "peak_phase_A": 14.044983712016228,
+          "phase_reserve_V": 0.1712016974055972,
+          "six_channel_voltage_reserve_V": 0.1712016974055972,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 6.976994131601465,
+          "issues": {},
+          "source_balance_W": 1.2674005631652108e-06
+        },
+        "assumptions": {
+          "temp": 45.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.35,
+        "extra_minimum_W": null,
+        "elapsed_s": 145.625,
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        },
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 45.0,
+          "voltage": 14.4,
+          "cell": 0.022,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.35,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.2,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded",
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        }
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 199.99927665559338,
+            "samples": 2019,
+            "com_rise_mm": 128.78547333417842,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.708382851291245,
+            "velocity_m_s": [
+              1.3827132483025746,
+              1.5893117483546475
+            ],
+            "com_flight_error_mm": 1.942890293094024e-13,
+            "knee_torque_Nm": 2.553219503645339,
+            "peak_kinetic_J": 6.066894358213463,
+            "torque_margin_Nm": [
+              0.5790753978219432,
+              1.046780496354661,
+              0.10983718578413915
+            ],
+            "velocity_margin_rad_s": [
+              183.2215476021573,
+              97.51904591266563,
+              285.26926719739015
+            ],
+            "pitch_residual_Nm": 0.031012577854604817,
+            "flight_force_N": 1.0351984544712025e-13,
+            "normal_N": [
+              7.904174674073882,
+              91.29401175388841
+            ],
+            "friction_margin_N": 3.0562070171388065,
+            "e_pack_J": 57.15985070462986
+          },
+          "power": {
+            "pack_A": 14.268902780757507,
+            "minimum_pack_A": 0.12942942986947703,
+            "pack_peak_s": 0.718355824264218,
+            "min_bus_V": 12.829681010171864,
+            "peak_phase_A": 14.044983712016228,
+            "phase_reserve_V": 0.1712016974055972,
+            "six_channel_voltage_reserve_V": 0.1712016974055972,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.976994131601465,
+            "issues": {},
+            "source_balance_W": 1.2674005631652108e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 199.99928047490658,
+            "samples": 8057,
+            "com_rise_mm": 128.7856518394417,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.708382851291245,
+            "velocity_m_s": [
+              1.3827132483025746,
+              1.5893117483546475
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.5548727778696665,
+            "peak_kinetic_J": 6.066897409030931,
+            "torque_margin_Nm": [
+              0.5546241339531375,
+              1.0451272221303336,
+              0.1098627698374845
+            ],
+            "velocity_margin_rad_s": [
+              183.20044905919067,
+              97.48741577229634,
+              285.26926801188654
+            ],
+            "pitch_residual_Nm": 0.031082298423548704,
+            "flight_force_N": 1.91329014023184e-13,
+            "normal_N": [
+              1.964898298850553,
+              91.29453116461747
+            ],
+            "friction_margin_N": 0.7678534176022521,
+            "e_pack_J": 57.155465763079135
+          },
+          "power": {
+            "pack_A": 14.27707790948091,
+            "minimum_pack_A": 0.1277594805312776,
+            "pack_peak_s": 0.7180984911016716,
+            "min_bus_V": 12.82878132222277,
+            "peak_phase_A": 14.054078194303795,
+            "phase_reserve_V": 0.17168142172860712,
+            "six_channel_voltage_reserve_V": 0.17168142172860712,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.978187326112323,
+            "issues": {},
+            "source_balance_W": 1.3779746588227226e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.3000100877288571,
+          "current_A": [
+            12.807084713965885,
+            13.919713492531539
+          ],
+          "knee_torque_Nm": [
+            -1.2214343093832474,
+            -1.2214345592590243
+          ]
+        }
+      ],
+      "additional_samples": 208,
+      "with_events": {
+        "metrics": {
+          "pack_A": 14.27707790948091,
+          "minimum_pack_A": 0.1277594805312776,
+          "pack_peak_s": 0.7180984911016716,
+          "min_bus_V": 12.82878132222277,
+          "peak_phase_A": 14.060085062244715,
+          "phase_reserve_V": 0.16844643517068025,
+          "six_channel_voltage_reserve_V": 0.16844643517068025,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 6.978485085613321,
+          "issues": {},
+          "source_balance_W": 1.3779746588227226e-06
+        },
+        "reject": [],
+        "conditions": {
+          "temp": 45.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 12.170293376408903,
+            "minimum_pack_A": 0.11505913595273576,
+            "pack_peak_s": 0.3905449123000079,
+            "min_bus_V": 14.854042701740324,
+            "peak_phase_A": 14.060085062244715,
+            "phase_reserve_V": 1.303695855630533,
+            "six_channel_voltage_reserve_V": 1.303695855630533,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.978485085613321,
+            "issues": {},
+            "source_balance_W": 1.1148894945023358e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 12.402072843744305,
+            "minimum_pack_A": 0.11507607666899533,
+            "pack_peak_s": 0.3905449123000079,
+            "min_bus_V": 14.585129077617163,
+            "peak_phase_A": 14.060085062244715,
+            "phase_reserve_V": 1.15459830517712,
+            "six_channel_voltage_reserve_V": 1.15459830517712,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.978485085613321,
+            "issues": {},
+            "source_balance_W": 1.1124721073230148e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 13.801529066592694,
+            "minimum_pack_A": 0.1277362492644284,
+            "pack_peak_s": 0.7180984911016716,
+            "min_bus_V": 13.157146928191922,
+            "peak_phase_A": 14.060085062244715,
+            "phase_reserve_V": 0.34450648352674307,
+            "six_channel_voltage_reserve_V": 0.34450648352674307,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.978485085613321,
+            "issues": {},
+            "source_balance_W": 1.2974131777809816e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 14.27707790948091,
+            "minimum_pack_A": 0.1277594805312776,
+            "pack_peak_s": 0.7180984911016716,
+            "min_bus_V": 12.82878132222277,
+            "peak_phase_A": 14.060085062244715,
+            "phase_reserve_V": 0.16844643517068025,
+            "six_channel_voltage_reserve_V": 0.16844643517068025,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 6.978485085613321,
+            "issues": {},
+            "source_balance_W": 1.3779746588227226e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 16.779878513106013,
+          "minimum_pack_A": 0.23126043204262403,
+          "pack_peak_s": 0.7180984911016716,
+          "min_bus_V": 12.620463027495255,
+          "peak_phase_A": 14.060085062244715,
+          "phase_reserve_V": 0.07249749938623573,
+          "six_channel_voltage_reserve_V": 0.07249749938623573,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 18.04333107650641,
+          "copper_J_per_knee": 7.477924127479206,
+          "issues": {
+            "above_15A_design_envelope": 144
+          },
+          "source_balance_W": 1.6461926186650544e-06
+        },
+        "reject": [
+          "bus",
+          "15A",
+          "drive"
+        ],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "hot": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.2,
+        "steps": 73,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2017,
+        "flight_s": 0.3332010574839063,
+        "primal": [
+          2.2469315143115445,
+          1.0910815007036945e-06
+        ],
+        "estimated_fraction": 0.9975996907395785,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.1999992978643564,
+        "cg_rise_m": 0.12872604966319626,
+        "min_vertical_support_N": 7.968520097696949,
+        "friction_violation_N": -3.087338331347896,
+        "pitch_residual_Nm": 0.03126757178101809,
+        "flight_residual_N": 1.5806691873473663e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -6.83130128541042,
+        "max_body_angle_deg": 6.886701549768277,
+        "torque_Nm": [
+          0.7591185859935149,
+          2.544298962419996,
+          0.47415363103525565
+        ],
+        "knee_rad_s": 51.53746938291195,
+        "power": {
+          "pack_A": 14.768713564943122,
+          "minimum_pack_A": 0.17904032776549827,
+          "pack_peak_s": 0.7176199764028257,
+          "min_bus_V": 12.774675914279978,
+          "peak_phase_A": 13.99591278175213,
+          "phase_reserve_V": 0.11600100507643152,
+          "six_channel_voltage_reserve_V": 0.11600100507643152,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.459257569510625,
+          "issues": {},
+          "source_balance_W": 1.2328268041983392e-06
+        },
+        "assumptions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.7,
+        "extra_minimum_W": null,
+        "elapsed_s": 184.75,
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        },
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 65.0,
+          "voltage": 14.4,
+          "cell": 0.022,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.7,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.2,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded",
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        }
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 199.9992978643564,
+            "samples": 2017,
+            "com_rise_mm": 128.72604966319625,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7082010574839068,
+            "velocity_m_s": [
+              1.379994471672858,
+              1.5889443887342247
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.544298962419996,
+            "peak_kinetic_J": 6.054669927187996,
+            "torque_margin_Nm": [
+              0.6158814140064851,
+              1.055701037580004,
+              0.12584636896474433
+            ],
+            "velocity_margin_rad_s": [
+              183.1039272962853,
+              97.46253061708805,
+              285.53959985451445
+            ],
+            "pitch_residual_Nm": 0.03126757178101809,
+            "flight_force_N": 1.5806691873473663e-13,
+            "normal_N": [
+              7.968520097696949,
+              90.2322092793259
+            ],
+            "friction_margin_N": 3.087338331347896,
+            "e_pack_J": 59.33001981544737
+          },
+          "power": {
+            "pack_A": 14.768713564943122,
+            "minimum_pack_A": 0.17904032776549827,
+            "pack_peak_s": 0.7176199764028257,
+            "min_bus_V": 12.774675914279978,
+            "peak_phase_A": 13.99591278175213,
+            "phase_reserve_V": 0.11600100507643152,
+            "six_channel_voltage_reserve_V": 0.11600100507643152,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.459257569510625,
+            "issues": {},
+            "source_balance_W": 1.2328268041983392e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 199.99930031769605,
+            "samples": 8055,
+            "com_rise_mm": 128.726132980676,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7082010574839068,
+            "velocity_m_s": [
+              1.379994471672858,
+              1.5889443887342247
+            ],
+            "com_flight_error_mm": 1.8041124150158794e-13,
+            "knee_torque_Nm": 2.548429360218939,
+            "peak_kinetic_J": 6.0546722738049334,
+            "torque_margin_Nm": [
+              0.5896864202281051,
+              1.051570639781061,
+              0.12588379960289658
+            ],
+            "velocity_margin_rad_s": [
+              183.08176576991872,
+              97.43404819386646,
+              285.53896746430377
+            ],
+            "pitch_residual_Nm": 0.031326453550388815,
+            "flight_force_N": 1.5450063070185136e-13,
+            "normal_N": [
+              1.9808135106425873,
+              90.24912727962986
+            ],
+            "friction_margin_N": 0.7755267939546922,
+            "e_pack_J": 59.32840254200665
+          },
+          "power": {
+            "pack_A": 14.770505821853662,
+            "minimum_pack_A": 0.17788414666117003,
+            "pack_peak_s": 0.7177779024398987,
+            "min_bus_V": 12.774478673111227,
+            "peak_phase_A": 14.018633652295176,
+            "phase_reserve_V": 0.11617540302417417,
+            "six_channel_voltage_reserve_V": 0.11617540302417417,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.461051753241902,
+            "issues": {},
+            "source_balance_W": 1.3844173025745476e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.3000130490276467,
+          "current_A": [
+            13.020720937354088,
+            14.244364038211353
+          ],
+          "knee_torque_Nm": [
+            -1.2350253188636995,
+            -1.2350256351536133
+          ]
+        }
+      ],
+      "additional_samples": 209,
+      "with_events": {
+        "metrics": {
+          "pack_A": 14.770505821853662,
+          "minimum_pack_A": 0.17788414666117003,
+          "pack_peak_s": 0.7177779024398987,
+          "min_bus_V": 12.774478673111227,
+          "peak_phase_A": 14.020449807062503,
+          "phase_reserve_V": 0.115006864127011,
+          "six_channel_voltage_reserve_V": 0.115006864127011,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.461326751672106,
+          "issues": {},
+          "source_balance_W": 1.3844173025745476e-06
+        },
+        "reject": [
+          "bus"
+        ],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 12.62770775183164,
+            "minimum_pack_A": 0.1602897873678818,
+            "pack_peak_s": 0.3904105489086305,
+            "min_bus_V": 14.812851696103174,
+            "peak_phase_A": 14.020449807062503,
+            "phase_reserve_V": 1.2602797882639543,
+            "six_channel_voltage_reserve_V": 1.2602797882639543,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.461326751672106,
+            "issues": {},
+            "source_balance_W": 1.1319102313223084e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 12.879376286872075,
+            "minimum_pack_A": 0.1603224910920633,
+            "pack_peak_s": 0.3904105489086305,
+            "min_bus_V": 14.532600955997001,
+            "peak_phase_A": 14.020449807062503,
+            "phase_reserve_V": 1.1060478437707717,
+            "six_channel_voltage_reserve_V": 1.1060478437707717,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.461326751672106,
+            "issues": {},
+            "source_balance_W": 1.1621487416846321e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 14.333679249367732,
+            "minimum_pack_A": 0.17783940625934602,
+            "pack_peak_s": 0.3904105489086305,
+            "min_bus_V": 13.109225825672485,
+            "peak_phase_A": 14.020449807062503,
+            "phase_reserve_V": 0.2976016931665715,
+            "six_channel_voltage_reserve_V": 0.2976016931665715,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.461326751672106,
+            "issues": {},
+            "source_balance_W": 1.3848599529353578e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 14.770505821853662,
+            "minimum_pack_A": 0.17788414666117003,
+            "pack_peak_s": 0.7177779024398987,
+            "min_bus_V": 12.774478673111227,
+            "peak_phase_A": 14.020449807062503,
+            "phase_reserve_V": 0.115006864127011,
+            "six_channel_voltage_reserve_V": 0.115006864127011,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.461326751672106,
+            "issues": {},
+            "source_balance_W": 1.3844173025745476e-06
+          },
+          "reject": [
+            "bus"
+          ],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 14.66046717163257,
+          "minimum_pack_A": 0.17787519496379955,
+          "pack_peak_s": 0.7177779024398987,
+          "min_bus_V": 12.845230497602508,
+          "peak_phase_A": 14.020449807062503,
+          "phase_reserve_V": 0.15243273465737772,
+          "six_channel_voltage_reserve_V": 0.15243273465737772,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.461326751672106,
+          "issues": {},
+          "source_balance_W": 1.3814284223201412e-06
+        },
+        "reject": [],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "brake": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.2,
+        "steps": 60,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2017,
+        "flight_s": 0.3331946911830373,
+        "primal": [
+          4.653707404868888,
+          1.075500068736801e-05
+        ],
+        "estimated_fraction": 0.9975882592235488,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.19999929775782296,
+        "cg_rise_m": 0.1287259426720252,
+        "min_vertical_support_N": 7.976913473654765,
+        "friction_violation_N": -3.0919456767423674,
+        "pitch_residual_Nm": 0.03125845712131858,
+        "flight_residual_N": 1.726242010281694e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -6.834270853298977,
+        "max_body_angle_deg": 6.892507341524274,
+        "torque_Nm": [
+          0.7591125522244109,
+          2.5453274150575704,
+          0.47266046896348785
+        ],
+        "knee_rad_s": 51.53769862289754,
+        "power": {
+          "pack_A": 14.695284998866219,
+          "minimum_pack_A": 0.17902276357957247,
+          "pack_peak_s": 0.39054908558854157,
+          "min_bus_V": 12.782756863003094,
+          "peak_phase_A": 14.001570188223718,
+          "phase_reserve_V": 0.1160447847495627,
+          "six_channel_voltage_reserve_V": 0.1160447847495627,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.459173741766918,
+          "issues": {},
+          "source_balance_W": 1.3108016112539644e-06
+        },
+        "assumptions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.7,
+        "extra_minimum_W": null,
+        "elapsed_s": 244.094,
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        },
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 65.0,
+          "voltage": 14.4,
+          "cell": 0.022,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.7,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.2,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded",
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        },
+        "landing": {
+          "nodes": [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125
+          ],
+          "reserve_W": 2.4
+        }
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 199.99929775782297,
+            "samples": 2017,
+            "com_rise_mm": 128.72594267202518,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7081946911830382,
+            "velocity_m_s": [
+              1.3799643727450783,
+              1.588943704742032
+            ],
+            "com_flight_error_mm": 1.942890293094024e-13,
+            "knee_torque_Nm": 2.5453274150575704,
+            "peak_kinetic_J": 6.054251134121365,
+            "torque_margin_Nm": [
+              0.6158874477755891,
+              1.0546725849424297,
+              0.12733953103651213
+            ],
+            "velocity_margin_rad_s": [
+              183.10315391951437,
+              97.46230137710246,
+              285.54246080721686
+            ],
+            "pitch_residual_Nm": 0.03125845712131858,
+            "flight_force_N": 1.726242010281694e-13,
+            "normal_N": [
+              7.976913473654765,
+              90.13315515003647
+            ],
+            "friction_margin_N": 3.0919456767423674,
+            "e_pack_J": 59.286635937074585
+          },
+          "power": {
+            "pack_A": 14.695284998866219,
+            "minimum_pack_A": 0.17902276357957247,
+            "pack_peak_s": 0.39054908558854157,
+            "min_bus_V": 12.782756863003094,
+            "peak_phase_A": 14.001570188223718,
+            "phase_reserve_V": 0.1160447847495627,
+            "six_channel_voltage_reserve_V": 0.1160447847495627,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.459173741766918,
+            "issues": {},
+            "source_balance_W": 1.3108016112539644e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 199.99930020040998,
+            "samples": 8055,
+            "com_rise_mm": 128.72602186648686,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7081946911830382,
+            "velocity_m_s": [
+              1.3799643727450783,
+              1.588943704742032
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.5492952022957955,
+            "peak_kinetic_J": 6.054253429681198,
+            "torque_margin_Nm": [
+              0.5896675886032519,
+              1.0507047977042046,
+              0.12737870722705658
+            ],
+            "velocity_margin_rad_s": [
+              183.08098178824287,
+              97.43381858845616,
+              285.5418468932168
+            ],
+            "pitch_residual_Nm": 0.031317328083627555,
+            "flight_force_N": 1.6762662188922028e-13,
+            "normal_N": [
+              1.9828841608324446,
+              90.14608374888493
+            ],
+            "friction_margin_N": 0.776664595385891,
+            "e_pack_J": 59.28517486775682
+          },
+          "power": {
+            "pack_A": 14.719577685474002,
+            "minimum_pack_A": 0.17788714311300213,
+            "pack_peak_s": 0.39041025446721533,
+            "min_bus_V": 12.780083408170562,
+            "peak_phase_A": 14.023396555699785,
+            "phase_reserve_V": 0.11621909136583408,
+            "six_channel_voltage_reserve_V": 0.11621909136583408,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.460978573675567,
+            "issues": {},
+            "source_balance_W": 1.3328595187545034e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.30001303779411204,
+          "current_A": [
+            13.020684692635276,
+            14.244357570104523
+          ],
+          "knee_torque_Nm": [
+            -1.2350410217036558,
+            -1.2350413380103977
+          ]
+        }
+      ],
+      "additional_samples": 210,
+      "with_events": {
+        "metrics": {
+          "pack_A": 14.719577685474002,
+          "minimum_pack_A": 0.17788714311300213,
+          "pack_peak_s": 0.39041025446721533,
+          "min_bus_V": 12.780083408170562,
+          "peak_phase_A": 14.02533295941666,
+          "phase_reserve_V": 0.11505116947565064,
+          "six_channel_voltage_reserve_V": 0.11505116947565064,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.461454043602929,
+          "issues": {},
+          "source_balance_W": 1.3328595187545034e-06
+        },
+        "reject": [
+          "bus"
+        ],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 12.628154583949563,
+            "minimum_pack_A": 0.1602925053473443,
+            "pack_peak_s": 0.39041025446721533,
+            "min_bus_V": 14.812811458049284,
+            "peak_phase_A": 14.02533295941666,
+            "phase_reserve_V": 1.2603191901633943,
+            "six_channel_voltage_reserve_V": 1.2603191901633943,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.461454043602929,
+            "issues": {},
+            "source_balance_W": 1.1317805572730322e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 12.879842009479907,
+            "minimum_pack_A": 0.16032521014768686,
+            "pack_peak_s": 0.39041025446721533,
+            "min_bus_V": 14.532549702367602,
+            "peak_phase_A": 14.02533295941666,
+            "phase_reserve_V": 1.1060891609655616,
+            "six_channel_voltage_reserve_V": 1.1060891609655616,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.461454043602929,
+            "issues": {},
+            "source_balance_W": 1.160709803826876e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 14.334192046472692,
+            "minimum_pack_A": 0.17784240125835526,
+            "pack_peak_s": 0.39041025446721533,
+            "min_bus_V": 13.10917964735021,
+            "peak_phase_A": 14.02533295941666,
+            "phase_reserve_V": 0.2976434130914418,
+            "six_channel_voltage_reserve_V": 0.2976434130914418,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.461454043602929,
+            "issues": {},
+            "source_balance_W": 1.292118085416405e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 14.719577685474002,
+            "minimum_pack_A": 0.17788714311300213,
+            "pack_peak_s": 0.39041025446721533,
+            "min_bus_V": 12.780083408170562,
+            "peak_phase_A": 14.02533295941666,
+            "phase_reserve_V": 0.11505116947565064,
+            "six_channel_voltage_reserve_V": 0.11505116947565064,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.461454043602929,
+            "issues": {},
+            "source_balance_W": 1.3328595187545034e-06
+          },
+          "reject": [
+            "bus"
+          ],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 14.638889988281976,
+          "minimum_pack_A": 0.17787819112489378,
+          "pack_peak_s": 0.39041025446721533,
+          "min_bus_V": 12.847518797574697,
+          "peak_phase_A": 14.02533295941666,
+          "phase_reserve_V": 0.15247649107989147,
+          "six_channel_voltage_reserve_V": 0.15247649107989147,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.461454043602929,
+          "issues": {},
+          "source_balance_W": 1.4086278454783496e-06
+        },
+        "reject": [],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "margin": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.2,
+        "steps": 66,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2017,
+        "flight_s": 0.3327394048022939,
+        "primal": [
+          4.6537385639277264,
+          8.956799671722138e-06
+        ],
+        "estimated_fraction": 1.00000000736462,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.19999921053775851,
+        "cg_rise_m": 0.12834845924276164,
+        "min_vertical_support_N": 8.104024128897752,
+        "friction_violation_N": -3.114126681472893,
+        "pitch_residual_Nm": 0.031268095122138954,
+        "flight_residual_N": 1.8150079520673707e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -8.094782775554945,
+        "max_body_angle_deg": 7.371787330461072,
+        "torque_Nm": [
+          0.7262308512655389,
+          2.541264613026036,
+          0.4726415725510101
+        ],
+        "knee_rad_s": 51.66700717634712,
+        "power": {
+          "pack_A": 14.644106202172203,
+          "minimum_pack_A": 0.13320778909500386,
+          "pack_peak_s": 0.3905278388907735,
+          "min_bus_V": 12.788389183690956,
+          "peak_phase_A": 13.979221154669583,
+          "phase_reserve_V": 0.11962771940911132,
+          "six_channel_voltage_reserve_V": 0.11962771940911132,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.431700317021774,
+          "issues": {},
+          "source_balance_W": 1.342940475268506e-06
+        },
+        "assumptions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.7,
+        "extra_minimum_W": null,
+        "elapsed_s": 187.313,
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        },
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 65.0,
+          "voltage": 14.4,
+          "cell": 0.022,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.7,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.2,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded",
+        "reserve_W": 2.4,
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        },
+        "landing": {
+          "nodes": [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125
+          ],
+          "reserve_W": 2.4
+        }
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 199.99921053775853,
+            "samples": 2017,
+            "com_rise_mm": 128.34845924276163,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7077394048022939,
+            "velocity_m_s": [
+              1.395705102961532,
+              1.5866123731669364
+            ],
+            "com_flight_error_mm": 1.7694179454963432e-13,
+            "knee_torque_Nm": 2.541264613026036,
+            "peak_kinetic_J": 6.087969004400361,
+            "torque_margin_Nm": [
+              0.6487691487344611,
+              1.058735386973964,
+              0.1273584274489899
+            ],
+            "velocity_margin_rad_s": [
+              183.0110039626763,
+              97.33299282365289,
+              285.21593103196193
+            ],
+            "pitch_residual_Nm": 0.031268095122138954,
+            "flight_force_N": 1.8150079520673707e-13,
+            "normal_N": [
+              8.104024128897752,
+              89.40912560115751
+            ],
+            "friction_margin_N": 3.114126681472893,
+            "e_pack_J": 60.07973739118495
+          },
+          "power": {
+            "pack_A": 14.644106202172203,
+            "minimum_pack_A": 0.13320778909500386,
+            "pack_peak_s": 0.3905278388907735,
+            "min_bus_V": 12.788389183690956,
+            "peak_phase_A": 13.979221154669583,
+            "phase_reserve_V": 0.11962771940911132,
+            "six_channel_voltage_reserve_V": 0.11962771940911132,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.431700317021774,
+            "issues": {},
+            "source_balance_W": 1.342940475268506e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 199.99920779940248,
+            "samples": 8051,
+            "com_rise_mm": 128.34856052100886,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7077394048022939,
+            "velocity_m_s": [
+              1.395705102961532,
+              1.5866123731669364
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.5437016029189463,
+            "peak_kinetic_J": 6.08796992461957,
+            "torque_margin_Nm": [
+              0.6109977887040785,
+              1.0562983970810538,
+              0.12740459106117508
+            ],
+            "velocity_margin_rad_s": [
+              182.98760053406625,
+              97.30615843800828,
+              285.21590630613747
+            ],
+            "pitch_residual_Nm": 0.03131239358044024,
+            "flight_force_N": 1.6234222301122245e-13,
+            "normal_N": [
+              2.014265992924937,
+              89.44782849082168
+            ],
+            "friction_margin_N": 0.782196185858563,
+            "e_pack_J": 60.05530098100034
+          },
+          "power": {
+            "pack_A": 14.7391015791399,
+            "minimum_pack_A": 0.13197557071687616,
+            "pack_peak_s": 0.39027601608023865,
+            "min_bus_V": 12.777934767770525,
+            "peak_phase_A": 13.992626771892624,
+            "phase_reserve_V": 0.11982327321567787,
+            "six_channel_voltage_reserve_V": 0.11982327321567787,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.427262642352776,
+            "issues": {},
+            "source_balance_W": 1.4247853989957093e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.30001369645243314,
+          "current_A": [
+            12.838484425992542,
+            14.046346750947306
+          ],
+          "knee_torque_Nm": [
+            -1.2291018143671322,
+            -1.2291021774396806
+          ]
+        }
+      ],
+      "additional_samples": 207,
+      "with_events": {
+        "metrics": {
+          "pack_A": 14.7391015791399,
+          "minimum_pack_A": 0.13197557071687616,
+          "pack_peak_s": 0.39027601608023865,
+          "min_bus_V": 12.777934767770525,
+          "peak_phase_A": 13.995486115742064,
+          "phase_reserve_V": 0.11851175919901902,
+          "six_channel_voltage_reserve_V": 0.11851175919901902,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.427812425207632,
+          "issues": {},
+          "source_balance_W": 1.4247853989957093e-06
+        },
+        "reject": [
+          "bus"
+        ],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 12.645794089689987,
+            "minimum_pack_A": 0.11885525839130817,
+            "pack_peak_s": 0.39027601608023865,
+            "min_bus_V": 14.811222988120416,
+            "peak_phase_A": 13.995486115742064,
+            "phase_reserve_V": 1.2598409493901697,
+            "six_channel_voltage_reserve_V": 1.2598409493901697,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.427812425207632,
+            "issues": {},
+            "source_balance_W": 1.128027385277619e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 12.898046126396439,
+            "minimum_pack_A": 0.11887333572362901,
+            "pack_peak_s": 0.39027601608023865,
+            "min_bus_V": 14.530546305825743,
+            "peak_phase_A": 13.995486115742064,
+            "phase_reserve_V": 1.1075740597524542,
+            "six_channel_voltage_reserve_V": 1.1075740597524542,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.427812425207632,
+            "issues": {},
+            "source_balance_W": 1.162182543978929e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 14.352994520404934,
+            "minimum_pack_A": 0.13195078052388032,
+            "pack_peak_s": 0.39027601608023865,
+            "min_bus_V": 13.107486449997111,
+            "peak_phase_A": 13.995486115742064,
+            "phase_reserve_V": 0.29859459153070134,
+            "six_channel_voltage_reserve_V": 0.29859459153070134,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.427812425207632,
+            "issues": {},
+            "source_balance_W": 1.2469806378589965e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 14.7391015791399,
+            "minimum_pack_A": 0.13197557071687616,
+            "pack_peak_s": 0.39027601608023865,
+            "min_bus_V": 12.777934767770525,
+            "peak_phase_A": 13.995486115742064,
+            "phase_reserve_V": 0.11851175919901902,
+            "six_channel_voltage_reserve_V": 0.11851175919901902,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.427812425207632,
+            "issues": {},
+            "source_balance_W": 1.4247853989957093e-06
+          },
+          "reject": [
+            "bus"
+          ],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 14.658261482641999,
+          "minimum_pack_A": 0.13197061117971587,
+          "pack_peak_s": 0.39027601608023865,
+          "min_bus_V": 12.845464414975956,
+          "peak_phase_A": 13.995486115742064,
+          "phase_reserve_V": 0.1554070595961985,
+          "six_channel_voltage_reserve_V": 0.1554070595961985,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.427812425207632,
+          "issues": {},
+          "source_balance_W": 1.3760476100799224e-06
+        },
+        "reject": [],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "air": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.2,
+        "steps": 53,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2017,
+        "flight_s": 0.33319464249851005,
+        "primal": [
+          4.6537385639277264,
+          2.7765448677996574e-06
+        ],
+        "estimated_fraction": 0.9975912713000644,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.19999929609530412,
+        "cg_rise_m": 0.1287263227915078,
+        "min_vertical_support_N": 7.981505352884373,
+        "friction_violation_N": -3.0920709350781155,
+        "pitch_residual_Nm": 0.03127065141665761,
+        "flight_residual_N": 1.261377407712757e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -6.832798080740283,
+        "max_body_angle_deg": 6.906639048816207,
+        "torque_Nm": [
+          0.7589381778613199,
+          2.545837389135711,
+          0.4726940616643414
+        ],
+        "knee_rad_s": 51.53779805832629,
+        "power": {
+          "pack_A": 14.579872754924274,
+          "minimum_pack_A": 0.1785169780292023,
+          "pack_peak_s": 0.7176135614174302,
+          "min_bus_V": 12.795458192678218,
+          "peak_phase_A": 14.004375500344674,
+          "phase_reserve_V": 0.11602552480046402,
+          "six_channel_voltage_reserve_V": 0.11602552480046402,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.459672113632867,
+          "issues": {},
+          "source_balance_W": 1.3142444110769702e-06
+        },
+        "assumptions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.7,
+        "extra_minimum_W": null,
+        "elapsed_s": 199.657,
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        },
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 65.0,
+          "voltage": 14.4,
+          "cell": 0.022,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.7,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.2,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded",
+        "guard": {
+          "nodes": [
+            25
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        },
+        "landing": {
+          "nodes": [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125
+          ],
+          "reserve_W": 2.4
+        },
+        "flight": {
+          "nodes": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "reserve_W": 1.8
+        }
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 199.99929609530412,
+            "samples": 2017,
+            "com_rise_mm": 128.7263227915078,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7081946424985113,
+            "velocity_m_s": [
+              1.3801357823407796,
+              1.5889460487368734
+            ],
+            "com_flight_error_mm": 1.942890293094024e-13,
+            "knee_torque_Nm": 2.545837389135711,
+            "peak_kinetic_J": 6.054685227260455,
+            "torque_margin_Nm": [
+              0.6160618221386801,
+              1.0541626108642892,
+              0.12730593833565856
+            ],
+            "velocity_margin_rad_s": [
+              183.10768643654896,
+              97.46220194167371,
+              285.6012403886162
+            ],
+            "pitch_residual_Nm": 0.03127065141665761,
+            "flight_force_N": 1.261377407712757e-13,
+            "normal_N": [
+              7.981505352884373,
+              90.11535008054396
+            ],
+            "friction_margin_N": 3.0920709350781155,
+            "e_pack_J": 59.27793943727855
+          },
+          "power": {
+            "pack_A": 14.579872754924274,
+            "minimum_pack_A": 0.1785169780292023,
+            "pack_peak_s": 0.7176135614174302,
+            "min_bus_V": 12.795458192678218,
+            "peak_phase_A": 14.004375500344674,
+            "phase_reserve_V": 0.11602552480046402,
+            "six_channel_voltage_reserve_V": 0.11602552480046402,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.459672113632867,
+            "issues": {},
+            "source_balance_W": 1.3142444110769702e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 199.99929828444476,
+            "samples": 8055,
+            "com_rise_mm": 128.726401628295,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7081946424985113,
+            "velocity_m_s": [
+              1.3801357823407796,
+              1.5889460487368734
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.5497657991306797,
+            "peak_kinetic_J": 6.054687503467565,
+            "torque_margin_Nm": [
+              0.5899016282948933,
+              1.0502342008693204,
+              0.12734533380421081
+            ],
+            "velocity_margin_rad_s": [
+              183.08554484272878,
+              97.43374012833112,
+              285.60124100217246
+            ],
+            "pitch_residual_Nm": 0.031329531999206586,
+            "flight_force_N": 1.937961173136825e-13,
+            "normal_N": [
+              1.984018120372415,
+              90.12583520273171
+            ],
+            "friction_margin_N": 0.7766941993720168,
+            "e_pack_J": 59.27596464216944
+          },
+          "power": {
+            "pack_A": 14.580262370878964,
+            "minimum_pack_A": 0.17739956702023796,
+            "pack_peak_s": 0.7176326926000685,
+            "min_bus_V": 12.795415314725949,
+            "peak_phase_A": 14.025985257874211,
+            "phase_reserve_V": 0.11619975106137659,
+            "six_channel_voltage_reserve_V": 0.11619975106137659,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.46147455944293,
+            "issues": {},
+            "source_balance_W": 1.3365175988155897e-06
+          }
+        },
+        "14400": {
+          "motion": {
+            "height_mm": 199.99929826495062,
+            "samples": 16107,
+            "com_rise_mm": 128.72640162829495,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7081946424985113,
+            "velocity_m_s": [
+              1.3801357823407796,
+              1.5889460487368734
+            ],
+            "com_flight_error_mm": 1.942890293094024e-13,
+            "knee_torque_Nm": 2.5499445498226403,
+            "peak_kinetic_J": 6.0547303623649436,
+            "torque_margin_Nm": [
+              0.5826001871338843,
+              1.0500554501773598,
+              0.12719435529297685
+            ],
+            "velocity_margin_rad_s": [
+              183.08286190336017,
+              97.43374012833112,
+              285.6012231087825
+            ],
+            "pitch_residual_Nm": 0.0313423585742035,
+            "flight_force_N": 2.1433387472953498e-13,
+            "normal_N": [
+              0.9910294606297079,
+              90.1263617625219
+            ],
+            "friction_margin_N": 0.38865406130422436,
+            "e_pack_J": 59.279492692943116
+          },
+          "power": {
+            "pack_A": 14.580719269517617,
+            "minimum_pack_A": 0.17739956670360824,
+            "pack_peak_s": 0.7177053096166962,
+            "min_bus_V": 12.795365032190583,
+            "peak_phase_A": 14.026968546053514,
+            "phase_reserve_V": 0.11619975106137659,
+            "six_channel_voltage_reserve_V": 0.11619975106137659,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.4623350711261995,
+            "issues": {},
+            "source_balance_W": 1.396321309243831e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.30001305179215126,
+          "current_A": [
+            13.021423692094652,
+            14.24468393904862
+          ],
+          "knee_torque_Nm": [
+            -1.2348195289087491,
+            -1.2348198452523511
+          ]
+        }
+      ],
+      "additional_samples": 209,
+      "with_events": {
+        "metrics": {
+          "pack_A": 14.580719269517617,
+          "minimum_pack_A": 0.17739956670360824,
+          "pack_peak_s": 0.7177053096166962,
+          "min_bus_V": 12.795365032190583,
+          "peak_phase_A": 14.027955107467019,
+          "phase_reserve_V": 0.11503236743529932,
+          "six_channel_voltage_reserve_V": 0.11503236743529932,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.462645196549944,
+          "issues": {},
+          "source_balance_W": 1.396321309243831e-06
+        },
+        "reject": [],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.022,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 12.531474593085633,
+            "minimum_pack_A": 0.15985289126646524,
+            "pack_peak_s": 0.30857141857142883,
+            "min_bus_V": 14.821517669009522,
+            "peak_phase_A": 14.027955107467019,
+            "phase_reserve_V": 1.2603067731489377,
+            "six_channel_voltage_reserve_V": 1.2603067731489377,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.462645196549944,
+            "issues": {},
+            "source_balance_W": 1.1320605768361247e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 12.77583432676774,
+            "minimum_pack_A": 0.1598854175464593,
+            "pack_peak_s": 0.31428572428571455,
+            "min_bus_V": 14.543995939107766,
+            "peak_phase_A": 14.027955107467019,
+            "phase_reserve_V": 1.106074818637114,
+            "six_channel_voltage_reserve_V": 1.106074818637114,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.462645196549944,
+            "issues": {},
+            "source_balance_W": 1.1661293015663432e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 14.197828045470779,
+            "minimum_pack_A": 0.1773550686827876,
+            "pack_peak_s": 0.31428572428571455,
+            "min_bus_V": 13.121459476397522,
+            "peak_phase_A": 14.027955107467019,
+            "phase_reserve_V": 0.29762744893579374,
+            "six_channel_voltage_reserve_V": 0.29762744893579374,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.462645196549944,
+            "issues": {},
+            "source_balance_W": 1.2972123464294327e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 14.580719269517617,
+            "minimum_pack_A": 0.17739956670360824,
+            "pack_peak_s": 0.7177053096166962,
+            "min_bus_V": 12.795365032190583,
+            "peak_phase_A": 14.027955107467019,
+            "phase_reserve_V": 0.11503236743529932,
+            "six_channel_voltage_reserve_V": 0.11503236743529932,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.462645196549944,
+            "issues": {},
+            "source_balance_W": 1.396321309243831e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 65.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 14.491175477735265,
+          "minimum_pack_A": 0.1773906635117355,
+          "pack_peak_s": 0.31428572428571455,
+          "min_bus_V": 12.863184193047495,
+          "peak_phase_A": 14.027955107467019,
+          "phase_reserve_V": 0.1524582966813055,
+          "six_channel_voltage_reserve_V": 0.1524582966813055,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.462645196549944,
+          "issues": {},
+          "source_balance_W": 1.4405994406274658e-06
+        },
+        "reject": [],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "nominal": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.21,
+        "steps": 73,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2041,
+        "flight_s": 0.3457652261454929,
+        "primal": [
+          4.097069112217962,
+          8.641269388931505e-07
+        ],
+        "estimated_fraction": 0.9526952372721594,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.20999935408573286,
+        "cg_rise_m": 0.13945516441599393,
+        "min_vertical_support_N": 6.451568317907972,
+        "friction_violation_N": -0.0015205745821367245,
+        "pitch_residual_Nm": 0.031205283731795014,
+        "flight_residual_N": 1.4901098095460272e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -6.874031475857328,
+        "max_body_angle_deg": 6.466224801016794,
+        "torque_Nm": [
+          0.826931980943549,
+          2.663428030117974,
+          0.5086778108329991
+        ],
+        "knee_rad_s": 52.68791732602016,
+        "power": {
+          "pack_A": 14.327276774318419,
+          "minimum_pack_A": 0.116392140581829,
+          "pack_peak_s": 0.30565828402366846,
+          "min_bus_V": 14.65980238032406,
+          "peak_phase_A": 14.651228869169186,
+          "phase_reserve_V": 0.9276291924748641,
+          "six_channel_voltage_reserve_V": 0.9276291924748641,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.582709649785073,
+          "issues": {},
+          "source_balance_W": 1.2983208357297826e-06
+        },
+        "assumptions": {
+          "temp": 45.0,
+          "ocv": 15.95,
+          "field": 0.82,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.7,
+        "extra_minimum_W": null,
+        "elapsed_s": 206.109,
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 45.0,
+          "voltage": 15.95,
+          "cell": 0.017,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.7,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.21,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded"
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 209.99935408573288,
+            "samples": 2041,
+            "com_rise_mm": 139.45516441599392,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7207652261454929,
+            "velocity_m_s": [
+              1.3811831248517452,
+              1.6538378474515654
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.663428030117974,
+            "peak_kinetic_J": 6.358418177211514,
+            "torque_margin_Nm": [
+              0.548068019056451,
+              0.9365719698820261,
+              0.09132218916700086
+            ],
+            "velocity_margin_rad_s": [
+              182.3973625516025,
+              96.31208267397983,
+              284.47375523158803
+            ],
+            "pitch_residual_Nm": 0.031205283731795014,
+            "flight_force_N": 1.4901098095460272e-13,
+            "normal_N": [
+              6.451568317907972,
+              96.90477693643747
+            ],
+            "friction_margin_N": 0.0015205745821367245,
+            "e_pack_J": 59.26629500465017
+          },
+          "power": {
+            "pack_A": 14.327276774318419,
+            "minimum_pack_A": 0.116392140581829,
+            "pack_peak_s": 0.30565828402366846,
+            "min_bus_V": 14.65980238032406,
+            "peak_phase_A": 14.651228869169186,
+            "phase_reserve_V": 0.9276291924748641,
+            "six_channel_voltage_reserve_V": 0.9276291924748641,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.582709649785073,
+            "issues": {},
+            "source_balance_W": 1.2983208357297826e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 209.9993510612715,
+            "samples": 8145,
+            "com_rise_mm": 139.45532872192427,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7207652261454929,
+            "velocity_m_s": [
+              1.3811831248517452,
+              1.6538378474515654
+            ],
+            "com_flight_error_mm": 2.220446049250313e-13,
+            "knee_torque_Nm": 2.664940164481557,
+            "peak_kinetic_J": 6.358419319967595,
+            "torque_margin_Nm": [
+              0.5272360897209971,
+              0.9350598355184432,
+              0.09122360500914906
+            ],
+            "velocity_margin_rad_s": [
+              182.3767620626444,
+              96.26417583175265,
+              284.47327426363915
+            ],
+            "pitch_residual_Nm": 0.03119693685917392,
+            "flight_force_N": 1.579191544276094e-13,
+            "normal_N": [
+              2.069330635347587,
+              96.90747575306139
+            ],
+            "friction_margin_N": 0.0022287128987441562,
+            "e_pack_J": 59.268082581017545
+          },
+          "power": {
+            "pack_A": 14.376376718126856,
+            "minimum_pack_A": 0.11519997158623929,
+            "pack_peak_s": 0.3054166666666665,
+            "min_bus_V": 14.655380840095185,
+            "peak_phase_A": 14.659546956382831,
+            "phase_reserve_V": 0.9281208000698982,
+            "six_channel_voltage_reserve_V": 0.9281208000698982,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.586126983582901,
+            "issues": {},
+            "source_balance_W": 1.3067876665218137e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.30535368937157087,
+          "current_A": [
+            12.966027697090947,
+            14.389755213480464
+          ],
+          "knee_torque_Nm": [
+            -1.5022914479544727,
+            -1.5022913991014097
+          ]
+        }
+      ],
+      "additional_samples": 212,
+      "with_events": {
+        "metrics": {
+          "pack_A": 14.389755213480464,
+          "minimum_pack_A": 0.11519997158623929,
+          "pack_peak_s": 0.30535369937157086,
+          "min_bus_V": 14.65417608198714,
+          "peak_phase_A": 14.665850110125596,
+          "phase_reserve_V": 0.9248060333909374,
+          "six_channel_voltage_reserve_V": 0.9248060333909374,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.586232088595689,
+          "issues": {},
+          "source_balance_W": 1.3076314040461057e-06
+        },
+        "reject": [],
+        "conditions": {
+          "temp": 45.0,
+          "ocv": 15.95,
+          "field": 0.82,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 14.389755213480464,
+            "minimum_pack_A": 0.11519997158623929,
+            "pack_peak_s": 0.30535369937157086,
+            "min_bus_V": 14.65417608198714,
+            "peak_phase_A": 14.665850110125596,
+            "phase_reserve_V": 0.9248060333909374,
+            "six_channel_voltage_reserve_V": 0.9248060333909374,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.586232088595689,
+            "issues": {},
+            "source_balance_W": 1.3076314040461057e-06
+          },
+          "reject": [],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 14.724290267689375,
+            "minimum_pack_A": 0.1152169356698356,
+            "pack_peak_s": 0.30535369937157086,
+            "min_bus_V": 14.329564779831884,
+            "peak_phase_A": 14.665850110125596,
+            "phase_reserve_V": 0.7502452330747218,
+            "six_channel_voltage_reserve_V": 0.7502452330747218,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.586232088595689,
+            "issues": {},
+            "source_balance_W": 1.3666108991117198e-06
+          },
+          "reject": [
+            "bus"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 16.45562438471987,
+            "minimum_pack_A": 0.12787684233051677,
+            "pack_peak_s": 0.7306196608103541,
+            "min_bus_V": 12.918140764230689,
+            "peak_phase_A": 14.665850110125596,
+            "phase_reserve_V": -0.054979277121947945,
+            "six_channel_voltage_reserve_V": -0.054979277121947945,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 109.98023858669903,
+            "copper_J_per_knee": 7.586232088595689,
+            "issues": {
+              "above_15A_design_envelope": 851,
+              "Left_Knee:modulation": 6
+            },
+            "source_balance_W": 1.4964716932297506e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "phase",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 17.227160214417943,
+            "minimum_pack_A": 0.12790009455434714,
+            "pack_peak_s": 0.7304808659559194,
+            "min_bus_V": 12.504119339715896,
+            "peak_phase_A": 14.665850110125596,
+            "phase_reserve_V": -0.26421671649223644,
+            "six_channel_voltage_reserve_V": -0.26421671649223644,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 113.56282251992067,
+            "copper_J_per_knee": 7.586232088595689,
+            "issues": {
+              "above_15A_design_envelope": 878,
+              "Left_Knee:modulation": 19,
+              "Right_Knee:modulation": 14
+            },
+            "source_balance_W": 1.5995305489013845e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "phase",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 20.504133825698855,
+          "minimum_pack_A": 0.21674929171113766,
+          "pack_peak_s": 0.7304808659559194,
+          "min_bus_V": 12.225498903134655,
+          "peak_phase_A": 14.665850110125596,
+          "phase_reserve_V": -0.36938356809670836,
+          "six_channel_voltage_reserve_V": -0.36938356809670836,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 119.9832675774842,
+          "copper_J_per_knee": 8.129166613670693,
+          "issues": {
+            "above_15A_design_envelope": 926,
+            "Left_Knee:modulation": 24,
+            "Right_Knee:modulation": 20,
+            "Left_Wheel:modulation": 21,
+            "Right_Wheel:modulation": 12
+          },
+          "source_balance_W": 1.9740740455631567e-06
+        },
+        "reject": [
+          "bus",
+          "15A",
+          "phase",
+          "drive"
+        ],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "edge": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.215,
+        "steps": 133,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2051,
+        "flight_s": 0.3511892415386389,
+        "primal": [
+          5.0215762711157215,
+          2.2444733360771352e-07
+        ],
+        "estimated_fraction": 1.0000000099975646,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.2149992938059865,
+        "cg_rise_m": 0.14448366724825965,
+        "min_vertical_support_N": 7.204239814501122,
+        "friction_violation_N": -0.014322220814554143,
+        "pitch_residual_Nm": 0.03153871843405204,
+        "flight_residual_N": 2.046484129134222e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -9.324684676902034,
+        "max_body_angle_deg": 6.5895968798001885,
+        "torque_Nm": [
+          0.810466292975206,
+          2.690237572325289,
+          0.5182527891944155
+        ],
+        "knee_rad_s": 53.32135061765106,
+        "power": {
+          "pack_A": 15.07452970565291,
+          "minimum_pack_A": 0.026910080026056993,
+          "pack_peak_s": 0.30621301775147913,
+          "min_bus_V": 14.592510879748614,
+          "peak_phase_A": 14.79870525460755,
+          "phase_reserve_V": 0.7694585774914611,
+          "six_channel_voltage_reserve_V": 0.7694585774914611,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.5547337278106468,
+          "copper_J_per_knee": 7.796519687637301,
+          "issues": {
+            "above_15A_design_envelope": 1
+          },
+          "source_balance_W": 1.4321266164074586e-06
+        },
+        "assumptions": {
+          "temp": 45.0,
+          "ocv": 15.95,
+          "field": 0.82,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.7,
+        "extra_minimum_W": null,
+        "elapsed_s": 202.125,
+        "guard": null,
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 45.0,
+          "voltage": 15.95,
+          "cell": 0.017,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.7,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.215,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded"
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 214.9992938059865,
+            "samples": 2051,
+            "com_rise_mm": 144.48366724825965,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7261892415386398,
+            "velocity_m_s": [
+              1.4045447131975046,
+              1.683389986632795
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.690237572325289,
+            "peak_kinetic_J": 6.55265690291449,
+            "torque_margin_Nm": [
+              0.564533707024794,
+              0.9097624276747109,
+              0.08174721080558445
+            ],
+            "velocity_margin_rad_s": [
+              181.80993216857402,
+              95.67864938234894,
+              284.8436297153887
+            ],
+            "pitch_residual_Nm": 0.03153871843405204,
+            "flight_force_N": 2.046484129134222e-13,
+            "normal_N": [
+              7.204239814501122,
+              98.09259135109328
+            ],
+            "friction_margin_N": 0.014322220814554143,
+            "e_pack_J": 60.80993287268794
+          },
+          "power": {
+            "pack_A": 15.07452970565291,
+            "minimum_pack_A": 0.026910080026056993,
+            "pack_peak_s": 0.30621301775147913,
+            "min_bus_V": 14.592510879748614,
+            "peak_phase_A": 14.79870525460755,
+            "phase_reserve_V": 0.7694585774914611,
+            "six_channel_voltage_reserve_V": 0.7694585774914611,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.5547337278106468,
+            "copper_J_per_knee": 7.796519687637301,
+            "issues": {
+              "above_15A_design_envelope": 1
+            },
+            "source_balance_W": 1.4321266164074586e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 214.99929047520968,
+            "samples": 8185,
+            "com_rise_mm": 144.48367216594625,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7261892415386398,
+            "velocity_m_s": [
+              1.4045447131975046,
+              1.683389986632795
+            ],
+            "com_flight_error_mm": 2.220446049250313e-13,
+            "knee_torque_Nm": 2.6918085542594627,
+            "peak_kinetic_J": 6.552654648724741,
+            "torque_margin_Nm": [
+              0.5502198988099183,
+              0.9081914457405373,
+              0.08157337898495509
+            ],
+            "velocity_margin_rad_s": [
+              181.7904312908645,
+              95.62447739656686,
+              284.8436213945846
+            ],
+            "pitch_residual_Nm": 0.03156906531652076,
+            "flight_force_N": 1.6042777583626777e-13,
+            "normal_N": [
+              2.1140580064428853,
+              98.09667168420468
+            ],
+            "friction_margin_N": 0.006863679506240672,
+            "e_pack_J": 60.80458847761127
+          },
+          "power": {
+            "pack_A": 15.169104330376932,
+            "minimum_pack_A": 0.025117271172353184,
+            "pack_peak_s": 0.30569444444444427,
+            "min_bus_V": 14.583994260880791,
+            "peak_phase_A": 14.807347055927742,
+            "phase_reserve_V": 0.7699146738941716,
+            "six_channel_voltage_reserve_V": 0.7699146738941716,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.9722222222222354,
+            "copper_J_per_knee": 7.7994479896985505,
+            "issues": {
+              "above_15A_design_envelope": 7
+            },
+            "source_balance_W": 1.4296891102105747e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.30567865950157885,
+          "current_A": [
+            13.803985004728805,
+            15.172064216853508
+          ],
+          "knee_torque_Nm": [
+            -1.4621812427823537,
+            -1.4621810909446398
+          ]
+        }
+      ],
+      "additional_samples": 210,
+      "with_events": {
+        "metrics": {
+          "pack_A": 15.172064216853508,
+          "minimum_pack_A": 0.025117271172353184,
+          "pack_peak_s": 0.30567866950157885,
+          "min_bus_V": 14.583727717660699,
+          "peak_phase_A": 14.813878439749184,
+          "phase_reserve_V": 0.7668411802168045,
+          "six_channel_voltage_reserve_V": 0.7668411802168045,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.9185627206431957,
+          "copper_J_per_knee": 7.799223203958874,
+          "issues": {
+            "above_15A_design_envelope": 8
+          },
+          "source_balance_W": 1.4296891102105747e-06
+        },
+        "reject": [
+          "bus",
+          "15A",
+          "drive"
+        ],
+        "conditions": {
+          "temp": 45.0,
+          "ocv": 15.95,
+          "field": 0.82,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 15.172064216853508,
+            "minimum_pack_A": 0.025117271172353184,
+            "pack_peak_s": 0.30567866950157885,
+            "min_bus_V": 14.583727717660699,
+            "peak_phase_A": 14.813878439749184,
+            "phase_reserve_V": 0.7668411802168045,
+            "six_channel_voltage_reserve_V": 0.7668411802168045,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.9185627206431957,
+            "copper_J_per_knee": 7.799223203958874,
+            "issues": {
+              "above_15A_design_envelope": 8
+            },
+            "source_balance_W": 1.4296891102105747e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 15.550471740228904,
+            "minimum_pack_A": 0.02511813602353674,
+            "pack_peak_s": 0.30567866950157885,
+            "min_bus_V": 14.238641989529984,
+            "peak_phase_A": 14.813878439749184,
+            "phase_reserve_V": 0.5813948547868764,
+            "six_channel_voltage_reserve_V": 0.5813948547868764,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 9.525368592658845,
+            "copper_J_per_knee": 7.799223203958874,
+            "issues": {
+              "above_15A_design_envelope": 70
+            },
+            "source_balance_W": 1.4594173514126396e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 17.482610847680224,
+            "minimum_pack_A": 0.028114852966329762,
+            "pack_peak_s": 0.7382643938744556,
+            "min_bus_V": 12.825658744735822,
+            "peak_phase_A": 14.813878439749184,
+            "phase_reserve_V": -0.22195474886933564,
+            "six_channel_voltage_reserve_V": -0.22195474886933564,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 114.14349046624642,
+            "copper_J_per_knee": 7.799223203958874,
+            "issues": {
+              "above_15A_design_envelope": 884,
+              "Left_Knee:modulation": 17,
+              "Right_Knee:modulation": 12
+            },
+            "source_balance_W": 1.6542813128239686e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "phase",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 18.367678901785677,
+            "minimum_pack_A": 0.0281160750393864,
+            "pack_peak_s": 0.7382643938744556,
+            "min_bus_V": 12.378603160893608,
+            "peak_phase_A": 14.813878439749184,
+            "phase_reserve_V": -0.44577077103500873,
+            "six_channel_voltage_reserve_V": -0.44577077103500873,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 116.78094711645234,
+            "copper_J_per_knee": 7.799223203958874,
+            "issues": {
+              "above_15A_design_envelope": 903,
+              "Left_Knee:modulation": 32,
+              "Right_Knee:modulation": 24
+            },
+            "source_balance_W": 1.735323998275362e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "phase",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 21.945174562493065,
+          "minimum_pack_A": 0.10845424854981311,
+          "pack_peak_s": 0.7360436762035011,
+          "min_bus_V": 12.07267388309605,
+          "peak_phase_A": 14.813878439749184,
+          "phase_reserve_V": -0.5541717652601612,
+          "six_channel_voltage_reserve_V": -0.5541717652601612,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 121.08409984386648,
+          "copper_J_per_knee": 8.35740116328614,
+          "issues": {
+            "above_15A_design_envelope": 936,
+            "Left_Knee:modulation": 55,
+            "Right_Knee:modulation": 35,
+            "Left_Wheel:modulation": 41,
+            "Right_Wheel:modulation": 37
+          },
+          "source_balance_W": 2.062165364691282e-06
+        },
+        "reject": [
+          "bus",
+          "15A",
+          "phase",
+          "drive"
+        ],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "reserve": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.215,
+        "steps": 120,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2051,
+        "flight_s": 0.35116680218969,
+        "primal": [
+          5.392351701883969,
+          2.833860639483987e-05
+        ],
+        "estimated_fraction": 1.0000000096862196,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.21499930002203196,
+        "cg_rise_m": 0.1444695250489302,
+        "min_vertical_support_N": 7.065624451411573,
+        "friction_violation_N": -0.01448591510873598,
+        "pitch_residual_Nm": 0.03151643594360315,
+        "flight_residual_N": 1.527587194491898e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -9.461616672524828,
+        "max_body_angle_deg": 6.623729051590356,
+        "torque_Nm": [
+          0.8084120148253658,
+          2.6899264157576726,
+          0.5190122939275158
+        ],
+        "knee_rad_s": 53.32470103783671,
+        "power": {
+          "pack_A": 14.735129445023958,
+          "minimum_pack_A": 0.02274868856772838,
+          "pack_peak_s": 0.7383559913788806,
+          "min_bus_V": 14.623074497334741,
+          "peak_phase_A": 14.796993616059506,
+          "phase_reserve_V": 0.7700651731365014,
+          "six_channel_voltage_reserve_V": 0.7700651731365014,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.80651048232917,
+          "issues": {},
+          "source_balance_W": 1.258499771950028e-06
+        },
+        "assumptions": {
+          "temp": 45.0,
+          "ocv": 15.95,
+          "field": 0.82,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 14.7,
+        "extra_minimum_W": null,
+        "elapsed_s": 211.765,
+        "guard": {
+          "nodes": [
+            26
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        },
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 45.0,
+          "voltage": 15.95,
+          "cell": 0.017,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.7,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.215,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded",
+        "guard": {
+          "nodes": [
+            26
+          ],
+          "reserve_W": 1.5,
+          "axis": "Knee"
+        }
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 214.99930002203197,
+            "samples": 2051,
+            "com_rise_mm": 144.46952504893022,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7261668021896914,
+            "velocity_m_s": [
+              1.4063435302556486,
+              1.6833075902238572
+            ],
+            "com_flight_error_mm": 1.6653345369377348e-13,
+            "knee_torque_Nm": 2.6899264157576726,
+            "peak_kinetic_J": 6.557134635539607,
+            "torque_margin_Nm": [
+              0.5665879851746342,
+              0.9100735842423275,
+              0.08098770607248418
+            ],
+            "velocity_margin_rad_s": [
+              181.83139800986282,
+              95.67529896216328,
+              284.87528996387175
+            ],
+            "pitch_residual_Nm": 0.03151643594360315,
+            "flight_force_N": 1.527587194491898e-13,
+            "normal_N": [
+              7.065624451411573,
+              97.98141943098346
+            ],
+            "friction_margin_N": 0.01448591510873598,
+            "e_pack_J": 60.98471875840584
+          },
+          "power": {
+            "pack_A": 14.735129445023958,
+            "minimum_pack_A": 0.02274868856772838,
+            "pack_peak_s": 0.7383559913788806,
+            "min_bus_V": 14.623074497334741,
+            "peak_phase_A": 14.796993616059506,
+            "phase_reserve_V": 0.7700651731365014,
+            "six_channel_voltage_reserve_V": 0.7700651731365014,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.80651048232917,
+            "issues": {},
+            "source_balance_W": 1.258499771950028e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 214.99929672995674,
+            "samples": 8185,
+            "com_rise_mm": 144.46952973460185,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7261668021896914,
+            "velocity_m_s": [
+              1.4063435302556486,
+              1.6833075902238572
+            ],
+            "com_flight_error_mm": 2.220446049250313e-13,
+            "knee_torque_Nm": 2.6914370196212474,
+            "peak_kinetic_J": 6.557132279690163,
+            "torque_margin_Nm": [
+              0.5523205953902612,
+              0.9085629803787527,
+              0.08079219313167951
+            ],
+            "velocity_margin_rad_s": [
+              181.81199025776326,
+              95.6214785962725,
+              284.87511441807567
+            ],
+            "pitch_residual_Nm": 0.031534245717666776,
+            "flight_force_N": 1.6536009462393143e-13,
+            "normal_N": [
+              2.1141265946810357,
+              97.98771549360366
+            ],
+            "friction_margin_N": 0.007317057361443169,
+            "e_pack_J": 60.97726792804391
+          },
+          "power": {
+            "pack_A": 14.73447154348894,
+            "minimum_pack_A": 0.02096768336605781,
+            "pack_peak_s": 0.7382419545255072,
+            "min_bus_V": 14.623133742577771,
+            "peak_phase_A": 14.805303284158516,
+            "phase_reserve_V": 0.7705194471807548,
+            "six_channel_voltage_reserve_V": 0.7705194471807548,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.808625278670933,
+            "issues": {},
+            "source_balance_W": 1.3998685659544208e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.3056797151319004,
+          "current_A": [
+            13.130422263371196,
+            14.4179708087478
+          ],
+          "knee_torque_Nm": [
+            -1.4266323288105018,
+            -1.4266323477238325
+          ]
+        }
+      ],
+      "additional_samples": 211,
+      "with_events": {
+        "metrics": {
+          "pack_A": 14.73447154348894,
+          "minimum_pack_A": 0.02096768336605781,
+          "pack_peak_s": 0.7382419545255072,
+          "min_bus_V": 14.623133742577771,
+          "peak_phase_A": 14.811591849158754,
+          "phase_reserve_V": 0.7674582966092576,
+          "six_channel_voltage_reserve_V": 0.7674582966092576,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 0.0,
+          "copper_J_per_knee": 7.808341405659918,
+          "issues": {},
+          "source_balance_W": 1.3998685659544208e-06
+        },
+        "reject": [
+          "bus"
+        ],
+        "conditions": {
+          "temp": 45.0,
+          "ocv": 15.95,
+          "field": 0.82,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 14.73447154348894,
+            "minimum_pack_A": 0.02096768336605781,
+            "pack_peak_s": 0.7382419545255072,
+            "min_bus_V": 14.623133742577771,
+            "peak_phase_A": 14.811591849158754,
+            "phase_reserve_V": 0.7674582966092576,
+            "six_channel_voltage_reserve_V": 0.7674582966092576,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 0.0,
+            "copper_J_per_knee": 7.808341405659918,
+            "issues": {},
+            "source_balance_W": 1.3998685659544208e-06
+          },
+          "reject": [
+            "bus"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 15.183074441125202,
+            "minimum_pack_A": 0.020968296402475883,
+            "pack_peak_s": 0.7382419545255072,
+            "min_bus_V": 14.279074737896043,
+            "peak_phase_A": 14.811591849158754,
+            "phase_reserve_V": 0.5820300669557463,
+            "six_channel_voltage_reserve_V": 0.5820300669557463,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 7.078662639171784,
+            "copper_J_per_knee": 7.808341405659918,
+            "issues": {
+              "above_15A_design_envelope": 51
+            },
+            "source_balance_W": 1.4512313128989263e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 15.95,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 17.487822698625955,
+            "minimum_pack_A": 0.02351945796262389,
+            "pack_peak_s": 0.7382419545255072,
+            "min_bus_V": 12.825189407974188,
+            "peak_phase_A": 14.811591849158754,
+            "phase_reserve_V": -0.22132236474730593,
+            "six_channel_voltage_reserve_V": -0.22132236474730593,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 112.28156827408073,
+            "copper_J_per_knee": 7.808341405659918,
+            "issues": {
+              "above_15A_design_envelope": 870,
+              "Left_Knee:modulation": 17,
+              "Right_Knee:modulation": 12
+            },
+            "source_balance_W": 1.6433172618235403e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "phase",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 18.37490957561983,
+            "minimum_pack_A": 0.023520330448758564,
+            "pack_peak_s": 0.7382419545255072,
+            "min_bus_V": 12.377807411941815,
+            "peak_phase_A": 14.811591849158754,
+            "phase_reserve_V": -0.4451142326367714,
+            "six_channel_voltage_reserve_V": -0.4451142326367714,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 116.91818097269929,
+            "copper_J_per_knee": 7.808341405659918,
+            "issues": {
+              "above_15A_design_envelope": 904,
+              "Left_Knee:modulation": 32,
+              "Right_Knee:modulation": 24
+            },
+            "source_balance_W": 1.774588028524704e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "phase",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 45.0,
+            "ocv": 14.4,
+            "field": 0.82,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": {
+          "pack_A": 21.999887115738623,
+          "minimum_pack_A": 0.10365930819357971,
+          "pack_peak_s": 0.7360212368545527,
+          "min_bus_V": 12.066871516214515,
+          "peak_phase_A": 14.811591849158754,
+          "phase_reserve_V": -0.5534867772623011,
+          "six_channel_voltage_reserve_V": -0.5534867772623011,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 121.4989376196661,
+          "copper_J_per_knee": 8.367171940132826,
+          "issues": {
+            "above_15A_design_envelope": 939,
+            "Left_Knee:modulation": 57,
+            "Right_Knee:modulation": 35,
+            "Left_Wheel:modulation": 41,
+            "Right_Wheel:modulation": 37
+          },
+          "source_balance_W": 1.9636711314774402e-06
+        },
+        "reject": [
+          "bus",
+          "15A",
+          "phase",
+          "drive"
+        ],
+        "conditions": {
+          "temp": 65.0,
+          "ocv": 14.4,
+          "field": 0.82,
+          "cell": 0.021,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "tested_hardware": false
+    },
+    "higher": {
+      "decision": {
+        "converged": false,
+        "status": "Maximum_Iterations_Exceeded",
+        "residual": [
+          46.14238033527739
+        ],
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.82,
+          "temp": 45.0,
+          "voltage": 15.95,
+          "cell": 0.017,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 14.7,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "goal": 0.22,
+        "steps": 380,
+        "exact_hessian": true,
+        "minimum_watts": null
+      },
+      "tested_hardware": false
+    },
+    "control": {
+      "decision": {
+        "converged": true,
+        "status": "Solve_Succeeded",
+        "goal_m": 0.25,
+        "steps": 103,
+        "exact_hessian": true,
+        "nodes": 167,
+        "grid": 2125,
+        "flight_s": 0.3928384625783842,
+        "primal": [
+          4.220185397765778,
+          2.0799947240135452e-06
+        ],
+        "estimated_fraction": 0.9089910821069588,
+        "sample_hz": 1800,
+        "max_tread_bottom_m": 0.24999910861542876,
+        "cg_rise_m": 0.18370572271169167,
+        "min_vertical_support_N": 2.645593617425451,
+        "friction_violation_N": -0.004945468283848342,
+        "pitch_residual_Nm": 0.03724987862235278,
+        "flight_residual_N": 1.8103595980721514e-13,
+        "trial_mass_kg": 1.9168281742720477,
+        "min_body_angle_deg": -4.696896490869208,
+        "max_body_angle_deg": 5.544411218022077,
+        "torque_Nm": [
+          0.9234937693233871,
+          3.417559509632905,
+          0.5360805533800039
+        ],
+        "knee_rad_s": 55.82847726259531,
+        "power": {
+          "pack_A": 25.365453420439508,
+          "minimum_pack_A": 0.25157111535787435,
+          "pack_peak_s": 0.3173076923076921,
+          "min_bus_V": 13.935794275454077,
+          "peak_phase_A": 18.136108232748608,
+          "phase_reserve_V": 0.520555365306528,
+          "six_channel_voltage_reserve_V": 0.520555365306528,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 86.52861918088706,
+          "copper_J_per_knee": 8.97069487503572,
+          "issues": {
+            "above_15A_design_envelope": 156
+          },
+          "source_balance_W": 2.069351545230802e-06
+        },
+        "assumptions": {
+          "temp": 35.0,
+          "ocv": 16.22,
+          "field": 0.85,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        },
+        "max_power_limit_A": 28,
+        "extra_minimum_W": null,
+        "elapsed_s": 168.266,
+        "guard": null,
+        "tested_hardware": false
+      },
+      "input": {
+        "tire": "standard",
+        "kg": 1.9168281742720477,
+        "spec": {
+          "modelled": "coil01",
+          "field": 0.85,
+          "temp": 35.0,
+          "voltage": 16.22,
+          "cell": 0.017,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 28,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "initial": 1.3,
+        "goal": 0.25,
+        "source": "b0d0a8821fdc87f86621f51817cea2e399f91b701b0c4579db22ab058f89245b",
+        "status": "Solve_Succeeded"
+      },
+      "replay": {
+        "1800": {
+          "motion": {
+            "height_mm": 249.99910861542875,
+            "samples": 2125,
+            "com_rise_mm": 183.70572271169166,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7678384625783834,
+            "velocity_m_s": [
+              1.3679968191972263,
+              1.8981770576301527
+            ],
+            "com_flight_error_mm": 2.220446049250313e-13,
+            "knee_torque_Nm": 3.417559509632905,
+            "peak_kinetic_J": 7.46250894800413,
+            "torque_margin_Nm": [
+              0.4515062306766129,
+              0.1824404903670951,
+              0.06391944661999605
+            ],
+            "velocity_margin_rad_s": [
+              178.0297818906056,
+              93.1715227374047,
+              286.7871360465616
+            ],
+            "pitch_residual_Nm": 0.03724987862235278,
+            "flight_force_N": 1.8103595980721514e-13,
+            "normal_N": [
+              2.645593617425451,
+              124.1638849368086
+            ],
+            "friction_margin_N": 0.004945468283848342,
+            "e_pack_J": 69.98614117567085
+          },
+          "power": {
+            "pack_A": 25.365453420439508,
+            "minimum_pack_A": 0.25157111535787435,
+            "pack_peak_s": 0.3173076923076921,
+            "min_bus_V": 13.935794275454077,
+            "peak_phase_A": 18.136108232748608,
+            "phase_reserve_V": 0.520555365306528,
+            "six_channel_voltage_reserve_V": 0.520555365306528,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 86.52861918088706,
+            "copper_J_per_knee": 8.97069487503572,
+            "issues": {
+              "above_15A_design_envelope": 156
+            },
+            "source_balance_W": 2.069351545230802e-06
+          }
+        },
+        "7200": {
+          "motion": {
+            "height_mm": 249.99910451750554,
+            "samples": 8485,
+            "com_rise_mm": 183.70574254945404,
+            "liftoff_s": 0.3749999999999998,
+            "landing_s": 0.7678384625783834,
+            "velocity_m_s": [
+              1.3679968191972263,
+              1.8981770576301527
+            ],
+            "com_flight_error_mm": 2.220446049250313e-13,
+            "knee_torque_Nm": 3.417540523974499,
+            "peak_kinetic_J": 7.46346003412245,
+            "torque_margin_Nm": [
+              0.43031673774962576,
+              0.18245947602550094,
+              0.06384430887188908
+            ],
+            "velocity_margin_rad_s": [
+              178.0297818906056,
+              93.16180532183722,
+              286.78701865594354
+            ],
+            "pitch_residual_Nm": 0.037250495162694415,
+            "flight_force_N": 1.960278173692104e-13,
+            "normal_N": [
+              2.3669691426003148,
+              124.19494102234816
+            ],
+            "friction_margin_N": -1.624432020008726e-07,
+            "e_pack_J": 69.97490406789575
+          },
+          "power": {
+            "pack_A": 25.513389200622562,
+            "minimum_pack_A": 0.25184028956559923,
+            "pack_peak_s": 0.31708333333333316,
+            "min_bus_V": 13.922472386412386,
+            "peak_phase_A": 18.136007480748606,
+            "phase_reserve_V": 0.5202834749036773,
+            "six_channel_voltage_reserve_V": 0.5202834749036773,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 86.79056706134556,
+            "copper_J_per_knee": 8.971219214983071,
+            "issues": {
+              "above_15A_design_envelope": 625
+            },
+            "source_balance_W": 2.218651815155681e-06
+          }
+        }
+      },
+      "switches": [
+        {
+          "time_s": 0.3169597767708926,
+          "current_A": [
+            23.58937995874656,
+            25.593996585602618
+          ],
+          "knee_torque_Nm": [
+            -1.7277037878045565,
+            -1.727701490810263
+          ]
+        }
+      ],
+      "additional_samples": 213,
+      "with_events": {
+        "metrics": {
+          "pack_A": 25.593996585602618,
+          "minimum_pack_A": 0.25184028956559923,
+          "pack_peak_s": 0.3169597867708926,
+          "min_bus_V": 13.91521354316759,
+          "peak_phase_A": 18.136377916552473,
+          "phase_reserve_V": 0.5202834749036773,
+          "six_channel_voltage_reserve_V": 0.5202834749036773,
+          "model_iq_peak_limit_A": 32.0,
+          "over15_ms": 86.79056706134556,
+          "copper_J_per_knee": 8.971818645336235,
+          "issues": {
+            "above_15A_design_envelope": 677
+          },
+          "source_balance_W": 2.218651815155681e-06
+        },
+        "reject": [
+          "15A",
+          "slip",
+          "drive"
+        ],
+        "conditions": {
+          "temp": 35.0,
+          "ocv": 16.22,
+          "field": 0.85,
+          "cell": 0.017,
+          "aux": 10.0,
+          "bus_temp": 50.0
+        }
+      },
+      "corners": {
+        "15.95V-17mOhm": {
+          "metrics": {
+            "pack_A": 26.25740609901494,
+            "minimum_pack_A": 0.25613384473810463,
+            "pack_peak_s": 0.3169597867708926,
+            "min_bus_V": 13.585472296554055,
+            "peak_phase_A": 18.136377916552473,
+            "phase_reserve_V": 0.33221518303924924,
+            "six_channel_voltage_reserve_V": 0.33221518303924924,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 87.76227704630706,
+            "copper_J_per_knee": 8.971818645336235,
+            "issues": {
+              "above_15A_design_envelope": 684
+            },
+            "source_balance_W": 2.2769518750465068e-06
+          },
+          "reject": [
+            "15A",
+            "slip",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 35.0,
+            "ocv": 15.95,
+            "field": 0.85,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "15.95V-22mOhm": {
+          "metrics": {
+            "pack_A": 27.772548931234635,
+            "minimum_pack_A": 0.2562167533113858,
+            "pack_peak_s": 0.3169597867708926,
+            "min_bus_V": 12.893579919721509,
+            "peak_phase_A": 18.136377916552473,
+            "phase_reserve_V": -0.04740699461606024,
+            "six_channel_voltage_reserve_V": -0.04740699461606024,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 89.15048295218156,
+            "copper_J_per_knee": 8.971818645336235,
+            "issues": {
+              "above_15A_design_envelope": 694,
+              "Left_Knee:modulation": 95
+            },
+            "source_balance_W": 2.4782472252127263e-06
+          },
+          "reject": [
+            "15A",
+            "phase",
+            "slip",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 35.0,
+            "ocv": 15.95,
+            "field": 0.85,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-17mOhm": {
+          "metrics": {
+            "pack_A": 31.183193825521666,
+            "minimum_pack_A": 0.2839356428243282,
+            "pack_peak_s": 0.3169597867708926,
+            "min_bus_V": 11.591896053847579,
+            "peak_phase_A": 18.136377916552473,
+            "phase_reserve_V": -0.819718040749442,
+            "six_channel_voltage_reserve_V": -0.819718040749442,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 94.00909226513349,
+            "copper_J_per_knee": 8.971818645336235,
+            "issues": {
+              "above_15A_design_envelope": 731,
+              "Left_Knee:modulation": 255,
+              "Right_Knee:modulation": 235
+            },
+            "source_balance_W": 2.7711607799574267e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "phase",
+            "slip",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 35.0,
+            "ocv": 14.4,
+            "field": 0.85,
+            "cell": 0.017,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        },
+        "14.40V-22mOhm": {
+          "metrics": {
+            "pack_A": 34.38808783759653,
+            "minimum_pack_A": 0.2840486941774252,
+            "pack_peak_s": 0.3169597867708926,
+            "min_bus_V": 10.615527697891498,
+            "peak_phase_A": 18.136377916552473,
+            "phase_reserve_V": -1.365548193261998,
+            "six_channel_voltage_reserve_V": -1.365548193261998,
+            "model_iq_peak_limit_A": 32.0,
+            "over15_ms": 95.39720413655387,
+            "copper_J_per_knee": 8.971818645336235,
+            "issues": {
+              "above_15A_design_envelope": 741,
+              "Left_Knee:modulation": 326,
+              "Right_Knee:modulation": 305,
+              "Left_Wheel:modulation": 28
+            },
+            "source_balance_W": 3.093904766160449e-06
+          },
+          "reject": [
+            "bus",
+            "15A",
+            "phase",
+            "slip",
+            "drive"
+          ],
+          "conditions": {
+            "temp": 35.0,
+            "ocv": 14.4,
+            "field": 0.85,
+            "cell": 0.022,
+            "aux": 10.0,
+            "bus_temp": 50.0
+          }
+        }
+      },
+      "warm": {
+        "metrics": null,
+        "reject": [
+          "DC_equilibrium_unavailable",
+          "power_above_15A_budget"
+        ],
+        "conditions": {
+          "modelled": "coil01",
+          "field": 0.85,
+          "temp": 65.0,
+          "voltage": 14.4,
+          "cell": 0.021,
+          "load": 10.0,
+          "bus_temp": 50.0,
+          "limit": 28,
+          "flux_factor": 1.0,
+          "mu": 0.655
+        },
+        "time_s": 0.7796360252053299,
+        "shaft": {
+          "Hip": [
+            -27.279902761129385,
+            0.3831177981040561
+          ],
+          "Knee": [
+            33.77995170571142,
+            -3.322659548759261
+          ],
+          "Wheel": [
+            -28.545266548326307,
+            0.5361556911281109
+          ]
+        },
+        "watts_per_side": {
+          "Hip": 8.742363109823106,
+          "Knee": -0.38630865166023076,
+          "Wheel": 126.56916203978969
+        },
+        "required_W": 279.8504329959051,
+        "source_at_15A_W": 192.13833625190813,
+        "pack_ohm": 0.10605183888040835
+      },
+      "tested_hardware": false
+    }
+  },
+  "inertia": "48595a97743ae40930c9548fa6267f55ba4e46713b6db853f7cf500426ccf51b",
+  "sources": "4692627d5ebc904af3866644f0cf7403eff248c824fd2dd4bdf1add7add621e2",
+  "tested_hardware": false,
+  "curve_columns": [
+    "s",
+    "A",
+    "mm",
+    "rad_s",
+    "V"
+  ],
+  "reject_tests": [
+    {
+      "field": "pack_A",
+      "failure": "incorrect verdict switch/with_events"
+    },
+    {
+      "field": "minimum_pack_A",
+      "failure": "incorrect verdict switch/with_events"
+    },
+    {
+      "field": "six_channel_voltage_reserve_V",
+      "failure": "incorrect verdict switch/with_events"
+    },
+    {
+      "field": "pack_A",
+      "failure": "incorrect verdict switch/with_events"
+    },
+    {
+      "field": "tested_hardware",
+      "failure": "simulation only"
+    },
+    {
+      "field": "corners",
+      "failure": "corner not covered"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+﻿instance,net_id,artwork,layers,finished_mm,core_mm,recorded_core_mm,installed,pads,vias,frame,mount,skip,mates
+PDB_Carrier_Board,bc2,bc2,6,1.2,1.012,1.01,70,503,473,YZ,多次层压，三点定位螺钉压紧,,PDB_Cradle
+BMS_Substrate,gauge_4s,gauge_4s,6,1.0,0.812,0.81,69,217,203,YZ,Tg170 FR-4 多层定位压合,,Pack_Clamp_A / Pack_Clamp_B
+Stereo_Bridge,Pair,Pair,8,0.764,0.682,0.682,36,133,138,XY,分层压合与钻孔,,Main_Structural_Frame
+Inertial_Mezzanine,IMU,IMU,4,0.758,0.676,0.676,3,30,16,XY,分层压合与钻孔,,Main_Structural_Frame
+Charging_Edge_Card,Charge,Charge,4,0.789,0.685,0.685,0,32,28,XY,分层压合与钻孔,,USB_Carrier / Conn_Main_USBC_16P
+Head_FanPcb,Fan,Fan,4,0.638,0.556,0.556,2,16,14,XY,分层压合与钻孔,,Head_FanDuct
+PCB_CPU_Core,CPU,CPU,12,1.1,1.014,1.01401,438,1708,1423,XY,四枚 M2 穿螺柱压紧上板,,Head_Post1_M2 / Head_Post2_M2 / Head_Post3_M2 / Head_Post4_M2
+PCB_ISP_Core,ISP,ISP,12,1.0,0.914,0.914,300,1199,1010,XY,四处下板铜脚定位，螺柱压合,,Head_Post1_Foot / Head_Post2_Foot / Head_Post3_Foot / Head_Post4_Foot
+PCB_Sensor_Core,Sensor,Sensor,8,0.78,0.694,0.694,77,197,180,YZ,镜座四角定位与 M1.4 交叉紧固,,Head_Prime_Carrier / Head_Prime_M14_1 / Head_Prime_M14_2 / Head_Prime_M14_3 / Head_Prime_M14_4
+PCB_UWB_Core,UWB,UWB,6,0.78,0.694,0.694,22,89,70,XY,板面四处环胶与上壳定位柱贴合,,PCB_UWB_Mask_F / Head_Ranging_Adhesive
+PCB_Yaw_Core,Yaw,Yaw,8,1.0,0.896,0.896,49,166,214,XY,三点螺纹柱与 M1.6 紧固,,Head_Yaw_Standoff / Head_Yaw_PCB_Bolts
+PCB_Encoder_Core,Encoder,Encoder,6,0.541,0.437,0.437,44,59,43,XY,隔离柱加胶垫，板边点胶,,Head_Yaw_Stay / Head_Yaw_Dots / Head_Yaw_Sensing
+PCB_Mic1_Core,Mic1,Mic1,4,0.48,0.394,0.394,4,15,10,XY,声孔同轴，板面环形背胶定位,,PCB_Mic1_Mask_F / Head_Mic1_Bond / Head_Mic1_Seat
+PCB_Mic2_Core,Mic2,Mic2,4,0.48,0.394,0.394,4,15,11,XY,声孔同轴，板面环形背胶定位,,PCB_Mic2_Mask_F / Head_Mic2_Bond / Head_Mic2_Seat
+PCB_Mic3_Core,Mic3,Mic3,4,0.48,0.394,0.394,4,15,10,XY,声孔同轴，板面环形背胶定位,,PCB_Mic3_Mask_F / Head_Mic3_Bond / Head_Mic3_Seat
+PCB_EyeL_Core,EyeL,EyeL,4,0.83,0.744,0.744,17,54,56,YZ,后座定位及两枚 M1.6 压紧,,Head_EyeL_Mount / Head_EyeL_Upper_M16 / Head_EyeL_Lower_M16
+PCB_EyeR_Core,EyeR,EyeR,4,0.83,0.744,0.744,17,54,56,YZ,后座定位及两枚 M1.6 压紧,,Head_EyeR_Mount / Head_EyeR_Upper_M16 / Head_EyeR_Lower_M16
+Stereo_Sensor_PCB_Left,EyeCamL,EyeCamL,8,0.817,0.735,0.735,21,88,74,YZ,分层压合与钻孔,,Stereo_Cell_Left / Stereo_Flex_Left
+Wheel_Star_Laminate_Left,,,4,0.8380000000000001,0.698,0.7,,27,5,XZ,定子侧贴装，三相各串四线圈汇入星点,,Wheel_Star_Adhesive_Left
+Hip_ESC_Substrate_Left,foc_8323_left,foc_8323_left,6,0.76,0.642,0.64,47,240,134,XZ,Tg170 FR-4 同轴压合，导热胶固定,R7,Hip_ESC_Bond_Left
+Knee_ESC_Substrate_Left,foc_knee_left,foc_knee_left,6,0.76,0.642,0.64,47,240,137,XZ,Tg170 FR-4 同轴压合，导热胶固定,R7,Knee_ESC_Bond_Left
+Wheel_ESC_Substrate_Left,wheel_left,foc_8323_left,6,0.76,0.642,0.64,48,240,134,XZ,Tg170 FR-4 同轴压合，导热胶固定,,Wheel_ESC_Bond_Left
+Stereo_Sensor_PCB_Right,EyeCamR,EyeCamR,8,0.817,0.735,0.735,21,88,73,YZ,分层压合与钻孔,,Stereo_Cell_Right / Stereo_Flex_Right
+Wheel_Star_Laminate_Right,,,4,0.8380000000000001,0.698,0.7,,27,5,XZ,定子侧贴装，三相各串四线圈汇入星点,,Wheel_Star_Adhesive_Right
+Hip_ESC_Substrate_Right,foc_8323_right,foc_8323_right,6,0.76,0.642,0.64,47,240,158,XZ,Tg170 FR-4 同轴压合，导热胶固定,R7,Hip_ESC_Bond_Right
+Knee_ESC_Substrate_Right,foc_knee_right,foc_knee_right,6,0.76,0.642,0.64,47,240,161,XZ,Tg170 FR-4 同轴压合，导热胶固定,R7,Knee_ESC_Bond_Right
+Wheel_ESC_Substrate_Right,wheel_right,foc_8323_right,6,0.76,0.642,0.64,48,240,158,XZ,Tg170 FR-4 同轴压合，导热胶固定,,Wheel_ESC_Bond_Right

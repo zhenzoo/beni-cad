@@ -1,0 +1,144 @@
+{
+  "scope": "whole",
+  "overall_pass": true,
+  "gates_passed": 10,
+  "gates_total": 10,
+  "gates": {
+    "FV-01_evidence_traceability": {
+      "pass": true,
+      "catalog_ref_count": 28,
+      "checked_parts": 172,
+      "missing_ref_parts": [],
+      "missing_ref_count": 0,
+      "invalid_ref_parts": []
+    },
+    "FV-02_freecad_brep_and_visibility": {
+      "pass": true,
+      "invalid_brep": [],
+      "non_single_solid_mfg": [],
+      "gui_visibility": {
+        "pass": true,
+        "visible_real_objects": 187,
+        "hidden_real_objects": []
+      }
+    },
+    "FV-03_zero_floating_and_joints": {
+      "pass": true,
+      "missing_joint_meta_count": 0,
+      "missing_joint_meta_sample": [],
+      "invalid_joint_type": [],
+      "missing_mate_target_count": 0,
+      "missing_mate_target_sample": [],
+      "floating_parts": [],
+      "broken_mate_gaps": []
+    },
+    "FV-04_load_path_and_mechanics": {
+      "pass": true,
+      "missing_load_roles": [],
+      "bearing_and_shaft_detail_count": 18,
+      "bearing_and_shaft_detail_sample": [
+        "Head_Neck_Bearing_Races",
+        "Head_Neck_Bearing_Balls",
+        "Hip_Bearing_Balls_Cage_Left",
+        "Hip_Bearing_Seals_2RS_Left",
+        "Knee_Bearing_Races_Left",
+        "Knee_Bearing_Balls_Left",
+        "Wheel_Hub_Shaft_Left",
+        "Wheel_Hub_Circlip_DIN471_Left",
+        "Wheel_Hub_Bearing_Races_Left",
+        "Wheel_Hub_Bearing_Balls_Left",
+        "Hip_Bearing_Balls_Cage_Right",
+        "Hip_Bearing_Seals_2RS_Right"
+      ],
+      "non_structural_load_carriers": [],
+      "interference_violations_mm3": {}
+    },
+    "FV-05_battery_pcb_harness_seals": {
+      "pass": true,
+      "discrete_18650_cells": 4,
+      "bad_cell_dims": [],
+      "has_cell_holder": true,
+      "has_nickel_busbars": true,
+      "has_bms_pcb": true,
+      "missing_pcb_layer_specs": [],
+      "discrete_connectors_count": 16,
+      "discrete_smd_groups_count": 10,
+      "harnesses_count": 15,
+      "unterminated_harnesses": [],
+      "harness_gap_failures": [],
+      "seals_and_grommets_count": 11
+    },
+    "FV-06_mass_and_balance": {
+      "pass": true,
+      "cad_mass_std_wheels_g": 2045.3,
+      "official_mass_g": 1800.0,
+      "mass_error_pct": 13.63
+    },
+    "FV-07_module_hierarchy_taxonomy": {
+      "pass": true,
+      "invalid_module_parts": [],
+      "battery_module_leaks": [],
+      "leg_module_mixups": [],
+      "fcstd_tree_audit": {
+        "checked": true,
+        "has_legacy_flat_Base_Body": false,
+        "root_modules_exact_8": true,
+        "root_loose_parts": [],
+        "orphan_features": [],
+        "hide_Mod_02_battery_residual": [],
+        "hide_Mod_02_body_9pin_exposed": true,
+        "hide_battery_shell_internals_exposed": true,
+        "module_part_counts": {
+          "Mod_01_Main_Housing_Shells": 6,
+          "Mod_02_Battery_Pack": 20,
+          "Mod_03_Chassis_Frame_And_Bay": 12,
+          "Mod_04_Torso_Power_Electronics": 25,
+          "Mod_05_Head_Gimbal_Module": 40,
+          "Mod_06_Central_Hip_Motor_Module": 5,
+          "Mod_07_Left_Leg_Assembly": 32,
+          "Mod_08_Right_Leg_Assembly": 32
+        },
+        "pass": true
+      }
+    },
+    "FV-08_electrical_vascular_and_routing": {
+      "pass": true,
+      "powered_endpoints_reached": 21,
+      "powered_endpoints_total": 21,
+      "unreachable_consumers": [],
+      "nine_pin_mating": {
+        "checked": true,
+        "contact_gap_mm": 0.0,
+        "x_engagement_mm": 2.4,
+        "pass": true
+      },
+      "belt_cable_shear_clearance": {
+        "checked": true,
+        "min_belt_to_wire_clearance_mm": 2.74,
+        "shear_risks": [],
+        "pass": true
+      },
+      "exposed_wires": []
+    },
+    "FV-09_drivetrain_physics_and_symmetry": {
+      "pass": true,
+      "belt_center_distance_mm": 40.8,
+      "belt_radial_clearance_mm": 8.0,
+      "missing_drivetrain_parts": [],
+      "left_right_symmetry_checked": 39,
+      "asymmetry_issues": []
+    },
+    "FV-10_optics_and_gimbal_chain": {
+      "pass": true,
+      "missing_optics_gimbal_parts": [],
+      "optical_axis_and_b2b_audit": {
+        "checked": true,
+        "optical_axis_dy_mm": 0.0,
+        "optical_axis_dz_mm": 0.0,
+        "lens_in_front_of_cmos": true,
+        "a350_x5_b2b_gap_mm": 0.0,
+        "pass": true
+      }
+    }
+  }
+}

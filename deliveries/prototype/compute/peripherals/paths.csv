@@ -1,0 +1,317 @@
+﻿key,basis,alias_of,from,to,ordered_path
+bus.CPU.U8.1,original,,gauge_4s.P.6,CPU.U8.1,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JGIM.4 > Yaw.JG.4 > Yaw:PACK > Yaw.JV.1 > CPU.JHV.1 > CPU:PACK > CPU.U8.1
+bus.CPU.U9.1,original,,gauge_4s.P.6,CPU.U9.1,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JGIM.4 > Yaw.JG.4 > Yaw:PACK > Yaw.JV.1 > CPU.JHV.1 > CPU:PACK > CPU.U9.1
+bus.bc2.U3.2,original,,gauge_4s.P.6,bc2.U3.2,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.U3.2
+bus.Yaw.U2.9,original,,gauge_4s.P.6,Yaw.U2.9,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JGIM.4 > Yaw.JG.4 > Yaw:PACK > Yaw.U2.9
+bus.CPU.R145.1,original,,gauge_4s.P.6,CPU.R145.1,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JX.58 > CPU.JB.58 > CPU:VSENSE > CPU.R145.1
+return.CPU.U1.BND101,original,,gauge_4s.P.2,CPU.U1.BND101,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JX.1 > CPU.JB.1 > CPU:GND > CPU.U1.BND101
+return.Yaw.JG.3,original,,gauge_4s.P.2,Yaw.JG.3,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JGIM.3 > Yaw.JG.3
+return.CPU.R146.2,original,,gauge_4s.P.2,CPU.R146.2,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JX.1 > CPU.JB.1 > CPU:GND > CPU.R146.2
+return.Sensor.JF.1,original,,gauge_4s.P.2,Sensor.JF.1,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JX.1 > CPU.JB.1 > CPU:GND > CPU.JI.2 > ISP.JX.27 > ISP:GND > ISP.JF.27 > Sensor.JF.1
+return.ISP.JX.1,original,,gauge_4s.P.2,ISP.JX.1,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JX.1 > CPU.JB.1 > CPU:GND > CPU.JI.28 > ISP.JX.1
+return.Fan.UF.2,original,,gauge_4s.P.2,Fan.UF.2,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JX.1 > CPU.JB.1 > CPU:GND > CPU.JFAN.2 > Fan.W1.2 > Fan:GND > Fan.UF.2
+return.Encoder.J8.1,original,,gauge_4s.P.2,Encoder.J8.1,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JGIM.3 > Yaw.JG.3 > Yaw:GND > Yaw.JH.5 > Encoder.J8.1
+aux5,original,,bc2.U3.7,CPU.U11.1,bc2.U3.7 > bc2:V5 > bc2.JX.2 > CPU.JB.2 > CPU:V5 > CPU.U11.1
+sense,original,,CPU.R145.2,CPU.U1.BND175,CPU.R145.2 > CPU:VS_MON > CPU.U1.BND175
+ready,original,,bc2.U3.26,CPU.U1.BND153,bc2.U3.26 > bc2:V5_OK > bc2.JX.22 > CPU.JB.22 > CPU:V5_OK > CPU.U1.BND153
+fan,original,,CPU.U8.7,Fan.UF.1,CPU.U8.7 > CPU:HEAD_5V > CPU.JFAN.1 > Fan.W1.1 > Fan:5V > Fan.UF.1
+image,original,,CPU.U8.7,ISP.U4.A2,CPU.U8.7 > CPU:HEAD_5V > CPU.JI.11 > ISP.JX.18 > ISP:HEAD_5V > ISP.U4.A2
+logic,original,,CPU.U9.7,CPU.U7L.8,CPU.U9.7 > CPU:HEAD_3V3 > CPU.U7L.8
+exposure,original,,ISP.U1.BND135,Sensor.U1.BND1,ISP.U1.BND135 > ISP:AS0 > ISP.R116.2 > ISP.R116.1 > ISP:MCLK > ISP.JF.17 > Sensor.JF.11 > Sensor:MCLK > Sensor.U1.BND1
+osc,original,,CPU.U1.BND148,ISP.U1.BND138,CPU.U1.BND148 > CPU:XCLK_OUT > CPU.JI.3 > ISP.JX.26 > ISP:XCLK_OUT > ISP.R119.1 > ISP.R119.2 > ISP:AS3 > ISP.U1.BND138
+memory,original,,CPU.U1.BND121,CPU.U3.A3,CPU.U1.BND121 > CPU:MMC_DAT0 > CPU.U3.A3
+mclk,original,,CPU.U1.BND113,CPU.U3.M6,CPU.U1.BND113 > CPU:MMC_CLK > CPU.U3.M6
+gimbal.rx,original,,Yaw.U3.1,Yaw.U1.3,Yaw.U3.1 > Yaw:RXH > Yaw.U1.3
+gimbal.tx,original,,CPU.U1.BND92,CPU.U7H.4,CPU.U1.BND92 > CPU:TXH > CPU.U7H.4
+bias.AV_2V8,original,,ISP.U4.I4,Sensor.U1.BND6,ISP.U4.I4 > ISP:AV_2V8 > ISP.JF.25 > Sensor.JF.3 > Sensor:AV_2V8 > Sensor.U1.BND6
+bias.CAM_1V8,original,,ISP.U4.H4,Sensor.U1.BND7,ISP.U4.H4 > ISP:CAM_1V8 > ISP.JF.26 > Sensor.JF.2 > Sensor:CAM_1V8 > Sensor.U1.BND7
+bias.DV_1V2,original,,ISP.U4.H8,Sensor.U1.BND11,ISP.U4.H8 > ISP:DV_1V2 > ISP.JF.24 > Sensor.JF.4 > Sensor:DV_1V2 > Sensor.U1.BND11
+stereo.LD+,original,,EyeCamL.S1.F3,CPU.U1.BND157,EyeCamL.S1.F3 > EyeCamL:LD+ > EyeCamL.FT.5 > Pair.JL.5 > Pair:LD+ > Pair.FV.4 > bc2.JF1.4 > bc2:LD+ > bc2.JX.28 > CPU.JB.28 > CPU:LD+ > CPU.U1.BND157
+stereo.LD-,original,,EyeCamL.S1.G2,CPU.U1.BND158,EyeCamL.S1.G2 > EyeCamL:LD- > EyeCamL.FT.6 > Pair.JL.6 > Pair:LD- > Pair.FV.5 > bc2.JF1.5 > bc2:LD- > bc2.JX.29 > CPU.JB.29 > CPU:LD- > CPU.U1.BND158
+stereo.LC+,original,,EyeCamL.S1.G4,CPU.U1.BND155,EyeCamL.S1.G4 > EyeCamL:LC+ > EyeCamL.FT.2 > Pair.JL.2 > Pair:LC+ > Pair.FV.2 > bc2.JF1.2 > bc2:LC+ > bc2.JX.26 > CPU.JB.26 > CPU:LC+ > CPU.U1.BND155
+stereo.LC-,original,,EyeCamL.S1.H3,CPU.U1.BND156,EyeCamL.S1.H3 > EyeCamL:LC- > EyeCamL.FT.3 > Pair.JL.3 > Pair:LC- > Pair.FV.3 > bc2.JF1.3 > bc2:LC- > bc2.JX.27 > CPU.JB.27 > CPU:LC- > CPU.U1.BND156
+EyeCamL.S1.A4.AVDD,original,,Pair.U1.1,EyeCamL.S1.A4,Pair.U1.1 > Pair:AVDD > Pair.JL.15 > EyeCamL.FT.15 > EyeCamL:AVDD > EyeCamL.S1.A4
+EyeCamL.S1.E6.AVDD,original,,Pair.U1.1,EyeCamL.S1.E6,Pair.U1.1 > Pair:AVDD > Pair.JL.15 > EyeCamL.FT.15 > EyeCamL:AVDD > EyeCamL.S1.E6
+EyeCamL.S1.C4.DVDD,original,,Pair.U3.1,EyeCamL.S1.C4,Pair.U3.1 > Pair:DVDD > Pair.JL.14 > EyeCamL.FT.14 > EyeCamL:DVDD > EyeCamL.S1.C4
+EyeCamL.S1.E4.DVDD,original,,Pair.U3.1,EyeCamL.S1.E4,Pair.U3.1 > Pair:DVDD > Pair.JL.14 > EyeCamL.FT.14 > EyeCamL:DVDD > EyeCamL.S1.E4
+EyeCamL.S1.F1.DVDD,original,,Pair.U3.1,EyeCamL.S1.F1,Pair.U3.1 > Pair:DVDD > Pair.JL.14 > EyeCamL.FT.14 > EyeCamL:DVDD > EyeCamL.S1.F1
+EyeCamL.S1.H1.DOVDD,original,,Pair.U2.1,EyeCamL.S1.H1,Pair.U2.1 > Pair:DOVDD > Pair.JL.13 > EyeCamL.FT.13 > EyeCamL:DOVDD > EyeCamL.S1.H1
+stereo.RD+,original,,EyeCamR.S1.F3,CPU.U1.BND161,EyeCamR.S1.F3 > EyeCamR:RD+ > EyeCamR.FT.5 > Pair.JR.5 > Pair:RD+ > Pair.FV.9 > bc2.JF1.9 > bc2:RD+ > bc2.JX.33 > CPU.JB.33 > CPU:RD+ > CPU.U1.BND161
+stereo.RD-,original,,EyeCamR.S1.G2,CPU.U1.BND162,EyeCamR.S1.G2 > EyeCamR:RD- > EyeCamR.FT.6 > Pair.JR.6 > Pair:RD- > Pair.FV.10 > bc2.JF1.10 > bc2:RD- > bc2.JX.34 > CPU.JB.34 > CPU:RD- > CPU.U1.BND162
+stereo.RC+,original,,EyeCamR.S1.G4,CPU.U1.BND159,EyeCamR.S1.G4 > EyeCamR:RC+ > EyeCamR.FT.2 > Pair.JR.2 > Pair:RC+ > Pair.FV.7 > bc2.JF1.7 > bc2:RC+ > bc2.JX.31 > CPU.JB.31 > CPU:RC+ > CPU.U1.BND159
+stereo.RC-,original,,EyeCamR.S1.H3,CPU.U1.BND160,EyeCamR.S1.H3 > EyeCamR:RC- > EyeCamR.FT.3 > Pair.JR.3 > Pair:RC- > Pair.FV.8 > bc2.JF1.8 > bc2:RC- > bc2.JX.32 > CPU.JB.32 > CPU:RC- > CPU.U1.BND160
+EyeCamR.S1.A4.AVDD,original,,Pair.U1.1,EyeCamR.S1.A4,Pair.U1.1 > Pair:AVDD > Pair.JR.15 > EyeCamR.FT.15 > EyeCamR:AVDD > EyeCamR.S1.A4
+EyeCamR.S1.E6.AVDD,original,,Pair.U1.1,EyeCamR.S1.E6,Pair.U1.1 > Pair:AVDD > Pair.JR.15 > EyeCamR.FT.15 > EyeCamR:AVDD > EyeCamR.S1.E6
+EyeCamR.S1.C4.DVDD,original,,Pair.U3.1,EyeCamR.S1.C4,Pair.U3.1 > Pair:DVDD > Pair.JR.14 > EyeCamR.FT.14 > EyeCamR:DVDD > EyeCamR.S1.C4
+EyeCamR.S1.E4.DVDD,original,,Pair.U3.1,EyeCamR.S1.E4,Pair.U3.1 > Pair:DVDD > Pair.JR.14 > EyeCamR.FT.14 > EyeCamR:DVDD > EyeCamR.S1.E4
+EyeCamR.S1.F1.DVDD,original,,Pair.U3.1,EyeCamR.S1.F1,Pair.U3.1 > Pair:DVDD > Pair.JR.14 > EyeCamR.FT.14 > EyeCamR:DVDD > EyeCamR.S1.F1
+EyeCamR.S1.C6.DOVDD,original,,Pair.U2.1,EyeCamR.S1.C6,Pair.U2.1 > Pair:DOVDD > Pair.JR.13 > EyeCamR.FT.13 > EyeCamR:DOVDD > EyeCamR.S1.C6
+EyeCamR.S1.H1.DOVDD,original,,Pair.U2.1,EyeCamR.S1.H1,Pair.U2.1 > Pair:DOVDD > Pair.JR.13 > EyeCamR.FT.13 > EyeCamR:DOVDD > EyeCamR.S1.H1
+MISO,original,,IMU.U1.1,CPU.U1.BND170,IMU.U1.1 > IMU:IMU_MISO > IMU.FI.3 > bc2.JF2.3 > bc2:IMU_MISO > bc2.JX.47 > CPU.JB.47 > CPU:IMU_MISO > CPU.U1.BND170
+MOSI,original,,IMU.U1.14,CPU.U1.BND169,IMU.U1.14 > IMU:IMU_MOSI > IMU.FI.2 > bc2.JF2.2 > bc2:IMU_MOSI > bc2.JX.46 > CPU.JB.46 > CPU:IMU_MOSI > CPU.U1.BND169
+SS,original,,IMU.U1.12,CPU.U1.BND172,IMU.U1.12 > IMU:IMU_SS > IMU.FI.5 > bc2.JF2.5 > bc2:IMU_SS > bc2.JX.49 > CPU.JB.49 > CPU:IMU_SS > CPU.U1.BND172
+CLK,original,,IMU.U1.13,CPU.U1.BND171,IMU.U1.13 > IMU:IMU_CLK > IMU.FI.4 > bc2.JF2.4 > bc2:IMU_CLK > bc2.JX.48 > CPU.JB.48 > CPU:IMU_CLK > CPU.U1.BND171
+IRQ,original,,IMU.U1.4,CPU.U1.BND173,IMU.U1.4 > IMU:IMU_IRQ > IMU.FI.6 > bc2.JF2.6 > bc2:IMU_IRQ > bc2.JX.50 > CPU.JB.50 > CPU:IMU_IRQ > CPU.U1.BND173
+image.D0+,original,,Sensor.U1.BND23,ISP.U1.BND122,Sensor.U1.BND23 > Sensor:D0+ > Sensor.JF.23 > ISP.JF.5 > ISP:D0+ > ISP.U1.BND122
+image.D1+,original,,Sensor.U1.BND20,ISP.U1.BND124,Sensor.U1.BND20 > Sensor:D1+ > Sensor.JF.20 > ISP.JF.8 > ISP:D1+ > ISP.U1.BND124
+image.D2+,original,,Sensor.U1.BND17,ISP.U1.BND126,Sensor.U1.BND17 > Sensor:D2+ > Sensor.JF.17 > ISP.JF.11 > ISP:D2+ > ISP.U1.BND126
+image.D3+,original,,Sensor.U1.BND14,ISP.U1.BND128,Sensor.U1.BND14 > Sensor:D3+ > Sensor.JF.14 > ISP.JF.14 > ISP:D3+ > ISP.U1.BND128
+image.CLK+,original,,Sensor.U1.BND26,ISP.U1.BND120,Sensor.U1.BND26 > Sensor:CLK+ > Sensor.JF.26 > ISP.JF.2 > ISP:CLK+ > ISP.U1.BND120
+isp.+,original,,ISP.U1.BND73,CPU.U1.BND139,ISP.U1.BND73 > ISP:XUSB+ > ISP.JX.2 > CPU.JI.27 > CPU:XUSB+ > CPU.U1.BND139
+image.D0-,original,,Sensor.U1.BND22,ISP.U1.BND123,Sensor.U1.BND22 > Sensor:D0- > Sensor.JF.22 > ISP.JF.6 > ISP:D0- > ISP.U1.BND123
+image.D1-,original,,Sensor.U1.BND19,ISP.U1.BND125,Sensor.U1.BND19 > Sensor:D1- > Sensor.JF.19 > ISP.JF.9 > ISP:D1- > ISP.U1.BND125
+image.D2-,original,,Sensor.U1.BND16,ISP.U1.BND127,Sensor.U1.BND16 > Sensor:D2- > Sensor.JF.16 > ISP.JF.12 > ISP:D2- > ISP.U1.BND127
+image.D3-,original,,Sensor.U1.BND13,ISP.U1.BND129,Sensor.U1.BND13 > Sensor:D3- > Sensor.JF.13 > ISP.JF.15 > ISP:D3- > ISP.U1.BND129
+image.CLK-,original,,Sensor.U1.BND25,ISP.U1.BND121,Sensor.U1.BND25 > Sensor:CLK- > Sensor.JF.25 > ISP.JF.3 > ISP:CLK- > ISP.U1.BND121
+isp.-,original,,ISP.U1.BND74,CPU.U1.BND140,ISP.U1.BND74 > ISP:XUSB- > ISP.JX.3 > CPU.JI.26 > CPU:XUSB- > CPU.U1.BND140
+Mic1.U1.data,original,,Mic1.U1.1,CPU.U1.BND185,Mic1.U1.1 > Mic1:PDM0 > Mic1.JP.4 > CPU.JM1.4 > CPU:PDM0 > CPU.R138.1 > CPU.R138.2 > CPU:X_PDM0 > CPU.U1.BND185
+Mic1.U1.clk,original,,Mic1.U1.6,CPU.U1.BND184,Mic1.U1.6 > Mic1:PDM_CLK > Mic1.JP.3 > CPU.JM1.3 > CPU:PDM_CLK > CPU.R137.1 > CPU.R137.2 > CPU:X_PDM_CLK > CPU.U1.BND184
+Mic1.U1.bias,original,,Mic1.U1.7,CPU.U4.1,Mic1.U1.7 > Mic1:IO_1V8 > Mic1.JP.2 > CPU.JM1.2 > CPU:IO_1V8 > CPU.U4.1
+Mic1.U1.return,original,,Mic1.U1.3,gauge_4s.P.2,Mic1.U1.3 > Mic1:GND > Mic1.JP.1 > CPU.JM1.1 > CPU:GND > CPU.JB.1 > bc2.JX.1 > bc2:GND > bc2.JB.8 > gauge_4s.J1.8 > gauge_4s:MINUS > gauge_4s.P.2
+Mic2.U1.data,original,,Mic2.U1.1,CPU.U1.BND185,Mic2.U1.1 > Mic2:PDM0 > Mic2.JP.4 > CPU.JM0.4 > CPU:PDM0 > CPU.R138.1 > CPU.R138.2 > CPU:X_PDM0 > CPU.U1.BND185
+Mic2.U1.clk,original,,Mic2.U1.6,CPU.U1.BND184,Mic2.U1.6 > Mic2:PDM_CLK > Mic2.JP.3 > CPU.JM0.3 > CPU:PDM_CLK > CPU.R137.1 > CPU.R137.2 > CPU:X_PDM_CLK > CPU.U1.BND184
+Mic2.U1.bias,original,,Mic2.U1.7,CPU.U4.1,Mic2.U1.7 > Mic2:IO_1V8 > Mic2.JP.2 > CPU.JM0.2 > CPU:IO_1V8 > CPU.U4.1
+Mic2.U1.return,original,,Mic2.U1.3,gauge_4s.P.2,Mic2.U1.3 > Mic2:GND > Mic2.JP.1 > CPU.JM0.1 > CPU:GND > CPU.JB.1 > bc2.JX.1 > bc2:GND > bc2.JB.8 > gauge_4s.J1.8 > gauge_4s:MINUS > gauge_4s.P.2
+Mic3.U1.data,original,,Mic3.U1.1,CPU.U1.BND186,Mic3.U1.1 > Mic3:PDM1 > Mic3.JP.4 > CPU.JM2.4 > CPU:PDM1 > CPU.R139.1 > CPU.R139.2 > CPU:X_PDM1 > CPU.U1.BND186
+Mic3.U1.clk,original,,Mic3.U1.6,CPU.U1.BND184,Mic3.U1.6 > Mic3:PDM_CLK > Mic3.JP.3 > CPU.JM2.3 > CPU:PDM_CLK > CPU.R137.1 > CPU.R137.2 > CPU:X_PDM_CLK > CPU.U1.BND184
+Mic3.U1.bias,original,,Mic3.U1.7,CPU.U4.1,Mic3.U1.7 > Mic3:IO_1V8 > Mic3.JP.2 > CPU.JM2.2 > CPU:IO_1V8 > CPU.U4.1
+Mic3.U1.return,original,,Mic3.U1.3,gauge_4s.P.2,Mic3.U1.3 > Mic3:GND > Mic3.JP.1 > CPU.JM2.1 > CPU:GND > CPU.JB.1 > bc2.JX.1 > bc2:GND > bc2.JB.8 > gauge_4s.J1.8 > gauge_4s:MINUS > gauge_4s.P.2
+hall.0,original,,Encoder.J4.1,Yaw.U1.19,Encoder.J4.1 > Yaw.JH.1 > Yaw:HALL_A > Yaw.U1.19
+bridge.0,original,,Yaw.U1.9,Yaw.U2.2,Yaw.U1.9 > Yaw:IN1 > Yaw.U2.2
+yaw.0,original,,Yaw.U2.10,Encoder.J1.1,Yaw.U2.10 > Yaw:PH_A > Yaw.JP.1 > Encoder.J1.1
+hall.1,original,,Encoder.J5.1,Yaw.U1.18,Encoder.J5.1 > Yaw.JH.2 > Yaw:HALL_B > Yaw.U1.18
+bridge.1,original,,Yaw.U1.10,Yaw.U2.36,Yaw.U1.10 > Yaw:IN2 > Yaw.U2.36
+yaw.1,original,,Yaw.U2.13,Encoder.J2.1,Yaw.U2.13 > Yaw:PH_B > Yaw.JP.2 > Encoder.J2.1
+hall.2,original,,Encoder.J6.1,Yaw.U1.7,Encoder.J6.1 > Yaw.JH.3 > Yaw:HALL_C > Yaw.U1.7
+bridge.2,original,,Yaw.U1.12,Yaw.U2.34,Yaw.U1.12 > Yaw:IN3 > Yaw.U2.34
+yaw.2,original,,Yaw.U2.15,Encoder.J3.1,Yaw.U2.15 > Yaw:PH_C > Yaw.JP.3 > Encoder.J3.1
+yaw.rs6,original,,CPU.U7H.6,Yaw.U3.6,CPU.U7H.6 > CPU:RS_H_A > CPU.JB.16 > bc2.JX.16 > bc2:RS_H_A > bc2.JGIM.1 > Yaw.JG.1 > Yaw:RS_H_A > Yaw.U3.6
+yaw.rs7,original,,CPU.U7H.7,Yaw.U3.7,CPU.U7H.7 > CPU:RS_H_B > CPU.JB.17 > bc2.JX.17 > bc2:RS_H_B > bc2.JGIM.2 > Yaw.JG.2 > Yaw:RS_H_B > Yaw.U3.7
+transmit.left,original,,CPU.U1.BND86,CPU.U7L.4,CPU.U1.BND86 > CPU:TXL > CPU.U7L.4
+direction.left,original,,CPU.U1.BND85,CPU.U7L.3,CPU.U1.BND85 > CPU:DIRL > CPU.U7L.3
+foc_8323_left.rail,original,,gauge_4s.P.6,foc_8323_left.U1.6,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JL_HIP.4 > foc_8323_left.J1.4 > foc_8323_left:VM > foc_8323_left.U1.6
+foc_8323_left.return,original,,gauge_4s.P.2,foc_8323_left.U1.2,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JL_HIP.3 > foc_8323_left.J1.1 > foc_8323_left:GND > foc_8323_left.U1.2
+foc_8323_left.RS_A,original,,CPU.U7L.6,foc_8323_left.U3.6,CPU.U7L.6 > CPU:RS_L_A > CPU.JB.10 > bc2.JX.10 > bc2:RS_L_A > bc2.JL_HIP.1 > foc_8323_left.J1.3 > foc_8323_left:A > foc_8323_left.U3.6
+foc_8323_left.RS_B,original,,CPU.U7L.7,foc_8323_left.U3.7,CPU.U7L.7 > CPU:RS_L_B > CPU.JB.11 > bc2.JX.11 > bc2:RS_L_B > bc2.JL_HIP.2 > foc_8323_left.J1.2 > foc_8323_left:B > foc_8323_left.U3.7
+foc_8323_left.logic,original,,foc_8323_left.U1.26,foc_8323_left.U2.1,foc_8323_left.U1.26 > foc_8323_left:V33 > foc_8323_left.U2.1
+foc_8323_left.signal,original,,foc_8323_left.U3.1,foc_8323_left.U2.30,foc_8323_left.U3.1 > foc_8323_left:RX > foc_8323_left.U2.30
+foc_8323_left.vcc,original,,foc_8323_left.U1.26,foc_8323_left.U3.8,foc_8323_left.U1.26 > foc_8323_left:V33 > foc_8323_left.U3.8
+foc_8323_left.U.control,original,,foc_8323_left.U2.18,foc_8323_left.U1.37,foc_8323_left.U2.18 > foc_8323_left:HA > foc_8323_left.U1.37
+foc_8323_left.U.G,original,,foc_8323_left.U1.8,foc_8323_left.Q1.4,foc_8323_left.U1.8 > foc_8323_left:GU > foc_8323_left.Q1.4
+foc_8323_left.U.out0,original,,foc_8323_left.Q1.1,foc_8323_left.J2.1,foc_8323_left.Q1.1 > foc_8323_left:U > foc_8323_left.J2.1
+foc_8323_left.U.L,original,,foc_8323_left.U1.10,foc_8323_left.Q2.4,foc_8323_left.U1.10 > foc_8323_left:LU > foc_8323_left.Q2.4
+foc_8323_left.U.out1,original,,foc_8323_left.Q2.8,foc_8323_left.J2.1,foc_8323_left.Q2.8 > foc_8323_left:U > foc_8323_left.J2.1
+foc_8323_left.V.control,original,,foc_8323_left.U2.19,foc_8323_left.U1.39,foc_8323_left.U2.19 > foc_8323_left:HB > foc_8323_left.U1.39
+foc_8323_left.V.G,original,,foc_8323_left.U1.17,foc_8323_left.Q3.4,foc_8323_left.U1.17 > foc_8323_left:GV > foc_8323_left.Q3.4
+foc_8323_left.V.out0,original,,foc_8323_left.Q3.1,foc_8323_left.J2.2,foc_8323_left.Q3.1 > foc_8323_left:V > foc_8323_left.J2.2
+foc_8323_left.V.L,original,,foc_8323_left.U1.15,foc_8323_left.Q4.4,foc_8323_left.U1.15 > foc_8323_left:LV > foc_8323_left.Q4.4
+foc_8323_left.V.out1,original,,foc_8323_left.Q4.8,foc_8323_left.J2.2,foc_8323_left.Q4.8 > foc_8323_left:V > foc_8323_left.J2.2
+foc_8323_left.W.control,original,,foc_8323_left.U2.20,foc_8323_left.U1.41,foc_8323_left.U2.20 > foc_8323_left:HC > foc_8323_left.U1.41
+foc_8323_left.W.G,original,,foc_8323_left.U1.18,foc_8323_left.Q5.4,foc_8323_left.U1.18 > foc_8323_left:GW > foc_8323_left.Q5.4
+foc_8323_left.W.out0,original,,foc_8323_left.Q5.1,foc_8323_left.J2.3,foc_8323_left.Q5.1 > foc_8323_left:W > foc_8323_left.J2.3
+foc_8323_left.W.L,original,,foc_8323_left.U1.20,foc_8323_left.Q6.4,foc_8323_left.U1.20 > foc_8323_left:LW > foc_8323_left.Q6.4
+foc_8323_left.W.out1,original,,foc_8323_left.Q6.8,foc_8323_left.J2.3,foc_8323_left.Q6.8 > foc_8323_left:W > foc_8323_left.J2.3
+foc_knee_left.rail,original,,gauge_4s.P.6,foc_knee_left.U1.6,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JL_KNEE.4 > foc_knee_left.J1.4 > foc_knee_left:VM > foc_knee_left.U1.6
+foc_knee_left.return,original,,gauge_4s.P.2,foc_knee_left.U1.2,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JL_KNEE.3 > foc_knee_left.J1.1 > foc_knee_left:GND > foc_knee_left.U1.2
+foc_knee_left.RS_A,original,,CPU.U7L.6,foc_knee_left.U3.6,CPU.U7L.6 > CPU:RS_L_A > CPU.JB.10 > bc2.JX.10 > bc2:RS_L_A > bc2.JL_KNEE.1 > foc_knee_left.J1.3 > foc_knee_left:A > foc_knee_left.U3.6
+foc_knee_left.RS_B,original,,CPU.U7L.7,foc_knee_left.U3.7,CPU.U7L.7 > CPU:RS_L_B > CPU.JB.11 > bc2.JX.11 > bc2:RS_L_B > bc2.JL_KNEE.2 > foc_knee_left.J1.2 > foc_knee_left:B > foc_knee_left.U3.7
+foc_knee_left.logic,original,,foc_knee_left.U1.26,foc_knee_left.U2.1,foc_knee_left.U1.26 > foc_knee_left:V33 > foc_knee_left.U2.1
+foc_knee_left.signal,original,,foc_knee_left.U3.1,foc_knee_left.U2.30,foc_knee_left.U3.1 > foc_knee_left:RX > foc_knee_left.U2.30
+foc_knee_left.vcc,original,,foc_knee_left.U1.26,foc_knee_left.U3.8,foc_knee_left.U1.26 > foc_knee_left:V33 > foc_knee_left.U3.8
+foc_knee_left.U.control,original,,foc_knee_left.U2.18,foc_knee_left.U1.37,foc_knee_left.U2.18 > foc_knee_left:HA > foc_knee_left.U1.37
+foc_knee_left.U.G,original,,foc_knee_left.U1.8,foc_knee_left.Q1.4,foc_knee_left.U1.8 > foc_knee_left:GU > foc_knee_left.Q1.4
+foc_knee_left.U.out0,original,,foc_knee_left.Q1.1,foc_knee_left.J2.1,foc_knee_left.Q1.1 > foc_knee_left:U > foc_knee_left.J2.1
+foc_knee_left.U.L,original,,foc_knee_left.U1.10,foc_knee_left.Q2.4,foc_knee_left.U1.10 > foc_knee_left:LU > foc_knee_left.Q2.4
+foc_knee_left.U.out1,original,,foc_knee_left.Q2.8,foc_knee_left.J2.1,foc_knee_left.Q2.8 > foc_knee_left:U > foc_knee_left.J2.1
+foc_knee_left.V.control,original,,foc_knee_left.U2.19,foc_knee_left.U1.39,foc_knee_left.U2.19 > foc_knee_left:HB > foc_knee_left.U1.39
+foc_knee_left.V.G,original,,foc_knee_left.U1.17,foc_knee_left.Q3.4,foc_knee_left.U1.17 > foc_knee_left:GV > foc_knee_left.Q3.4
+foc_knee_left.V.out0,original,,foc_knee_left.Q3.1,foc_knee_left.J2.2,foc_knee_left.Q3.1 > foc_knee_left:V > foc_knee_left.J2.2
+foc_knee_left.V.L,original,,foc_knee_left.U1.15,foc_knee_left.Q4.4,foc_knee_left.U1.15 > foc_knee_left:LV > foc_knee_left.Q4.4
+foc_knee_left.V.out1,original,,foc_knee_left.Q4.8,foc_knee_left.J2.2,foc_knee_left.Q4.8 > foc_knee_left:V > foc_knee_left.J2.2
+foc_knee_left.W.control,original,,foc_knee_left.U2.20,foc_knee_left.U1.41,foc_knee_left.U2.20 > foc_knee_left:HC > foc_knee_left.U1.41
+foc_knee_left.W.G,original,,foc_knee_left.U1.18,foc_knee_left.Q5.4,foc_knee_left.U1.18 > foc_knee_left:GW > foc_knee_left.Q5.4
+foc_knee_left.W.out0,original,,foc_knee_left.Q5.1,foc_knee_left.J2.3,foc_knee_left.Q5.1 > foc_knee_left:W > foc_knee_left.J2.3
+foc_knee_left.W.L,original,,foc_knee_left.U1.20,foc_knee_left.Q6.4,foc_knee_left.U1.20 > foc_knee_left:LW > foc_knee_left.Q6.4
+foc_knee_left.W.out1,original,,foc_knee_left.Q6.8,foc_knee_left.J2.3,foc_knee_left.Q6.8 > foc_knee_left:W > foc_knee_left.J2.3
+wheel_left.rail,original,,gauge_4s.P.6,wheel_left.U1.6,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JL_KNEE.4 > foc_knee_left.J1.4 > wheel_left.J1.4 > wheel_left:VM > wheel_left.U1.6
+wheel_left.return,original,,gauge_4s.P.2,wheel_left.U1.2,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JL_KNEE.3 > foc_knee_left.J1.1 > wheel_left.J1.1 > wheel_left:GND > wheel_left.U1.2
+wheel_left.RS_A,original,,CPU.U7L.6,wheel_left.U3.6,CPU.U7L.6 > CPU:RS_L_A > CPU.JB.10 > bc2.JX.10 > bc2:RS_L_A > bc2.JL_KNEE.1 > foc_knee_left.J1.3 > wheel_left.J1.3 > wheel_left:A > wheel_left.U3.6
+wheel_left.RS_B,original,,CPU.U7L.7,wheel_left.U3.7,CPU.U7L.7 > CPU:RS_L_B > CPU.JB.11 > bc2.JX.11 > bc2:RS_L_B > bc2.JL_KNEE.2 > foc_knee_left.J1.2 > wheel_left.J1.2 > wheel_left:B > wheel_left.U3.7
+wheel_left.logic,original,,wheel_left.U1.26,wheel_left.U2.1,wheel_left.U1.26 > wheel_left:V33 > wheel_left.U2.1
+wheel_left.signal,original,,wheel_left.U3.1,wheel_left.U2.30,wheel_left.U3.1 > wheel_left:RX > wheel_left.U2.30
+wheel_left.vcc,original,,wheel_left.U1.26,wheel_left.U3.8,wheel_left.U1.26 > wheel_left:V33 > wheel_left.U3.8
+wheel_left.U.control,original,,wheel_left.U2.18,wheel_left.U1.37,wheel_left.U2.18 > wheel_left:HA > wheel_left.U1.37
+wheel_left.U.G,original,,wheel_left.U1.8,wheel_left.Q1.4,wheel_left.U1.8 > wheel_left:GU > wheel_left.Q1.4
+wheel_left.U.out0,original,,wheel_left.Q1.1,wheel_left.J2.1,wheel_left.Q1.1 > wheel_left:U > wheel_left.J2.1
+wheel_left.U.L,original,,wheel_left.U1.10,wheel_left.Q2.4,wheel_left.U1.10 > wheel_left:LU > wheel_left.Q2.4
+wheel_left.U.out1,original,,wheel_left.Q2.8,wheel_left.J2.1,wheel_left.Q2.8 > wheel_left:U > wheel_left.J2.1
+wheel_left.V.control,original,,wheel_left.U2.19,wheel_left.U1.39,wheel_left.U2.19 > wheel_left:HB > wheel_left.U1.39
+wheel_left.V.G,original,,wheel_left.U1.17,wheel_left.Q3.4,wheel_left.U1.17 > wheel_left:GV > wheel_left.Q3.4
+wheel_left.V.out0,original,,wheel_left.Q3.1,wheel_left.J2.2,wheel_left.Q3.1 > wheel_left:V > wheel_left.J2.2
+wheel_left.V.L,original,,wheel_left.U1.15,wheel_left.Q4.4,wheel_left.U1.15 > wheel_left:LV > wheel_left.Q4.4
+wheel_left.V.out1,original,,wheel_left.Q4.8,wheel_left.J2.2,wheel_left.Q4.8 > wheel_left:V > wheel_left.J2.2
+wheel_left.W.control,original,,wheel_left.U2.20,wheel_left.U1.41,wheel_left.U2.20 > wheel_left:HC > wheel_left.U1.41
+wheel_left.W.G,original,,wheel_left.U1.18,wheel_left.Q5.4,wheel_left.U1.18 > wheel_left:GW > wheel_left.Q5.4
+wheel_left.W.out0,original,,wheel_left.Q5.1,wheel_left.J2.3,wheel_left.Q5.1 > wheel_left:W > wheel_left.J2.3
+wheel_left.W.L,original,,wheel_left.U1.20,wheel_left.Q6.4,wheel_left.U1.20 > wheel_left:LW > wheel_left.Q6.4
+wheel_left.W.out1,original,,wheel_left.Q6.8,wheel_left.J2.3,wheel_left.Q6.8 > wheel_left:W > wheel_left.J2.3
+transmit.right,original,,CPU.U1.BND89,CPU.U7R.4,CPU.U1.BND89 > CPU:TXR > CPU.U7R.4
+direction.right,original,,CPU.U1.BND88,CPU.U7R.3,CPU.U1.BND88 > CPU:DIRR > CPU.U7R.3
+foc_8323_right.rail,original,,gauge_4s.P.6,foc_8323_right.U1.6,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JR_HIP.4 > foc_8323_right.J1.4 > foc_8323_right:VM > foc_8323_right.U1.6
+foc_8323_right.return,original,,gauge_4s.P.2,foc_8323_right.U1.2,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JR_HIP.3 > foc_8323_right.J1.1 > foc_8323_right:GND > foc_8323_right.U1.2
+foc_8323_right.RS_A,original,,CPU.U7R.6,foc_8323_right.U3.6,CPU.U7R.6 > CPU:RS_R_A > CPU.JB.13 > bc2.JX.13 > bc2:RS_R_A > bc2.JR_HIP.1 > foc_8323_right.J1.3 > foc_8323_right:A > foc_8323_right.U3.6
+foc_8323_right.RS_B,original,,CPU.U7R.7,foc_8323_right.U3.7,CPU.U7R.7 > CPU:RS_R_B > CPU.JB.14 > bc2.JX.14 > bc2:RS_R_B > bc2.JR_HIP.2 > foc_8323_right.J1.2 > foc_8323_right:B > foc_8323_right.U3.7
+foc_8323_right.logic,original,,foc_8323_right.U1.26,foc_8323_right.U2.1,foc_8323_right.U1.26 > foc_8323_right:V33 > foc_8323_right.U2.1
+foc_8323_right.signal,original,,foc_8323_right.U3.1,foc_8323_right.U2.30,foc_8323_right.U3.1 > foc_8323_right:RX > foc_8323_right.U2.30
+foc_8323_right.vcc,original,,foc_8323_right.U1.26,foc_8323_right.U3.8,foc_8323_right.U1.26 > foc_8323_right:V33 > foc_8323_right.U3.8
+foc_8323_right.U.control,original,,foc_8323_right.U2.18,foc_8323_right.U1.37,foc_8323_right.U2.18 > foc_8323_right:HA > foc_8323_right.U1.37
+foc_8323_right.U.G,original,,foc_8323_right.U1.8,foc_8323_right.Q1.4,foc_8323_right.U1.8 > foc_8323_right:GU > foc_8323_right.Q1.4
+foc_8323_right.U.out0,original,,foc_8323_right.Q1.1,foc_8323_right.J2.1,foc_8323_right.Q1.1 > foc_8323_right:U > foc_8323_right.J2.1
+foc_8323_right.U.L,original,,foc_8323_right.U1.10,foc_8323_right.Q2.4,foc_8323_right.U1.10 > foc_8323_right:LU > foc_8323_right.Q2.4
+foc_8323_right.U.out1,original,,foc_8323_right.Q2.8,foc_8323_right.J2.1,foc_8323_right.Q2.8 > foc_8323_right:U > foc_8323_right.J2.1
+foc_8323_right.V.control,original,,foc_8323_right.U2.19,foc_8323_right.U1.39,foc_8323_right.U2.19 > foc_8323_right:HB > foc_8323_right.U1.39
+foc_8323_right.V.G,original,,foc_8323_right.U1.17,foc_8323_right.Q3.4,foc_8323_right.U1.17 > foc_8323_right:GV > foc_8323_right.Q3.4
+foc_8323_right.V.out0,original,,foc_8323_right.Q3.1,foc_8323_right.J2.2,foc_8323_right.Q3.1 > foc_8323_right:V > foc_8323_right.J2.2
+foc_8323_right.V.L,original,,foc_8323_right.U1.15,foc_8323_right.Q4.4,foc_8323_right.U1.15 > foc_8323_right:LV > foc_8323_right.Q4.4
+foc_8323_right.V.out1,original,,foc_8323_right.Q4.8,foc_8323_right.J2.2,foc_8323_right.Q4.8 > foc_8323_right:V > foc_8323_right.J2.2
+foc_8323_right.W.control,original,,foc_8323_right.U2.20,foc_8323_right.U1.41,foc_8323_right.U2.20 > foc_8323_right:HC > foc_8323_right.U1.41
+foc_8323_right.W.G,original,,foc_8323_right.U1.18,foc_8323_right.Q5.4,foc_8323_right.U1.18 > foc_8323_right:GW > foc_8323_right.Q5.4
+foc_8323_right.W.out0,original,,foc_8323_right.Q5.1,foc_8323_right.J2.3,foc_8323_right.Q5.1 > foc_8323_right:W > foc_8323_right.J2.3
+foc_8323_right.W.L,original,,foc_8323_right.U1.20,foc_8323_right.Q6.4,foc_8323_right.U1.20 > foc_8323_right:LW > foc_8323_right.Q6.4
+foc_8323_right.W.out1,original,,foc_8323_right.Q6.8,foc_8323_right.J2.3,foc_8323_right.Q6.8 > foc_8323_right:W > foc_8323_right.J2.3
+foc_knee_right.rail,original,,gauge_4s.P.6,foc_knee_right.U1.6,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JR_KNEE.4 > foc_knee_right.J1.4 > foc_knee_right:VM > foc_knee_right.U1.6
+foc_knee_right.return,original,,gauge_4s.P.2,foc_knee_right.U1.2,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JR_KNEE.3 > foc_knee_right.J1.1 > foc_knee_right:GND > foc_knee_right.U1.2
+foc_knee_right.RS_A,original,,CPU.U7R.6,foc_knee_right.U3.6,CPU.U7R.6 > CPU:RS_R_A > CPU.JB.13 > bc2.JX.13 > bc2:RS_R_A > bc2.JR_KNEE.1 > foc_knee_right.J1.3 > foc_knee_right:A > foc_knee_right.U3.6
+foc_knee_right.RS_B,original,,CPU.U7R.7,foc_knee_right.U3.7,CPU.U7R.7 > CPU:RS_R_B > CPU.JB.14 > bc2.JX.14 > bc2:RS_R_B > bc2.JR_KNEE.2 > foc_knee_right.J1.2 > foc_knee_right:B > foc_knee_right.U3.7
+foc_knee_right.logic,original,,foc_knee_right.U1.26,foc_knee_right.U2.1,foc_knee_right.U1.26 > foc_knee_right:V33 > foc_knee_right.U2.1
+foc_knee_right.signal,original,,foc_knee_right.U3.1,foc_knee_right.U2.30,foc_knee_right.U3.1 > foc_knee_right:RX > foc_knee_right.U2.30
+foc_knee_right.vcc,original,,foc_knee_right.U1.26,foc_knee_right.U3.8,foc_knee_right.U1.26 > foc_knee_right:V33 > foc_knee_right.U3.8
+foc_knee_right.U.control,original,,foc_knee_right.U2.18,foc_knee_right.U1.37,foc_knee_right.U2.18 > foc_knee_right:HA > foc_knee_right.U1.37
+foc_knee_right.U.G,original,,foc_knee_right.U1.8,foc_knee_right.Q1.4,foc_knee_right.U1.8 > foc_knee_right:GU > foc_knee_right.Q1.4
+foc_knee_right.U.out0,original,,foc_knee_right.Q1.1,foc_knee_right.J2.1,foc_knee_right.Q1.1 > foc_knee_right:U > foc_knee_right.J2.1
+foc_knee_right.U.L,original,,foc_knee_right.U1.10,foc_knee_right.Q2.4,foc_knee_right.U1.10 > foc_knee_right:LU > foc_knee_right.Q2.4
+foc_knee_right.U.out1,original,,foc_knee_right.Q2.8,foc_knee_right.J2.1,foc_knee_right.Q2.8 > foc_knee_right:U > foc_knee_right.J2.1
+foc_knee_right.V.control,original,,foc_knee_right.U2.19,foc_knee_right.U1.39,foc_knee_right.U2.19 > foc_knee_right:HB > foc_knee_right.U1.39
+foc_knee_right.V.G,original,,foc_knee_right.U1.17,foc_knee_right.Q3.4,foc_knee_right.U1.17 > foc_knee_right:GV > foc_knee_right.Q3.4
+foc_knee_right.V.out0,original,,foc_knee_right.Q3.1,foc_knee_right.J2.2,foc_knee_right.Q3.1 > foc_knee_right:V > foc_knee_right.J2.2
+foc_knee_right.V.L,original,,foc_knee_right.U1.15,foc_knee_right.Q4.4,foc_knee_right.U1.15 > foc_knee_right:LV > foc_knee_right.Q4.4
+foc_knee_right.V.out1,original,,foc_knee_right.Q4.8,foc_knee_right.J2.2,foc_knee_right.Q4.8 > foc_knee_right:V > foc_knee_right.J2.2
+foc_knee_right.W.control,original,,foc_knee_right.U2.20,foc_knee_right.U1.41,foc_knee_right.U2.20 > foc_knee_right:HC > foc_knee_right.U1.41
+foc_knee_right.W.G,original,,foc_knee_right.U1.18,foc_knee_right.Q5.4,foc_knee_right.U1.18 > foc_knee_right:GW > foc_knee_right.Q5.4
+foc_knee_right.W.out0,original,,foc_knee_right.Q5.1,foc_knee_right.J2.3,foc_knee_right.Q5.1 > foc_knee_right:W > foc_knee_right.J2.3
+foc_knee_right.W.L,original,,foc_knee_right.U1.20,foc_knee_right.Q6.4,foc_knee_right.U1.20 > foc_knee_right:LW > foc_knee_right.Q6.4
+foc_knee_right.W.out1,original,,foc_knee_right.Q6.8,foc_knee_right.J2.3,foc_knee_right.Q6.8 > foc_knee_right:W > foc_knee_right.J2.3
+wheel_right.rail,original,,gauge_4s.P.6,wheel_right.U1.6,gauge_4s.P.6 > gauge_4s:PLUS > gauge_4s.J1.1 > bc2.JB.1 > bc2:PACK > bc2.JR_KNEE.4 > foc_knee_right.J1.4 > wheel_right.J1.4 > wheel_right:VM > wheel_right.U1.6
+wheel_right.return,original,,gauge_4s.P.2,wheel_right.U1.2,gauge_4s.P.2 > gauge_4s:MINUS > gauge_4s.J1.8 > bc2.JB.8 > bc2:GND > bc2.JR_KNEE.3 > foc_knee_right.J1.1 > wheel_right.J1.1 > wheel_right:GND > wheel_right.U1.2
+wheel_right.RS_A,original,,CPU.U7R.6,wheel_right.U3.6,CPU.U7R.6 > CPU:RS_R_A > CPU.JB.13 > bc2.JX.13 > bc2:RS_R_A > bc2.JR_KNEE.1 > foc_knee_right.J1.3 > wheel_right.J1.3 > wheel_right:A > wheel_right.U3.6
+wheel_right.RS_B,original,,CPU.U7R.7,wheel_right.U3.7,CPU.U7R.7 > CPU:RS_R_B > CPU.JB.14 > bc2.JX.14 > bc2:RS_R_B > bc2.JR_KNEE.2 > foc_knee_right.J1.2 > wheel_right.J1.2 > wheel_right:B > wheel_right.U3.7
+wheel_right.logic,original,,wheel_right.U1.26,wheel_right.U2.1,wheel_right.U1.26 > wheel_right:V33 > wheel_right.U2.1
+wheel_right.signal,original,,wheel_right.U3.1,wheel_right.U2.30,wheel_right.U3.1 > wheel_right:RX > wheel_right.U2.30
+wheel_right.vcc,original,,wheel_right.U1.26,wheel_right.U3.8,wheel_right.U1.26 > wheel_right:V33 > wheel_right.U3.8
+wheel_right.U.control,original,,wheel_right.U2.18,wheel_right.U1.37,wheel_right.U2.18 > wheel_right:HA > wheel_right.U1.37
+wheel_right.U.G,original,,wheel_right.U1.8,wheel_right.Q1.4,wheel_right.U1.8 > wheel_right:GU > wheel_right.Q1.4
+wheel_right.U.out0,original,,wheel_right.Q1.1,wheel_right.J2.1,wheel_right.Q1.1 > wheel_right:U > wheel_right.J2.1
+wheel_right.U.L,original,,wheel_right.U1.10,wheel_right.Q2.4,wheel_right.U1.10 > wheel_right:LU > wheel_right.Q2.4
+wheel_right.U.out1,original,,wheel_right.Q2.8,wheel_right.J2.1,wheel_right.Q2.8 > wheel_right:U > wheel_right.J2.1
+wheel_right.V.control,original,,wheel_right.U2.19,wheel_right.U1.39,wheel_right.U2.19 > wheel_right:HB > wheel_right.U1.39
+wheel_right.V.G,original,,wheel_right.U1.17,wheel_right.Q3.4,wheel_right.U1.17 > wheel_right:GV > wheel_right.Q3.4
+wheel_right.V.out0,original,,wheel_right.Q3.1,wheel_right.J2.2,wheel_right.Q3.1 > wheel_right:V > wheel_right.J2.2
+wheel_right.V.L,original,,wheel_right.U1.15,wheel_right.Q4.4,wheel_right.U1.15 > wheel_right:LV > wheel_right.Q4.4
+wheel_right.V.out1,original,,wheel_right.Q4.8,wheel_right.J2.2,wheel_right.Q4.8 > wheel_right:V > wheel_right.J2.2
+wheel_right.W.control,original,,wheel_right.U2.20,wheel_right.U1.41,wheel_right.U2.20 > wheel_right:HC > wheel_right.U1.41
+wheel_right.W.G,original,,wheel_right.U1.18,wheel_right.Q5.4,wheel_right.U1.18 > wheel_right:GW > wheel_right.Q5.4
+wheel_right.W.out0,original,,wheel_right.Q5.1,wheel_right.J2.3,wheel_right.Q5.1 > wheel_right:W > wheel_right.J2.3
+wheel_right.W.L,original,,wheel_right.U1.20,wheel_right.Q6.4,wheel_right.U1.20 > wheel_right:LW > wheel_right.Q6.4
+wheel_right.W.out1,original,,wheel_right.Q6.8,wheel_right.J2.3,wheel_right.Q6.8 > wheel_right:W > wheel_right.J2.3
+LED.L.17,expanded,,CPU.U1.BND182,EyeL.U1.17,CPU.U1.BND182 > CPU:LED_SDA > CPU.JEL.3 > EyeL.JE.3 > EyeL:LED_SDA > EyeL.U1.17
+LED.L.18,expanded,,CPU.U1.BND181,EyeL.U1.18,CPU.U1.BND181 > CPU:LED_SCL > CPU.JEL.2 > EyeL.JE.4 > EyeL:LED_SCL > EyeL.U1.18
+LED.L.19,expanded,,CPU.U1.BND183,EyeL.U1.19,CPU.U1.BND183 > CPU:LED_EN > CPU.JEL.4 > EyeL.JE.2 > EyeL:LED_EN > EyeL.U1.19
+LED.L.A,expanded,,EyeL.U1.2,EyeL.D101.2,EyeL.U1.2 > EyeL:LED_A > EyeL.D101.2
+LED.L.B,expanded,,EyeL.U1.3,EyeL.D102.2,EyeL.U1.3 > EyeL:LED_B > EyeL.D102.2
+LED.L.C,expanded,,EyeL.U1.4,EyeL.D103.2,EyeL.U1.4 > EyeL:LED_C > EyeL.D103.2
+LED.L.D,expanded,,EyeL.U1.5,EyeL.D104.2,EyeL.U1.5 > EyeL:LED_D > EyeL.D104.2
+LED.L.E,expanded,,EyeL.U1.6,EyeL.D105.2,EyeL.U1.6 > EyeL:LED_E > EyeL.D105.2
+LED.L.F,expanded,,EyeL.U1.7,EyeL.D106.2,EyeL.U1.7 > EyeL:LED_F > EyeL.D106.2
+LED.L.G,expanded,,EyeL.U1.8,EyeL.D107.2,EyeL.U1.8 > EyeL:LED_G > EyeL.D107.2
+LED.R.17,expanded,,CPU.U1.BND182,EyeR.U1.17,CPU.U1.BND182 > CPU:LED_SDA > CPU.JER.3 > EyeR.JE.3 > EyeR:LED_SDA > EyeR.U1.17
+LED.R.18,expanded,,CPU.U1.BND181,EyeR.U1.18,CPU.U1.BND181 > CPU:LED_SCL > CPU.JER.2 > EyeR.JE.4 > EyeR:LED_SCL > EyeR.U1.18
+LED.R.19,expanded,,CPU.U1.BND183,EyeR.U1.19,CPU.U1.BND183 > CPU:LED_EN > CPU.JER.4 > EyeR.JE.2 > EyeR:LED_EN > EyeR.U1.19
+LED.R.A,expanded,,EyeR.U1.2,EyeR.D101.2,EyeR.U1.2 > EyeR:LED_A > EyeR.D101.2
+LED.R.B,expanded,,EyeR.U1.3,EyeR.D102.2,EyeR.U1.3 > EyeR:LED_B > EyeR.D102.2
+LED.R.C,expanded,,EyeR.U1.4,EyeR.D103.2,EyeR.U1.4 > EyeR:LED_C > EyeR.D103.2
+LED.R.D,expanded,,EyeR.U1.5,EyeR.D104.2,EyeR.U1.5 > EyeR:LED_D > EyeR.D104.2
+LED.R.E,expanded,,EyeR.U1.6,EyeR.D105.2,EyeR.U1.6 > EyeR:LED_E > EyeR.D105.2
+LED.R.F,expanded,,EyeR.U1.7,EyeR.D106.2,EyeR.U1.7 > EyeR:LED_F > EyeR.D106.2
+LED.R.G,expanded,,EyeR.U1.8,EyeR.D107.2,EyeR.U1.8 > EyeR:LED_G > EyeR.D107.2
+amp.A1,expanded,,CPU.U1.BND93,CPU.U6.A1,CPU.U1.BND93 > CPU:PA_CLK > CPU.U6.A1
+amp.A2,expanded,,CPU.U1.BND94,CPU.U6.A2,CPU.U1.BND94 > CPU:PA_D > CPU.U6.A2
+amp.A3,expanded,,CPU.U1.BND95,CPU.U6.A3,CPU.U1.BND95 > CPU:BCK > CPU.U6.A3
+amp.A4,expanded,,CPU.U1.BND96,CPU.U6.A4,CPU.U1.BND96 > CPU:WCK > CPU.U6.A4
+amp.A5,expanded,,CPU.U1.BND97,CPU.U6.A5,CPU.U1.BND97 > CPU:PA_DO > CPU.U6.A5
+amp.B5,expanded,,CPU.U1.BND98,CPU.U6.B5,CPU.U1.BND98 > CPU:PA_DI > CPU.U6.B5
+amp.C5,expanded,,CPU.U1.BND99,CPU.U6.C5,CPU.U1.BND99 > CPU:PA_NRST > CPU.U6.C5
+amp.E1,expanded,,CPU.U1.BND100,CPU.U6.E1,CPU.U1.BND100 > CPU:PA_INT > CPU.U6.E1
+speaker.positive,expanded,,CPU.U6.F3,CPU.JSP.1,CPU.U6.F3 > CPU:SP_A > CPU.JSP.1
+speaker.negative,expanded,,CPU.U6.F5,CPU.JSP.2,CPU.U6.F5 > CPU:SP_B > CPU.JSP.2
+uwb.12,expanded,,CPU.U1.BND177,UWB.U1.12,CPU.U1.BND177 > CPU:UWB_TX > CPU.JU.2 > UWB.JX.7 > UWB:UWB_TX > UWB.U1.12
+uwb.13,expanded,,CPU.U1.BND178,UWB.U1.13,CPU.U1.BND178 > CPU:UWB_RX > CPU.JU.3 > UWB.JX.6 > UWB:UWB_RX > UWB.U1.13
+uwb.4,expanded,,CPU.U1.BND179,UWB.U1.4,CPU.U1.BND179 > CPU:UWB_NRST > CPU.JU.4 > UWB.JX.5 > UWB:UWB_NRST > UWB.U1.4
+uwb.27,expanded,,CPU.U1.BND180,UWB.U1.27,CPU.U1.BND180 > CPU:UWB_RDY > CPU.JU.5 > UWB.JX.4 > UWB:UWB_RDY > UWB.U1.27
+aerial.0,expanded,,UWB.U1.39,UWB.AN0.1,UWB.U1.39 > UWB:RF_P3 > UWB.AN0.1
+aerial.1,expanded,,UWB.U1.37,UWB.AN1.1,UWB.U1.37 > UWB:RF_P2 > UWB.AN1.1
+aerial.2,expanded,,UWB.U1.35,UWB.AN2.1,UWB.U1.35 > UWB:RF_P1 > UWB.AN2.1
+aerial.3,expanded,,UWB.U1.33,UWB.AN3.1,UWB.U1.33 > UWB:RF_P0 > UWB.AN3.1
+port.A5,expanded,,Charge.J1.A5,bc2.U1.37,Charge.J1.A5 > Charge.JF.3 > bc2.JC.3 > bc2:CC1 > bc2.U1.37
+port.B5,expanded,,Charge.J1.B5,bc2.U1.34,Charge.J1.B5 > Charge.JF.14 > bc2.JC.14 > bc2:CC2 > bc2.U1.34
+port.A6,expanded,,Charge.J1.A6,bc2.U1.35,Charge.J1.A6 > Charge.JF.4 > bc2.JC.4 > bc2:DPC > bc2.U1.35
+port.B6,expanded,,Charge.J1.B6,bc2.U1.35,Charge.J1.B6 > Charge.JF.13 > bc2.JC.13 > bc2:DPC > bc2.U1.35
+port.A7,expanded,,Charge.J1.A7,bc2.U1.36,Charge.J1.A7 > Charge.JF.5 > bc2.JC.5 > bc2:DMC > bc2.U1.36
+port.B7,expanded,,Charge.J1.B7,bc2.U1.36,Charge.J1.B7 > Charge.JF.12 > bc2.JC.12 > bc2:DMC > bc2.U1.36
+port.A4,expanded,,Charge.J1.A4,bc2.U1.48,Charge.J1.A4 > Charge.JF.2 > bc2.JC.2 > bc2:VBUS > bc2.U1.48
+gauge.3,expanded,,gauge_4s.J1.3,bc2.TPM.4,gauge_4s.J1.3 > bc2.JB.3 > bc2:BAT_SCL > bc2.TPM.4
+gauge.4,expanded,,gauge_4s.J1.4,bc2.TPM.5,gauge_4s.J1.4 > bc2.JB.4 > bc2:BAT_SDA > bc2.TPM.5
+gauge.5,expanded,,gauge_4s.J1.5,bc2.TPM.1,gauge_4s.J1.5 > bc2.JB.5 > bc2:PRES > bc2.TPM.1
+gauge.6,expanded,,gauge_4s.J1.6,bc2.TPM.2,gauge_4s.J1.6 > bc2.JB.6 > bc2:ALERT > bc2.TPM.2
+gauge.7,expanded,,gauge_4s.J1.7,bc2.TPM.3,gauge_4s.J1.7 > bc2.JB.7 > bc2:ID > bc2.TPM.3
+key,expanded,,bc2.TPM.12,CPU.R147.1,bc2.TPM.12 > bc2:PWR_KEY > bc2.JX.21 > CPU.JB.21 > CPU:PWR_KEY > CPU.R147.1
+power_good,expanded,ready,bc2.U3.26,CPU.U1.BND153,bc2.U3.26 > bc2:V5_OK > bc2.JX.22 > CPU.JB.22 > CPU:V5_OK > CPU.U1.BND153
+presence,expanded,,bc2.JB.5,CPU.U1.BND154,bc2.JB.5 > bc2:PRES > bc2.JX.23 > CPU.JB.23 > CPU:PRES > CPU.U1.BND154
+uart_out,expanded,,CPU.U1.BND150,bc2.TPM.6,CPU.U1.BND150 > CPU:UART_TX > CPU.JB.19 > bc2.JX.19 > bc2:UART_TX > bc2.TPM.6
+uart_in,expanded,,CPU.U1.BND151,bc2.TPM.7,CPU.U1.BND151 > CPU:UART_RX > CPU.JB.20 > bc2.JX.20 > bc2:UART_RX > bc2.TPM.7
+fan_speed,expanded,,Fan.UF.3,CPU.U1.BND107,Fan.UF.3 > Fan:TACH > Fan.W1.3 > CPU.JFAN.3 > CPU:TACH > CPU.U1.BND107
+fan_drive,expanded,,CPU.U1.BND106,Fan.UF.4,CPU.U1.BND106 > CPU:PWM > CPU.JFAN.4 > Fan.W1.4 > Fan:PWM > Fan.UF.4
+card,expanded,,ISP.JS.9,CPU.U1.BND149,ISP.JS.9 > ISP:CARD_DET > ISP.JX.28 > CPU.JI.1 > CPU:CARD_DET > CPU.U1.BND149
+sdio_cpu,expanded,,CPU.U1.BND133,CPU.U5.27,CPU.U1.BND133 > CPU:SD_D0 > CPU.U5.27
+microsd,expanded,,ISP.U1.BND85,ISP.JS.7,ISP.U1.BND85 > ISP:SD_D0 > ISP.JS.7
+camera_select,expanded,,Sensor.U1.BND3,ISP.U1.BND130,Sensor.U1.BND3 > Sensor:CAM_SCL > Sensor.JF.9 > ISP.JF.19 > ISP:CAM_SCL > ISP.U1.BND130
+mmc.0,expanded,memory,CPU.U1.BND121,CPU.U3.A3,CPU.U1.BND121 > CPU:MMC_DAT0 > CPU.U3.A3
+mmc.1,expanded,,CPU.U1.BND122,CPU.U3.A4,CPU.U1.BND122 > CPU:MMC_DAT1 > CPU.U3.A4
+mmc.2,expanded,,CPU.U1.BND123,CPU.U3.A5,CPU.U1.BND123 > CPU:MMC_DAT2 > CPU.U3.A5
+mmc.3,expanded,,CPU.U1.BND116,CPU.U3.B2,CPU.U1.BND116 > CPU:MMC_DAT3 > CPU.U3.B2
+mmc.4,expanded,,CPU.U1.BND117,CPU.U3.B3,CPU.U1.BND117 > CPU:MMC_DAT4 > CPU.U3.B3
+mmc.5,expanded,,CPU.U1.BND118,CPU.U3.B4,CPU.U1.BND118 > CPU:MMC_DAT5 > CPU.U3.B4
+mmc.6,expanded,,CPU.U1.BND119,CPU.U3.B5,CPU.U1.BND119 > CPU:MMC_DAT6 > CPU.U3.B5
+mmc.7,expanded,,CPU.U1.BND120,CPU.U3.B6,CPU.U1.BND120 > CPU:MMC_DAT7 > CPU.U3.B6
+mmc.CMD,expanded,,CPU.U1.BND112,CPU.U3.M5,CPU.U1.BND112 > CPU:MMC_CMD > CPU.U3.M5
+mmc.CLK,expanded,mclk,CPU.U1.BND113,CPU.U3.M6,CPU.U1.BND113 > CPU:MMC_CLK > CPU.U3.M6
+mmc.RESET,expanded,,CPU.U1.BND114,CPU.U3.K5,CPU.U1.BND114 > CPU:MMC_RSTN > CPU.U3.K5
+mmc.DS,expanded,,CPU.U1.BND115,CPU.U3.H5,CPU.U1.BND115 > CPU:MMC_DS > CPU.U3.H5
+foc_8323_left.H1,expanded,,foc_8323_left.J3.2,foc_8323_left.U2.25,foc_8323_left.J3.2 > foc_8323_left:H1 > foc_8323_left.U2.25
+foc_8323_left.H2,expanded,,foc_8323_left.J3.3,foc_8323_left.U2.26,foc_8323_left.J3.3 > foc_8323_left:H2 > foc_8323_left.U2.26
+foc_8323_left.H3,expanded,,foc_8323_left.J3.4,foc_8323_left.U2.27,foc_8323_left.J3.4 > foc_8323_left:H3 > foc_8323_left.U2.27
+foc_8323_right.H1,expanded,,foc_8323_right.J3.2,foc_8323_right.U2.25,foc_8323_right.J3.2 > foc_8323_right:H1 > foc_8323_right.U2.25
+foc_8323_right.H2,expanded,,foc_8323_right.J3.3,foc_8323_right.U2.26,foc_8323_right.J3.3 > foc_8323_right:H2 > foc_8323_right.U2.26
+foc_8323_right.H3,expanded,,foc_8323_right.J3.4,foc_8323_right.U2.27,foc_8323_right.J3.4 > foc_8323_right:H3 > foc_8323_right.U2.27
+foc_knee_left.H1,expanded,,foc_knee_left.J3.2,foc_knee_left.U2.25,foc_knee_left.J3.2 > foc_knee_left:H1 > foc_knee_left.U2.25
+foc_knee_left.H2,expanded,,foc_knee_left.J3.3,foc_knee_left.U2.26,foc_knee_left.J3.3 > foc_knee_left:H2 > foc_knee_left.U2.26
+foc_knee_left.H3,expanded,,foc_knee_left.J3.4,foc_knee_left.U2.27,foc_knee_left.J3.4 > foc_knee_left:H3 > foc_knee_left.U2.27
+foc_knee_right.H1,expanded,,foc_knee_right.J3.2,foc_knee_right.U2.25,foc_knee_right.J3.2 > foc_knee_right:H1 > foc_knee_right.U2.25
+foc_knee_right.H2,expanded,,foc_knee_right.J3.3,foc_knee_right.U2.26,foc_knee_right.J3.3 > foc_knee_right:H2 > foc_knee_right.U2.26
+foc_knee_right.H3,expanded,,foc_knee_right.J3.4,foc_knee_right.U2.27,foc_knee_right.J3.4 > foc_knee_right:H3 > foc_knee_right.U2.27
+wheel_left.H1,expanded,,wheel_left.J3.2,wheel_left.U2.25,wheel_left.J3.2 > wheel_left:H1 > wheel_left.U2.25
+wheel_left.H2,expanded,,wheel_left.J3.3,wheel_left.U2.26,wheel_left.J3.3 > wheel_left:H2 > wheel_left.U2.26
+wheel_left.H3,expanded,,wheel_left.J3.4,wheel_left.U2.27,wheel_left.J3.4 > wheel_left:H3 > wheel_left.U2.27
+wheel_right.H1,expanded,,wheel_right.J3.2,wheel_right.U2.25,wheel_right.J3.2 > wheel_right:H1 > wheel_right.U2.25
+wheel_right.H2,expanded,,wheel_right.J3.3,wheel_right.U2.26,wheel_right.J3.3 > wheel_right:H2 > wheel_right.U2.26
+wheel_right.H3,expanded,,wheel_right.J3.4,wheel_right.U2.27,wheel_right.J3.4 > wheel_right:H3 > wheel_right.U2.27
+sense_common_source,expanded,,CPU.R145.1,CPU.U8.1,CPU.R145.1 > CPU:VSENSE > CPU.JB.58 > bc2.JX.58 > bc2:PACK > bc2.JGIM.4 > Yaw.JG.4 > Yaw:PACK > Yaw.JV.1 > CPU.JHV.1 > CPU:PACK > CPU.U8.1

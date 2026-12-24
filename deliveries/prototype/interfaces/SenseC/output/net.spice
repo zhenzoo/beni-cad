@@ -1,0 +1,14 @@
+.title KiCad schematic
+J1 __J1
+TP1 __TP1
+TP2 __TP2
+TP3 __TP3
+C1 /VBUS GND 2.2u
+TP4 __TP4
+R1 /CC1 GND 5.1k
+R3 /VBUS GND 1k
+R2 /CC2 GND 5.1k
+D2 __D2
+D1 __D1
+D3 __D3
+.end

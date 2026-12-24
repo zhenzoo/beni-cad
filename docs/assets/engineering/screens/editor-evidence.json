@@ -1,0 +1,444 @@
+{
+  "versions": {
+    "kicad": "10.0.9",
+    "kicad-sch-api": "0.5.6",
+    "kicad-python": "0.9.3"
+  },
+  "independent_runs": 3,
+  "cli_restarts": [
+    [
+      {
+        "args": [
+          "sch",
+          "erc",
+          "--format",
+          "json",
+          "-o",
+          "erc.json",
+          "SenseC.kicad_sch"
+        ],
+        "exit": 3221226505
+      },
+      {
+        "args": [
+          "sch",
+          "erc",
+          "--format",
+          "json",
+          "-o",
+          "erc.json",
+          "SenseC.kicad_sch"
+        ],
+        "exit": 3221226505
+      }
+    ],
+    [
+      {
+        "args": [
+          "sch",
+          "erc",
+          "--format",
+          "json",
+          "-o",
+          "erc.json",
+          "SenseC.kicad_sch"
+        ],
+        "exit": 3221226505
+      }
+    ],
+    []
+  ],
+  "native": {
+    "native": {
+      "erc": {},
+      "drc": {},
+      "unconnected": 0,
+      "parity": {},
+      "R3": "1k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1",
+        "TP2.1"
+      ]
+    },
+    "read_write": {
+      "erc": {},
+      "drc": {},
+      "unconnected": 0,
+      "parity": {},
+      "R3": "1k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1",
+        "TP2.1"
+      ]
+    },
+    "change": {
+      "erc": {},
+      "drc": {},
+      "unconnected": 0,
+      "parity": {
+        "warning.footprint_symbol_mismatch": 1
+      },
+      "R3": "2k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1",
+        "TP2.1"
+      ]
+    },
+    "disconnect": {
+      "erc": {
+        "error.pin_not_connected": 1
+      },
+      "drc": {},
+      "unconnected": 0,
+      "parity": {
+        "warning.net_conflict": 1
+      },
+      "R3": "1k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1"
+      ]
+    },
+    "restore": {
+      "erc": {},
+      "drc": {},
+      "unconnected": 0,
+      "parity": {},
+      "R3": "1k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1",
+        "TP2.1"
+      ]
+    },
+    "matched": {
+      "erc": {},
+      "drc": {},
+      "unconnected": 0,
+      "parity": {},
+      "R3": "2k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1",
+        "TP2.1"
+      ]
+    },
+    "overlap": {
+      "erc": {},
+      "drc": {
+        "error.courtyards_overlap": 1,
+        "warning.track_dangling": 1
+      },
+      "unconnected": 0,
+      "parity": {},
+      "R3": "2k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1",
+        "TP2.1"
+      ]
+    },
+    "back": {
+      "erc": {},
+      "drc": {},
+      "unconnected": 0,
+      "parity": {},
+      "R3": "2k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1",
+        "TP2.1"
+      ]
+    },
+    "restored": {
+      "erc": {},
+      "drc": {},
+      "unconnected": 0,
+      "parity": {},
+      "R3": "1k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1",
+        "TP2.1"
+      ]
+    },
+    "reopened": {
+      "erc": {},
+      "drc": {},
+      "unconnected": 0,
+      "parity": {},
+      "R3": "1k",
+      "CC2": [
+        "D2.1",
+        "J1.B5",
+        "R2.1",
+        "TP2.1"
+      ]
+    }
+  },
+  "pcb": {
+    "tracks": 34,
+    "pads": 44,
+    "vias": 7,
+    "footprints": 16
+  },
+  "ts": {
+    "version": "0.0.3365",
+    "reference": {
+      "CC1": [
+        "R1.1",
+        "TP1.1"
+      ],
+      "CC2": [
+        "R2.1",
+        "TP2.1"
+      ],
+      "GND": [
+        "C1.2",
+        "R1.2",
+        "R2.2",
+        "R3.2",
+        "TP4.1"
+      ],
+      "VBUS": [
+        "C1.1",
+        "R3.1",
+        "TP3.1"
+      ]
+    },
+    "cli_restarts": [],
+    "runs": {
+      "default": {
+        "erc": {
+          "error.power_pin_not_driven": 2,
+          "warning.lib_symbol_issues": 14
+        },
+        "drc": {
+          "error.track_width": 16,
+          "warning.lib_footprint_issues": 8,
+          "warning.text_height": 8
+        },
+        "unconnected": 0,
+        "parity": {
+          "warning.footprint_symbol_mismatch": 8,
+          "warning.footprint_symbol_field_mismatch": 8,
+          "warning.net_conflict": 4
+        },
+        "trace_widths_mm": {
+          "0.15": 16
+        },
+        "R3": "1kΩ",
+        "CC2": [
+          "R2.1",
+          "TP2.1"
+        ]
+      },
+      "normal": {
+        "erc": {
+          "error.power_pin_not_driven": 2,
+          "warning.lib_symbol_issues": 14
+        },
+        "drc": {
+          "warning.lib_footprint_issues": 8,
+          "warning.silk_overlap": 1
+        },
+        "unconnected": 0,
+        "parity": {
+          "warning.footprint_symbol_mismatch": 8,
+          "warning.footprint_symbol_field_mismatch": 8,
+          "warning.net_conflict": 4
+        },
+        "trace_widths_mm": {
+          "0.22": 16
+        },
+        "R3": "1kΩ",
+        "CC2": [
+          "R2.1",
+          "TP2.1"
+        ]
+      },
+      "value": {
+        "erc": {
+          "error.power_pin_not_driven": 2,
+          "warning.lib_symbol_issues": 14
+        },
+        "drc": {
+          "warning.lib_footprint_issues": 8,
+          "warning.silk_overlap": 1
+        },
+        "unconnected": 0,
+        "parity": {
+          "warning.footprint_symbol_mismatch": 8,
+          "warning.footprint_symbol_field_mismatch": 8,
+          "warning.net_conflict": 4
+        },
+        "trace_widths_mm": {
+          "0.22": 16
+        },
+        "R3": "2kΩ",
+        "CC2": [
+          "R2.1",
+          "TP2.1"
+        ]
+      },
+      "open": {
+        "erc": {
+          "error.pin_not_connected": 1,
+          "error.power_pin_not_driven": 2,
+          "warning.lib_symbol_issues": 15,
+          "warning.unconnected_wire_endpoint": 1,
+          "warning.isolated_pin_label": 1
+        },
+        "drc": {
+          "warning.lib_footprint_issues": 8,
+          "warning.silk_overlap": 1
+        },
+        "unconnected": 0,
+        "parity": {
+          "warning.footprint_symbol_mismatch": 8,
+          "warning.footprint_symbol_field_mismatch": 8,
+          "warning.net_conflict": 4
+        },
+        "trace_widths_mm": {
+          "0.22": 14
+        },
+        "R3": "1kΩ",
+        "CC2": [
+          "TP2.1"
+        ]
+      },
+      "replay": {
+        "erc": {
+          "error.power_pin_not_driven": 2,
+          "warning.lib_symbol_issues": 14
+        },
+        "drc": {
+          "warning.lib_footprint_issues": 8,
+          "warning.silk_overlap": 1
+        },
+        "unconnected": 0,
+        "parity": {
+          "warning.footprint_symbol_mismatch": 8,
+          "warning.footprint_symbol_field_mismatch": 8,
+          "warning.net_conflict": 4
+        },
+        "trace_widths_mm": {
+          "0.22": 16
+        },
+        "R3": "1kΩ",
+        "CC2": [
+          "R2.1",
+          "TP2.1"
+        ]
+      }
+    },
+    "outputs": [
+      "B_Cu.gbr",
+      "B_Mask.gbr",
+      "B_Paste.gbr",
+      "B_SilkScreen.gbr",
+      "Edge_Cuts.gbr",
+      "F_Cu.gbr",
+      "F_Mask.gbr",
+      "F_Paste.gbr",
+      "F_SilkScreen.gbr",
+      "bom.csv",
+      "pick_and_place.csv"
+    ],
+    "value_placement_unchanged": true,
+    "same_readback": true
+  },
+  "cs": {
+    "version": "0.12.1",
+    "reference": {
+      "CC1": [
+        "R1.1",
+        "TP1.1"
+      ],
+      "CC2": [
+        "R2.1",
+        "TP2.1"
+      ],
+      "GND": [
+        "C1.2",
+        "R1.2",
+        "R2.2",
+        "R3.2",
+        "TP4.1"
+      ],
+      "VBUS": [
+        "C1.1",
+        "R3.1",
+        "TP3.1"
+      ]
+    },
+    "cli_restarts": [],
+    "runs": {
+      "normal": {
+        "erc": {
+          "error.pin_not_connected": 4,
+          "error.power_pin_not_driven": 2,
+          "warning.footprint_link_issues": 8,
+          "warning.lib_symbol_issues": 16
+        },
+        "R3": "1000",
+        "CC2": [
+          "R2.1",
+          "TP2.1"
+        ]
+      },
+      "value": {
+        "erc": {
+          "error.pin_not_connected": 4,
+          "error.power_pin_not_driven": 2,
+          "warning.footprint_link_issues": 8,
+          "warning.lib_symbol_issues": 16
+        },
+        "R3": "2000",
+        "CC2": [
+          "R2.1",
+          "TP2.1"
+        ]
+      },
+      "open": {
+        "erc": {
+          "error.pin_not_connected": 4,
+          "error.power_pin_not_driven": 2,
+          "warning.footprint_link_issues": 8,
+          "warning.lib_symbol_issues": 16,
+          "warning.isolated_pin_label": 1
+        },
+        "R3": "1000",
+        "CC2": [
+          "TP2.1"
+        ]
+      },
+      "replay": {
+        "erc": {
+          "error.pin_not_connected": 4,
+          "error.power_pin_not_driven": 2,
+          "warning.footprint_link_issues": 8,
+          "warning.lib_symbol_issues": 16
+        },
+        "R3": "1000",
+        "CC2": [
+          "R2.1",
+          "TP2.1"
+        ]
+      }
+    },
+    "same_readback": true
+  }
+}

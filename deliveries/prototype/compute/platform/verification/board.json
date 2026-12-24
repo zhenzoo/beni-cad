@@ -1,0 +1,1505 @@
+{
+  "release": false,
+  "designation": "X5Bench",
+  "scope": "Independent evaluation only",
+  "native": {
+    "erc": {
+      "code": 0,
+      "detected": {},
+      "tool": "10.0.9",
+      "ignored": [
+        "single_global_label",
+        "four_way_junction",
+        "simulation_model_issue",
+        "footprint_filter"
+      ],
+      "details": []
+    },
+    "drc": {
+      "code": 0,
+      "detected": {},
+      "tool": "10.0.9",
+      "ignored": [
+        "missing_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ],
+      "details": []
+    }
+  },
+  "artwork": {
+    "stack": {
+      "nominal_mm": 1.6,
+      "to_mask_mm": 1.59468,
+      "layers": [
+        [
+          "F.Mask",
+          0.01524
+        ],
+        [
+          "F.Cu",
+          0.035
+        ],
+        [
+          "dielectric 1",
+          0.0994
+        ],
+        [
+          "In1.Cu",
+          0.0152
+        ],
+        [
+          "dielectric 2",
+          1.265
+        ],
+        [
+          "In2.Cu",
+          0.0152
+        ],
+        [
+          "dielectric 3",
+          0.0994
+        ],
+        [
+          "B.Cu",
+          0.035
+        ],
+        [
+          "B.Mask",
+          0.01524
+        ]
+      ],
+      "delta_mm": -0.00532
+    },
+    "parts": 61,
+    "endpoints": 374,
+    "testpoints": 513,
+    "drill_gap_mm": 0.405764,
+    "ring_mm": 0.15,
+    "ring_polygon_mm": 0.149995,
+    "via_to_lead_mm": 1.458022,
+    "lead_to_lead_mm": 1.49,
+    "drills": {
+      "PTH": 141,
+      "NPTH": 4
+    },
+    "coatings": {
+      "FMask": {
+        "count": 383,
+        "min_gap_under_0p6_mm": 0.12
+      },
+      "FPaste": {
+        "count": 361,
+        "min_gap_under_0p6_mm": 0.2
+      },
+      "BMask": {
+        "count": 15,
+        "min_gap_under_0p6_mm": null
+      },
+      "BPaste": {
+        "count": 0,
+        "min_gap_under_0p6_mm": null
+      }
+    },
+    "tracks": 368,
+    "min_width_mm": 0.155,
+    "copper_layers": 4,
+    "min_copper_mm": 0.170269,
+    "nearest": [
+      "F",
+      "SDA4",
+      "SCL4"
+    ],
+    "hole_copper_mm": 0.2505,
+    "to_edge_mm": 0.5,
+    "nets": 194,
+    "active": 36,
+    "isolated": 158,
+    "topology": {
+      "AON18": {
+        "barrels": 2,
+        "islands": {
+          "F": 2,
+          "In1": 2,
+          "In2": 2,
+          "B": 1
+        }
+      },
+      "BOARD_ID": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "BOOT": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "FLASH_N": {
+        "barrels": 2,
+        "islands": {
+          "F": 2,
+          "In1": 2,
+          "In2": 2,
+          "B": 1
+        }
+      },
+      "GLOBAL_EN": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "GND": {
+        "barrels": 100,
+        "islands": {
+          "F": 97,
+          "In1": 1,
+          "In2": 100,
+          "B": 1
+        }
+      },
+      "P249": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P251": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P253": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P255": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P257": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P77": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P79": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P81": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P83": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P85": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "P87": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "PC_RX": {
+        "barrels": 1,
+        "islands": {
+          "F": 1,
+          "In1": 1,
+          "In2": 1,
+          "B": 1
+        }
+      },
+      "PC_TX": {
+        "barrels": 1,
+        "islands": {
+          "F": 1,
+          "In1": 1,
+          "In2": 1,
+          "B": 1
+        }
+      },
+      "REF18": {
+        "barrels": 4,
+        "islands": {
+          "F": 4,
+          "In1": 4,
+          "In2": 4,
+          "B": 1
+        }
+      },
+      "REF33": {
+        "barrels": 2,
+        "islands": {
+          "F": 2,
+          "In1": 2,
+          "In2": 2,
+          "B": 1
+        }
+      },
+      "RESET_N": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "RESET_OUT": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "RX18": {
+        "barrels": 2,
+        "islands": {
+          "F": 2,
+          "In1": 2,
+          "In2": 2,
+          "B": 1
+        }
+      },
+      "SCL4": {
+        "barrels": 2,
+        "islands": {
+          "F": 2,
+          "In1": 2,
+          "In2": 2,
+          "B": 1
+        }
+      },
+      "SCL6": {
+        "barrels": 2,
+        "islands": {
+          "F": 2,
+          "In1": 2,
+          "In2": 2,
+          "B": 1
+        }
+      },
+      "SDA4": {
+        "barrels": 2,
+        "islands": {
+          "F": 2,
+          "In1": 2,
+          "In2": 2,
+          "B": 1
+        }
+      },
+      "SDA6": {
+        "barrels": 2,
+        "islands": {
+          "F": 2,
+          "In1": 2,
+          "In2": 2,
+          "B": 1
+        }
+      },
+      "SHUNT_BOOT": {
+        "barrels": 1,
+        "islands": {
+          "F": 1,
+          "In1": 1,
+          "In2": 1,
+          "B": 1
+        }
+      },
+      "SHUNT_RST": {
+        "barrels": 1,
+        "islands": {
+          "F": 1,
+          "In1": 1,
+          "In2": 1,
+          "B": 1
+        }
+      },
+      "TX18": {
+        "barrels": 2,
+        "islands": {
+          "F": 2,
+          "In1": 2,
+          "In2": 2,
+          "B": 1
+        }
+      },
+      "USB_DN": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "USB_DP": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "VBUS_PC": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "VIN5": {
+        "barrels": 15,
+        "islands": {
+          "F": 15,
+          "In1": 15,
+          "In2": 1,
+          "B": 15
+        }
+      },
+      "VSEL": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-003_Ethernet_Pair3_P-Pad3)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-004_Ethernet_Pair1_P-Pad4)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-005_Ethernet_Pair3_N-Pad5)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-006_Ethernet_Pair1_N-Pad6)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-009_Ethernet_Pair2_N-Pad9)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-010_Ethernet_Pair0_N-Pad10)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-011_Ethernet_Pair2_P-Pad11)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-012_Ethernet_Pair0_P-Pad12)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-015_Ethernet_LED_GREEN_N-Pad15)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-016_NC-Pad16)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-017_Ethernet_LED_YELLOW_-Pad17)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-018_NC-Pad18)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-019_NC-Pad19)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-020_NC-Pad20)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-021_LED_SYS_STATUS-Pad21)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-024_LSIO_SPI2_MISO_PWM2_-Pad24)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-025_HIFI_I2S1_DO_VR-Pad25)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-026_HIFI_I2S1_WS_VR-Pad26)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-027_HIFI_I2S1_DI_VR-Pad27)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-028_LSIO_SDA1_PWM7_VR-Pad28)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-029_LSIO_UART7_CTS_N_VR-Pad29)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-030_LSIO_SPI2_CS_PWM1_VR-Pad30)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-031_LSIO_SCL1_PWM6_VR-Pad31)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-034_LSIO_SPI2_SCLK_PWM0_-Pad34)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-035_LSIO_SCL0_PWM4_VR-Pad35)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-036_LSIO_SDA0_PWM5_VR-Pad36)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-037_LSIO_SPI1_SSN0_JTAG_-Pad37)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-038_LSIO_SPI1_SCLK_JTAG_-Pad38)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-039_LSIO_SPI1_SSN1_JTAG_-Pad39)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-040_LSIO_SPI1_MISO_JTAG_-Pad40)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-041_LSIO_UART2_RX_VR-Pad41)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-044_LSIO_SPI1_MOSI_JTAG_-Pad44)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-045_LSIO_SPI2_MOSI_PWM3_-Pad45)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-046_LSIO_UART2_TX_VR-Pad46)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-047_LSIO_UART7_RTS_N_VR-Pad47)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-048_LSIO_UART7_RX_VR-Pad48)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-049_HIFI_I2S1_SCLK_VR-Pad49)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-050_LSIO_UART7_TX_VR-Pad50)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-051_LSIO_UART1_RX_VR-Pad51)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-054_HIFI_I2S1_MCLK_VR-Pad54)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-055_LSIO_UART1_TX_VR-Pad55)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-056_LSIO_SCL5_RX3_VR-Pad56)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-057_SDIO_TF_SCLK_ADJ-Pad57)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-058_LSIO_SDA5_TX3_VR-Pad58)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-061_SDIO_TF_DAT3_ADJ-Pad61)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-062_SDIO_TF_CMD_ADJ-Pad62)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-063_SDIO_TF_DAT0_ADJ-Pad63)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-067_SDIO_TF_DAT1_ADJ-Pad67)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-069_SDIO_TF_DAT2_ADJ-Pad69)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-070_CAM1_MCLK-Pad70)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-072_CAM2_MCLK-Pad72)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-073_NC-Pad73)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-075_TF_VDD33_RST-Pad75)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-076_VRTC-Pad76)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-080_LSIO_SCL3-Pad80)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-082_LSIO_SDA3-Pad82)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-089_HOST_DIS_WLAN_N-Pad89)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-091_HOST_DIS_BT_N-Pad91)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-094_CC1-Pad94)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-095_MD_LED_PWR_N-Pad95)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-096_CC0-Pad96)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J1-097_AON_GPIO1-Pad97)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-101_USB2_ID-Pad1)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-102_NC-Pad2)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-104_NC-Pad4)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-106_NC-Pad6)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-109_NC-Pad9)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-110_NC-Pad10)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-111_EN_OUT-Pad11)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-112_NC-Pad12)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-115_CSI0_D0_N-Pad15)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-116_CSI3_D0_P-Pad16)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-117_CSI0_D0_P-Pad17)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-118_CSI3_D0_N-Pad18)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-121_CSI0_D1_N-Pad21)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-122_CSI3_D1_P-Pad22)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-123_CSI0_D1_P-Pad23)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-124_CSI3_D1_N-Pad24)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-127_CSI0_CLK_N-Pad27)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-128_CSI2_D0_N-Pad28)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-129_CSI0_CLK_P-Pad29)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-130_CSI2_D0_P-Pad30)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-133_CSI1_D0_N-Pad33)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-134_CSI2_D1_N-Pad34)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-135_CSI1_D0_P-Pad35)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-136_CSI2_D1_P-Pad36)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-139_CSI1_D1_N-Pad39)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-140_CSI2_CLK_N-Pad40)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-141_CSI1_D1_P-Pad41)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-142_CSI2_CLK_P-Pad42)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-143_NC-Pad43)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-145_NC-Pad45)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-146_NC-Pad46)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-147_NC-Pad47)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-148_NC-Pad48)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-149_NC-Pad49)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-151_NC-Pad51)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-152_CSI1_CLK_N-Pad52)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-153_HDMI_HPD-Pad53)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-154_CSI1_CLK_P-Pad54)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-157_USB3_RXN-Pad57)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-158_NC-Pad58)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-159_USB3_RXP-Pad59)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-163_USB3_DP-Pad63)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-164_CSI3_CLK_N-Pad64)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-165_USB3_DM-Pad65)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-166_CSI3_CLK_P-Pad66)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-169_USB3_TXN-Pad69)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-170_HDMI_TX2_P-Pad70)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-171_USB3_TXP-Pad71)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-172_HDMI_TX2_N-Pad72)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-175_DSI_D0_N-Pad75)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-176_HDMI_TX1_P-Pad76)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-177_DSI_D0_P-Pad77)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-178_HDMI_TX1_N-Pad78)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-181_DSI_D1_N-Pad81)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-182_HDMI_TX0_P-Pad82)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-183_DSI_D1_P-Pad83)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-184_HDMI_TX0_N-Pad84)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-187_DSI_C_N-Pad87)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-188_HDMI_CLK_P-Pad88)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-189_DSI_C_P-Pad89)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-190_HDMI_CLK_N-Pad90)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-193_DSI_D2_N-Pad93)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-194_DSI_D3_N-Pad94)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-195_DSI_D2_P-Pad95)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-196_DSI_D3_P-Pad96)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-199_HDMI_HSDA-Pad99)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J2-200_HDMI_HSCL-Pad100)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-203_CAN_SPI5_MISO-Pad3)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-204_CAN_SPI5_CS-Pad4)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-205_CAN_SPI5_MOSI-Pad5)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-206_CAN_SPI5_SCLK-Pad6)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-209_CODEC_HDMI_SCL7-Pad9)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-210_ADC_VINS4-Pad10)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-211_CODEC_HDMI_SDA7-Pad11)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-212_ADC_VINS3-Pad12)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-215_LSIO_UART4_RXD_VR-Pad15)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-217_LSIO_UART4_TXD_VR-Pad17)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-218_ADC_VINS5-Pad18)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-221_LSIO_GPIO0_PIN07_VR-Pad21)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-222_AON_GPIO4-Pad22)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-228_NC-Pad28)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-230_NC-Pad30)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-233_NC-Pad33)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-234_Audio_IRQ_N-Pad34)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-236_CODEC_I2S0_DO-Pad36)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-237_CAM3_MCLK-Pad37)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-238_CODEC_I2S0_SCLK-Pad38)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-239_CAM4_MCLK-Pad39)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-240_CODEC_I2S0_WS-Pad40)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-242_CODEC_I2S0_DI-Pad42)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-246_CODEC_I2S0_MCLK-Pad46)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-248_AON_GPIO0-Pad48)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-252_CAM1_EN-Pad52)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-256_CAM2_EN-Pad56)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J3-258_SDIO_TF_CD_ADJ-Pad58)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      },
+      "unconnected-(J4-ID-Pad4)": {
+        "barrels": 0,
+        "islands": {
+          "F": 1
+        }
+      }
+    }
+  },
+  "package": {
+    "substrate_mm": 1.4942,
+    "measured_mm": 1.4942,
+    "outer_copper_mm": 0.035,
+    "drill_count": 145,
+    "round_faces": 147,
+    "area_removed_mm2": 44.555035,
+    "volume_mm3": 11647.95387,
+    "volume_error_mm3": 0.0,
+    "export_z_allowance_mm": 0.05,
+    "z_mount_mm": 1.5792,
+    "population": 53,
+    "solids": 452,
+    "close_pairs": 4
+  },
+  "fit": {
+    "contacts": [
+      {
+        "ref": "J1",
+        "delta_mm": [
+          -0.0036499999999968225,
+          -0.008610000000000007
+        ],
+        "center_error_mm": 0.009351716419993546,
+        "height": 2.9,
+        "roof_clearance_mm": 0.10000000000000009
+      },
+      {
+        "ref": "J2",
+        "delta_mm": [
+          -0.0036499999999968225,
+          -0.008670000000002176
+        ],
+        "center_error_mm": 0.009406986765166332,
+        "height": 2.9,
+        "roof_clearance_mm": 0.10000000000000009
+      },
+      {
+        "ref": "J3",
+        "delta_mm": [
+          0.00849000000000899,
+          -0.003560000000002006
+        ],
+        "center_error_mm": 0.009206177273992009,
+        "height": 2.9,
+        "roof_clearance_mm": 0.10000000000000009
+      }
+    ],
+    "local": [
+      {
+        "ref": "R16",
+        "opposing_bbox_mm": [
+          44.251549,
+          20.87636,
+          -0.8,
+          0.8,
+          1.6,
+          0.8
+        ],
+        "nominal_mm": 1.7,
+        "low_profile_mm": 0.19999999999999996
+      },
+      {
+        "ref": "R17",
+        "opposing_bbox_mm": [
+          45.533157,
+          23.687163,
+          -0.15,
+          0.6,
+          0.3,
+          0.15
+        ],
+        "nominal_mm": 2.35,
+        "low_profile_mm": 0.85
+      },
+      {
+        "ref": "R18",
+        "opposing_bbox_mm": [
+          45.535443,
+          26.264959,
+          -0.15,
+          0.6,
+          0.3,
+          0.15
+        ],
+        "nominal_mm": 2.35,
+        "low_profile_mm": 0.85
+      }
+    ],
+    "mount": [
+      {
+        "xy": [
+          3.5,
+          3.5
+        ],
+        "delta_mm": 0.0,
+        "radial_mm": 1.1630292586381499,
+        "top_radius_mm": 3.4888863939115304,
+        "bottom_radius_mm": 3.16302925863815,
+        "carrier_radius_mm": 10.199999999999996
+      },
+      {
+        "xy": [
+          3.5,
+          36.4999
+        ],
+        "delta_mm": 0.00010000000000331966,
+        "radial_mm": 0.9646887840380463,
+        "top_radius_mm": 3.0621214840866413,
+        "bottom_radius_mm": 2.9646887840380463,
+        "carrier_radius_mm": 10.199999999999996
+      },
+      {
+        "xy": [
+          51.4999,
+          3.5
+        ],
+        "delta_mm": 0.00010000000000331966,
+        "radial_mm": 0.9271239999999992,
+        "top_radius_mm": 4.057165,
+        "bottom_radius_mm": 2.927123999999999,
+        "carrier_radius_mm": 9.229
+      },
+      {
+        "xy": [
+          51.4999,
+          36.4999
+        ],
+        "delta_mm": 0.0001414213562420042,
+        "radial_mm": 1.323755999999996,
+        "top_radius_mm": 3.3685509999999965,
+        "bottom_radius_mm": 3.323755999999996,
+        "carrier_radius_mm": 9.170899999999993
+      }
+    ],
+    "projection_count": 1355,
+    "minimum_mm": 1.7,
+    "conservative_mm": 1.280006,
+    "reduced_mm": 0.19999999999999996,
+    "margin_budget_mm": 0.25,
+    "spacer": "960030010",
+    "bore_mm": 2.2,
+    "spacer_OD_mm": 4.0,
+    "spacer_tolerance_mm": 0.1,
+    "m2_nominal_radial_mm": 0.1,
+    "m25_module_nominal_radial_mm": 0.0,
+    "joint_release": false,
+    "concerns": [
+      "DF40 multiple rigid mating sets",
+      "unverified pad coplanarity",
+      "spacer tolerance vs engagement",
+      "tightening load and insulation"
+    ],
+    "max_delta_mm": 1.4210854715202004e-14,
+    "max_delta_mm3": 9.094947017729282e-13,
+    "native_features": 78,
+    "solids": 476,
+    "intersections_checked": 15,
+    "perturb_mm": 0.21,
+    "size_mm": [
+      98.0,
+      80.65,
+      10.92
+    ]
+  },
+  "observations": {
+    "deployment": "blocked",
+    "USB_fixture": "not connected",
+    "hardware": "unmeasured"
+  }
+}

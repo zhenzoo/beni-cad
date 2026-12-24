@@ -1,0 +1,408 @@
+{
+  "motor": {
+    "Hip": {
+      "id": "Hip_Rotor_Magnets",
+      "magnets": 12,
+      "coil_solids": 9,
+      "magnet_axial_mm": 9.56,
+      "magnet_span_x_mm": 25.900001000000003
+    },
+    "Knee": {
+      "id": "Knee_Rotor_Magnets",
+      "magnets": 14,
+      "coil_solids": 12,
+      "magnet_axial_mm": 10.36,
+      "magnet_span_x_mm": 41.1
+    },
+    "Wheel": {
+      "id": "Wheel_Hub_Rotor_Magnets",
+      "magnets": 14,
+      "coil_solids": 12,
+      "magnet_axial_mm": 9.129999999999999,
+      "magnet_span_x_mm": 41.62
+    },
+    "Yaw": {
+      "id": "Head_Yaw_Magnets",
+      "magnets": 14,
+      "coil_solids": 12,
+      "magnet_axial_mm": 5.793999999999997,
+      "magnet_span_x_mm": 38.304
+    }
+  },
+  "belt": {
+    "geometry": {
+      "Left": {
+        "pinion": [
+          {
+            "radius_mm": 4.692958178940651,
+            "teeth": 16,
+            "max_spacing_error_mm": 1.1421725256100096e-12
+          },
+          {
+            "radius_mm": 4.592958178940651,
+            "teeth": 16,
+            "max_spacing_error_mm": 1.1393453658931532e-12
+          },
+          {
+            "radius_mm": 4.412958178940651,
+            "teeth": 16,
+            "max_spacing_error_mm": 1.257520642057753e-12
+          }
+        ],
+        "driven": [
+          {
+            "radius_mm": 27.611269984173582,
+            "teeth": 88,
+            "max_spacing_error_mm": 5.360648218124454e-13
+          },
+          {
+            "radius_mm": 27.51126998417358,
+            "teeth": 88,
+            "max_spacing_error_mm": 5.438395110338007e-13
+          },
+          {
+            "radius_mm": 27.33126998417358,
+            "teeth": 88,
+            "max_spacing_error_mm": 6.884487305510086e-13
+          }
+        ],
+        "belt_teeth": 105,
+        "input_per_output": 5.5
+      },
+      "Right": {
+        "pinion": [
+          {
+            "radius_mm": 4.692958178940651,
+            "teeth": 16,
+            "max_spacing_error_mm": 1.1421725256100096e-12
+          },
+          {
+            "radius_mm": 4.592958178940651,
+            "teeth": 16,
+            "max_spacing_error_mm": 1.1393453658931532e-12
+          },
+          {
+            "radius_mm": 4.412958178940651,
+            "teeth": 16,
+            "max_spacing_error_mm": 1.257520642057753e-12
+          }
+        ],
+        "driven": [
+          {
+            "radius_mm": 27.611269984173582,
+            "teeth": 88,
+            "max_spacing_error_mm": 5.360648218124454e-13
+          },
+          {
+            "radius_mm": 27.51126998417358,
+            "teeth": 88,
+            "max_spacing_error_mm": 5.438395110338007e-13
+          },
+          {
+            "radius_mm": 27.33126998417358,
+            "teeth": 88,
+            "max_spacing_error_mm": 6.884487305510086e-13
+          }
+        ],
+        "belt_teeth": 105,
+        "input_per_output": 5.5
+      }
+    },
+    "nominal_pitch_mm": 2.0,
+    "belt_length_mm": 210.0,
+    "centre_mm": 47.3348459200968,
+    "poses": 1081,
+    "engaged": 68727,
+    "max_phase_mm": 1.1368683772161603e-13,
+    "half_pitch_min_mm": 0.9999999999998863,
+    "rejected_teeth": 68727,
+    "scope": "Pulley section and kinematic phase only. No slip or tooth load rating."
+  },
+  "spring": {
+    "springs": {
+      "Left": 1,
+      "Right": 1
+    },
+    "poses": 441,
+    "knee_deg": [
+      -45.0,
+      65.0
+    ],
+    "compression_mm": [
+      6.20897514085857,
+      24.018716508373174
+    ],
+    "reserve_mm": 1.431283491626825,
+    "force_N": [
+      13.607199363662904,
+      32.72078691397616
+    ],
+    "energy_mJ": [
+      86.26267123429425,
+      498.80739807555295
+    ],
+    "torque_Nm": [
+      -0.0737405719963639,
+      0.3153392650985393
+    ],
+    "link_error_mm": 0.0,
+    "coil_bind_clearance_mm": 14.551283491626826,
+    "turns": 28,
+    "active": 27,
+    "preload_mm": 6.47,
+    "wire_mm": 0.92,
+    "coil_mm": 6.25,
+    "nominal_rate_N_mm": 1.0732097202251853,
+    "fault": "Independent travel overconstrains the knee"
+  },
+  "limit": {
+    "poses_per_direction": 1089,
+    "neutral_deg": 124.99933737471606,
+    "stop_to_stop_deg": 544.0,
+    "range_reference_deg": [
+      -144.99842921375742,
+      394.99710396318955
+    ],
+    "margins_deg": 2.0022334115264897,
+    "angular_examples": [
+      {
+        "deg": -270.0,
+        "lower": {
+          "clearance_mm": 0.7067148,
+          "overlap_mm3": 0.0,
+          "closest": [
+            [
+              20.08682,
+              45.12,
+              2.46635
+            ],
+            [
+              20.17294,
+              45.12,
+              1.7649
+            ]
+          ]
+        },
+        "upper": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0,
+          "closest": [
+            [
+              1.82766,
+              48.36,
+              20.8902
+            ],
+            [
+              1.82766,
+              48.36,
+              20.8902
+            ]
+          ]
+        },
+        "accepted": true
+      },
+      {
+        "deg": -272.0,
+        "lower": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0,
+          "closest": [
+            [
+              21.14921,
+              43.77,
+              1.85032
+            ],
+            [
+              21.14921,
+              43.77,
+              1.85032
+            ]
+          ]
+        },
+        "upper": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0,
+          "closest": [
+            [
+              2.5556,
+              48.36,
+              20.81369
+            ],
+            [
+              2.5556,
+              48.36,
+              20.81369
+            ]
+          ]
+        },
+        "accepted": true
+      },
+      {
+        "deg": -274.0,
+        "lower": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0,
+          "closest": [
+            [
+              21.14921,
+              43.77,
+              1.85032
+            ],
+            [
+              21.14921,
+              43.77,
+              1.85032
+            ]
+          ]
+        },
+        "upper": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 1.30272046,
+          "closest": [
+            [
+              3.40245,
+              46.12,
+              21.48222
+            ],
+            [
+              3.40245,
+              46.12,
+              21.48222
+            ]
+          ]
+        },
+        "accepted": false
+      },
+      {
+        "deg": 270.0,
+        "lower": {
+          "clearance_mm": 0.7067148,
+          "overlap_mm3": 0.0,
+          "closest": [
+            [
+              20.08682,
+              45.12,
+              -2.46635
+            ],
+            [
+              20.17294,
+              45.12,
+              -1.7649
+            ]
+          ]
+        },
+        "upper": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0,
+          "closest": [
+            [
+              1.82766,
+              48.36,
+              -20.8902
+            ],
+            [
+              1.82766,
+              48.36,
+              -20.8902
+            ]
+          ]
+        },
+        "accepted": true
+      },
+      {
+        "deg": 272.0,
+        "lower": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0,
+          "closest": [
+            [
+              21.14921,
+              43.77,
+              -1.85032
+            ],
+            [
+              21.14921,
+              43.77,
+              -1.85032
+            ]
+          ]
+        },
+        "upper": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0,
+          "closest": [
+            [
+              2.5556,
+              48.36,
+              -20.81369
+            ],
+            [
+              2.5556,
+              48.36,
+              -20.81369
+            ]
+          ]
+        },
+        "accepted": true
+      },
+      {
+        "deg": 274.0,
+        "lower": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0,
+          "closest": [
+            [
+              21.14921,
+              43.77,
+              -1.85032
+            ],
+            [
+              21.14921,
+              43.77,
+              -1.85032
+            ]
+          ]
+        },
+        "upper": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 1.30272046,
+          "closest": [
+            [
+              3.40245,
+              46.12,
+              -21.48222
+            ],
+            [
+              3.40245,
+              46.12,
+              -21.48222
+            ]
+          ]
+        },
+        "accepted": false
+      }
+    ],
+    "neutral_blank_clearance_mm": {
+      "floating/Hip_Journal": 0.153,
+      "floating/Hip_Journal_Clip": 0.22,
+      "floating/Thigh_Hip_Shoulder": 0.21,
+      "floating/Thigh_Hip_Dust_Seal": 0.25,
+      "floating/Hip_Flange_Screws": 1.25,
+      "floating/Hip_Pulley_Shear_Dowels": 0.702,
+      "stationary/Hip_Journal": 0.253,
+      "stationary/Hip_Journal_Clip": 0.21,
+      "stationary/Thigh_Hip_Shoulder": 1.2007483,
+      "stationary/Thigh_Hip_Dust_Seal": 0.56,
+      "stationary/Hip_Flange_Screws": 2.6,
+      "stationary/Hip_Pulley_Shear_Dowels": 0.802,
+      "moving/Hip_Journal": 0.143,
+      "moving/Hip_Journal_Clip": 2.57,
+      "moving/Thigh_Hip_Shoulder": 0.24,
+      "moving/Thigh_Hip_Dust_Seal": 0.32,
+      "moving/Hip_Flange_Screws": 1.24,
+      "moving/Hip_Pulley_Shear_Dowels": 0.692
+    },
+    "nominal_axial_clearance_mm": 0.1,
+    "scope": "Left stack. Floating ring, two faces. Neither cable travel nor stop impact certified."
+  }
+}

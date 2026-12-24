@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beni 实机证据对照 · RESEARCH-030</title>
+<script type="application/json" id="document-metadata">
+{
+  "doc_type": "RESEARCH",
+  "doc_id": "RESEARCH-030",
+  "title": "Beni 实机证据对照",
+  "status": "active",
+  "url": "",
+  "purpose": "用拆机图、运动原片、手册和原模型判断哪些设计输入还成立。",
+  "owns": ["实机资料取证与旧模型的交叉校对","适用工况和需要实测的差异"],
+  "does_not_own": ["未确认的原厂针序、物料或生产图纸","样机测试结论"],
+  "read_when": ["更新板卡和机械装配前","复查实拍和模型差异时"],
+  "last_reviewed": "2026-12-16"
+}
+</script>
+<link rel="stylesheet" href="assets/engineering/guide.css">
+<link rel="stylesheet" href="assets/beni-evidence/field.css">
+<script src="assets/beni-evidence/research.js" defer></script>
+<script src="assets/beni-evidence/motion.js" defer></script>
+<script src="assets/beni-evidence/first-article.js" defer></script>
+<script src="assets/beni-evidence/field.js" defer></script>
+<script src="../web/assets/vendor/three.min.js" defer></script>
+<script src="../web/assets/vendor/OrbitControls.js" defer></script>
+<script src="assets/beni-evidence/prototype.js" defer></script>
+<script src="assets/beni-evidence/fixtures.js" defer></script>
+<script src="assets/beni-evidence/inspect.js" defer></script>
+<script src="assets/beni-evidence/workshop.js" defer></script>
+<script src="assets/beni-evidence/handoff-data.js" defer></script>
+<script src="assets/beni-evidence/handoff.js" defer></script>
+</head>
+<body id="top">
+<nav aria-label="实机核对">
+<a href="../web/index.html" class="brand"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><span>Beni</span></a>
+<div><a href="#socket">主摄</a><a href="#assembly">机构与板卡</a><a href="#handwork">试装与负载</a><a href="#handoff">图纸与交接</a><a href="#leap">换件起跳</a><a href="#take">运动原片</a><a href="#view">成像</a><a href="#first">首件实测</a><a href="#sources">原始依据</a><a href="ARCH-010-beni-engineering-map.html">能力地图 ↗</a></div>
+</nav>
+<main>
+<header class="fieldHero">
+<article>
+<div class="eyebrow">RESEARCH　030　/　BENI</div>
+<h1>实机拆开后，<br>哪些参数得改？</h1>
+<p class="lead">先看主摄排线。旧图画了单排 27 位，拆机照片里能数出<strong>两排，每排 20 位</strong>。旧焊盘和针序都需要重核。</p>
+<p>膝关节也有分歧。旧模型是 5 倍减速，拆机记录写 6 倍。髋关节的 5.5 倍和电池的 9 个接触位有相符的证据。</p>
+<div class="quick"><a href="#socket">放大看触点 ↓</a><a href="#take">逐帧看跳跃 ↓</a></div>
+</article>
+<figure>
+<div class="lensPair">
+<a data-photo="28" class="lensFace"><img alt="图 28 主摄、支耳和排线" data-img="28"></a>
+<div><a data-photo="27"><img data-img="27" alt="图 27 背面不对称安装耳"></a><a data-photo="28" class="focusLab"><img data-img="28" alt="Camera Core 排线端双排触点"></a>
+<div class="pinHero"><span class="eyebrow">CAMERA CORE</span><strong id="summaryPins"></strong><span>可见触点排布</span></div></div>
+</div>
+<figcaption>图 27 和图 28　同组主摄拆机照片。右上为背面，左右支耳高度不同。点图查看整张原片。</figcaption>
+</figure>
+</header>
+<div id="noSource" role="status" hidden>本机未能读取完整原片。照片与回放需要仓库里的 reference/beni-product-research 原始资料。曲线和参数来自已保存的取证结果。</div>
+<section id="socket">
+<div class="eyebrow">CAMERA　/　附录 B · 图 28</div>
+<h2>先数两排触点，再用焊脚核对</h2>
+<div class="viewPair">
+<figure>
+<div class="socket">
+<svg id="scan" viewBox="332 1056 402 145" role="img" aria-label="主摄排线，接触面与焊脚三处扫描">
+<image id="scanPhoto" width="980" height="1466" x="0" y="0" preserveAspectRatio="none"/>
+<g id="marks"></g></svg>
+</div>
+<div id="bands" class="switch">
+<button data-band="1" aria-pressed="true">上排触点</button><button data-band="2" aria-pressed="false">下排触点</button><button data-band="0" aria-pressed="false">上侧焊脚</button><button data-band="-1" aria-pressed="false">只看原图</button>
+</div>
+<svg id="scanline" viewBox="0 0 560 103" role="img" aria-label="亮度在横向像素位置上的峰值"></svg>
+<div class="measure"><label for="pin">选择列</label><input id="pin" min="1" max="20" value="10" type="range"><output id="sample" for="pin"></output></div>
+<figcaption id="slope">灰度峰值对应触点中心，横轴为原图像素。</figcaption>
+</figure>
+<article>
+<h3>40 个位置，信号仍未知</h3>
+<p>在原图横坐标 390 至 658 像素之间逐列取灰度均值。两排金色触点和上侧焊脚各出现 20 个峰，对应列最大横向错位为 <strong id="deltaX"></strong>。焊脚仅作复核，不再增加一排。</p>
+<p>排线能读出 <b>PF00024-02、LT2634、Camera Core</b>。没有同面标尺、配对座底视图或厂家尺寸图，像素间距无法换成毫米。两边固定耳也不能直接当成信号脚。</p>
+<div class="legacy"><div class="eyebrow">JF27　/　旧重建</div><svg id="pads" viewBox="0 0 336 94" role="img" aria-label="感光板与影像板的旧单排连接器，编号相反"></svg>
+<p id="padInfo" class="fine"></p><a href="RESEARCH-020-beni-eda.html">看旧试板如何检出开路和换线 ↗</a></div>
+</article>
+</div>
+<p class="decision">下一步先找与这条排线实际配插的板端座，量首尾中心距、对合高度和定位耳。只有逐点导通和器件手册能把“第几列”变成“接哪条线”。旧 JF27 继续用于软件比较。</p>
+</section>
+<section id="assembly">
+<div class="eyebrow">MECHANICS　/　POWER　/　CONTROL</div>
+<h2>按模块回到实物</h2>
+<p>照片用来认外形和位置，额定范围看厂商手册。拆机文字里的判断单独标出，缺尺寸的部分留给量具。</p>
+<div id="reel12">
+<div class="eyebrow">A12　/　02:56.5</div>
+<h3>先放哪一块板，决定能不能装上</h3>
+<div class="reelBody">
+<video id="revisionFilm" aria-label="Beni 电池仓与主摄装配顺序对照" controls playsinline preload="metadata" src="../deliveries/modules/A12-inside-the-bay.mp4"></video>
+<div class="scenePick" role="group" aria-label="定位并播放 A12">
+<button type="button" data-seek="0"><span>00:00</span>从整机到电池</button>
+<button type="button" data-seek="25"><span>00:25</span>九触点座下方</button>
+<button type="button" data-seek="51"><span>00:51</span>配电板挡住小板</button>
+<button type="button" data-seek="79"><span>01:19</span>手指碰到仓壁</button>
+<button type="button" data-seek="116"><span>01:56</span>主摄双耳定位</button>
+<button type="button" data-seek="130"><span>02:10</span>排线座数触点</button>
+<button type="button" data-seek="146"><span>02:26</span>先压接再叠板</button>
+<button type="button" data-seek="160"><span>02:40</span>保护片边缘通光</button>
+</div>
+</div>
+<p class="fine">候选装配按真实拆机照片校正。压头余量只回答能否伸进去，压接力和针序仍待实测。</p>
+<div class="quick"><a href="../deliveries/modules/A12-inside-the-bay.mp4">打开原片 ↗</a><a href="assets/engineering/A12.json">画面与模型核对记录 ↗</a><a href="#rebuild">拆开看三维模型 ↓</a></div>
+</div>
+<div id="rebuild" class="prototype">
+<div class="switch" id="stackPick" aria-label="选择换件模型"></div>
+<div class="viewPair">
+<figure><div id="stack3d" aria-label="拖动旋转，滚轮缩放"></div>
+<div class="measure"><label for="spread" id="spreadLabel">拆分</label><input type="range" id="spread" min="0" max="100" step="1" value="64"><output id="amount" for="spread">64%</output></div>
+<div class="probeActions"><button id="resetStack" type="button">视角复位</button><label hidden id="bareLabel"><input id="bare" type="checkbox"> 隐藏仓壁</label><label hidden id="handLabel"><input id="wholeHand" type="checkbox"> 完整手掌</label></div>
+<figcaption id="probeNote">拖动旋转模型，滑动查看分层。</figcaption></figure>
+<article><div class="eyebrow" id="stackFocus"></div><h3 id="stackHead">主摄不对称安装耳</h3>
+<p id="stackBody"></p>
+<div class="quick"><a id="nativeFile" href="../deliveries/prototype/mechanics/Camera/Camera.FCStd">可编辑模型 ↗</a><a id="stepFile" href="../deliveries/prototype/mechanics/Camera/Camera.step">STEP ↗</a></div>
+<p class="fine" id="viewerScope">画面来自同版 FreeCAD 实体。滑杆沿各自轴向展开零件，实际装配顺序另验。</p>
+</article></div>
+</div>
+<div class="observations">
+<div><h3>整机多了 10.51 g</h3>
+<p>隐藏口和仓壁增加 3.77 g，主摄增加 0.92 g，两侧减速器与限位合计增加 5.82 g。候选装配保留 2,286 个可见零件，材料估重从 1,906.31 g 增至 1,916.83 g。</p>
+<a href="../deliveries/prototype/mechanics/BeniStudy.FCStd">打开整机副本 ↗</a>　<a href="../deliveries/prototype/mechanics/stack.json">换件明细 ↗</a></div>
+<div><h3>先看静态间隙</h3>
+<p>装配姿态下，四处螺钉与孔壁的网格有微小交叠。回到原始实体求交，四处重叠体积均为零。膝部齿圈与定位键名义间隙仅 0.007 mm，未验证加工误差。</p>
+<a href="../deliveries/prototype/mechanics/checks/neighbours.json">邻件复核 ↗</a>　<a href="../deliveries/prototype/mechanics/checks/meshing.json">齿面复算 ↗</a></div>
+<div><h3>隐藏口仍须断电测绘</h3>
+<p>1,360 种布置中，所选方案将最差预留从 −0.08 mm 改至 +0.04 mm。座高和支脚取自候选器件图，其他公差采用设计预算。新线未纳入云台原有 60 路。</p>
+<a href="../deliveries/prototype/mechanics/checks/interfaces.json">接口及光路复算 ↗</a>　<a href="https://gct.co/files/drawings/usb4725.pdf">GCT 外形图 ↗</a></div>
+<div><h3>保护片放得下，边角仍会变暗</h3>
+<p>同一组 588 nm 光线，用圆口时四角 356 条均被挡，改为矩形开口后全部通过。以 0.30 mm 未镀膜平片估算，两次折射后的首程直射比例，轴上约 92%，对角极斜处约 49%。仍须验证实拍眩光和画质。</p>
+<a href="https://www.schott.com/en-us/products/d-263-p1000318/technical-details">肖特玻璃参数 ↗</a></div>
+</div>
+<div class="gearPanel">
+<figure><svg viewBox="0 0 500 214" role="img" id="gears" aria-label="髋部带轮与膝部行星轮系旧模型节圆示意"></svg>
+<figcaption>旧重建的节圆关系。左右两组各自缩放，不能跨组量直径。</figcaption></figure>
+<article><h3>同样的膝关节转速，电机要多转多少？</h3>
+<p id="ratio"></p>
+<div class="measure"><label for="rpm">输出转速</label><input type="range" id="rpm" min="10" max="300" step="10" value="100"><output id="outRpm" for="rpm"></output></div>
+<div class="compareRpm" id="rpmMath"></div>
+<p class="fine">只比较固定齿圈、太阳轮输入、行星架输出的理想转速。尚缺实物齿数、效率与电机曲线，不能据此提高控制限速或宣称扭矩实测增加。</p></article>
+</div>
+<div class="filterbar"><div class="switch" id="filters" aria-label="按证据筛选"></div><output id="showCount"></output></div>
+<div id="matrix" aria-live="polite"></div>
+<div class="batteryPair">
+<figure><a data-photo="9"><img data-img="9" alt="实机电池右侧为铭牌，左侧插槽有九位触片"></a><figcaption>图 09　电池标签和九位接触区。标签可见生产商为广东豪鹏新能源科技有限公司。</figcaption></figure>
+<article>
+<div class="eyebrow">I0982A　/　4INR19/66</div>
+<h3>保留铭牌原值</h3>
+<p class="equation" id="energy"></p>
+<p id="wh"></p>
+<p>旧拆机图 05 里，外露充电口在接触座上方。附录 B 描述的另一块小板藏在电池后的结构件下方。分开建模，18 路只安排无源测绘。先核实两端方向和线号，不给未知线加电。</p>
+<a href="../reference/xhs_notes/06_luoboyi_real_teardown/05.jpg">首轮拆机 · 机身接触座 ↗</a><p><a href="RESEARCH-020-beni-eda.html#interfaces">沿 18 路测绘板选线，查看独立 USB-C 试验 ↗</a></p></article>
+</div>
+</section>
+<section id="handwork">
+<div class="eyebrow">ASSEMBLY　/　SERVICE　/　LOADS</div>
+<h2>手能伸进去，装好后还要留得住</h2>
+<p>这套顺序用于断电试装。先隔离电源，支住机身，卸下顶部负载。未知触点不接电，手指、插头和工具按外形包络核对。每项可直接回到对应的三维模型。</p>
+<div class="quick"><a download="Beni-fit-record.csv" href="../deliveries/prototype/mechanics/assembly/fit-record.csv">下载断电试装记录表 ↓</a></div>
+<p class="fine">每个样件、结构版、图纸版和批次各留一份。原始照片和测量文件放在表格同目录或子目录。前序有偏差就停止，换件后重新记录。填表后仍需复核。</p>
+<div class="handSteps">
+<article><button data-inspect="Service">机身内侧 ↗</button>
+<h3>先穿线，再落配电板</h3><p>从机身前侧向后送入小板。<a href="https://gct.co/connector/usb4725">立式插座</a>朝电池仓，插头沿水平方向垂直于板面进入。先在尾端绝缘区夹住软排线，绕开焊点，再落配电板。夹具向板内偏 0.13 mm 会挤到排线。</p>
+<p class="fine" id="lateBoard"></p></article>
+<article><button data-inspect="Camera">主摄叠层 ↗</button>
+<h3>先压排线，再叠上层板</h3><p>辨认圆孔和斜槽，找正下层座。压头从上方垂直落下，再原路抬走。检查两端等高、尾部无折白，最后装上层板和顶壳。压接后仍翘起就停止。</p>
+<p class="fine" id="pressSeat"></p></article>
+<article><button data-inspect="Insertion">两指握持 ↗</button>
+<h3>双侧同时解锁，电池直退</h3><p>在两个侧键中部捏合，各内移 1.72 mm。托住电池水平向后拉，退出 12 mm 后松键。半按仍有钩合，不撬电池，不从排线借力。</p>
+<p class="fine">不带电检查卡扣回弹和露出的九位接触区。只剩单边锁住时停止试装。</p></article>
+<article><button data-inspect="ServiceBezel">压板位置 ↗</button>
+<h3>先保留下方两颗螺钉</h3><p>用细杆对准上方两颗沉头螺钉，退出后以小吸头平移取出挡片。先装开窗压板并恢复四处支撑，再试插空量规。吸头未吸牢、杆身擦壁或板有挠曲都要停止。</p>
+<p class="fine">杆径 2.7 mm，伸出 60 mm，吸头直径 5.1 mm。尺寸只核通道，十字槽和吸附力仍须配实件。</p></article>
+<article><button data-inspect="Insertion">线缆退出 ↗</button>
+<h3>沿插口轴线试合再复原</h3><p>握窄颈，线缆从两指间退出。拒绝横向撬动。抽回量规，换回原封闭挡片。核对四处支撑、线束与卡扣，再做无电复装。18 路线序未知，禁止接线通电。</p>
+<p class="fine">线外径 4.3 mm、转弯半径 25 mm 为本次量规。须再核线厂弯曲半径和护套。</p></article>
+<article><button data-inspect="RoofFit">顶部取放 ↗</button>
+<h3>卸下双耳，支架从上落座</h3><p>左右安装面都要贴平。先对两侧定位，再检查顶部触点、三处声孔和六处出风口。手拧件偏心或压到壳体时退回。取下时先退两侧紧固件，再向上抬。</p>
+<p class="fine">侧孔、螺纹、压紧和防转均待实测。三爪连接相机，未将裸机头顶认定为 1/4 英寸螺孔。</p></article>
+</div>
+<details class="fitNotes"><summary>插口、固定与密封的取舍</summary>
+<div class="observations">
+<div><h3>按插座剖面检查</h3><p>按 <a href="https://gct.co/files/drawings/usb4725.pdf#page=1">GCT USB4725 A–A</a>，壳口至内底 4.55 mm，舌片 4.45 ± 0.10 mm。旧通道与量规重叠约 1.02 mm³，独立截面改后清零。通用 6.20 mm 插深不能直接用在这只座上。</p><p id="slotEvidence"></p></div>
+<div><h3>孔和压板分开改</h3><p>机牙方案先评估 M2 × 5 mm 沉头，螺距 0.4 mm。按候选座深预算，完整啮合最少 2.507 mm，距完整牙底至少 0.313 mm。4 mm 过短，6 mm 有触底风险。现有整机仍是 6 mm 外形包络，不能直接照图选购。</p>
+<p><a href="../deliveries/prototype/mechanics/assembly/TapBlank.FCStd">开底孔试件 ↗</a>　<a href="../deliveries/prototype/mechanics/assembly/TapBlank.step">STEP ↗</a></p></div>
+<div><h3>先做扭矩试片</h3><p>M3 沉头超过现孔距，M2 盘头超出头部净空。热熔嵌件需更宽螺柱，自攻需改底孔并验证反复拆装。试件只有四处直径 1.60 mm 的底孔，未攻牙。</p>
+<p>20 N 插拔假设下，四点压板预紧模型取 10.7 mN·m 做敏感度分析。真实扭矩未定。先在同材试片验滑牙、压痕和复装后的残余夹力，再标记螺钉位置观察松动。</p></div>
+<div><h3>不承诺防水</h3><p>按 <a href="https://www.mondorobotics.com/pages/support/product-tutorials">官方说明</a>，原机不防水。候选硅胶圈厚 1.5 mm，所需压缩量 0.45 至 0.60 mm。现有 13 × 7.1 mm 开窗比垫圈外廓还大，缺连续压合面。未采用点胶，避免污染声孔、插座及维修面。</p>
+<p class="fine">手部数据取自 <a id="handSource"></a>。成年男性样本的各项第 95 百分位独立组合，未测手指软组织压缩和抓持力。</p></div>
+</div></details>
+<div class="workbench">
+<div><div class="eyebrow">RETENTION　/　双侧锁扣</div><h3>一边失效，另一边多扛多少？</h3>
+<div class="switch" id="gSelect" aria-label="等效加速度"></div>
+<figure><svg id="latchPlot" role="img" viewBox="0 0 464 233" aria-label="沿取出方向的载荷与双侧锁扣分力"></svg>
+<figcaption>电池俯视受力示意，箭头沿抽出方向。翻转时改由导轨承受相应方向的力。</figcaption></figure>
+<label class="failToggle"><input type="checkbox" id="lostLatch"> 模拟左扣失效</label>
+<p id="packLoss" aria-live="polite"></p>
+</div>
+<div><div class="eyebrow">ATTACHMENT　/　拆耳换支架</div><h3>相机离转轴越远，防转越难</h3>
+<p id="massChange"></p>
+<div class="measure"><label for="cameraArm">重心高于销轴</label><input type="range" id="cameraArm" min="0" max="2" value="1" step="1"><output id="armValue"></output></div>
+<div class="measure"><label for="friction">接触摩擦系数</label><input type="range" id="friction" min="0" max="2" value="1" step="1"><output id="muValue"></output></div>
+<div class="loadNumber" id="clampLoad"></div><p id="compareSlip"></p>
+<p class="fine">两环形垫均压，假设切向力与扭转所需摩擦力同向叠加，按 2,054 个方向取最大值。真实摩擦系数、残余夹紧力和螺纹抗拔未测。优先试机械止转，不能据此拧紧。</p>
+</div>
+</div>
+<div class="workbench loadReport">
+<figure><div class="eyebrow">KNEE　/　20 cm 热态轨迹</div><h3>单簧失效，力矩够，供电不够</h3>
+<svg id="coilPlot" viewBox="0 0 480 254" role="img" aria-label="正常与左侧失效时的电池电流曲线"></svg>
+<div class="measure"><label for="coilTime">回看</label><input id="coilTime" type="range" step="1" min="0" max="100"><output id="coilValue"></output></div>
+<figcaption id="coilDetail">绿线为正常起跳，橙线为左侧弹簧失效。横线标出 15 A 设计预算。</figcaption></figure>
+<article><h3>腿部阻尼杆，左右分别停用</h3><p id="coilResult"></p><p id="loadPeak"></p>
+<p class="fine">失效模型保留弹簧质量，移除其弹性力矩，让电机尝试补偿。未模拟断簧卡死、碎片与阻尼变化。识别失效后禁止复用起跳轨迹。</p></article></div>
+<div class="observations">
+<div><h3>接触面加宽也有极限</h3><p id="stopFace"></p>
+<p class="fine"><a href="https://www.ensinger-online.com/modules/public/sheet/createsheet.php?SID=1344&amp;FL=0&amp;FILENAME=TECAFORM_AH_natural_0.PDF&amp;ZOOM=1.2">POM-C 材料参考</a>的 1% 压缩应力取 20 MPa。齿根采用矩形悬臂近似，未测真实树脂、圆角应力、冲击或疲劳。该值只用于方案比较。</p></div>
+<div><h3>视频里飞出去的是什么？</h3><p>08 出现两条弯形物，09 有方形物离开头顶。10 开场已有物体，不重复计件。按侧护条脱扣、顶部附件解锁分别试验，原片不足以确认零件身份或某一颗螺钉失效。</p>
+<p id="guardDemand"></p><a href="https://www.mondorobotics.com/products/protection-plates-pack">原厂护件 ↗</a>　<a href="https://www.mondorobotics.com/products/action-camera-mount">原厂相机支架 ↗</a></div>
+</div>
+<article id="mountedCase">
+<div class="eyebrow">PAYLOAD　/　带载起跳</div>
+<h3>附加物低于 200 g，动作仍要重算</h3>
+<p id="carrySame"></p>
+<div id="carryCases" class="workbench">
+<figure>
+<div id="jumpTabs" class="switch" role="group" aria-label="选择求解轨迹"></div>
+<svg id="carryPlot" viewBox="0 0 456 244" role="img" aria-label="供电电流随时间变化，色带表示腾空"></svg>
+<div class="measure"><label for="carryTime">回看</label><input id="carryTime" type="range" step="1" min="0" max="100"><output id="carryValue"></output></div>
+<figcaption id="carrySample">横线为 14.7 A 电池电流目标，色带表示腾空。</figcaption>
+</figure>
+<div><div class="eyebrow" id="carryState"></div><h3 id="carryPeak"></h3>
+<p id="carryFault"></p><p id="carryWeak"></p>
+<p class="fine">按轮胎最低点距地面计高。标准轮、平地、双簧完好，支架刚性固定，相机用 145 g 等效块。未测接头松脱、侧倾和落地冲击。</p></div>
+</div>
+<details class="fitNotes"><summary>20 cm 为什么没过，低一些又怎样</summary>
+<p id="carryStand"></p>
+<p id="carryRuns"></p>
+<p id="carryScreen"></p>
+<p class="fine">绕组 65 ℃，辅机 10 W，标称计算点取 14.4 V 和单芯 22 mΩ。再交叉检查 14.4 V、15.95 V 与 17 mΩ、22 mΩ 四种组合。电池电流目标 14.7 A，地面不能向下拉车轮，摩擦余量不能为负，俯仰力矩残差限 0.031 N·m。尚未验证电池回充，模型出现回流也否决。</p>
+</details>
+</article>
+<div class="quick"><a href="../deliveries/prototype/mechanics/assembly/access.json">手装路径 ↗</a><a href="../deliveries/prototype/mechanics/assembly/retention.json">螺纹与装配 ↗</a><a href="../deliveries/prototype/mechanics/assembly/reactions.json">载荷与断簧 ↗</a><a id="payloadFile" hidden>带载求解 ↗</a></div>
+</section>
+<section id="handoff">
+<div class="eyebrow">DRAWINGS　/　BOARD FILES</div>
+<h2>哪些尺寸可以复核，哪些条件还没定</h2>
+<p>首批围绕电池仓维护口。先按孔位对齐开窗压板、背夹和小板，再核总厚度。上方两个螺孔能对准，不能据此确认夹持力、工艺或原机接线。</p>
+<p class="dryOnly"><strong>当前可做断电对照、核尺寸及审板。</strong> 以下文件均为评审版，暂不用于下单、装机或上电。</p>
+<div class="observations" id="reviewDuties">
+<div><h3>先在原机量什么</h3><p>断电后核对维护口方向、固定柱、孔距和板厚，记录金属脚尺寸及排线露铜朝向。先对准再试插，遇到阻力即停。<a href="#handwork">定位与手部余量 ↗</a></p></div>
+<div><h3>交给供应商前还缺什么</h3><p>先签材料、表面处理、未注公差与紧固工艺。板厂回传叠层、孔槽和阻抗能力，贴片厂回传极性图及吸取基准。逐项和首件核对后再决定是否送样。</p></div>
+</div>
+<div id="sheetPicker" class="switch" role="group" aria-label="图纸"></div>
+<div id="sheetDisplay" class="auditSpread">
+<figure><a id="largeSheet" target="_blank" rel="noopener"><img id="pdfPreview" alt="维护口第一角投影与尺寸图"></a>
+<figcaption id="sheetLegend">点图放大。按第一角画法排列，主视左下角为平面尺寸基准。</figcaption></figure>
+<article>
+<div class="eyebrow" id="sheetId"></div>
+<h3 id="sheetHeading"></h3>
+<p id="sheetNote"></p>
+<p class="fine" id="sheetChecks"></p>
+<div class="quick" id="sheetLinks"></div>
+</article></div>
+<div class="quick"><a href="../deliveries/prototype/mechanics/drawings/Beni-port-A3.pdf">四张 A3 原图 ↗</a><a href="../deliveries/prototype/mechanics/drawings/features.csv" download>孔槽坐标表 ↓</a><a href="../deliveries/prototype/mechanics/drawings/report.json">尺寸及反例记录 ↗</a></div>
+<details class="fitNotes" id="drawRules"><summary>制图依据与自动检查范围</summary>
+<div class="observations">
+<div><h3>先核投影方向</h3><p>以电池仓朝插口看作主视。纸面向右对应整机负 Y，向上对应正 Z。第一角画法，俯视在下、左视在右。用四孔偏置和小板一圆一槽区分镜像。</p>
+<p><a href="https://www.mechtool.cn/drawingandaccuracy/index.html">多面正投影</a>　<a href="https://it.szu.edu.cn/__local/0/F5/A5/253FE48A3D8D6E2E3A29B6AD5DD_5895FB86_64946.pdf?e=.pdf#page=19">移出断面图的标注</a></p></div>
+<div><h3>读数按零件原尺寸</h3><p>线性尺寸用毫米，图上数字独立于显示倍率。轴线、界线、端点和箭头分别核对。孔深量圆柱段，钻尖另计，沉头座的直壁和锥面分开读。</p>
+<p><a href="https://qn1-next.xuetangonline.com/16763712342492.pdf#page=2">尺寸注法第 3、4 章</a>　<a href="https://www.mechtool.cn/drawingandaccuracy/drawingandaccuracy_drawingannotation.html">尺寸界线与符号</a></p></div>
+<div><h3>图纸按原尺寸打印</h3><p>A3 横向 420 × 297 mm，装订边 25 mm，其余 5 mm。粗线 0.5 mm，细线 0.25 mm。按 CAD 制图规则表 3 选汉字 5 mm、数字与字母 3.5 mm。另核字体、行距与箭头的实际印刷效果。</p>
+<p><a href="https://www.tup.tsinghua.edu.cn/upload/books/yz/100133-01.pdf#page=2">图框与标题栏</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=70754D508B84180E47F16754F19E13CE">CAD 制图规则</a></p></div>
+<div><h3>文件能打开，尺寸仍可能错</h3><p>用 FreeCAD TechDraw 分离轮廓和遮挡线，DXF 用 ezdxf 检查。试验中两点相距 12 mm，强制改注 11.82 mm 后，文件结构检查仍未报错。还要从三维实体反查图上的孔位和读数。</p>
+<p><a href="https://www.freecad.org/news/tutorial-getting-started-with-techdraw/">工程视图</a>　<a href="https://ezdxf.readthedocs.io/en/stable/drawing/drawing.html">DXF 检查接口</a></p></div>
+</div>
+<p>以下链接用于核对标准名称与现行状态。部分标准未开放全文。公差等级、配合、基准、材料批次、表面处理与签审尚未确定，不能据此声明全项合规或投产。</p>
+<div class="observations">
+<div><h3>投影与断面</h3><p><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1072044E4F129FBC0423C354C2D6FE51" title="技术制图 投影法">GB/T 14692-2008</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=67A24B951CEF91989FE8DB3D95283155" title="技术制图 图样画法 视图">GB/T 17451-1998</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1B3AE836354647D640A592D775EDB683" title="机械制图 图样画法 视图">GB/T 4458.1-2002</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=06E5A0FCC09804941A558A9757815E14" title="技术制图 图样画法 剖视图和断面图">GB/T 17452-1998</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=98FC4489987C8309C89CC2816AFFCE9C" title="机械制图 图样画法 剖视图和断面图">GB/T 4458.6-2002</a></p></div>
+<div><h3>CAD、图线与字体</h3><p><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=70754D508B84180E47F16754F19E13CE" title="机械工程 CAD 制图规则">GB/T 14665-2012</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=ED5D794A6EFCD039618233C957C058DB" title="技术制图 图线">GB/T 17450-1998</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5B789BF5B537CF6F89B5D743DA71D883" title="机械制图 图样画法 图线">GB/T 4457.4-2002</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=44F8A8E5B9D37004AB8445B42992B1BC" title="技术制图 字体">GB/T 14691-1993</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=32B916D16DD0C2BB212EFE25B17EBCE8" title="技术产品文件 字体 拉丁字母、数字和符号的 CAD 字体">GB/T 18594-2001</a></p></div>
+<div><h3>图幅与比例</h3><p><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6C3BD0FCD8FFFE7CEC6404FB0180EA96" title="技术制图 图纸幅面和格式">GB/T 14689-2008</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C111329A862219BCCCAAF32E14FF4CD0" title="技术制图 比例">GB/T 14690-1993</a></p></div>
+<div><h3>标题栏与装配序号</h3><p><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0F8577CB9AB82D5819048A87920CABAB" title="技术制图 标题栏">GB/T 10609.1-2008</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=9CEFF0911E541E55BCBCAFD161583376" title="技术制图 明细栏">GB/T 10609.2-2009</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6A25994FA2F4188305AE8AB6DF632347" title="机械制图 装配图中零、部件序号及其编排方法">GB/T 4458.2-2003</a></p></div>
+<div><h3>尺寸与公差</h3><p><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=08588A5F3FE19F16B9EE8D5D87E064D5" title="机械制图 尺寸注法">GB/T 4458.4-2003</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B3D186FBD9E19A097724C5BB61AB2C4C" title="机械制图 尺寸公差与配合注法">GB/T 4458.5-2003</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1BF8CFBC644315488F68433EEC2F9D58" title="一般公差 未注公差的线性和角度尺寸的公差">GB/T 1804-2000</a>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C87A687A21B36E2F2D3A09BDF03DCA01" title="产品几何技术规范（GPS） 几何公差 形状、方向、位置和跳动公差标注">GB/T 1182-2018</a></p></div>
+</div>
+</details>
+<div id="boardTransfer">
+<div class="eyebrow">P0　/　ELECTRONICS</div>
+<h3>先选试板，再核首脚和板框</h3>
+<p>三套工程各自独立。下载包里的 <code>review/scope.csv</code> 说明文件用途。用同名 <code>.kicad_pro</code> 打开原理图和板图。工艺、坐标与钻孔在 <code>review</code>，制造层在 <code>output/gbr</code>。</p>
+<div id="transferBoards" class="switch" role="group" aria-label="试板"></div>
+<div class="auditSpread boardSpread">
+<div><div class="boardLinks"><h3 id="boardName"></h3><a id="downloadBoard" download></a></div>
+<p id="boardFacts"></p><div class="boardPlan">
+<figure><svg id="posDiagram" viewBox="0 0 410 342" aria-label="从板顶看各器件与孔位" role="img"></svg><figcaption>顶视，左下为原点。点选器件看局部。只画器件与孔槽，走线见下方铜层图。</figcaption></figure>
+<figure><svg id="partDiagram" viewBox="0 0 338 278" aria-label="局部焊盘与首脚方向" role="img"></svg><figcaption>金色为焊盘，绿色标出首脚，十字为设计锚点。切到旧稿，橙圈标出错位。</figcaption></figure>
+</div>
+<div class="quick" id="reviewLinks"></div>
+</div>
+<article><label for="selectFoot">器件位号</label><select id="selectFoot"></select>
+<div class="switch" id="transferMode" role="group" aria-label="交换文件版本"><button data-file="review">复核后</button><button data-file="prior">导出原稿</button></div>
+<p id="leadMessage" aria-live="polite"></p>
+<dl id="placementNumbers"></dl>
+<p class="fine" id="placeRemark"></p>
+</article></div>
+<p id="gaugeMessage"></p>
+<div id="boardTrial" aria-labelledby="trialName">
+<div class="eyebrow">首件准备　/　通电前</div>
+<h3 id="trialName"></h3>
+<p id="trialLimit"></p>
+<div id="trialSteps"></div>
+<div class="quick"><a href="../deliveries/prototype/board-record.csv" download>三块试板首件表 ↓</a><a id="trialSource">本板计算依据 ↗</a><a id="trialChange" href="#boardTransfer">换一块板 ↑</a></div>
+<details class="fitNotes" id="headTransfer"><summary>头部两板与排线 · 单独核对 28 芯候选</summary>
+<p>先核两端料号、首脚、接触面、间距、锁扣和补强长度。主摄的双排照片另核。原件不符时记录偏差，保留原始照片，退回板图与装配基准。</p>
+<p>只测已离板的独立排线。两端与电路完全分离后记录 JI 对 JX 的 28 × 28 读数，按重建候选反序配对。装在板上时多个地脚相通，无法据此分辨线序。</p>
+<p>矩阵第二行填写样件、板图版、装配版、批次、仪表和判据来源、首脚核对、底阻与量程。核实方向后首脚栏填「离板 JI.1 对 JX.28」。读数以 Ω 为单位。超量程填 OL，空格保留待测。</p>
+<p>将矩阵相对路径填在首件表的离板线序一行。先核孔位与隔套，再试插入、解锁和保持。阻挡、补强受弯、缺固定依据都要停下记录。填满只进入人工复核。</p>
+<div class="quick"><a href="../deliveries/prototype/compute/head-fit/fixture-record.csv" download>头部首件表 ↓</a><a href="../deliveries/prototype/compute/head-fit/bridge28-record.csv" download>28 芯空白矩阵 ↓</a><a href="RESEARCH-020-beni-eda.html#head-fit">干涉与插入动作 ↗</a></div>
+</details>
+<details class="fitNotes" id="mapProof" hidden><summary>Map18 断电首检 · 18 × 18 通断矩阵</summary>
+<p>仅核对试板与已知样线。按 J1 同面引脚逐行填入 18 个测试孔的原始电阻，共 324 格。记录表笔底阻、量程和判据来源，空格保留未测。</p>
+<p>同号要能连通，异号要隔离。首脚方向、批次或阈值缺失时停止判读。首检通过也不能确定原机的信号或电压。</p>
+<div class="quick"><a href="../deliveries/prototype/map18-record.csv" download>空白矩阵 ↓</a><a href="SOP-010-beni-engineering-replay.html#measure18">填表和复查 ↗</a></div>
+</details>
+<details class="fitNotes" id="returnProof" hidden><summary>第 260 脚 · 误差会改变判断吗？</summary>
+<div class="currentRead">
+<div>
+<h4>同为 11 mΩ 的两次模拟</h4>
+<p>总电流 3 A，温度 20 ℃，其余地脚 89 ± 1 mΩ，供电脚 45 ± 1 mΩ。只改变第 260 脚的误差范围。</p>
+<p id="contactReason"></p>
+</div>
+<figure>
+<div id="contactOptions" class="switch" aria-label="选择第 260 脚的误差范围"></div>
+<div class="contactGraph"><span id="limitLabel">300 mA</span><b id="currentDot"></b></div>
+<div class="contactEnds"><span>280 mA</span><span>320 mA</span></div>
+<figcaption id="contactPeak" aria-live="polite"></figcaption>
+</figure>
+</div>
+<p id="contactCross"></p>
+<div class="quick"><a href="../deliveries/prototype/x5-contacts.csv" download>逐脚电阻表 ↓</a><a href="SOP-010-beni-engineering-replay.html#measureX5">复算方法和适用条件 ↗</a></div>
+</details>
+<details class="fitNotes" id="nativeProof"><summary>原理图和布线检查覆盖到哪里</summary>
+<p id="trialNative"></p>
+<p>电气检查不覆盖仿真模型、全局标签仅出现一次、四线交会及符号的封装筛选。布线检查不覆盖封装边界缺失、走线端点偏离过孔中心、调长外形、封装筛选与焊盘类型匹配。</p>
+<p>原理图和布线检查无法判断真实接触电阻、插座尺寸或原厂针序。外设与新试板分别复算，来自旧模型的信号不移植到原机。</p>
+</details>
+</div>
+<details class="fitNotes"><summary>板厂需要哪组尺寸</summary><div class="observations">
+<div><h3>外形、板厚与孔</h3><p id="boardOrigin"></p><p id="boardStack"></p><p id="boardDrill"></p></div>
+<div><h3>加工前请供应商核对</h3><p id="boardMaker"></p><p>Gerber 裸板图、双面阻焊和钢网分开核对。按位号对齐物料、贴片位置与极性，向工厂索取贴装预览。插件和焊线另核工序。</p>
+<p><a href="https://docs.kicad.org/10.0/en/cli/cli.html">KiCad 导出选项 ↗</a>　<a href="https://m.jlc.com/portal/server_guide_53182.html">嘉立创坐标要求 ↗</a></p></div>
+</div></details>
+<details class="fitNotes"><summary>为何旧交换文件不能直接拿去贴片</summary>
+<p>SenseC 和 X5Bench 导出时，朝向相反的两脚器件共用了一个封装定义。原文件有些位号缺少半圈旋转。外形相同、位号相同、布线也一样，仅核网络总数无法发现首脚落到了另一侧。</p>
+<p>在临时板图中显式旋转封装，同时把局部焊盘坐标反向。重新导出后，从每个封装的脚号、板上坐标和顶层铜网反查。复算入口为 <code>scripts/eda/handoff.py</code>。</p>
+<p>评审只用本节下载包内的 <code>output/stack.ipc2581</code>。原工程的旧交换文件仅保留作失败样本。再次从 KiCad 直接导出也须复核。</p>
+<p id="wrongBoard"></p></details>
+<div class="quick"><a href="../deliveries/prototype/handoff/review.json">三块板的回读记录 ↗</a><a href="RESEARCH-020-beni-eda.html">原理、走线与仿真 ↗</a><a href="#first">首件测量与停点 ↓</a></div>
+</div>
+</section>
+<section id="leap">
+<div class="eyebrow">LOAD CASES　/　整机换件 · 计算筛查</div>
+<h2>膝关节换向时，电池还够用吗？</h2>
+<p id="underLoad"></p>
+<div id="jumpList" class="switch" aria-label="按轮胎底部离地目标选择试算"></div>
+<div class="viewPair" id="leapGrid">
+<figure>
+<div class="switch" id="stretch"><button data-domain="all">全程</button><button data-domain="knee">换向附近</button><button data-domain="peak">峰值附近</button></div>
+<svg id="loadPlot" role="img" aria-label="动作全程的电池电流和轮胎底部离地高度" viewBox="0 0 570 307"></svg>
+<div class="measure"><label for="timePick">时刻</label><input id="timePick" type="range" min="0" step="1"><output id="tamp"></output></div>
+<figcaption id="jumpLabel">绿色为电池电流，白色为轮胎底部离地高度。橙色横线标出 15 A。</figcaption>
+</figure>
+<article>
+<div class="eyebrow" id="attempt"></div><h3 id="ampResult"></h3>
+<p id="jumpInfo"></p>
+<div class="loadCorners" id="corners"></div>
+<p class="fine" id="lowWarn"></p>
+<p id="thermal" class="decision"></p>
+</article>
+</div>
+<div class="decision" id="noMotion" hidden></div>
+<details id="sampleDetail"><summary>测量位置、功耗与约束余量</summary><div id="reserves"></div></details>
+<details><summary>先不改动作，只换部件</summary><p>锁定原轨迹的姿态、速度和加速度。按两套惯量与传动分别反算，相同供电输入下比较电池峰值。转动惯量变了，旧动作可能需要外力才能维持。冲刺 19 两版都按 1.8 kg 对照。</p><div id="fixedTrace"></div></details>
+<p class="fine">先在每秒 1,800 和 7,200 个采样点的时基上重建运动，再补查着地阶段各节点与关节换向前后。电流取样含六路电机和附载。变速箱效率、线圈温度与单芯内阻沿用假设，瞬时换向模型会跳变。15 A 是设计筛查线。缺少同步电流、扭矩与控制记录，不能据此确认实机跳高或保护能力。</p>
+<div class="fine"><a href="../deliveries/prototype/mechanics/motion/screen.json">各工况与反例 ↗</a>　<a href="../scripts/pilot_motion.py">复算脚本 ↗</a>　<a href="../scripts/pilot_jump.py">轨迹求解 ↗</a></div>
+</section>
+<section id="take">
+<div class="eyebrow">FOOTAGE　/　原片复核</div>
+<h2>轮心升了约 <span id="rise"></span> 个轮径</h2>
+<p id="riseText"></p>
+<div class="switch" id="record" aria-label="逐帧复核选段"></div>
+<div class="movies">
+<figure>
+<div id="screen"><video id="movie" playsinline preload="metadata" muted controls aria-label="所选实机视频"></video><svg id="tracking" viewBox="0 0 306 544" aria-label="暂停在测量帧时显示轮心和半径" aria-hidden="true"></svg></div>
+<figcaption id="clock">原片时间按播放器时钟计，测量帧的圆环对应同侧车轮。</figcaption>
+</figure>
+<article>
+<label for="clip" class="fine">原片编号 · 播放时间按文件计</label>
+<select id="clip"></select>
+<h3 id="scene"></h3><p id="observation"></p>
+<div id="cue" class="switch"></div>
+<div id="storyRow" aria-label="按原片帧号回看"></div>
+<figure id="enlarge" hidden>
+<canvas id="detail" width="446" height="297" role="img" aria-label="画面局部放大"></canvas>
+<figcaption id="detailText">台阶原片 · 橙框区域等比例放大</figcaption>
+</figure>
+<div id="trajectory">
+<svg viewBox="0 0 500 158" id="trace" aria-label="视频 04 的轮心上移量与播放时刻" role="img"></svg>
+<div class="measure"><label for="frame">测量帧</label><input type="range" id="frame" min="0" max="13" step="1" value="7"><output id="frameout" for="frame"></output></div>
+<p class="fine">用 14 个手工指定的轮心邻域约束圆检测。点曲线或拖动滑块，检查圆环是否贴着同一只轮。折线只连接取样点。</p>
+</div>
+<div class="switch" id="scrub"><button id="prev">前一帧</button><button id="play">播放</button><button id="next">后一帧</button><a id="rawMovie">原文件 ↗</a></div>
+<p class="fine" id="selected"></p>
+</article>
+</div>
+<div class="observations">
+<div><h3>四段台阶只用于找失败过程</h3><p>08、09、10 都有回落，11 完成两级。08 可见两条弯形物分离，09 的方形物离开头顶。10 开场踏步上已有类似物体。把侧面护件和顶部附件分开做保持力试验，零件身份与失效原因仍待核。四段经过选取，按原文均为 8 倍慢动作，不能计算成功率或当实时速度。</p></div>
+<div><h3>楼梯口摔落只计一次</h3><p id="overlap"></p></div>
+</div>
+<h3>只比较相同固件下的驾驶响应</h3>
+<p>原文 §3.2 给出三档响应。下表是加速度大小，单位 m/s²。缺原始测速记录、轮胎和载荷条件，不能拿它做闭环控制器的验收线。</p>
+<div id="accel"></div>
+</section>
+<section id="view">
+<div class="eyebrow">OPTICS　/　§4</div>
+<h2>同样拍满 204 cm，开强防抖要后退多远？</h2>
+<div class="viewPair">
+<figure><svg viewBox="0 0 500 300" role="img" id="rays" aria-label="固定宽度两侧端点和三个观察位置的俯视光线"></svg>
+<div class="switch" id="mode"></div>
+<figcaption>用两条边缘光线估算水平视角。蓝绿色为基础取景，橙色为当前档位。</figcaption></figure>
+<article><div id="fov"></div>
+<p>场景一半宽 102 cm，除以镜头到平面的距离得到半视角的正切值。取反正切后乘 2，得到横向覆盖角。标称 155° 和这组裁切后的水平角口径不同。</p>
+<p>图 11 能看到应用里的曝光设置。报告另列机内 4K60 原片视频平均 60.008 Mbps。附件都是展示或实测选段，没有对应的完整码流。编码、掉帧和曝光过渡需原片再验。</p>
+<a data-photo="16">图 16 · 进门时的亮度曲线 ↗</a></article>
+</div>
+</section>
+<section id="first">
+<div class="eyebrow">FIRST ARTICLE　/　首件实测</div>
+<h2>连上设备之后，能不能把拍到的片子放出来？</h2>
+<p>同一台样机、同一版固件和客户端，分开核对无线接入、设备会话、绑定业务、录制和回放。任一环节没有原始记录，就保留缺口。右侧或下方的原片只用于说明要观察的现象。</p>
+<div class="switch" id="groupSelect" aria-label="选观察对象"></div>
+<div id="fieldCases"></div>
+<div class="quick"><a download="Beni-first-article.csv" href="../deliveries/prototype/first-article.csv">下载首件记录表 · CSV ↓</a><a href="../scripts/pilot_observe.py">记录检查脚本 ↗</a></div>
+<details><summary>首件记录与复核</summary>
+<p>复制表格，逐项填样件、版本、批次、输入、现象和同目录下的原始记录相对路径。每次测试单独一份。只在已获准的设备上留存必要的脱敏证据。</p>
+<p>结论选待测、符合记录、偏差或中止。后两种需写原因。核对命令为 <code>python scripts/pilot_observe.py --review 记录表.csv</code>。记录完整只进入人工复核，脚本不判定真机性能。</p>
+<p>如发生松脱、异常发热、失控或失去通信，停止试验并保留当时的原始记录。楼梯口摔落只回看现有录像。</p>
+</details>
+<div id="pilotReadout">
+<div class="eyebrow">复验结果　/　机械与电路</div>
+<h3>先核对能改变装配顺序的结果</h3>
+<div class="observations">
+<div><h4>插头能伸进，手也要够得着</h4><p id="reviewHand"></p><a href="#reel12">看握柄改版 ↗</a></div>
+<div><h4>加装相机后，起跳要重算</h4><p id="reviewJump"></p><a href="#handwork">看带载与失效工况 ↗</a></div>
+</div>
+<p id="pendingNow"></p>
+<div class="quick"><a href="#boardTransfer">试板准备 ↑</a><a href="../deliveries/prototype/board-record.csv" download>试板首件表 ↓</a><a href="../deliveries/prototype/mechanics/assembly/fit-record.csv" download>手装记录表 ↓</a><a href="../deliveries/prototype/first-article.csv" download>整机记录表 ↓</a></div>
+</div>
+</section>
+<section id="sources">
+<div class="eyebrow">REFERENCES　/　证据边界</div>
+<h2>原始材料与待补证据</h2>
+<p id="stats"></p>
+<p>总稿观察基于 2026 年 10 月 13 日固件。10 月 28 日后新增的竖屏录像、蓝牙麦克风等功能未在这台样机上复测。三处评论锚点未匹配。</p>
+<h3>哪些结论还缺原始记录？</h3>
+<p>本机有完整离线总稿和媒体。七份外链的正文仍未取得，以下按待核问题列出用途，不把链接标题计作证据。</p>
+<ul class="refs">
+<li><b>电机对比、电流测试</b>　查同型电机的转矩、转速和效率曲线，对齐电池端与相线的电流测点、峰值持续时间和温度。</li>
+<li><b>拆机报告、零件重量</b>　核实减速器齿数、限位与实际安装层序。手册写 1.8 kg，总稿约 1.75 kg，逐件称重前保留差异。</li>
+<li><b>硬件解析与框图</b>　核对隐藏小板去向、供电域、下层控制器及主摄与双目的接收端。芯数不能决定信号定义。</li>
+<li><b>实测数据与开发研究、用户侧使用体验</b>　按固件、载荷、场地和拍摄模式区分定量测量与体验记录。</li>
+</ul>
+<details><summary>打开全部 28 张图片</summary><div id="photos"></div></details>
+<ul class="refs">
+<li><a href="../reference/beni-product-research/index.html">Beni Product Research · 本地原稿</a>　正文 §1–§8 和附录 B、C</li>
+<li><a href="SPEC-002-产品规格书.html">原规格书</a>　<a href="../reference/official/Ep2-CN.mp4#t=52.55">官方教学 Ep2 · 电池仓</a>　<a href="../reference/xhs_notes/06_luoboyi_real_teardown/01.jpg">首轮整机拆机照</a></li>
+<li><a href="https://www.mondorobotics.com/pages/beni-camera-robot">Mondo Robotics · Beni 产品页</a>　<a href="https://www.mondorobotics.com/pages/support/product-tutorials">产品支持</a></li>
+<li><a href="https://www.mondorobotics.com/cdn/shop/files/Beni_User_Manual_EN_V1.0.pdf">英文用户手册 V1.0 · §21</a>　<a href="../reference/official/Beni_ZH_V1.1.pdf#page=91">中文用户手册 V1.1 · PDF 第 91–94 页</a></li>
+<li><a href="https://github.com/Mondo-Robotics/open-beni/tree/4545b86a131d05519050df11a424368ef9f06b4f/assets/beni_base/urdf">OpenBeni · 固定版本关节模型</a>　仿真限位与惯性参数</li>
+<li><a href="../scripts/product_evidence.py">重新计算</a>　<code>python scripts/product_evidence.py --selftest</code></li>
+</ul>
+</section>
+</main>
+<footer><a href="#top">回到主摄 ↑</a></footer>
+</body>
+</html>

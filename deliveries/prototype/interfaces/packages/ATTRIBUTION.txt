@@ -1,0 +1,12 @@
+KiCad Libraries contributors | CC BY-SA 4.0 with library exception
+https://creativecommons.org/licenses/by-sa/4.0/
+KiCad-LICENSE.txt | Unmodified connector STEP files in models/
+GCT.step
+https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step
+SHA256 6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0
+FH12.step
+https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_FFC-FPC.3dshapes/Hirose_FH12-18S-0.5SH_1x18-1MP_P0.50mm_Horizontal.step
+SHA256 af0ce669553186be445c08bf0cb8e2165a5b7e80fe699ca37d8d7542f50462df
+Land patterns adapted from KiCad Libraries and manufacturer drawings
+GCT signal row offset and ground corner radius adjusted
+https://gitlab.com/kicad/libraries/kicad-footprints

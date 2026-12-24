@@ -1,0 +1,40 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.07619999999999999,
+        "min_track_width": 0.07619999999999999,
+        "min_copper_edge_clearance": 0.174,
+        "min_hole_clearance": 0.07,
+        "min_hole_to_hole": 0.058,
+        "min_via_annular_width": 0.07619999999999999,
+        "min_via_diameter": 0.2274,
+        "min_through_hole_diameter": 0.075
+      }
+    }
+  },
+  "meta": {
+    "filename": "Sensor.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.07619999999999999,
+        "track_width": 0.077,
+        "via_diameter": 0.328,
+        "via_drill": 0.166
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "sheets": [
+    [
+      "8081376d-21bc-429b-8f96-97c87fa0d9f6",
+      "Root"
+    ]
+  ]
+}

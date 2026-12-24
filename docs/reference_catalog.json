@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0",
+  "project": "Mondo Robotics Beni 4K (LZA5211)",
+  "generated_at": "2026-12-11",
+  "purpose": "Evidence-backed engineering reference catalog (28 verified sources) enforced by scripts/fv_engine.py FV-01 gate before CAD modeling.",
+  "references": {
+    "REF-01": {
+      "category": "beni_primary",
+      "name": "Mondo-Robotics/Open-Beni URDF & MJCF Kinematics",
+      "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf",
+      "key_specs": {
+        "dof": 7,
+        "official_mass_g": 1800.0,
+        "hip_y_mm": 48.0,
+        "thigh_len_x_mm": -70.0,
+        "knee_y_offset_mm": 24.0,
+        "shin_len_z_mm": -75.0,
+        "wheel_y_offset_mm": 8.0,
+        "neck_z_mm": 64.0
+      },
+      "applies_to": ["kinematics", "chassis", "legs", "wheels", "head"]
+    },
+    "REF-02": {
+      "category": "beni_primary",
+      "name": "FCC ID 2BXIE-LZA5211 & 2BXIE-MTA9100 Official Filings (8 Local PDFs)",
+      "url": "https://fccid.io/2BXIE-LZA5211",
+      "key_specs": {
+        "uwb_freq_mhz": 6489.6,
+        "ant_wbt_mm": [7.0, 2.5, 0.8],
+        "ant_bt_wifi_fpc_mm": [10.1, 0.13],
+        "ant_aux_mm": [14.40, 5.21],
+        "power_source": "4S Li-ion removable battery or USB-C 45W PD charging"
+      },
+      "applies_to": ["antennas", "rf_shield", "usb_c", "battery"]
+    },
+    "REF-03": {
+      "category": "beni_primary",
+      "name": "EUIPO Design Patents EM151393420001S-0004S & CN122379682B",
+      "url": "https://patents.google.com/patent/EM151393420003S/en",
+      "key_specs": {
+        "cn_priority_designs": ["CN202530765961.0", "CN202530765965.9"],
+        "cn_control_patent": "CN122379682B",
+        "shell_form": "Split front/rear torso shells, removable rear battery door, dual-ear camera head, reverse-knee wheel-legs"
+      },
+      "applies_to": ["outer_shells", "head", "legs"]
+    },
+    "REF-04": {
+      "category": "beni_primary",
+      "name": "kpopRC Beni Hardware Teardown Video & Frame Evidence",
+      "url": "../reference/videos/kpopRC_teardown/kpoprc_audio_summary.md",
+      "key_specs": {
+        "pdb_marking": "BC-2 E466435 with 9-pin gold blade battery connector",
+        "soc": "Horizon Sunrise X5 (10 TOPS) + finned aluminum heatsink",
+        "pd_ic": "Injoinic IP2369 45W bidirectional USB-C PD",
+        "stereo_baseline_mm": 60.07,
+        "stereo_sensors": "2x SmartSens SC035HGS",
+        "hip_drive": "Central twin BLDC motors + metal pinions + timing belts to outer-toothed hip pulleys"
+      },
+      "applies_to": ["pdb", "mainboard", "stereo_bar", "hip_drive", "battery_connector"]
+    },
+    "REF-05": {
+      "category": "beni_primary",
+      "name": "Production Shell Benchmark (底壳_1112.stp & 上盖_1112.stp)",
+      "url": "../reference/ref_shells/ref_shells_analysis.json",
+      "key_specs": {
+        "nominal_wall_mm": [2.0, 2.5],
+        "step_lip_mm": [1.0, 1.8],
+        "lip_clearance_mm": 0.20,
+        "rib_thickness_mm": [1.2, 1.5],
+        "m2_insert_bore_mm": [3.2, 4.8],
+        "m1_6_post_bore_mm": 1.36
+      },
+      "applies_to": ["outer_shells", "ribs", "bosses", "inserts"]
+    },
+    "REF-06": {
+      "category": "fidelity_benchmark",
+      "name": "Robotics Lab 3D PCB Stackup Architecture (robotics-lab-app.vercel.app)",
+      "url": "https://robotics-lab-app.vercel.app/",
+      "key_specs": {
+        "pcb_layers": ["top_copper_traces", "bottom_copper_traces", "solder_mask", "enig_gold_pads", "vias", "silkscreen_refdes"],
+        "smd_packages": ["BGA", "QFN", "SOT-223", "SOT-23", "0603_passives", "tantalum", "rf_shield_can", "crystal", "tactile_button", "led"]
+      },
+      "applies_to": ["mainboard", "pdb", "isp_board", "esc_board", "bms_board", "html_viewer"]
+    },
+    "REF-07": {
+      "category": "fidelity_benchmark",
+      "name": "OBSBOT TC101S Engineer Assembly (tc101s-engineer-assembly.FCStd)",
+      "url": "",
+      "key_specs": {
+        "pcb_decomposition": ["MountPads", "Screws_into_Brass_Standoffs", "Packages", "Solder_Leads", "Passives", "Contacts_Vias", "ConnectorLatch", "SurfaceTraces"],
+        "gimbal_routing": "Coaxial MainDriverFPC routed through hollow yaw/pitch shaft center bore with strain relief",
+        "sealing": "Dedicated elastomer sealing frames & compressed battery rear grip gasket",
+        "gui_visibility": "Native FreeCAD 1.1 GuiDocument.xml with ShapeAppearance v3 and default Visibility=true"
+      },
+      "applies_to": ["pcba_detail", "gimbal_routing", "sealing", "gui_visibility"]
+    },
+    "REF-08": {
+      "category": "opensource_wheel_leg",
+      "name": "MuShibo/Micro-Wheeled_leg-Robot (世博开源桌面轮足机器人)",
+      "url": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot",
+      "key_specs": {
+        "architecture": "Compact dual-wheel-legged chassis with SimpleFOC brushless hub wheels + leg actuators + ESP32 stack",
+        "cad_reference": "OriginalRobotModel.stp compact internal PCB/battery stacking and leg cable routing"
+      },
+      "applies_to": ["chassis_stacking", "hub_motor", "leg_harness"]
+    },
+    "REF-09": {
+      "category": "opensource_wheel_leg",
+      "name": "Skythinker616/foc-wheel-legged-robot",
+      "url": "https://github.com/Skythinker616/foc-wheel-legged-robot",
+      "key_specs": {
+        "architecture": "SolidWorks wheel-leg linkage, distributed CAN FOC motor driver PCBs per leg, central IMU/mainboard isolation"
+      },
+      "applies_to": ["leg_esc", "can_harness", "linkage"]
+    },
+    "REF-10": {
+      "category": "opensource_wheel_leg",
+      "name": "ppknkn/RoboBachelor Wheel-Legged Robot",
+      "url": "https://github.com/ppknkn/RoboBachelor",
+      "key_specs": {
+        "architecture": "Side-mounted decoupled leg linkage with double-shear clevis joints and flanged wheel hub carriers"
+      },
+      "applies_to": ["knee_clevis", "shin_link", "hub_mount"]
+    },
+    "REF-11": {
+      "category": "opensource_wheel_leg",
+      "name": "upkie/upkie_parts FreeCAD Wheeled Biped",
+      "url": "https://github.com/upkie/upkie_parts",
+      "key_specs": {
+        "architecture": "Native FreeCAD parametric wheeled-biped chassis plates, reinforced hip mounts, serviceable side covers"
+      },
+      "applies_to": ["freecad_structure", "hip_mount", "service_covers"]
+    },
+    "REF-12": {
+      "category": "opensource_wheel_leg",
+      "name": "ETH Ascento Jumping Wheel-Legged Robot Architecture",
+      "url": "https://github.com/gauravsethia08/Ascetno_RL",
+      "key_specs": {
+        "architecture": "Compact torso battery CoG alignment over hip axis, reverse-knee shock absorption, coaxial hub drive"
+      },
+      "applies_to": ["cog_layout", "suspension", "jump_load_path"]
+    },
+    "REF-13": {
+      "category": "motor_actuator",
+      "name": "MIT Mini Cheetah QDD Coaxial Actuator Paradigm",
+      "url": "https://github.com/mit-biomimetics/Cheetah-Software",
+      "key_specs": {
+        "architecture": "Outrunner BLDC stator fixed to housing, magnet bell rotor, rear PCB with AS5047P diametric magnetic encoder + magnet on shaft end"
+      },
+      "applies_to": ["knee_motor", "hip_motor", "magnetic_encoder"]
+    },
+    "REF-14": {
+      "category": "motor_actuator",
+      "name": "DirectDrive M0601C & GM2804H Hollow-Shaft Hub/Gimbal Motors",
+      "url": "https://github.com/simplefoc/Arduino-SimpleFOC",
+      "key_specs": {
+        "hub_motor_stack": "Stepped steel shaft (Ø15 bearing journals + Ø10 shoulder + keyway/flat + DIN 471 circlip), laminated silicon-steel 12-slot stator, 14-pole N52 arc magnets inside steel flux ring, aluminum endbell cover",
+        "gimbal_hollow_bore_mm": 6.0
+      },
+      "applies_to": ["wheel_hub_motor", "gimbal_motor", "motor_shaft"]
+    },
+    "REF-15": {
+      "category": "battery_power",
+      "name": "Samsung INR18650-35E Cylindrical Li-Ion Cell Datasheet",
+      "url": "https://www.orbtronic.com/content/samsung-35e-datasheet-inr18650-35e.pdf",
+      "key_specs": {
+        "cell_od_mm": 18.4,
+        "cell_len_mm": 65.1,
+        "pos_cap_od_mm": 6.5,
+        "pos_cap_h_mm": 1.0,
+        "crimp_groove_z_from_top_mm": 3.5,
+        "nominal_v": 3.6,
+        "capacity_mah": 3500,
+        "cont_discharge_a": 8.0,
+        "peak_discharge_a": 13.0,
+        "mass_g": 49.5,
+        "pack_4s_mass_budget_g": "4*49.5=198g cells + 69g holder/BMS/nickel/shell = 267g exact match to Beni official pack"
+      },
+      "applies_to": ["battery_cells"]
+    },
+    "REF-16": {
+      "category": "battery_power",
+      "name": "2x2 18650 PA66-GF Interlocking Cell Holder Matrix",
+      "url": "https://www.18650batterystore.com/collections/18650-cell-holders",
+      "key_specs": {
+        "pitch_mm": 20.2,
+        "matrix_outer_mm": [40.4, 40.4, 9.0],
+        "bore_id_mm": 18.45,
+        "wall_between_cells_mm": 1.75,
+        "material": "UL94V-0 PA66"
+      },
+      "applies_to": ["battery_cell_holder"]
+    },
+    "REF-17": {
+      "category": "battery_power",
+      "name": "Pure Nickel 0.15x7mm Spot-Weld Busbar & Highland Barley Insulation Rings",
+      "url": "https://www.batteryspace.com/nickelstrips.aspx",
+      "key_specs": {
+        "strip_thickness_mm": 0.15,
+        "strip_width_mm": 7.0,
+        "insulator_ring_od_mm": 17.8,
+        "insulator_ring_id_mm": 10.5,
+        "insulator_ring_t_mm": 0.25
+      },
+      "applies_to": ["battery_busbars", "battery_insulation"]
+    },
+    "REF-18": {
+      "category": "battery_power",
+      "name": "TI BQ76920 / BQ40Z50 4S Smart Battery BMS Reference Design",
+      "url": "https://www.ti.com/product/BQ40Z50",
+      "key_specs": {
+        "pcb_mm": [44.0, 38.0, 1.6],
+        "key_ics": ["BQ40Z50_QFN32", "2x_Dual_NMOS_5x6mm", "10mOhm_2512_Shunt", "NTC_10k_Probe", "SMBus_ESD"],
+        "balance_taps": ["B-", "B1", "B2", "B3", "B+"]
+      },
+      "applies_to": ["battery_bms_pcb"]
+    },
+    "REF-19": {
+      "category": "connectors_electronics",
+      "name": "JST GH 1.25mm Pitch SMT Header (SM04B-GHS-TB) & Mating Plug (GHR-04V-S)",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "key_specs": {
+        "pitch_mm": 1.25,
+        "pins_4p_width_mm": 8.25,
+        "depth_mm": 4.05,
+        "height_mm": 4.25,
+        "pin_span_4p_mm": 3.75,
+        "rated_current_a": 1.0,
+        "wire_awg": "AWG26-30"
+      },
+      "applies_to": ["gh125_headers", "signal_harnesses"]
+    },
+    "REF-20": {
+      "category": "connectors_electronics",
+      "name": "Amass XT30PW-M Right-Angle PCB Power Plug Datasheet",
+      "url": "https://www.lcsc.com/product-detail/Power-Connectors_AMASS-XT30PW-M_C2913283.html",
+      "key_specs": {
+        "body_mm": [14.0, 13.3, 5.2],
+        "pin_dia_mm": 2.0,
+        "pin_pitch_mm": 5.0,
+        "rated_current_a": 15.0,
+        "peak_current_a": 30.0
+      },
+      "applies_to": ["power_connectors", "motor_power_bus"]
+    },
+    "REF-21": {
+      "category": "connectors_electronics",
+      "name": "JST XH 2.50mm 5-Pin Balance Header (B5B-XH-A)",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+      "key_specs": {
+        "pitch_mm": 2.50,
+        "pins": 5,
+        "outer_len_mm": 14.9,
+        "depth_mm": 5.75,
+        "height_mm": 9.8,
+        "rated_current_a": 3.0
+      },
+      "applies_to": ["bms_balance_header"]
+    },
+    "REF-22": {
+      "category": "connectors_electronics",
+      "name": "Hirose FH12 / Molex 0.5mm Pitch Back-Flip ZIF FPC Connector",
+      "url": "https://www.hirose.com/product/document?clcode=&productname=&series=FH12&documenttype=Catalog&lang=en",
+      "key_specs": {
+        "pitch_mm": 0.50,
+        "width_formula_mm": "0.5*(N+1)+2.1",
+        "depth_mm": 5.6,
+        "height_mm": 2.0,
+        "fpc_mating_thickness_mm": 0.30,
+        "min_fpc_bend_radius_mm": 2.5
+      },
+      "applies_to": ["zif_connectors", "fpc_ribbons"]
+    },
+    "REF-23": {
+      "category": "connectors_electronics",
+      "name": "HRO TYPE-C-31-M-12 16P USB-C Receptacle & SimpleFOCMini / VESC 6 ESC",
+      "url": "https://github.com/simplefoc/SimpleFOCMini",
+      "key_specs": {
+        "usbc_mm": [8.94, 7.30, 3.21],
+        "usbc_pins": 16,
+        "esc_architecture": "DRV8316/FD6288 QFN gate driver + 6x Power MOSFETs + 3x 5mOhm shunts + 2x 220uF bulk caps + 3-phase solder pads"
+      },
+      "applies_to": ["usbc_port", "leg_esc_pcb"]
+    },
+    "REF-24": {
+      "category": "bearings_seals",
+      "name": "ISO 15 6808-2RS Thin-Section Deep Groove Ball Bearing (Hip Main)",
+      "url": "https://www.nsk.com/products/rolling-bearings/deep-groove-ball-bearings/",
+      "key_specs": {
+        "bore_d_mm": 40.0,
+        "od_D_mm": 52.0,
+        "width_B_mm": 7.0,
+        "ball_count": 18,
+        "ball_dia_mm": 3.5,
+        "seals": "2RS dual NBR contact rubber seals"
+      },
+      "applies_to": ["hip_bearing"]
+    },
+    "REF-25": {
+      "category": "bearings_seals",
+      "name": "ISO 15 6802-2RS (Knee/Wheel Hub) & MR106ZZ (Idler/Gimbal) Bearings",
+      "url": "https://us.misumi-ec.com/vona2/detail/221000547148/",
+      "key_specs": {
+        "6802_2rs": {"d_mm": 15.0, "D_mm": 24.0, "B_mm": 5.0, "balls": 11, "ball_dia_mm": 2.8},
+        "mr106zz": {"d_mm": 6.0, "D_mm": 10.0, "B_mm": 3.0, "balls": 10, "ball_dia_mm": 1.2}
+      },
+      "applies_to": ["knee_bearing", "wheel_hub_bearing", "idler_bearing", "gimbal_bearing"]
+    },
+    "REF-26": {
+      "category": "bearings_seals",
+      "name": "DIN 471 External Shaft Retaining Rings & TC Dual-Lip Shaft Oil Seal",
+      "url": "https://www.rotorclip.com/cat_pdfs/dsh.pdf",
+      "key_specs": {
+        "din471_d10": {"d1_mm": 10.0, "groove_d2_mm": 9.6, "groove_w_mm": 1.1, "ring_t_mm": 1.0},
+        "din471_d15": {"d1_mm": 15.0, "groove_d2_mm": 14.3, "groove_w_mm": 1.1, "ring_t_mm": 1.0},
+        "tc_seal_15x24x5": {"id_mm": 15.0, "od_mm": 24.0, "w_mm": 5.0, "material": "NBR70"}
+      },
+      "applies_to": ["motor_shaft_retention", "wheel_hub_seal"]
+    },
+    "REF-27": {
+      "category": "bearings_seals",
+      "name": "Parker O-Ring Handbook Face Seal Grooves & Silicone Anti-Chafe Grommets",
+      "url": "https://www.parker.com/literature/O-Ring%20Division%20Literature/ORD%205700.pdf",
+      "key_specs": {
+        "oring_cs_mm": 1.0,
+        "groove_depth_mm": 0.78,
+        "groove_width_mm": 1.40,
+        "squeeze_pct": 22,
+        "grommet_shore_a": 60,
+        "grommet_wall_mm": 1.2
+      },
+      "applies_to": ["waterproof_seals", "cable_grommets", "anti_chafe"]
+    },
+    "REF-28": {
+      "category": "structural_dfm",
+      "name": "BASF Plastic Boss & Rib Design Guide + Ruthex Heat-Set Inserts + ISO 4762/7380",
+      "url": "https://www.plasticsportal.net/wa/plasticsEU~en_GB/function/conversions:/publish/common/upload/technical_journals/design_solutions.pdf",
+      "key_specs": {
+        "boss_wall_ratio": [0.5, 0.65],
+        "rib_wall_ratio": [0.5, 0.65],
+        "base_fillet_ratio": [0.25, 0.5],
+        "boss_od_to_screw_min": 2.0,
+        "min_thread_engagement_ratio": 1.5,
+        "m2_insert_od_mm": 3.2,
+        "m2_5_insert_od_mm": 3.8,
+        "m4_insert_od_mm": 6.0
+      },
+      "applies_to": ["screw_bosses", "internal_ribs", "fasteners", "clamp_plates"]
+    }
+  }
+}

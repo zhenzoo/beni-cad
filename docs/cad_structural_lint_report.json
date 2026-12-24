@@ -1,0 +1,563 @@
+{
+  "fcstd_file": "cad/beni_assembly.FCStd",
+  "freecad_version": "1.1.4",
+  "solver_toolchain": {
+    "gmsh": "gmsh.exe",
+    "calculix": "ccx.exe"
+  },
+  "overall_passed": true,
+  "elapsed_total_s": 151.33,
+  "brep_and_materials": {
+    "total_parts": 172,
+    "invalid_brep": [],
+    "missing_material_props": [],
+    "passed": true
+  },
+  "mfg_single_solid": {
+    "parts_checked": 12,
+    "failures": [],
+    "details": [
+      {
+        "part": "Front_Torso_Shell",
+        "solids": 1,
+        "faces": 735,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Rear_Service_Cover",
+        "solids": 1,
+        "faces": 411,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Chest_Protection_Plate",
+        "solids": 1,
+        "faces": 59,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Main_Structural_Frame",
+        "solids": 1,
+        "faces": 642,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Central_Hip_Motor_Bracket",
+        "solids": 1,
+        "faces": 65,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Battery_Bay_Housing",
+        "solids": 1,
+        "faces": 72,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Hip_Bearing_Clamp_Left",
+        "solids": 1,
+        "faces": 14,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Head_Upper_Shell",
+        "solids": 1,
+        "faces": 443,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Head_Lower_Shell",
+        "solids": 1,
+        "faces": 618,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Thigh_Outer_Shell_Left",
+        "solids": 1,
+        "faces": 228,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Thigh_Service_Cover_Left",
+        "solids": 1,
+        "faces": 236,
+        "valid": true,
+        "passed": true
+      },
+      {
+        "part": "Shin_Metal_Link_Left",
+        "solids": 1,
+        "faces": 82,
+        "valid": true,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "mass_and_com": {
+    "cad_std_mass_g": 2045.3,
+    "official_mass_g": 1800.0,
+    "com_world_mm": [
+      -12.53,
+      -0.0,
+      -11.47
+    ],
+    "by_material_g": {
+      "PC_ABS_WHITE": 373.3,
+      "PC_ABS_CHARCOAL": 98.9,
+      "PC_ABS_ORANGE": 18.1,
+      "ALU_6061": 225.8,
+      "STEEL_BEARING": 300.3,
+      "PA6_GF30": 310.3,
+      "BRASS": 12.5,
+      "PCB_FR4": 44.2,
+      "IC_PACKAGE": 2.8,
+      "CONN_YELLOW": 0.4,
+      "CONN_IVORY": 2.6,
+      "OPTICAL_GLASS": 1.3,
+      "INSULATOR_GREEN": 0.5,
+      "LIION_CELL": 180.4,
+      "NICKEL_STRIP": 2.8,
+      "COPPER_COIL": 197.1,
+      "SILICONE_SEAL": 6.9,
+      "FPC_POLYIMIDE": 1.8,
+      "SILICONE_WIRE": 3.4,
+      "TIMING_BELT": 7.0,
+      "LED_EYE_EMISSIVE": 9.2,
+      "SILICON_STEEL": 56.2,
+      "MAGNET_N52": 43.6,
+      "RUBBER_TIRE": 145.6
+    }
+  },
+  "connectivity": {
+    "std_parts_checked": 168,
+    "contact_edges": 682,
+    "connected_count": 168,
+    "floating_parts": [],
+    "offroad_floating": [],
+    "max_hop_from_wheels": 8,
+    "passed": true
+  },
+  "interferences": {
+    "pairs_checked": 23,
+    "failures": [],
+    "details": [
+      {
+        "pair": "Front_Torso_Shell vs Rear_Service_Cover",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Front_Torso_Shell vs Compute_Mainboard_X5",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Front_Torso_Shell vs Sunrise_X5_SoC_Heatsink",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Front_Torso_Shell vs Battery_Pack_Housing",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Rear_Service_Cover vs Battery_Pack_Housing",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Rear_Service_Cover vs PDB_Carrier_Board",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Battery_Pack_Housing vs PDB_Carrier_Board",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Battery_18650_Cell_1 vs Battery_Pack_Housing",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Battery_18650_Cell_1 vs Battery_18650_Cell_2",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Compute_Mainboard_X5 vs Main_Structural_Frame",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Stereo_Vision_Bar vs Compute_Mainboard_X5",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Head_Upper_Shell vs Head_Lower_Shell",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Head_A350_ISP_Board vs Head_Lower_Shell",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Head_A350_ISP_Board vs Head_Upper_Shell",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Head_Speaker_MD20N vs Head_A350_ISP_Board",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Thigh_Outer_Shell_Left vs Thigh_Service_Cover_Left",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Thigh_Outer_Shell_Right vs Thigh_Service_Cover_Right",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Leg_FOC_ESC_Board_Left vs Thigh_Outer_Shell_Left",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Leg_FOC_ESC_Board_Left vs Thigh_Service_Cover_Left",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Shin_Metal_Link_Left vs Thigh_Outer_Shell_Left",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Wheel_Standard_Tire_Left vs Shin_Metal_Link_Left",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Battery_QuickRelease_Latch vs Battery_Pack_Housing",
+        "overlap_mm3": 0.0,
+        "passed": true
+      },
+      {
+        "pair": "Battery_QuickRelease_Latch vs Battery_Bay_Housing",
+        "overlap_mm3": 0.0,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "fem_static_analysis": {
+    "cases_total": 10,
+    "cases_passed": 10,
+    "min_safety_factor_p99": 68.1,
+    "max_displacement_1G_mm": 0.0714,
+    "max_displacement_2p5G_mm": 0.0408,
+    "cases": [
+      {
+        "case": "MainFrame_1G_Gravity",
+        "material": "PA6-GF30",
+        "E_MPa": 8500.0,
+        "yield_MPa": 130.0,
+        "gravity_g": 1.0,
+        "mesh_nodes": 7030,
+        "mesh_tets": 21073,
+        "fixed_faces": 16,
+        "applied_loads": [
+          {
+            "name": "Head_Gimbal_Weight",
+            "force_N": 2.23,
+            "faces": 5
+          },
+          {
+            "name": "Electronics_Battery_HipMotors",
+            "force_N": 7.5,
+            "faces": 7
+          }
+        ],
+        "max_displacement_mm": 0.0027,
+        "disp_limit_mm": 0.5,
+        "peak_von_mises_MPa": 0.196,
+        "p99_von_mises_MPa": 0.065,
+        "safety_factor_peak": 664.4,
+        "safety_factor_p99": 1994.89,
+        "elapsed_s": 14.95,
+        "passed": true
+      },
+      {
+        "case": "MainFrame_2p5G_Landing",
+        "material": "PA6-GF30",
+        "E_MPa": 8500.0,
+        "yield_MPa": 130.0,
+        "gravity_g": 2.5,
+        "mesh_nodes": 7030,
+        "mesh_tets": 21073,
+        "fixed_faces": 16,
+        "applied_loads": [
+          {
+            "name": "Head_Gimbal_Weight",
+            "force_N": 5.58,
+            "faces": 5
+          },
+          {
+            "name": "Electronics_Battery_HipMotors",
+            "force_N": 18.75,
+            "faces": 7
+          }
+        ],
+        "max_displacement_mm": 0.0067,
+        "disp_limit_mm": 1.2,
+        "peak_von_mises_MPa": 0.489,
+        "p99_von_mises_MPa": 0.163,
+        "safety_factor_peak": 265.76,
+        "safety_factor_p99": 797.96,
+        "elapsed_s": 15.05,
+        "passed": true
+      },
+      {
+        "case": "ThighCore_1G_Gravity",
+        "material": "PA6-GF30",
+        "E_MPa": 8500.0,
+        "yield_MPa": 130.0,
+        "gravity_g": 1.0,
+        "mesh_nodes": 2082,
+        "mesh_tets": 6543,
+        "fixed_faces": 5,
+        "applied_loads": [
+          {
+            "name": "Hip_Vertical_Reaction",
+            "force_N": 8.83,
+            "faces": 11
+          }
+        ],
+        "max_displacement_mm": 0.0137,
+        "disp_limit_mm": 0.5,
+        "peak_von_mises_MPa": 1.035,
+        "p99_von_mises_MPa": 0.64,
+        "safety_factor_peak": 125.63,
+        "safety_factor_p99": 203.12,
+        "elapsed_s": 3.59,
+        "passed": true
+      },
+      {
+        "case": "ThighCore_2p5G_JumpLoad",
+        "material": "PA6-GF30",
+        "E_MPa": 8500.0,
+        "yield_MPa": 130.0,
+        "gravity_g": 2.5,
+        "mesh_nodes": 2082,
+        "mesh_tets": 6543,
+        "fixed_faces": 5,
+        "applied_loads": [
+          {
+            "name": "Hip_Vertical_Reaction",
+            "force_N": 26.5,
+            "faces": 11
+          }
+        ],
+        "max_displacement_mm": 0.0408,
+        "disp_limit_mm": 1.2,
+        "peak_von_mises_MPa": 3.089,
+        "p99_von_mises_MPa": 1.909,
+        "safety_factor_peak": 42.09,
+        "safety_factor_p99": 68.1,
+        "elapsed_s": 3.57,
+        "passed": true
+      },
+      {
+        "case": "ShinCNC_1G_Gravity",
+        "material": "Aluminum-6061-T6",
+        "E_MPa": 68900.0,
+        "yield_MPa": 276.0,
+        "gravity_g": 1.0,
+        "mesh_nodes": 3380,
+        "mesh_tets": 11641,
+        "fixed_faces": 16,
+        "applied_loads": [
+          {
+            "name": "Knee_Vertical_Load",
+            "force_N": 8.83,
+            "faces": 3
+          }
+        ],
+        "max_displacement_mm": 0.0001,
+        "disp_limit_mm": 0.5,
+        "peak_von_mises_MPa": 0.155,
+        "p99_von_mises_MPa": 0.13,
+        "safety_factor_peak": 1786.13,
+        "safety_factor_p99": 2117.93,
+        "elapsed_s": 7.8,
+        "passed": true
+      },
+      {
+        "case": "ShinCNC_2p5G_Landing",
+        "material": "Aluminum-6061-T6",
+        "E_MPa": 68900.0,
+        "yield_MPa": 276.0,
+        "gravity_g": 2.5,
+        "mesh_nodes": 3380,
+        "mesh_tets": 11641,
+        "fixed_faces": 16,
+        "applied_loads": [
+          {
+            "name": "Knee_Vertical_Load",
+            "force_N": 22.1,
+            "faces": 3
+          },
+          {
+            "name": "Braking_Impact_Shear",
+            "force_N": 14.0,
+            "faces": 3
+          }
+        ],
+        "max_displacement_mm": 0.0064,
+        "disp_limit_mm": 1.2,
+        "peak_von_mises_MPa": 3.159,
+        "p99_von_mises_MPa": 2.375,
+        "safety_factor_peak": 87.37,
+        "safety_factor_p99": 116.22,
+        "elapsed_s": 8.11,
+        "passed": true
+      },
+      {
+        "case": "FrontShell_1G_Handling",
+        "material": "PC+ABS",
+        "E_MPa": 2400.0,
+        "yield_MPa": 55.0,
+        "gravity_g": 1.0,
+        "mesh_nodes": 6267,
+        "mesh_tets": 18074,
+        "fixed_faces": 128,
+        "applied_loads": [
+          {
+            "name": "Top_Handling_Load",
+            "force_N": 10.0,
+            "faces": 193
+          }
+        ],
+        "max_displacement_mm": 0.0714,
+        "disp_limit_mm": 0.5,
+        "peak_von_mises_MPa": 1.057,
+        "p99_von_mises_MPa": 0.269,
+        "safety_factor_peak": 52.04,
+        "safety_factor_p99": 204.35,
+        "elapsed_s": 23.89,
+        "passed": true
+      },
+      {
+        "case": "MainFrame_15G_DropImpact",
+        "material": "PA6-GF30",
+        "E_MPa": 8500.0,
+        "yield_MPa": 130.0,
+        "gravity_g": 15.0,
+        "mesh_nodes": 7030,
+        "mesh_tets": 21073,
+        "fixed_faces": 16,
+        "applied_loads": [
+          {
+            "name": "Head_15G_Drop_Inertia",
+            "force_N": 33.45,
+            "faces": 5
+          },
+          {
+            "name": "Core_Battery_15G_Drop_Inertia",
+            "force_N": 112.5,
+            "faces": 7
+          }
+        ],
+        "max_displacement_mm": 0.0404,
+        "disp_limit_mm": 3.0,
+        "peak_von_mises_MPa": 2.935,
+        "p99_von_mises_MPa": 0.977,
+        "safety_factor_peak": 44.29,
+        "safety_factor_p99": 132.99,
+        "elapsed_s": 15.12,
+        "passed": true
+      },
+      {
+        "case": "BatteryBay_15G_DropImpact",
+        "material": "PA6-GF30",
+        "E_MPa": 8500.0,
+        "yield_MPa": 130.0,
+        "gravity_g": 15.0,
+        "mesh_nodes": 2413,
+        "mesh_tets": 6978,
+        "fixed_faces": 15,
+        "applied_loads": [
+          {
+            "name": "Battery_15G_Vertical_Impact",
+            "force_N": 39.29,
+            "faces": 11
+          },
+          {
+            "name": "Battery_10G_Rear_Shear",
+            "force_N": 26.19,
+            "faces": 11
+          }
+        ],
+        "max_displacement_mm": 0.0227,
+        "disp_limit_mm": 3.0,
+        "peak_von_mises_MPa": 0.694,
+        "p99_von_mises_MPa": 0.436,
+        "safety_factor_peak": 187.23,
+        "safety_factor_p99": 298.41,
+        "elapsed_s": 3.58,
+        "passed": true
+      },
+      {
+        "case": "HubShaft_15G_CurbImpact",
+        "material": "304-Stainless-GCr15",
+        "E_MPa": 200000.0,
+        "yield_MPa": 520.0,
+        "gravity_g": 15.0,
+        "mesh_nodes": 551,
+        "mesh_tets": 1683,
+        "fixed_faces": 6,
+        "applied_loads": [
+          {
+            "name": "Wheel_15G_Radial_CurbImpact",
+            "force_N": 140.38,
+            "faces": 3
+          },
+          {
+            "name": "Wheel_5G_Lateral_Slap",
+            "force_N": 46.79,
+            "faces": 3
+          }
+        ],
+        "max_displacement_mm": 0.0003,
+        "disp_limit_mm": 3.0,
+        "peak_von_mises_MPa": 2.281,
+        "p99_von_mises_MPa": 2.028,
+        "safety_factor_peak": 227.94,
+        "safety_factor_p99": 256.45,
+        "elapsed_s": 1.1,
+        "passed": true
+      }
+    ],
+    "passed": true
+  }
+}

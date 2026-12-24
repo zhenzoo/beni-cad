@@ -1,0 +1,972 @@
+{
+  "product": {
+    "name": "Mondo Robotics Beni 4K Camera Robot",
+    "model": "LZA5211",
+    "codename": "LZ100 / LZ110",
+    "manufacturer": "Shenzhen Mondo Technology Co., Ltd. (妙动科技)",
+    "fcc_id": "2BXIE-LZA5211",
+    "tracker_fcc_id": "2BXIE-MTA9100",
+    "ic_id": "36011-LZA5211",
+    "prototype_standard": "SLA/MJF 3D打印 + CNC 6061-T6 + ISO M2.5/M2/M1.6/M4 滚花热熔铜螺母体系"
+  },
+  "modules": [
+    {
+      "id": "outer_shell",
+      "code": "MOD-01",
+      "name": "外覆壳体与防撞护甲",
+      "subtitle": "Outer Enclosures, Lip-Groove & Protective Armor",
+      "accent": "#2d5a47",
+      "rows": [
+        {
+          "item": "整机包络、质量与环境边界",
+          "spec": "站立三围 166×215×218 mm；整机质量 1.80 kg（FCC 含配件实称 1.90 kg）；有效载荷 300 g（头部挂架 ≤200 g）；无防水 IP 等级；工作温度 0~40 °C（FCC 认证 -10~+45 °C）",
+          "function": "定义整机空间边界、质量惯量上限与安全运行气候窗口，约束内部堆叠与气动散热空间。",
+          "metrics": "整机总重 ≤1.85 kg；站立质心高度 110±5 mm；单壳跌落 1.0 m 不影响内部电气功能",
+          "tech_solution": "躯干 150.6×78.6×77.6 mm（URDF 608.4 g）+ 头部 110.2×121.8×85.4 mm（227.1 g）+ 左右轮足（单侧 420.9 g）；外观面采用细腻磨砂白微橘皮咬花。",
+          "sources": [
+            {
+              "label": "Mondo Robotics 官方规格页",
+              "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+            },
+            {
+              "label": "FCC 5G WLAN 报告 CN26BMHD 004",
+              "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Test-Report-5G-WLAN-9694832"
+            },
+            {
+              "label": "Open-Beni 官方 URDF (beni.urdf)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+            },
+            {
+              "label": "FCC UWB WBT 报告 CN26BMHD 005",
+              "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Test-Report-WBT-9696732"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/official/beni_hero.png",
+              "caption": "官方整机三视图造型"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/fcc/id_label_p1.png",
+              "caption": "FCC 标签 60.2×36.4 mm 及电池仓实贴位"
+            }
+          ]
+        },
+        {
+          "item": "躯干前壳与后背检修罩",
+          "spec": "主壁厚 2.2 mm；壳间止口 1.0×1.8 mm（装配间隙 0.20 mm）；内壁加强筋厚 1.2 mm；6 处 M2 拉螺栓柱（沉头 Ø4.4 mm / 过孔 Ø2.3 mm）与底壳 4×M2 检修孔",
+          "function": "包覆电子栈与双髋同步带传动腔，防尘防碎石飞溅，并支持 4 颗底/背螺钉快速开盖维护。",
+          "metrics": "合模段差 ≤0.25 mm；无悬空悬臂；壳体静态 1G/2.5G 载荷安全系数 SF ≥2.5",
+          "tech_solution": "样机阶段采用 PC-Like 韧性树脂 SLA 或 PA12-MJF 制造（量产 PC+ABS 注塑），对标底壳_1112/上盖_1112 阶梯止口与沉头拉栓柱，与中壳承力骨架 M2×4 热熔铜螺母刚性锁固。",
+          "sources": [
+            {
+              "label": "kpopRC 拆解 05:55 (底壳 4 颗螺钉开盖)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=355s"
+            },
+            {
+              "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+            },
+            {
+              "label": "Open-Beni 官方材质贴图 (textures)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/textures"
+            },
+            {
+              "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/16_full_knolling_0920.jpg",
+              "caption": "09:20 整机全零件 Knolling 爆炸平铺"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/04_head_eyes_lens_0500.jpg",
+              "caption": "05:00 真机侧面比例与分型线"
+            }
+          ]
+        },
+        {
+          "item": "前胸可拆防撞护甲与品牌铭牌",
+          "spec": "炭黑前胸护甲壁厚 2.2 mm，双目护圈高出 2.2 mm（内孔 Ø14.8 mm 避让 150° 鱼眼）；Mondo 橙红铭牌 13.5×4.6×2.2 mm",
+          "function": "作为牺牲件吸收高速撞击马路牙子、台阶跌落时的正面冲击，保护下缘双目避障镜头组。",
+          "metrics": "免工具卡扣快拆更换时间 ≤15 s；双目视场遮挡率 0%",
+          "tech_solution": "官方开源护甲 STL（支持 FDM 打印 ABS/PETG/TPU 替换），通过弹性扣位卡合于前躯干壳定位槽，撞碎后仅换护甲不伤主体。",
+          "sources": [
+            {
+              "label": "kpopRC 拆解 01:35 (前胸护甲与双目窗)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=95s"
+            },
+            {
+              "label": "Mondo Robotics 支持中心 FAQ",
+              "url": "https://www.mondorobotics.com/pages/support/product-tutorials"
+            },
+            {
+              "label": "MakerWorld Beni Parts 官方/社区配件合集",
+              "url": "https://makerworld.com/en/collections/37985353-beni-parts"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/01_front_battery_0135.jpg",
+              "caption": "01:35 前胸可拆炭黑防撞护甲"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/official/chest_plate.png",
+              "caption": "官方快拆前胸防撞护甲（支持自印）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inner_frame",
+      "code": "MOD-02",
+      "name": "内部承力骨架与走线结构",
+      "subtitle": "Load-Bearing Core Skeleton, Bearing Seats & Routing",
+      "accent": "#3f6212",
+      "rows": [
+        {
+          "item": "中壳一体化承力主骨架",
+          "spec": "主侧墙厚 4.5 mm，顶/底承力板厚 2.5–3.0 mm，纵横加强筋 1.5 mm；两侧同轴髋轴承座 Ø52.0 H7；4×M2 主板铜柱 + 3×M2 PDB 减震柱 + 8×M2.5 轴承压盖螺孔",
+          "function": "承担全机结构基准：将双轮足跳跃落地冲击、髋电机反作用力矩与头部惯性载荷闭环传递，避免外壳与 PCB 受力变形。",
+          "metrics": "2.5G 落地冲击峰值位移 ≤0.40 mm；最小静力学安全系数 SF ≥2.0；左右髋轴同轴度 ≤0.10 mm",
+          "tech_solution": "样机采用 PA6-GF30（30% 玻纤增强尼龙，E=8500 MPa，σy=130 MPa）SLS/CNC 或高刚度碳纤增强尼龙制造，预埋 M2.5/M2 滚花热熔铜螺母并集成背面双宽 FPC 防磨凹槽与左右四芯线卡扣。",
+          "sources": [
+            {
+              "label": "kpopRC 拆解 06:55 (双宽 FPC 槽与线卡)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=415s"
+            },
+            {
+              "label": "kpopRC 拆解 07:55 (中置髋电机与主动小带轮)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=475s"
+            },
+            {
+              "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+            },
+            {
+              "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/07_fpc_routing_0655.jpg",
+              "caption": "06:55 中壳背面双宽 FPC 防磨凹槽与左右线卡"
+            }
+          ]
+        },
+        {
+          "item": "中置双髋电机刚性支架",
+          "spec": "三墙框式支架 36×58×32 mm，底板厚 4.0 mm，双电机同轴孔 X=0 / Z=-13.5 mm；4×M2.5 螺栓固联骨架底板",
+          "function": "高刚度固定左/右两颗髋部驱动电机，维持同步带 18 mm 中心距与齿形啮合张力，防止急加速跳齿。",
+          "metrics": "满载 ±1.375 N·m 扭矩下电机轴偏摆 ≤0.05 mm",
+          "tech_solution": "采用 PA6-GF30 或 CNC 6061-T6 加工，双电机端面各 4×M2.5 法兰锁固，底部经 4×M2.5 螺栓穿过底板旋入主骨架铜嵌件。",
+          "sources": [
+            {
+              "label": "kpopRC 拆解 07:55 (中置髋电机与主动小带轮)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=475s"
+            },
+            {
+              "label": "kpopRC 拆解 08:02 (齿形同步带 104/105)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=482s"
+            },
+            {
+              "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/08_dual_motors_cavity_0755.jpg",
+              "caption": "07:55 机身内腔中置电机与金属主动齿轴"
+            }
+          ]
+        },
+        {
+          "item": "后置电池滑轨仓与散热导流",
+          "spec": "仓体净空 52.5×64.5×76.5 mm；左右导向滑轨厚 2.5 mm；内壁预留 60.2×36.4 mm FCC 铭牌贴装区；X5 SoC 配 6 鳍片阳极氧化铝散热器 + 铜箔/导热垫",
+          "function": "实现 4S 电池盲插导向、防反插与底部弹性锁止，同时将 Sunrise X5 10 TOPS 满载功耗导出机身。",
+          "metrics": "电池插拔寿命 ≥500 次不松脱；4K60 连续跟拍 SoC 结温 ≤85 °C",
+          "tech_solution": "电池滑轨与中壳后隔板通过 4×M2 螺钉及定位止口一体化装配；SoC 顶部压接 6061-T6 鳍片散热器并贴附 EMI 铜屏蔽箔。",
+          "sources": [
+            {
+              "label": "FCC ID 标签与仓位实拍 (2BXIE-LZA5211)",
+              "url": "https://fccid.io/2BXIE-LZA5211/Label/ID-Label-and-Location-9694879"
+            },
+            {
+              "label": "kpopRC 拆解 06:27 (BC-2 载板丝印与点胶)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=387s"
+            },
+            {
+              "label": "kpopRC 拆解 08:50 (9 针镀金刀片电池座)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=530s"
+            }
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "locomotion",
+      "code": "MOD-03",
+      "name": "7-DOF 轮足传动与主动悬架",
+      "subtitle": "Hip Belt Drive, Coaxial Knee, Spring Suspension & Wheels",
+      "accent": "#0e7490",
+      "rows": [
+        {
+          "item": "整机运动学构型与动力指标",
+          "spec": "7 DOF 反关节双轮足（2髋+2膝+2轮+1头）；轮距 186 mm；站立质心高 110 mm（可调 100–120 mm）；最高速度 8.0 m/s（28.8 km/h）；转向 ±5.0 rad/s",
+          "function": "实现全地形自平衡高速巡航、254 mm 原地垂直起跳、100–200 mm 台阶攀爬、越障及倒地自主翻身。",
+          "metrics": "最大垂直起跳 ≥254 mm；越障高度 ≥200 mm；倒地自复原成功率 ≥95%",
+          "tech_solution": "严格对齐 Open-Beni URDF 关节坐标（髋 Y=±48 mm、大腿长 70.0 mm 偏置 Y=±24 mm、小腿长 75.0 mm 偏置 Y=±8 mm），端侧运行 MNN/ONNX 强化学习策略（rnn_3in1/jump_auto/recover）。",
+          "sources": [
+            {
+              "label": "Open-Beni 官方 URDF (beni.urdf)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+            },
+            {
+              "label": "Open-Beni RL 运动环境 (mdp.py)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/python/beni_rl/mdp.py"
+            },
+            {
+              "label": "Open-Beni 跳跃策略 (jump.py)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/python/beni_rl/jump.py"
+            },
+            {
+              "label": "open_ineb X5 OS 与总线 (x5_os_and_services.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/x5_os_and_services.md"
+            },
+            {
+              "label": "kpopRC 实测 01:40 (桌面垂直起跳)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=100s"
+            },
+            {
+              "label": "kpopRC 实测 09:55 (连续木台阶跳跃)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=595s"
+            }
+          ],
+          "media": [
+            {
+              "type": "gif",
+              "src": "assets/evidence/teardown/clip_highspeed.gif",
+              "caption": "02:49 沥青路面 8 m/s 高速跟拍"
+            },
+            {
+              "type": "gif",
+              "src": "assets/evidence/teardown/clip_jump.gif",
+              "caption": "01:38 桌面原地垂直起跳"
+            },
+            {
+              "type": "gif",
+              "src": "assets/evidence/teardown/clip_stairs.gif",
+              "caption": "09:53 户外连续多级台阶跳跃"
+            }
+          ]
+        },
+        {
+          "item": "髋关节同步带减速模组（L1/R1）",
+          "spec": "中置无刷电机 Ø28×24 mm + 16T 金属小带轮（Ø12 mm）+ 闭环齿形同步带（印号 104/105，宽 8.5 mm）+ 白色 6 辐外齿大从动轮（Ø56×12 mm，丝印 M2）+ 大直径薄壁轴承（Ø52×Ø38×9 mm）；力矩 ±1.375 N·m；行程 -145°~+395°",
+          "function": "将髋驱动质量集中于躯干质心附近降低腿部转动惯量，实现无背隙、耐冲击的一级减速传动。",
+          "metrics": "峰值髋扭矩 ≥1.375 N·m；最大角速度 209 rad/s；传动背隙 ≤0.3°",
+          "tech_solution": "大带轮通过 6×M2.5 螺栓与大腿承力壳刚性连接，外圈压装 Ø52 mm 薄壁交叉滚子/深沟球轴承，轴承由 4×M2.5 压盖法兰锁紧在中壳主骨架上。",
+          "sources": [
+            {
+              "label": "kpopRC 拆解 07:55 (中置髋电机与主动小带轮)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=475s"
+            },
+            {
+              "label": "kpopRC 拆解 08:02 (齿形同步带 104/105)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=482s"
+            },
+            {
+              "label": "Open-Beni 官方 MuJoCo (beni.xml)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/mjcf/beni.xml"
+            },
+            {
+              "label": "Open-Beni 官方 URDF (beni.urdf)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+            }
+          ],
+          "media": [
+            {
+              "type": "gif",
+              "src": "assets/evidence/teardown/clip_motors_internal.gif",
+              "caption": "07:54 拆开机身显露双同步带髋驱与同轴膝电机"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/20_dual_motor_top_482s.jpg",
+              "caption": "08:02 中置小带轮与 104/105 齿形同步带"
+            }
+          ]
+        },
+        {
+          "item": "膝关节同轴外转子电机与弹簧悬架（L2/R2）",
+          "spec": "同轴嵌装 Ø46×16 mm 12 槽高扭矩外转子无刷电机；大腿壳（主承力壳+外检修盖，6×M2 锁固，连杆距 70.0 mm）；内置螺旋储能弹簧推杆（线径 Ø2.1 mm）；力矩 ±3.60 N·m；行程 -45°~+65°",
+          "function": "同轴封装爆发力膝驱电机并并联弹簧连杆，落地压缩蓄能缓冲、起跳瞬间叠加释放助推 254 mm 腾空。",
+          "metrics": "峰值膝扭矩 ≥3.60 N·m；最大角速度 149 rad/s；大腿壳 2.5G 落地 SF ≥2.2",
+          "tech_solution": "膝电机定子锁固于大腿内部同轴座，外转子经连杆驱动后膝销轴；大腿改为可制造的「PA6-GF30 主承力骨架壳 + PC/ABS 外侧检修盖（带止口与 6×M2 螺柱）」，内置弹簧推杆双耳铰链销轴。",
+          "sources": [
+            {
+              "label": "kpopRC 拆解 08:05 (弹簧推杆与金属小腿)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=485s"
+            },
+            {
+              "label": "kpopRC 拆解 08:37 (同轴膝电机定子与大轴承)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=517s"
+            },
+            {
+              "label": "Open-Beni 官方 MuJoCo (beni.xml)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/mjcf/beni.xml"
+            },
+            {
+              "label": "Open-Beni 官方 URDF (beni.urdf)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/21_motor_stator_closeup_517s.jpg",
+              "caption": "08:37 同轴膝电机 12 槽铜绕组、外齿圈与薄壁大轴承"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/10_dual_motors_wiring_0805.jpg",
+              "caption": "08:05 大腿壳内弹簧储能推杆与金属小腿"
+            }
+          ]
+        },
+        {
+          "item": "CNC 金属小腿连杆与快拆双轮组（LW/RW）",
+          "spec": "小腿连杆长 75.0 mm（6061-T6 铝合金，质量 82.9 g）；轮毂无刷电机座 Ø44×20 mm（URDF 包络 Ø50×20 mm），力矩 ±0.60 N·m；标准静音轮 Ø80×21.8 mm（52 g）；越野大钉轮 Ø100×26.0 mm（72 g）",
+          "function": "传递高速滚动驱动力与抗扭弯矩，支持室内低噪巡航与草地/碎石非铺装越野路面免工具秒换轮。",
+          "metrics": "单轮最大转速 400 rad/s；小腿 CNC 连杆 2.5G 冲击 SF ≥4.0；换轮耗时 ≤10 s",
+          "tech_solution": "小腿采用 6061-T6 CNC 工字加强筋结构，上端压装双微型球轴承套接膝轴，下端集成轮毂定子座与三叶旋锁快拆卡口，轮胎采用高耐磨硅橡胶模压胎纹。",
+          "sources": [
+            {
+              "label": "Mondo Robotics 官方规格页",
+              "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+            },
+            {
+              "label": "Open-Beni 官方 MuJoCo (beni.xml)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/mjcf/beni.xml"
+            },
+            {
+              "label": "Open-Beni 官方 3D 网格 (meshes)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+            },
+            {
+              "label": "kpopRC 拆解 02:22 (静音胎 vs 越野胎)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=142s"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/18_wheels_tread_142s.jpg",
+              "caption": "02:22 标准细格静音胎 vs 越野三排大钉胎"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/official/offroad_wheels.png",
+              "caption": "官方越野轮套件（Ø100 mm / 72 g）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gimbal_cam",
+      "code": "MOD-04",
+      "name": "4K 主相机与头部云台系统",
+      "subtitle": "OV50H 4K60 Camera, HybridFlow 3.0 & Yaw/Roll Gimbal",
+      "accent": "#6d28d9",
+      "rows": [
+        {
+          "item": "主相机传感器与超广角光学模组",
+          "spec": "OmniVision OV50H（1/1.3\" 50 MP CMOS）；光圈 f/2.8；超广角 155° FOV；ISO 100–25600；快门最慢帧率至 1/8000 s；内嵌 20×18 mm 矩形黑框无外置平面玻璃；镜头安装螺纹规格：",
+          "function": "采集高动态范围 4K60 运动跟拍影像，低照度下依靠 1/1.3 英寸大底控制噪点与运动模糊。",
+          "metrics": "4K60 HDR 10-bit HEVC 连续录制无掉帧；支持 3K 9:16 竖拍与 1080p120 慢动作",
+          "tech_solution": "采用动作相机级 1/1.3\" OV50H 模组通过 4×M1.6 螺钉固定于头部前桥架金属/高刚度支座，MIPI-CSI 短距直连头部 A350 ISP 副板。（注：原厂镜头螺纹 M12/M14/M16 或 AA 胶合待实物卡尺拆测，留空不臆造。）",
+          "sources": [
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            },
+            {
+              "label": "Mondo Robotics 官方规格页",
+              "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+            },
+            {
+              "label": "kpopRC 拆解 09:10 (头部主摄矩形框)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=550s"
+            },
+            {
+              "label": "open_ineb 社区待拆解测量项",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md#5-community-teardown-wish-list-prs-welcome"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/15_head_top_vents_0910.jpg",
+              "caption": "09:10 双眼居中矩形黑框 4K 镜头"
+            }
+          ]
+        },
+        {
+          "item": "头部双圆筒上下合模外壳与云台机构",
+          "spec": "颈部无刷云台电机 Ø42×16 mm（ESC 0x023F，主板标 GIM，4×M2.5 锁固于 Z=+36.9 mm 颈座）；Yaw 行程 ±298°（±5.20 rad，±0.1 N·m）；Roll 微稳 ±2.86°；头壳拆分为上/下壳（壁厚 2.2 mm + 止口 + 4×M2 拉栓柱）；总重 227.1 g",
+          "function": "提供 ±298° 大角度水平追拍（含向后转头倒退跟拍）与 HybridFlow 3.0 机械+电子联合增稳。",
+          "metrics": "云台最大角速度 400 rad/s；8 m/s 路面跟拍地平线抖动 ≤0.5°；内部 FPC 过颈轴旋转 ≥50,000 次无断丝",
+          "tech_solution": "颈部采用中空轴无刷云台电机（内孔 Ø12 mm 穿行头部屏蔽 FPC 排线），配合头部独立 6 轴 IMU 与 A350 硬件 GDC/EIS（distortion_mode: 3）构成 HybridFlow 3.0 闭环；头部上/下壳采用阶梯止口 + 4×M2 热熔铜螺母合模。",
+          "sources": [
+            {
+              "label": "Open-Beni 官方 MuJoCo (beni.xml)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/mjcf/beni.xml"
+            },
+            {
+              "label": "Open-Beni 官方 URDF (beni.urdf)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+            },
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            },
+            {
+              "label": "kpopRC 拆解 09:12 (顶盖 7 孔蜂窝扬声器与散热栅)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=552s"
+            },
+            {
+              "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/22_head_vents_552s.jpg",
+              "caption": "09:12 头部顶部 7 孔蜂窝扬声器口、散热栅与颈部转座"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stereo_vision",
+      "code": "MOD-05",
+      "name": "双目避障与空间感知系统",
+      "subtitle": "Dual Global-Shutter Stereo Vision & Dual 6-Axis IMU",
+      "accent": "#0369a1",
+      "rows": [
+        {
+          "item": "前下置双目全局快门避障总成",
+          "spec": "2× SmartSens SC035HGS（1/6\" 640×480 全局快门 CMOS）；150° 鱼眼等距畸变镜头；Kalibr 实测精确基线 60.07 mm；坐标 X=+67 / Z=-16 mm；黑色刚性一体化横梁（74×11×14 mm）",
+          "function": "实时输出稠密深度图与视觉惯性里程计（VIO），实现障碍物规避、悬崖/台阶边缘防跌落保护与自主导航。",
+          "metrics": "有效避障测距 0.2–6.5 m；全局快门消除高速果冻畸变；双目横梁装配基线漂移 ≤0.05 mm",
+          "tech_solution": "双目传感器固定于高刚度一体化铝合金/碳纤增强尼龙横梁上，通过 2×M2 定位销 + 2×M2 螺钉锁固于主骨架前端底板，14 mm 宽屏蔽 FPC 直连 X5 主板，端侧运行 stereo_resunet_480x640 BPU 模型。",
+          "sources": [
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            },
+            {
+              "label": "Open-Beni 官方 MuJoCo (beni.xml)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/mjcf/beni.xml"
+            },
+            {
+              "label": "open_ineb X5 OS 与总线 (x5_os_and_services.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/x5_os_and_services.md"
+            },
+            {
+              "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+            }
+          ],
+          "media": []
+        },
+        {
+          "item": "机身与头部双 6 轴 IMU 惯性传感",
+          "spec": "机身主 IMU（base_link 原点 imu_site）+ 头部独立 IMU（head_imu_site）；出厂 Kalibr 联合标定 cam-imu 时延偏移约 4.45 ms；具体芯片型号：",
+          "function": "机身 IMU 提供高频姿态角/角速度/线加速度支撑轮足倒立摆自平衡与翻身；头部 IMU 独立服务 HybridFlow 3.0 EIS 防抖与 UWB 因子图融合。",
+          "metrics": "机身自平衡闭环频率 ≥200 Hz；UWB+IMU 融合位姿输出 50 Hz",
+          "tech_solution": "两颗 6 轴 MEMS IMU 分别刚性贴焊于机身 X5 主板近质心处与头部 A350 副板上，避免悬臂振动干扰。（注：具体 IMU 丝印型号待实板显微核验，留空。）",
+          "sources": [
+            {
+              "label": "Open-Beni 官方 MuJoCo (beni.xml)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/mjcf/beni.xml"
+            },
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            },
+            {
+              "label": "open_ineb UWB 链路解析",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md#41-motion-tracker-uwb-link"
+            }
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "compute_elec",
+      "code": "MOD-06",
+      "name": "双 SoC 算力、7 路电调与内部线束",
+      "subtitle": "Sunrise X5 + A350 ISP, BC-2 PDB, 7×FOC ESCs & Harnesses",
+      "accent": "#c2410c",
+      "rows": [
+        {
+          "item": "主控计算板（Sunrise X5 10 TOPS）",
+          "spec": "Horizon / D-Robotics Sunrise X5（8 核 ARM Cortex-A55 + 10 TOPS BPU，ARM64 Linux 6.1.83）；32 GB eMMC（A/B 双分区 + 17 GB 媒体区）+ microSD（最高 1 TB exFAT）；6 层沉金 FR-4 板（58×66×1.6 mm）；4×M2 铜柱固定",
+          "function": "承担全机端侧 AI（人/宠检测、DogReID、手势识别、双目深度）、强化学习步态/跳跃控制、UWB 融合定位与 Zenoh-over-UCP 通信调度。",
+          "metrics": "100% 端侧本地 AI 推理（零云依赖）；A/B 无缝 OTA；18 个常驻服务并发稳定运行",
+          "tech_solution": "主板集成 Sunrise X5、LPDDR5、eMMC、中控 PMU（0x0503，UART /dev/ttyS6 @ 460800）、Injoinic IP2369 45 W PD 芯片、射频屏蔽罩与 USB-C/SD 座，通过 Iceoryx2/FastDDS 共享内存片内通信。",
+          "sources": [
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            },
+            {
+              "label": "open_ineb X5 OS 与总线 (x5_os_and_services.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/x5_os_and_services.md"
+            },
+            {
+              "label": "open_ineb 固件包清单 (firmware_architecture.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/firmware_architecture.md"
+            },
+            {
+              "label": "Mondo-Robotics/Open-Beni 官方仓库",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni"
+            }
+          ],
+          "media": []
+        },
+        {
+          "item": "头部影像副板（lz110_a350 ISP）",
+          "spec": "lz110_a350（A3 嵌入式 Linux + DSP + LPDDR5 + 256/512 MB SPI-NAND）；6 层 FR-4（26×68×1.6 mm）；4×M1.6 螺钉固定于头腔内柱",
+          "function": "独立承担 OV50H 4K60 10-bit RAW ISP、硬件畸变校正、H.265 编码与音频功放驱动，经 xchip:// 总线向 X5 回传编码流。",
+          "metrics": "4K60 HEVC 实时硬编码；支持 X5 经 USB/GPIO fastboot 跨芯片升级",
+          "tech_solution": "布置于头部双圆筒后腔，集成 A350 SoC、头部 6 轴 IMU 与艾为 AW88166 功放芯片，通过 9 mm 屏蔽 FPC 穿过中空颈轴连接躯干。",
+          "sources": [
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            },
+            {
+              "label": "open_ineb 固件包清单 (firmware_architecture.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/firmware_architecture.md"
+            },
+            {
+              "label": "open_ineb X5 OS 与总线 (x5_os_and_services.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/x5_os_and_services.md"
+            }
+          ],
+          "media": []
+        },
+        {
+          "item": "主电源配电与电机载板（BC-2 E466435）",
+          "spec": "黑色沉金厚铜多层 PCB（60×52×1.6 mm，丝印 BC-2 E466435 UL 94V-0）；3 颗橡胶减震 M2 螺钉孔；4 块镀镍导电泡棉；丝印接口 R/L-HIP、R/L-KNEE、GIM、F-CAM；底部直焊 9 针镀金刀片电池座",
+          "function": "作为电池大电流配电母排与各关节线束汇流中枢，分配 4S 动力电至 7 路电机电调并屏蔽 EMI 干扰。",
+          "metrics": "瞬时峰值承载电流 ≥30 A（双膝起跳峰值）；高冲击跳跃下连接器零脱扣",
+          "tech_solution": "垂直锁固于中壳后隔板（电池仓正前方），大电流硅胶线焊盘与 FPC 座全部点涂防震硅胶/热熔胶加固，4 块导电泡棉贴合外壳实现屏蔽接地。",
+          "sources": [
+            {
+              "label": "kpopRC 拆解 06:27 (BC-2 载板丝印与点胶)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=387s"
+            },
+            {
+              "label": "kpopRC 拆解 08:50 (9 针镀金刀片电池座)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=530s"
+            },
+            {
+              "label": "kpopRC 拆解 08:55 (配电载板脱壳全貌)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=535s"
+            },
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/19_main_pcb_closeup_387s.jpg",
+              "caption": "06:27 BC-2 E466435 载板丝印、导电泡棉与防震点胶"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/14_head_neck_camera_0855.jpg",
+              "caption": "08:55 拆离后的配电载板全貌"
+            }
+          ]
+        },
+        {
+          "item": "7 路分布式 FOC 电调与机内线束",
+          "spec": "7× ARM Cortex-M FOC 电调（左腿 0x0200/01/02 走 ttyS3 @ 3 Mbps；右腿 0x0200/01/02 走 ttyS2 @ 3 Mbps；云台 0x023F 走 ttyS4 @ 3 Mbps）；双宽黑色屏蔽 FPC（12 mm + 9 mm）+ 双目 FPC（14 mm）+ 18 AWG 硅胶动力线 + 4 芯绞合 UART 信号线",
+          "function": "就近驱动每路无刷电机闭环力矩/速度控制，缩短三相大电流走线并隔离高频信号干扰。",
+          "metrics": "3 Mbps 串行总线低延迟闭环通信；线束在全关节行程内无拉扯、无磨破",
+          "tech_solution": "每条大腿内槽各集成一块 3 路 FOC 电调板（26×16×2.0 mm，3×M1.6 锁固）；所有 FPC 沿中壳防磨凹槽走线并热熔胶防脱，信号线卡入注塑线卡并用醋酸布胶带压线。",
+          "sources": [
+            {
+              "label": "open_ineb X5 OS 与总线 (x5_os_and_services.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/x5_os_and_services.md"
+            },
+            {
+              "label": "kpopRC 拆解 06:55 (双宽 FPC 槽与线卡)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=415s"
+            },
+            {
+              "label": "kpopRC 拆解 06:27 (BC-2 载板丝印与点胶)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=387s"
+            }
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "power_bms",
+      "code": "MOD-07",
+      "name": "4S 智能电池与电源管理系统",
+      "subtitle": "Hot-Swap 4S Pack, NB401 STM32 BMS & IP2369 45W PD",
+      "accent": "#15803d",
+      "rows": [
+        {
+          "item": "可热插拔 4S 智能电池包与 NB401 BMS",
+          "spec": "4S 串联 18650 锂电芯（标称 14.4 V / 满电 16.8 V / 2210 mAh / 31.83 Wh）；三围 63×51×75 mm；重量 267 g；NB401 BMS（STM32 MCU 0x0A00，I2C 0x16）；4 颗白光电量 LED + 查电/UWB 配对按键；9 针镀金刀片母座",
+          "function": "提供高倍率动力放电与智能电量/均衡/过温保护，支持 5 秒快换电池与长按 5 秒触发 UWB 追踪器配对。",
+          "metrics": "单电连续跟拍续航 90 min（1080p30）；单电快充时间 ≤60 min；支持在线 I2C BMS 固件升级",
+          "tech_solution": "2×2 紧凑排布 4 颗 18650 动力电芯（约 184 g）+ 顶部 NB401 BMS 板封装于 1.8 mm 壁厚 PC/ABS 阻燃壳体，前端开 9 针防呆插口与 BC-2 载板直插。",
+          "sources": [
+            {
+              "label": "Mondo Robotics 官方规格页",
+              "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+            },
+            {
+              "label": "FCC ID 标签与仓位实拍 (2BXIE-LZA5211)",
+              "url": "https://fccid.io/2BXIE-LZA5211/Label/ID-Label-and-Location-9694879"
+            },
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            },
+            {
+              "label": "kpopRC 拆解 08:50 (9 针镀金刀片电池座)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=530s"
+            },
+            {
+              "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/official/battery.png",
+              "caption": "官方 4S 智能电池包（63×51×75 mm / 267 g）"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/13_driver_pcb_0850.jpg",
+              "caption": "08:50 9 针镀金刀片电池连接器实拍"
+            }
+          ]
+        },
+        {
+          "item": "USB-C PD 充放电与三合一充电管家",
+          "spec": "机内充放电 IC：Injoinic IP2369（0x0504，4S 45 W USB-C PD 3.0，铭牌最大输入 20 V / 3 A = 60 W）；外置双电池+追踪器三合一充电管家（MCU 0x0500）",
+          "function": "支持机身 USB-C 直充、底座触点充电与外置双槽顺序快充，兼顾户外移动电源补能。",
+          "metrics": "最高 45 W PD 充电功率；0–100% 充电时间 60 min",
+          "tech_solution": "机身主板集成英集芯 IP2369 双向升降压快充芯片，通过尾部 USB-C 口与底部触点双路受电。",
+          "sources": [
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            },
+            {
+              "label": "open_ineb 固件包清单 (firmware_architecture.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/firmware_architecture.md"
+            },
+            {
+              "label": "FCC ID 标签与仓位实拍 (2BXIE-LZA5211)",
+              "url": "https://fccid.io/2BXIE-LZA5211/Label/ID-Label-and-Location-9694879"
+            },
+            {
+              "label": "Mondo Robotics 官方规格页",
+              "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/official/charging_hub.png",
+              "caption": "双电池+手环三合一充电管家"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rf_uwb",
+      "code": "MOD-08",
+      "name": "射频、4 路天线与 UWB 追踪器",
+      "subtitle": "Wi-Fi 6 MIMO, BLE 5.4, MKSemi UWB & Motion Tracker",
+      "accent": "#be185d",
+      "rows": [
+        {
+          "item": "Wi-Fi 6（2×2 MIMO）与 BLE 5.4 射频天线",
+          "spec": "Wi-Fi 6（802.11ax 2.4G/5G 2Tx2Rx，Max EIRP 27.0/28.5 dBm）：2× INPAQ WA-F-LB-02-403 黑色 FPC 天线（30.1×10.1×0.13 mm，3M467 背胶 + 65 mm RF1.13 同轴线，增益 2.5/3.4 dBi）；BLE 5.4（Max EIRP 10.0 dBm）：板载 FR-4 走线天线（14.40×5.21 mm，1.2 dBi）；Wi-Fi/BLE 芯片丝印型号：",
+          "function": "BLE 负责免密配网发现（ProtocolV0 FFF0-FFF3）；Wi-Fi 6 负责本地 AP（192.168.7.1）低延迟 H.265 图传、Zenoh-over-UCP 遥控与高速素材导出。",
+          "metrics": "2×2 MIMO 双频吞吐支撑 4K 预览流不卡顿；天线净空区远离金属支架与电池电芯",
+          "tech_solution": "2 片 Wi-Fi FPC 天线对称贴装于前躯干内壁高净空区，经 65 mm 同轴线接主板射频罩 IPEX 座；BLE 天线蚀刻于主板最前端净空缘。（注：Wi-Fi/BLE 具体射频芯片型号待揭屏蔽罩确认，留空。）",
+          "sources": [
+            {
+              "label": "FCC Wi-Fi FPC 天线原厂图纸 (WA-F-LB-02-403)",
+              "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Antenna-Gain-Info-Bluetooth-WiFi-9694820"
+            },
+            {
+              "label": "FCC 5G WLAN 报告 CN26BMHD 004",
+              "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Test-Report-5G-WLAN-9694832"
+            },
+            {
+              "label": "FCC 蓝牙板载天线图纸与 S11",
+              "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Antenna-Gain-Info-9683546"
+            },
+            {
+              "label": "FCC BLE/2.4G 报告 CN26BMHD 003",
+              "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Test-Report-BLE-2-4G-WLAN-9694792"
+            },
+            {
+              "label": "FCC RF Exposure 功率评估报告",
+              "url": "https://fccid.io/2BXIE-LZA5211/RF-Exposure-Info/RF-Exposure-Info-9694878"
+            },
+            {
+              "label": "open_ineb 系统架构 (architecture.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/architecture.md"
+            },
+            {
+              "label": "open_ineb 社区待拆解测量项",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md#5-community-teardown-wish-list-prs-welcome"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/fcc/ant_gain_bt_wifi_p2.png",
+              "caption": "INPAQ WA-F-LB-02-403 Wi-Fi FPC 天线原厂图纸"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/fcc/ant_gain_1_p2.png",
+              "caption": "BLE 14.40×5.21 mm 板载天线与 S11 实测"
+            }
+          ]
+        },
+        {
+          "item": "UWB 定位模组与腕戴 Motion Tracker（MTA9100）",
+          "spec": "机载 MKSemi UWB SoC（UART /dev/ttyS7 @ 921600，6489.6 MHz，PDoA 测向+测距，Max EIRP -20 dBm）+ INPAQ WAG-M-UWB-00-001 黄铜立柱天线（高 7.00 mm / 杆 Ø2.00 / 法兰 Ø2.50，-4.5 dBi）；腕戴追踪器 MTA9100（47×36×22 mm / 43 g，MKSemi UWB + Cortex-M0 辅控 + SPI IMU + ADC 摇杆 + 震动马达）；选配 LTE 模组（SIMCom SIM7600G-M11，0x0800）",
+          "function": "不依赖手机或视觉，直接以 UWB 测距+测角引导 Beni 穿障寻人、摇杆手控与一键切模式，并兼容 UWB 零食发射器（0x0900）。",
+          "metrics": "空旷有效控距 ≥30 m；50 Hz 因子图融合位姿输出；支持绑定 4 枚追踪器；追踪器续航 10 h",
+          "tech_solution": "黄铜立柱天线通孔直焊于主板顶部 UWB 焊盘垂直出射；追踪器直连机载 UWB 模块，X5 端 `md_uwb_loc` 将距离/方位/俯仰角与头部 IMU 融合。",
+          "sources": [
+            {
+              "label": "FCC UWB 黄铜柱天线图纸 (WAG-M-UWB-00-001)",
+              "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Antenna-Gain-Info-WBT-9694877"
+            },
+            {
+              "label": "FCC UWB WBT 报告 CN26BMHD 005",
+              "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Test-Report-WBT-9696732"
+            },
+            {
+              "label": "FCC Motion Tracker 档案 (2BXIE-MTA9100)",
+              "url": "https://fccid.io/2BXIE-MTA9100"
+            },
+            {
+              "label": "open_ineb UWB 链路解析",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md#41-motion-tracker-uwb-link"
+            },
+            {
+              "label": "open_ineb 固件包清单 (firmware_architecture.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/firmware_architecture.md"
+            },
+            {
+              "label": "Mondo Robotics 官方规格页",
+              "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/fcc/ant_gain_wbt_p2.png",
+              "caption": "INPAQ WAG-M-UWB-00-001 黄铜柱 UWB 天线图纸"
+            },
+            {
+              "type": "img",
+              "src": "assets/evidence/official/motion_tracker.png",
+              "caption": "腕戴 UWB Motion Tracker（47×36×22 mm / 43 g）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interaction",
+      "code": "MOD-09",
+      "name": "交互声光、音频与扩展接口",
+      "subtitle": "RGBW LED Eyes, Audio Intercom, USB-C & MakerWorld Mounts",
+      "accent": "#0f766e",
+      "rows": [
+        {
+          "item": "双圆 RGBW 表情眼与声学交互系统",
+          "spec": "2× Ø40.6 mm 乳白柔光 PC 扩散罩 + 2× Ø37 mm 环形 RGBW LED 灯板（各 3×M1.6 锁固，距罩 6.5 mm）；3/6 通道麦克风阵列 + Awinic AW88166 智能功放（I2C 0x35）+ 1 W 8 Ω MD20N 腔体扬声器（顶壳 7 孔蜂窝出音口）",
+          "function": "以拟人化眼神动画传达跟踪、录制、低电与情绪状态；支持 48 kHz 20 ms Opus 实时双向语音对讲与交互音效。",
+          "metrics": "眼神发光均匀无明显灯珠热点；语音对讲端到端延迟 ≤80 ms",
+          "tech_solution": "LED 灯板通过头壳内部定位柱精确定位 6.5 mm 混光腔距；MD20N 扬声器带密封泡棉贴合头顶 7 孔蜂窝音孔，周边设左右 8 条散热栅。",
+          "sources": [
+            {
+              "label": "open_ineb 硬件逆向 (hardware.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+            },
+            {
+              "label": "open_ineb 系统架构 (architecture.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/architecture.md"
+            },
+            {
+              "label": "Open-Beni 官方材质贴图 (textures)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/textures"
+            },
+            {
+              "label": "kpopRC 实拍 05:00 (侧面比例与发光眼)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=300s"
+            },
+            {
+              "label": "kpopRC 拆解 09:12 (顶盖 7 孔蜂窝扬声器与散热栅)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=552s"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/teardown/04_head_eyes_lens_0500.jpg",
+              "caption": "05:00 双圆乳白 RGBW 表情眼点亮实拍"
+            }
+          ]
+        },
+        {
+          "item": "有线接口与 MakerWorld 头部扩展生态",
+          "spec": "尾部 USB Type-C（PD 3.0 45 W + USB 2.0 MSD/RNDIS 192.168.123.1/ADB）；顶后部头部触点；底部充电触点；头部左右预埋 2× M4×6×OD6.0 mm 黄铜热熔嵌件 + 防转凹槽 + 橙红手拧耳/200 g 运动相机挂架",
+          "function": "满足有线高速导片/调试/快充，并开放标准化机械挂载接口让用户自印替换耳、防撞面罩或挂载外部运动相机。",
+          "metrics": "头部 M4 嵌件抗拉拔力 ≥400 N；外挂运动相机负载 ≤200 g 不影响云台稳定",
+          "tech_solution": "头部双侧加强凸台预埋 M4 滚花热熔铜螺母，外部配防转扁槽，完全兼容官方运动相机支架与 MakerWorld 全系社区 3D 打印配件。",
+          "sources": [
+            {
+              "label": "open_ineb 系统架构 (architecture.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/architecture.md"
+            },
+            {
+              "label": "open_ineb X5 OS 与总线 (x5_os_and_services.md)",
+              "url": "https://github.com/k5njm/open_ineb/blob/main/docs/x5_os_and_services.md"
+            },
+            {
+              "label": "MakerWorld Beni Parts 官方/社区配件合集",
+              "url": "https://makerworld.com/en/collections/37985353-beni-parts"
+            },
+            {
+              "label": "MakerWorld 头部金属嵌件手拧螺栓模型",
+              "url": "https://makerworld.com/en/models/3499819-beni-the-robot-head-bolt-and-thumb-bolt"
+            },
+            {
+              "label": "MakerWorld 镂空替换耳模型",
+              "url": "https://makerworld.com/en/models/3452394-beni-robot-open-frame-ear-mondo-robotics"
+            },
+            {
+              "label": "Mondo Robotics 支持中心 FAQ",
+              "url": "https://www.mondorobotics.com/pages/support/product-tutorials"
+            }
+          ],
+          "media": [
+            {
+              "type": "img",
+              "src": "assets/evidence/official/action_mount.png",
+              "caption": "头部运动相机扩展挂架（限重 200 g）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fasteners",
+      "code": "MOD-10",
+      "name": "工程样机标准紧固与装配体系",
+      "subtitle": "Standardized M2.5/M2/M1.6/M4 Fasteners, Brass Inserts & DFM",
+      "accent": "#9a3412",
+      "rows": [
+        {
+          "item": "四级紧固件与滚花热熔铜螺母规范",
+          "spec": "① 主承力/传动：M2.5 304 不锈钢内六角螺钉（ISO 4762）+ M2.5×4.5×OD3.8 铜螺母（柱外径 Ø6.8 mm / 沉头 Ø5.2 mm）；② 壳体合模与主板：M2 盘头/圆柱头螺钉 + M2×4.0×OD3.2 铜螺母（柱外径 Ø5.6–6.0 mm / 沉头 Ø4.4 mm）；③ 微型电路/光学：M1.6×4 螺钉 + Ø1.36 底孔/微嵌件；④ 头部耳座：M4×6×OD6.0 铜螺母",
+          "function": "替代原厂难以手工拆装的极细微自攻螺钉，使 3D 打印（SLA/MJF/FDM）与 CNC 工程样机支持数十次反复拆装不滑丝、不断柱。",
+          "metrics": "全机紧固件仅 4 种标准规格（18×M2.5、31×M2、20×M1.6、2×M4 嵌件）；热熔铜螺母反复拧紧 ≥30 次保持预紧力；所有螺柱壁厚 ≥1.2 mm 并带根部加强筋",
+          "tech_solution": "直接对标参考工程壳体底壳_1112.stp（实测 9 颗 Ø3.2×4.8 mm M2 铜嵌件、4 颗 M2.5 嵌件、51 处拉螺栓柱）与上盖_1112.stp（22 处对位螺柱），在 FreeCAD SSOT 中将所有螺柱、沉头孔、止口、铜螺母与螺钉全部实模建出并做零干涉/全连通体检。",
+          "sources": [
+            {
+              "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+            },
+            {
+              "label": "kpopRC 拆解 05:55 (底壳 4 颗螺钉开盖)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=355s"
+            },
+            {
+              "label": "MakerWorld 头部金属嵌件手拧螺栓模型",
+              "url": "https://makerworld.com/en/models/3499819-beni-the-robot-head-bolt-and-thumb-bolt"
+            }
+          ],
+          "media": []
+        },
+        {
+          "item": "整机分层装调顺序（逆推自拆解）",
+          "spec": "Layer 0 中壳主骨架预埋热熔铜螺母 → Layer 1 中置髋电机支架+双髋电机+同步带 → Layer 2 两侧大腿骨架/大轴承/同轴膝电机/弹簧推杆/电调板/小腿/快拆轮 → Layer 3 双目横梁+X5 主控板+4 路天线+BC-2 配电载板+线束点胶 → Layer 4 颈部云台电机+头部下壳/A350/OV50H/LED眼/扬声器/头上壳/红耳 → Layer 5 前躯干壳+后背罩止口合模锁钉+前胸护甲+4S 电池推入",
+          "function": "确保 FreeCAD 中每个实体都有真实支撑面、装配方向与防呆定位基准，从下至上顺序可装可拆，无死角封闭干涉。",
+          "metrics": "全机 100% 零件与承力骨架形成闭合连接图（0 悬空孤立件）；整机单人手工总装时间 ≤45 min",
+          "tech_solution": "FreeCAD 装配树按 `Base_Body`、`Head_Yaw_Group`、`Left/Right_Thigh`、`Left/Right_Shin`、`Left/Right_Wheel` 刚体层级组织，与 Open-Beni URDF 运动树完全一致。",
+          "sources": [
+            {
+              "label": "kpopRC 拆解 05:55 (底壳 4 颗螺钉开盖)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=355s"
+            },
+            {
+              "label": "kpopRC 拆解 06:55 (双宽 FPC 槽与线卡)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=415s"
+            },
+            {
+              "label": "kpopRC 拆解 08:05 (弹簧推杆与金属小腿)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=485s"
+            },
+            {
+              "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+              "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+            },
+            {
+              "label": "Open-Beni 官方 URDF (beni.urdf)",
+              "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+            }
+          ],
+          "media": []
+        }
+      ]
+    }
+  ]
+}

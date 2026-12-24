@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beni 工程复验规程 · SOP-010</title>
+<script type="application/json" id="document-metadata">
+{
+  "doc_type": "SOP",
+  "doc_id": "SOP-010",
+  "title": "Beni 工程复验规程",
+  "status": "active",
+  "url": "",
+  "purpose": "从新机部署到工程重建，复验机电装配与原片，定位失败并恢复。",
+  "owns": [
+    "运行方式",
+    "故障处理",
+    "新工况接入"
+  ],
+  "does_not_own": [
+    "原厂设计参数",
+    "正式制造与实物认证"
+  ],
+  "read_when": [
+    "第一次运行、改版、故障恢复或交接时"
+  ],
+  "last_reviewed": "2026-12-17"
+}
+</script>
+<link rel="stylesheet" href="assets/engineering/guide.css">
+<script src="assets/engineering/drop.js" defer></script>
+<script src="assets/engineering/launch.js" defer></script>
+</head>
+<body id="top">
+<nav aria-label="仓库入口">
+<a class="brand" href="../web/index.html"><img src="../blender/fonts/mondo-robotics.svg" alt="Mondo Robotics 妙动科技"><span>Beni</span></a>
+<div><a href="ARCH-010-beni-engineering-map.html">能力地图</a><a href="SOP-010-beni-engineering-replay.html" aria-current="page">操作规程</a><a href="TASTE-010-beni-design-and-film.html">造型与运镜</a><a href="RESEARCH-010-beni-engineering-loops.md">七张复盘卡</a></div>
+</nav>
+<main>
+<header class="hero single">
+<article><div class="eyebrow">SOP 010　/　LAB GUIDE</div>
+<h1>Beni 工程复验规程</h1>
+<p class="lead">换机先复现旧结果和它能抓到的错误。再用带标尺的实拍、器件图纸和实测数据改变一个设计变量，让同一组检查决定这次改动能否保留。</p>
+<div class="flex"><a href="#start">第一次运行</a><a href="#run">选用工具</a><a href="#drop">跌落算例</a><a href="#series">工程影片</a><a href="#eda">电路工具</a><a href="#headReplay">头部三板</a><a href="#prototype">试装与首件</a><a href="#resume">中断接续</a><a href="#repeat">重复性测试</a></div>
+</article></header>
+<section id="start">
+<div class="eyebrow">SETUP　/　WINDOWS</div>
+<h2>在新电脑上复验 Beni</h2>
+<p>用 Windows x64 PowerShell，在已授权的 Beni 仓库根目录执行。第一次接手建议跑 <strong>bench</strong>。它把轮腿、整机、原生建模和头部三板串起来，只取需要的装配大文件。机器只需先有网络、系统 curl、Git 和 Git LFS。</p>
+<div class="switch" role="group" aria-label="选复验范围" id="selectSuite">
+<button type="button" data-suite="bench" aria-pressed="true">机电联查 · 17 项</button>
+<button type="button" data-suite="core" aria-pressed="false">基础计算 · 8 项</button>
+<button type="button" data-suite="head" aria-pressed="false">头部三板 · 4 项</button>
+<button type="button" data-suite="eda" aria-pressed="false">双工具试板 · 2 项</button>
+<button type="button" data-suite="full" aria-pressed="false">原片与规格书 · 12 项</button>
+<button type="button" data-suite="build" aria-pressed="false">从源码重画三板</button>
+<button type="button" data-suite="film" aria-pressed="false">逐帧核对 A 系列</button>
+</div>
+<pre id="launchCode">powershell.exe -NoProfile -NonInteractive -File .\scripts\engineering_setup.ps1 -Suite bench</pre>
+<div class="flex"><button class="primary" id="copyLaunch" type="button">复制命令</button><output id="copyResult" aria-live="polite"></output></div>
+<p class="lead" id="suiteScope" aria-live="polite">8 项基础复算，加销轴、FreeCAD 实体、Blender 出图、2 项 JF27 试板和 4 项头板检查。原片另选 full。</p>
+<p>运行前五项时，记下终端给出的本轮目录。退出码为 0 后，打开 <code>status.json</code>，按案例找到 <code>payload/values.json</code>，同时看读数、故意做错的样本和适用范围。机器换过以后，先重放一次原版，再改设计。</p>
+<p><a href="#resume">接续旧运行</a>　<a href="#repeat">比较两次结果</a>　<a href="#buildHead">重建三板的记录</a>　<a href="#series">原片和分集的校验口径</a></p>
+<details><summary>目标机首装与仓库权限</summary>
+<p>先检查 <code>git --version</code> 和 <code>git lfs version</code>。已有可用命令就跳过便携安装。若缺工具，从有权读取的仓库取同一版<a href="../scripts/engineering_setup.ps1">启动脚本</a>，在它所在目录执行。下载和解包仅进入当前用户的目录。最后一行只在当前窗口指定搜索路径。</p>
+<pre>$homeDir = Join-Path $env:LOCALAPPDATA 'Beni/replay'
+powershell.exe -NoProfile -NonInteractive -File .\engineering_setup.ps1 -Mode Git
+if ($LASTEXITCODE -ne 0) { throw 'Git setup' }
+$env:PATH = "$homeDir\mingit\cmd;$homeDir\lfs\git-lfs-3.8.1;$env:PATH"</pre>
+<p>确认目标账号能读私有仓库及大文件。首次下载在空的工作目录执行以下命令。已有仓库先核分支、提交和未提交内容，直接沿用。首次无需下载整套影片。</p>
+<pre>git ls-remote https://github.com/zhenzoo/beni-cad.git refs/heads/main
+if ($LASTEXITCODE -ne 0) { throw 'Repository access' }
+$prior = $env:GIT_LFS_SKIP_SMUDGE
+try {
+    $env:GIT_LFS_SKIP_SMUDGE = '1'
+    git clone --depth 1 --branch main https://github.com/zhenzoo/beni-cad.git beni-cad
+    if ($LASTEXITCODE -ne 0) { throw 'Clone' }
+} finally {
+    $env:GIT_LFS_SKIP_SMUDGE = $prior
+}
+Set-Location -LiteralPath .\beni-cad
+git lfs install --local
+if ($LASTEXITCODE -ne 0) { throw 'Git LFS' }
+git status --short --branch
+git rev-parse HEAD</pre>
+<p>缺少仓库访问权时先处理账号，脚本不代办登录。只拿到 LFS 指针时，在线运行会按所选范围拉取并核对实体。离线遇到指针会停止。企业策略禁止脚本时，先按本机政策取得可信签名或许可。</p>
+</details>
+<details><summary>环境装在哪里，怎样确认能用</summary>
+<p><a href="../scripts/engineering_setup.py">部署入口</a>默认使用 <code>%LOCALAPPDATA%\Beni\replay</code>。<code>-Root</code> 改安装根目录，<code>-Cache</code> 改下载缓存，<code>-RunDir</code> 指定一个尚未创建的结果目录。恢复时三项沿用原值。不同机器各建本地运行环境。</p>
+<p>uv 0.12.5 建 Python 3.12.14 环境。按<a href="../scripts/requirements-windows.lock">版本锁</a>核安装包摘要、依赖和导入来源，按<a href="../scripts/engineering_windows.json">工具清单</a>下载、解包及核对选中的程序。KiCad 使用解包文件，未运行安装向导。</p>
+<ul>
+<li>选择 core 只用 Python 复算。选 head 增加 FreeCAD 1.1.3、KiCad 10.0.9 和 ngspice 47。FreeCAD 用自身的 Python 加载 Part，创建 1 × 2 × 3 mm 长方体并读回 6 mm³。</li>
+<li>选 eda 使用 FreeCAD、KiCad 与 LibrePCB 2.1.1。选 full 使用 FreeCAD、CalculiX 2.22 和 Blender 5.3.1。bench 合用以上引擎。</li>
+<li>先装不跑用 <code>-Mode Install</code>。只核已装环境和所需文件用 <code>-Mode Check</code>。两个模式均不产生工程结论。</li>
+<li>离线复验在同一安装根目录已备齐解释器、依赖缓存、工具和 LFS 实体后加 <code>-Offline</code>。摘要不符先核原始发布页与本地包。保留旧目录，换新目录重试。</li>
+</ul>
+<pre>powershell.exe -NoProfile -NonInteractive -File .\scripts\engineering_setup.ps1 -Suite bench -Mode Install
+if ($LASTEXITCODE -ne 0) { throw 'Install' }
+powershell.exe -NoProfile -NonInteractive -File .\scripts\engineering_setup.ps1 -Suite bench -Mode Check</pre>
+</details>
+<details><summary>在同一环境单跑某个案例</summary>
+<p>以下章节的 <code>$py</code> 和 <code>--only</code> 使用这个窗口。先完成 bench 的安装。如果安装时指定了其他根目录，第一行改用该目录。运行目录不共用。</p>
+<pre>$homeDir = Join-Path $env:LOCALAPPDATA 'Beni/replay'
+$short = (Get-FileHash -LiteralPath 'scripts/requirements-windows.lock').Hash.Substring(0,10).ToLowerInvariant()
+$py = Join-Path $homeDir "py312-$short/Scripts/python.exe"
+$env:BENI_EDA = Join-Path $homeDir 'tools'
+$env:FREECAD_BIN = Join-Path $env:BENI_EDA 'fc/FreeCAD_1.1.3-Windows-x86_64-py311/bin'
+$env:BENI_FREECAD_PYTHON = $env:FREECAD_PYTHON = Join-Path $env:FREECAD_BIN 'python.exe'
+$env:CALCULIX_EXE = Join-Path $env:FREECAD_BIN 'ccx.exe'
+$env:BLENDER_EXE = Join-Path $env:BENI_EDA 'blender/blender-5.3.1-windows-x64/blender.exe'
+$env:KICAD_CLI = Join-Path $env:BENI_EDA 'kicad/bin/kicad-cli.exe'
+$env:LIBREPCB_CLI = Join-Path $env:BENI_EDA 'libre/bin/librepcb-cli.exe'
+$env:KICAD_CONFIG_HOME = Join-Path $homeDir 'config'
+$env:BENI_ISOLATED = '1'
+&amp; $py -X utf8 scripts/engineering_loop.py --list
+$sample = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 scripts/engineering_loop.py --only drive --out $sample</pre>
+<p>最小案例不需要图形界面。打开 <code>$sample</code> 下 drive 的结果。<a href="../cad/kinematics.py">TimingDrive</a> 以 210 mm 同步带和 2 mm 齿距求闭合，两种从动轮分别为 88 齿和 96 齿，中心距应为 47.335 mm 和 40.747 mm。带长改成 209 mm 时少半齿，必须返回 <code>Non-integral belt</code>。两套尺寸均能闭合，实物齿数还需取证。</p>
+<p>用 <a href="../.agents/skills/beni-engineering/SKILL.md">$beni-engineering</a> 找原始输入、执行入口和必须失败的样本。若运行环境不加载仓库技能，直接读链接里的 SKILL.md，再按相同命令执行。</p>
+</details>
+<details><summary>复现早期十二项记录的手工环境</summary>
+<p>老工程复查可用既有安装。以下路径只代表当时的机器。<code>git lfs pull</code> 取回全部大文件，只在需要原片和整机源稿时执行。此路径与上面的便携部署互相独立。</p>
+<pre>git status --short --branch
+git lfs pull
+git lfs ls-files
+$homeDir = Join-Path $env:LOCALAPPDATA 'Beni/replay'
+$venv = Join-Path $homeDir 'python312'
+py -3.12 -m venv $venv
+$py = Join-Path $venv 'Scripts/python.exe'
+&amp; $py -m pip install -r scripts/requirements-engineering.txt
+&amp; $py -X utf8 scripts/engineering_loop.py --list</pre>
+<p>首次建立环境才需安装。Python 3.12 下选 <code>--suite core</code> 复算八项。<code>--suite full</code> 还会调 CalculiX、FreeCAD 自带的 Python 和 Blender，再运行原交付与规格书的只读检查。以下为本机验证过的安装布局，可替换为现有安装位置。</p>
+<pre>$env:FREECAD_BIN = Join-Path $env:LOCALAPPDATA 'Programs/FreeCAD 1.1/bin'
+$env:FREECAD_PYTHON = Join-Path $env:FREECAD_BIN 'python.exe'
+$env:CALCULIX_EXE = Join-Path $env:FREECAD_BIN 'ccx.exe'
+$env:BLENDER_EXE = Join-Path $env:ProgramFiles 'Blender Foundation/Blender 5.3/blender.exe'
+$run = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 scripts/engineering_loop.py --suite full --out $run
+Get-Content -LiteralPath (Join-Path $run 'status.json') -Raw</pre>
+<p class="fine">每轮打印工作目录。把该目录记入当前任务的恢复点。上例创建唯一目录，<code>--out</code> 拒绝覆盖已有结果。只重放已冻结的输入，无需重采原始档案。全套验证过 FreeCAD 1.1.4 与 Blender 5.3.1。</p>
+</details>
+</section>
+<section id="run">
+<div class="eyebrow">PROCEDURE　/　ONE CHANGE AT A TIME</div>
+<h2>从第一笔证据追到最后一个像素</h2>
+<div class="stack row"><h3>Stage 1　实物取证</h3><div>
+<p>先问要确定的是形状、装配关系，还是通电功能。将型号、版本、板面、镜头时刻、原图坐标和依据写入同一条记录。<a href="RESEARCH-030-beni-evidence.html#sources">拆机照片与视频</a>能定位和计数，厂商说明书约束标称行为，实验记录回答指定边界内的实际读数。保留原件和相互矛盾的证据。</p>
+<p>例如<a href="RESEARCH-030-beni-evidence.html#socket">主摄图 28</a>。在横坐标 390 至 658 像素之间对上排、下排、焊脚分三次求列亮度。两排各有 20 个峰，第三条线核对列位置。由此得到 40 个可见位置。旧 27 针试板继续用来验工具，28 芯板间排线单独查。三者均不能替代原机针脚定义。</p>
+<p>按产品全名、板号、丝印和接口朝向查产品页、服务手册、认证档案及原始拆解。再用候选料号加 <code>drawing</code>、<code>recommended PCB layout</code>、<code>STEP</code> 或 <code>pinout</code> 查器件厂。先核尺寸图版本和观察方向，再取模型。转载同一张图只算一份证据。</p>
+<p>逆向时由原机决定是否采用。没有同版证据就标候选，保留否定它所需的照片或测量。做新品时可以比较同类方案，按接口、空间、物料与工艺重新筛选。两条路线都要把未知项传给下游。</p>
+<p>例用 <code>--only profile</code>。在<a href="RESEARCH-010-beni-engineering-loops.md">原始两视图</a>中以 70 mm 髋膝轴距标定，两图分开拟合。把 75 mm 膝轮段留出，不拿它反复调尺。台面与侧影分别看均值、最大值和残差方向。只要一张明显退化就回查遮挡和投影。</p>
+<details><summary>Type-C 开口能确定哪一只座子</summary>
+<p>先以壳口中心、板边和板面建立局部坐标。对齐插入方向、贴装面和第一脚，检查是否需要转换背视图。禁止缩放器件来迁就开口。重合后量固定槽、定位孔、焊盘、舌片高度和插拔路径。</p>
+<p><strong>电路试板</strong>　<a href="RESEARCH-020-beni-eda.html#interfaces">42 × 36 mm 的 SenseC</a> 采用卧式 <a href="https://gct.co/files/drawings/usb4105.pdf">GCT USB4105-GF-A</a> 候选。16 个触脚共用 12 处焊盘位置。<a href="../scripts/eda/prototype_build.py">核对 KiCad 库 STEP 版本</a>后，用<a href="../scripts/eda/port_readback.py">独立读回程序</a>查各触脚与铜面的重合、定位孔和外壳槽。</p>
+<p>照搬原模型 2.36 mm 退距会让固定槽越过板边 0.46 mm。座口对齐后留出 1.90 mm。孔到异网铜的初值仍只有 0.1885 mm，低于 0.25 mm 设计值。将<a href="../scripts/eda/port_design.py">焊盘排</a>移动 0.04 mm，并调地焊盘圆角、局部避铜，<a href="../deliveries/prototype/interfaces/SenseC/checks.json">重算得 0.2620 mm</a>。再查<a href="RESEARCH-020-beni-eda.html#attachment">正反插的 CC1 与 CC2</a>。该试板只验取电假设。</p>
+<p><strong>机械试装</strong>　<a href="../cad/pilot_bay.py">仓壁试件</a>选了另一只 USB4725-03-C。按<a href="https://gct.co/files/drawings/usb4725.pdf#page=1">厂商 A–A 截面</a>将通用 6.20 mm 插深改为壳内 4.55 mm，舌片取 4.45 ± 0.10 mm。<a href="../cad/pilot_access.py">量规扫掠</a>从约 1.02 mm³ 重叠降至所查截面无重叠。两种插座各有试验目的，均未确认属于原机。</p>
+</details>
+<details><summary>只看见螺钉头，怎样筛掉装不上的规格</summary>
+<p>由孔距、沉孔直径、板厚、支座有效牙深和工具轴线限制候选。用<a href="https://static.nbk1560.com/en/products/specialscrew/nedzicom/miniaturescrew/SNFCM/SNFCM-M2/SNFCM-M2-5/">厂商尺寸图</a>核对公称直径、螺距和长度定义。相同的 M2 × 5 mm 仍有不同头形、材料和驱动槽，不能照搬扭矩。</p>
+<p><a href="RESEARCH-030-beni-evidence.html#handwork">压板候选</a>中，M3 沉头受孔距限制，M2 盘头超出高度。按 M2 沉头、螺距 0.4 mm 算最短啮合和最小底隙。4 mm 太短，6 mm 有触底风险。5 mm 可留 2.507 mm 完整啮合及 0.313 mm 牙底余量。</p>
+<p><a href="../cad/pilot_retention.py">开孔模型</a>与<a href="../deliveries/prototype/mechanics/assembly/TapBlank.FCStd">试件</a>只有四个直径 1.60 mm 的底孔。整机旧包络仍为 6 mm。待同材试片攻牙后实测滑牙、残余夹力和反复拆装，再决定是否改支座、用嵌件或改变紧固形式。</p>
+</details>
+</div></div>
+<div class="stack"><h3>Stage 2　结构设计</h3><div>
+<p>由 <a href="../web/assets/models/parts_manifest.json">零件清单</a> 找零件 ID、所属装配与基准。保留非目标实体、轴心、配合面与连接器位置。用 <a href="../cad/leg_shell.py">draw_hood</a> 生成多截面外形，再切出内壁与检修口。先比新旧轮廓，再核内部余量。</p>
+<p>执行 <code>--only cad</code>。在 <code>thigh.FCStd</code> 重开九个 Part::Feature，逐个查实体数和体积。修改源头是 Python 几何参数，导出的单体没有全套可逐步回滚的原厂特征树。把检修盖平移 3 mm 仍不报警时，先修相交判据。</p>
+<p><strong>从试装退回实体。</strong> 在<a href="RESEARCH-010-beni-engineering-loops.md">首轮机身</a>里，按髋轴与仓口配准后，把电池和安装座后移 11.85 mm、下移 4.05 mm。插头又与壳体重叠 96.66 mm³。回到开口切除参数，保留安装面，再复验盖板抬起、电池退出、螺钉操作和 16 路线束。改座子不能只看静止端点。</p>
+</div></div>
+<div class="stack"><h3>Stage 3　物理计算</h3><div>
+<p>先列设计变量与不变量。改尺寸时固定装配基准，换材料时同步受密度、弹性和电阻率影响的工况。改连接器要同步位置、方向、针序和外壳开口。改速度或关节角要重算接触、力矩和功率。</p>
+<p>按物理问题选<a href="ARCH-010-beni-engineering-map.html#cases">一个或多个案例</a>。传动先看带长和销孔，强度再看同网格反力。运动先分清轮底与重心，再用相同电压、温度和电芯内阻比较起跳。声学看声孔截面和频响，光学看同视场通光。</p>
+<p><code>senses</code> 重算三麦响应并核对已存光线。修改眼罩或镜片后应先重做光路，不能把旧通光记录套到新几何。</p>
+<p><code>--only drive pin impact</code> 会自动加入装配判定。对照 <code>spring.npz</code>、两份求解输出和三点固定算例。力矩、位移与限值分开列。把结论限定在相同边界、同一网格和所测范围。</p>
+</div></div>
+<div class="stack"><h3>Stage 4　约束验证</h3><div>
+<p>先证实工况能发生，再搜索不合格的反例。<code>--only channels</code> 从板卡端点重建接线图。删去左膝共用回线后应恰好丢失左膝、左轮两条返回路径。时序解写入 <code>timing.smt2</code>，独立加载后再解一次。</p>
+<p>对“存在越界”这个问题，<code>sat</code> 表明找到了反例，<code>unsat</code> 表明设定范围内找不到。<code>unknown</code> 或缺少输入时不给合格结论。对于形状与模型误差，用实际残差和保留视角定方向，没有求导时不要描述成自动梯度下降。</p>
+<details open><summary>怎样决定保留哪一版</summary>
+<p>先写清谁能推翻一个结论。对同一个输入，记录原值、可调范围、判错条件、未参与拟合的检查点。用真实缺陷或有意改坏的副本试验。命令报错、数据缺失、反例被正确识别分别记账。</p>
+<ul>
+<li><strong>证据校准。</strong> 同一尺寸在两视图独立测量。以轮廓投影误差的绝对均值比较方案，另看最大误差和留出尺度。台面 18 点均值从 6.59 降至 1.62 mm，但最大偏差仍为 5.52 mm。先看残差在哪个区段同向集中，再改该处截面。</li>
+<li><strong>局部求解。</strong> 错针、穿透、缺回流路径和超出工艺条件都可单独否决。其余候选在相同边界下比较，沿改善方向做小改动，重新量相邻约束。反向变化、出现更差的最小间隙或没有合格解时，留失败记录并退回上版。</li>
+<li><strong>整体验收。</strong> 装入后重新核位姿、导通、惯量和供电。换了材料、质量或电源条件，旧电流和起跳高度一起失效。若只有镜头跳动，先核相机与场景。原模型本身穿模就退回几何或运动约束。</li>
+</ul>
+<p>把每次真实退回的工况加入原验证集，下一次同时复测旧缺陷和新改动。只有目标落在所选范围、相邻检查不退化且失败样本仍会被拒绝时，才把候选交给下一层。缺依据的项目仍列待测。</p>
+<p><strong>程序与 Agent 各负责什么。</strong> 程序按给定候选计算坐标、求解、否决和比较。Agent 负责查版次、选物理边界、判断应改哪份源文件、重跑并看成品。自动复验不会为了通过而改写旧记录。若新证据改变了原设计，建立并行的候选输出，解释第一处分叉后再决定采用哪版。</p>
+<p>每次长任务保留原图或物料出处、当前提交、失败输入、改前与改后数值、否决原因、依赖范围、运行目录和下一项待测条件。证据不足时先收集能区分两种假设的量。比如缺少 X5 焊球分配时，先找同版球位图或实测通断，不能继续把逻辑信号名画成焊球。</p>
+</details>
+</div></div>
+<div class="stack"><h3>Stage 5　视觉呈现</h3><div>
+<p><code>--only preview</code> 自动运行清单和实体检查。由 <a href="../scripts/engineering_cad.py">Shape.tessellate</a> 导出 <code>thigh.npz</code>。<a href="../blender/engineering_preview.py">Blender 脚本</a> 核网格摘要、建立对象、写关键帧、保存并重开。在同一机位渲染两张图，核对 37 mm 的世界位移和实际像素变化。</p>
+<div class="pair"><figure><img src="assets/engineering/assembled.png" alt="装入的橙色盖板"><figcaption>装入 · 检修盖与外壳无体积重叠</figcaption></figure><figure><img src="assets/engineering/removed.png" alt="移出的橙色盖板"><figcaption>移出 · 位置改变，螺钉随盖板分离</figcaption></figure></div>
+</div></div>
+<div class="stack"><h3>Stage 6　成品验收</h3><div>
+<p>执行 <code>--only release</code>。按真实媒体、浏览器记录和规格页引用核装配、章节、图表、链接。旧版成片的通过结果只覆盖提交的文件。新片要另外核首帧、相邻姿态、解码、音轨和数字来源，按<a href="TASTE-010-beni-design-and-film.html">造型与运镜标准</a>复看最容易误解的转场。</p>
+<p>如果首次偏差出现于照片标定，回到尺度和轮廓。若网格正确但颜色区域没动，先查渲染对象与关键帧。只把已复现、修正和复测的失败收入下一轮案例。</p>
+<p><strong>沿用已确认的镜头语言。</strong> 首帧让整机、高亮部位和核心读数同时可辨。横屏开头留白过大时先将标题到机器的空隙减半，在进入正片前平滑抵消位移。讲完局部先退回壳体定位，入内前淡化遮挡，退出后恢复实体。先展示板的位置，再连续移到芯片和旁边的内存。</p>
+<p>对<a href="TASTE-010-beni-design-and-film.html">停稳到复位的过渡</a>，先核关节角和轮轴，再看瞄准点、地面纹理与解码画面。原片轮轴跳动 21.24 px，修正机位重拍后为 0.139 px。这个读数只对应那一处转场。</p>
+</div></div>
+</section>
+<section id="drop">
+<div class="eyebrow">WALKTHROUGH　/　IMPACT</div>
+<h2>三颗螺钉，为什么差半毫米就改判</h2>
+<p>原报告用四个固定点。现版偏航座只有三个。同样从 0.25 m 落下，偏心弯矩分到各点后，最重的那一点先越限。下图只改变有效缓冲行程和头部质量上界。</p>
+<div class="pair panel">
+<article>
+<div class="flex"><label for="mass">质量上界</label><select id="mass"><option value="actual">模型头部 210.55 g</option><option value="max">假设上界 440 g</option></select></div>
+<div class="controls row"><label for="stop">最小缓冲行程</label><output id="distance" for="stop"></output><input type="range" min="2" max="8" step=".01" value="3" id="stop"></div>
+<div aria-live="polite"><div class="num" id="value"></div><b id="classification"></b></div>
+<p class="fine">每点假定限值 469.40 N。该质量对应的临界行程为 <output id="bound"></output>。</p>
+</article>
+<figure>
+<svg class="gauge" viewBox="0 0 508 260" role="img" aria-label="缓冲行程增大时受力降低，亮线表示所选质量，虚线为假定限值">
+<path d="M53 14 V219 H482 M53 43 H482 M53 102 H482 M53 160 H482" fill="none" stroke="#465257"/>
+<g fill="#b3bfc3"><text x="5" y="20">N</text><text x="4" y="47">1500</text><text x="4" y="106">1000</text><text x="11" y="164">500</text><text x="28" y="221">0</text><text x="50" y="239">2</text><text x="193" y="239">4</text><text x="336" y="239">6</text><text x="477" y="239">8</text><text x="403" y="254">mm</text></g>
+<path fill="none" stroke-width="3" stroke="#edf2ee" id="curve0"/><path fill="none" stroke-width="3" stroke="#edf2ee" id="curve1"/>
+<line x1="53" x2="482" id="level" stroke="#ff8450" stroke-dasharray="6 4"/>
+<text id="limit-label" x="398" fill="#ff9766">469.40 N</text>
+<circle id="dot" r="6.5" stroke="#101214" stroke-width="2"/>
+</svg>
+<figcaption>横轴为有效行程，纵轴为单点最大外载增量。亮线是当前选择，淡线是另一个质量上界。滑动时按闭式公式重算。</figcaption>
+</figure>
+</div>
+<script id="drop-record" type="application/json">{"arm_mm":32,"current":[{"critical_mm":3.2633482456883462,"exceeds":"sat","limit_N":469.40402026635815,"max_N":510.3424029531147,"stop_mm":3},{"critical_mm":3.2633482456883462,"exceeds":"unsat","limit_N":469.40402026635815,"max_N":437.8711727694858,"stop_mm":3.5},{"critical_mm":3.2633482456883462,"exceeds":"unsat","limit_N":469.40402026635815,"max_N":220.4574822185991,"stop_mm":7},{"critical_mm":3.2633482456883462,"exceeds":"unsat","limit_N":469.40402026635815,"max_N":36.86369908673923,"stop_mm":45}],"drop_m":0.25,"head_kg":0.210548232492,"pulse_factor":2,"seats":[[18.7,0],[-9.349999999999996,16.194675050769003],[-9.350000000000009,-16.194675050769]],"upper_440g":[{"critical_mm":6.868541607826726,"exceeds":"sat","limit_N":469.40402026635815,"max_N":1066.5045944183005,"stop_mm":3},{"critical_mm":6.868541607826726,"exceeds":"sat","limit_N":469.40402026635815,"max_N":915.0554898431371,"stop_mm":3.5},{"critical_mm":6.868541607826726,"exceeds":"unsat","limit_N":469.40402026635815,"max_N":460.708176117647,"stop_mm":7},{"critical_mm":6.868541607826726,"exceeds":"unsat","limit_N":469.40402026635815,"max_N":77.03711119389976,"stop_mm":45}]}</script>
+<div class="stack row"><h3>从力到决定</h3><div>
+<p>重力为质量乘 9.80665 m/s²。用跌落的势能除以缓冲距离得到平均制动力，取峰均比 2。再用最不利的 32 mm 偏心和三点横坐标分配载荷。</p>
+<pre>F = m g (1 + 2 h / d) (1 / 3 + 32 max |x| / Σx²)</pre>
+<p>h 和 d 用同一长度单位。x 为 18.7、−9.35、−9.35 mm。上界取模型头部质量时，3 mm 得 <strong>510.34 N</strong>，3.5 mm 得 <strong>437.87 N</strong>。三点的材料、座面和内螺纹中最弱项除以 1.8 给出比较线。</p>
+<p>在 <a href="../scripts/frame_shock.py">neck_check</a> 里，Z3 搜索满足工况又超限的反例。可找到即否决。临界点两侧各偏移 0.001 mm，检查结论应翻转。网页只演算公式，实际求解运行 <code>--only impact</code>。</p>
+<p class="highlight">440 g 假设下，3.5 mm 仍越限。有效行程、头部质量、冲击脉冲和螺钉预紧须在样件上测量。此处没有实测安全行程或跌落次数。</p>
+</div></div>
+</section>
+<section id="series">
+<div class="eyebrow">A00–A13　/　RENDER AND VERIFY</div>
+<h2>从总片回到一个工程判断</h2>
+<p><a href="ARCH-010-beni-engineering-map.html#film">按章看总片</a>，或核对 A00、十个独立分集和 A11 至 A13 三支短片。先在仓库根目录执行影片复验。它从同版发布件和章节记录取数，逐帧比对十集正文与总片的编码内容，另查短片的来源、声画、关键图像和反例。</p>
+<pre>powershell.exe -NoProfile -NonInteractive -File .\scripts\engineering_setup.ps1 -Mode Film -Suite full</pre>
+<p>影片复验另装 <a href="https://ffmpeg.org/download.html">FFmpeg 的 Windows 构建</a>和 <a href="https://github.com/GyanD/codexffmpeg/releases/tag/9.1">FFprobe 9.1</a>。影片依赖与工程计算分开安装。<code>-Suite full</code> 单独运行时核的是整机、规格书及原片存档。两种命令的检查范围不同。</p>
+<p>本版 14 个文件共 142,092 帧，含总片和分集里重复收录的内容。A00 总片 67,116 帧，其中 62,688 帧与十集正文逐包比对。缺少原件先恢复同版 LFS 文件，声画或章节不符就回查对应分集。</p>
+<div class="stack"><h3>从一张照片试一镜</h3><div>
+<p>用上文的 <code>$run</code> 指向已验证的一轮全套运行。新设工作目录，保留原输入。需要 Node.js、支持 OpenGL 的显卡、FFmpeg 和 FFprobe。脚本从 FreeCAD 的同版网格取件，用 Python 和 OpenGL 驱动三维机位。A02 还会读取该轮 Blender 复验的开盖前后两张实渲图。</p>
+<p>沿用初装时的 <code>$homeDir</code> 和工程工具路径。只在影片终端里切换解释器。前一步会安装影片依赖。默认安装路径如下。</p>
+<pre>$homeDir = Join-Path $env:LOCALAPPDATA 'Beni/replay'
+$common = (Get-FileHash -LiteralPath 'scripts/requirements-windows.lock').Hash.Substring(0,10).ToLowerInvariant()
+$extra = (Get-FileHash -LiteralPath 'scripts/series/requirements-windows.lock').Hash.Substring(0,10).ToLowerInvariant()
+$py = Join-Path $homeDir "py312-$common-$extra/Scripts/python.exe"
+$env:PATH = "$homeDir\tools\ffmpeg\ffmpeg-9.1-essentials_build\bin;$env:PATH"
+$env:BENI_REPLAY = $run
+$env:BENI_SERIES = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory -Path $env:BENI_SERIES
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:OMP_NUM_THREADS = '1'
+$pyfilm = 'scripts/series'
+&amp; $env:FREECAD_PYTHON "$pyfilm/solve_leg.py" (Join-Path $env:BENI_SERIES 'leg-contacts.npz')
+&amp; $py "$pyfilm/proof.py" A02 --scene --samples 31 109 124 --name leg
+&amp; $py "$pyfilm/screen.py" A02 leg</pre>
+<p>查看 <code>print/leg</code> 中的实拍标点、第四轮重叠与第五轮让位。<code>rushes/leg/screen.json</code> 记录逐帧变化和突跳位置。未读到零件、交集不符或试映异常时，先查对应输入，不把进程结束当作通过。</p>
+</div></div>
+<div class="stack"><h3>其他集需要什么</h3><div>
+<p>A01 从装配清单重走双向配合。A03 和 A04 用已有的有限元复验、传动、轮组和柔板输入。其余集按下表生成中间结果，脚本名后跟输出文件的完整路径。新的计算放到新目录，相同输出名不会替换上一次的试验。</p>
+<pre>function Invoke-BeniComputation($program, $scriptName, $destName) {
+    &amp; $program "$pyfilm/$scriptName.py" (Join-Path $env:BENI_SERIES $destName)
+    if ($LASTEXITCODE -ne 0) { throw $scriptName }
+}
+Invoke-BeniComputation $env:FREECAD_PYTHON solve_battery battery-contacts.npz
+Invoke-BeniComputation $py solve_power battery-power.npz
+Invoke-BeniComputation $env:FREECAD_PYTHON solve_frame frame-fit.npz
+Invoke-BeniComputation $env:FREECAD_PYTHON solve_sensor sensor-native.npz
+Invoke-BeniComputation $py solve_stack board-stack.json
+Invoke-BeniComputation $py solve_sight scene-sight.npz
+Invoke-BeniComputation $py solve_senses scene-senses.npz
+Invoke-BeniComputation $env:FREECAD_PYTHON solve_visor native-visor.npz
+Invoke-BeniComputation $py verify_visor visor-closure.json</pre>
+<p>A08 的光线求交需要可从终端运行的 g++，用 C++17 构建。两种几何内核分别检查切壳的体积差。不要把重复调用同一个求交函数算作独立复核。</p>
+<p>A09 和 A10 还要取 <a href="https://github.com/Mondo-Robotics/Open-Beni/tree/4545b86a131d05519050df11a424368ef9f06b4f">Open-Beni 历史版本</a>。将同版源放在 <code>reference/repos/Open-Beni</code>，保留 <code>assets/beni_base/urdf/beni.urdf</code> 和 <code>assets/beni_base/mjcf/beni.xml</code>。A10 还会解码原拆解片的接缝。轨迹计算和网格相交分别依赖 CasADi、Manifold。</p>
+<pre>Invoke-BeniComputation $py solve_jump scene-jump-b.npz
+Invoke-BeniComputation $py solve_supply scene-supply.npz
+Invoke-BeniComputation $py solve_course scene-course-c.npz
+Invoke-BeniComputation $py solve_turn scene-turn-b.npz</pre>
+</div></div>
+<div class="stack"><h3>单集与中断接续</h3><div>
+<p>以 A02 为例。按下列顺序运行，每条退出码为 0 再继续。命令不会写入成品目录。画面、声音或叙述有变化就换拍摄批次或混音名。</p>
+<pre>&amp; $py "$pyfilm/take.py" A02 review01
+&amp; $py "$pyfilm/encode.py" A02-review01
+&amp; $py "$pyfilm/score.py" A02-review01 mix01
+&amp; $py "$pyfilm/encode.py" A02-review01 --mix mix01
+&amp; $py "$pyfilm/review.py" A02-review01 mix01</pre>
+<p><code>takes/A02-review01</code> 每 576 帧保存一段。渲染中断后在同一个工作目录重跑同一条 take 命令。只有模型、脚本、字体、输入和分段输出都一致的部分才会跳过。编码已完成则从下一步开始。</p>
+<p>A08 混音要用 <code>a08_sound.py A08-review01 mix01</code> 替换普通配乐。合入画面后另跑 <code>a08_sound.py A08-review01 mix01 --review</code>，检查三次同源试听和倒相、替换反例。最终核 <code>mix01/review.json</code> 的成片、相机、声音、失败样本和原始数据。</p>
+</div></div>
+<div class="stack row" id="reelReplay"><h3>A12 · 同一机位比较两次装配</h3><div>
+<p>在<a href="RESEARCH-030-beni-evidence.html#reel12">电池仓与主摄</a>点选八个时刻。复验成片用上方 <code>-Mode Film -Suite full</code>。A11 至 A13 独立于总片，重拍 A12 不重编原十集。</p>
+<p>重拍需要同版试装总成、手装量规、图 27 和 28 原图、原字库与上文的渲染环境。先核 <a href="assets/engineering/A12.json">A12 的输入记录</a>。沿用 FreeCAD 导出的实体、原片的棚拍空间和 OpenGL 摄像机。新批次使用不重复的字母数字名称，保留本次路径以便恢复。</p>
+<pre>$pyfilm = 'scripts/series'
+$batch = [guid]::NewGuid().ToString('N')
+$take = "A12-$batch"
+$env:PYTHONPATH = "$PWD/scripts;$PWD/cad;$PWD/scripts/eda;$PWD/blender"
+&amp; $py "$pyfilm/take.py" A12 $batch --scale 1.88
+&amp; $py "$pyfilm/score.py" $take final
+&amp; $py "$pyfilm/encode.py" $take --crf 15.5 --rate 22
+&amp; $py "$pyfilm/encode.py" $take --mix final
+&amp; $py "$pyfilm/review.py" $take final
+&amp; $py "$pyfilm/review_revision.py" $take</pre>
+<p>各命令退出码为零再继续。核 <code>takes/$take/final/A12.json</code>，按四组同机位比较相机和结构，检查 4,236 帧、音频偏移反例与片段定位。新拍摄只写工作目录。成片与原件字节相同时保留原片，只更新已复核的依据。</p>
+</div></div>
+<div class="stack row" id="circuitReplay"><h3>A13 · 从模型到电路</h3><div>
+<p>在<a href="RESEARCH-020-beni-eda.html#reel13">电路对照短片</a>选段。先比对图 28 与旧版主摄座，再在 JF27 试板上分别抽掉 T14、同时交换原理图与封装的两脚。前者应报断线，后者两款软件的内检都能通过，独立针表应指出 J2 的第 14 和 15 脚。</p>
+<p>只查交付版时取回 A00 至 A13 和试板数据，执行本节的 <code>-Mode Film -Suite full</code>。重拍还需要 A12 同版素材、<a href="assets/engineering/A13.json">本片输入记录</a>列出的电路文件与原始照片。缺少原图时只能复核已交付影片和可读的工程证据。</p>
+<p>沿用本节的渲染环境。先从原生装配 STEP、板图和 Gerber 取几何，写入新工作目录。与片用的 <code>docs/assets/engineering/A13</code> 两份同名文件核对。输入变化时先核实体、焊盘、线宽与工况，再决定是否更新片用几何。</p>
+<pre>$pyfilm = 'scripts/series'
+$batch = [guid]::NewGuid().ToString('N')
+$take = "A13-$batch"
+$out = New-Item -ItemType Directory -Path (Join-Path $env:TEMP $take)
+$env:PYTHONPATH = "$PWD/scripts;$PWD/cad;$PWD/scripts/eda;$PWD/blender"
+&amp; $env:FREECAD_PYTHON cad/pilot_circuits.py "$out/solids.json"
+&amp; $py scripts/eda/film_artwork.py "$out/artwork.json"
+foreach ($name in 'solids.json','artwork.json') {
+    $src = Get-FileHash "docs/assets/engineering/A13/$name"
+    if ($src.Hash -ne (Get-FileHash "$out/$name").Hash) {throw $name}
+}
+&amp; $py "$pyfilm/take.py" A13 $batch --scale 1.88
+&amp; $py "$pyfilm/score.py" $take final
+&amp; $py "$pyfilm/encode.py" $take --crf 15.5 --rate 22
+&amp; $py "$pyfilm/encode.py" $take --mix final
+&amp; $py "$pyfilm/review.py" $take final
+&amp; $py "$pyfilm/review_circuit.py" $take</pre>
+<p>逐条执行，失败即停。核 <code>takes/$take/final/A13.json</code> 的 3,276 帧和音画对齐。四组固定机位要同时看到结构状态反转与解码画面变化。电流取值分别对照供电脚和回流脚的原始工况。伪造上电许可、换照片、删错脚或把超限值换成合格值，都应被拒绝。</p>
+</div></div>
+<div class="stack"><h3>总片与复盘</h3><div>
+<p>重放历史时用 <a href="../reference/engineering/series/design-clock.json">装配存档清单</a>。同组首份算基线，后续按几何文件内容去重。原 130 份装配里有 52 份初版和 2 份几何重复，可追溯到 76 次改版。未保存的试验、求解器步数和重拍不计入这个数。只有原工作区齐备时才重采 <code>archive_clock.py</code>。</p>
+<h4 id="archive">移动原工程后的复查</h4>
+<p>已迁移的原件按旧相对路径取回。<a href="../cad/engineering_paths.py">本机原件位置</a>保存在被 Git 忽略的 <code>deliveries/video1_frames/.engineering-root.json</code>。成片、展示帧、原始资料和新任务输出各用原位置，归档与新任务分开。</p>
+<p>复验 07 越野原片时，<code>--as-filmed</code> 从<a href="../reference/engineering/motion-07-sources.zip">拍摄时的 61 份 Python 源码</a>读取输入。先核对压缩包，再逐份对照原片校验记录。省略该参数可比较当前代码与拍摄版本。两种方式都要核验实际影片、模型和镜头，完整复验还需本机归档的中间文件。</p>
+<pre>&amp; $py cad/engineering_paths.py --selftest
+&amp; $py "$pyfilm/behind_sources.py" --verify-archive
+&amp; $py scripts/check_beni_release.py --modules --as-filmed --selftest
+&amp; $py "$pyfilm/verify_products.py" --deep</pre>
+<p>第一条核存档身份、路径边界与旧标识。第二条需要原工作区的抽帧清单和索引，逐项复核时间、分组、原图和验收记录，不改缓存。后两条分别检查原模块和 A 系列。源盘未接入时先恢复原盘，不能以空目录替代。</p>
+<p>只有已完成整目录移动、原目录不存在且有完整迁移凭据时，才可用 <code>python cad/engineering_paths.py --register 原件绝对目录 --receipt 凭据目录 --selftest</code> 登记。登记核原件与链接组，不发起移动。新机器缺本机材料时只能使用原规格和已保存的快照。</p>
+<p>重新合片需要已审核的十份独立分集及对应的渲染记录和混音原轨。按上方单集流程生成 A00 的封面和复盘片段。保留每集同版 <code>takes</code>，由脚本核实其与交付版的对应关系。缺原轨时仍可用影片复验命令检查成片。</p>
+<pre>&amp; $py "$pyfilm/assemble_program.py" A00-master02 --timeline A00-review01
+&amp; $py "$pyfilm/review_program.py" A00-master02 --timeline A00-review01</pre>
+<p>检查封面、十段正文与复盘的章节时码。每个接点用相同的整机投影，音轨左右各借 10 帧交叉淡化。复核每一帧的编码数据、解码缩图、字幕边界和机位变化，再听声道比较。错章、漏帧、镜头突跳、声画错位等反例必须各自被对应检查拦下。</p>
+</div></div>
+</section>
+<section id="eda">
+<div class="eyebrow">ELECTRONICS　/　SCHEMATIC TO ASSEMBLY</div>
+<h2>从原理图到装回外壳</h2>
+<p>优先选能写原生工程、无界面查错、由另一条路径读回、保存失败样本的工具。<a href="RESEARCH-020-beni-eda.html#authoring">各软件实测与选型</a>分列已跑案例、未跑的能力和受阻的尝试。</p>
+<div class="grid">
+<article><h3>改已有工程</h3><p>在副本中按位号和引脚改 KiCad 原生文件。命令行读回原理图、电路板与制造输出。需要现场操作板图时才启用 <a href="RESEARCH-020-beni-eda.html#sense-live">KiPy 0.9.3</a>，它需要打开编辑器。便携复验不含这个界面扩展。</p></article>
+<article><h3>独立查错</h3><p>让 LibrePCB 由同一接口表单独画 JF27 试板。比较原始针序、铜图、钻孔、网表和板厚。此项只说明该接口可互查。整块 X5 主板没有第二份 LibrePCB 复刻。</p></article>
+<article><h3>试验新支路</h3><p>先在<a href="RESEARCH-020-beni-eda.html#code-trials">同一条八器件支路</a>比较 tscircuit、Circuit-Synth 和 SKiDL。atopile 的选件未跑通。新工具能重开工程、发现错线、输出可比报告后再接入常用路径。</p></article>
+</div>
+<div class="stack" id="headReplay"><h3>把头部三板装回去</h3><div>
+<p>要看本次三板，直接选 <code>head</code>。沿用<a href="RESEARCH-020-beni-eda.html#head-boards">原 CAD、同面新板和主摄实拍</a>。要查被遮挡的器件，先回到<a href="#run">证据取舍</a>。</p>
+<pre>powershell.exe -NoProfile -NonInteractive -File .\scripts\engineering_setup.ps1 -Suite head</pre>
+<p>下面四项形成依赖链。单跑 <code>--only head_fit</code> 会自动加上三个前置项。在每次尝试的 <code>payload/trial</code> 查看对应产物，在 <code>payload/board.log</code> 定位首个失败条件。</p>
+<ol>
+<li><a href="../scripts/eda/head_review.py">原理图和板图</a>　从原模型取板框、安装孔、位号和焊盘。按板号和面别重算坐标，比较网络、焊盘、器件包络、铜层、过孔和外形。先看 <code>head-review/audit.json</code>，再按位号查 <code>placements.csv</code>。U1 只知道信号名时留非铜标记。</li>
+<li><a href="../scripts/eda/head_routing.py">布线和回流</a>　从主摄种子走线重新生成候选。核原生电气规则 ERC、板图规则 DRC、图板一致性，另量异网铜间距、参考面缺口、层序和孔环。把时钟换到错误层必须失败。看 <code>head-routing/routing.json</code> 中的基线、备选和选中结果。</li>
+<li><a href="../scripts/eda/head_signal.py">阻抗和波形</a>　从同版层叠取直线窗口，按截面电场求两线阻抗。用 scikit-rf 对比参考计算，以 ngspice 跑阶跃响应，查 <code>signal.json</code> 的宽度、中心距、材料、边沿、端接、误差及否决记录。这里缺过孔和连接器模型。</li>
+<li><a href="../scripts/eda/head_fit.py">装配和电阻</a>　从 KiCad 导出 STEP，按螺柱坐标装入 FreeCAD，重开 <code>head-fit/HeadFit.FCStd</code>。沿 28 芯逐端核触点与铜面、相邻间距、弯曲和装入路径。将供电铜带尺寸送回电阻模型，核 <code>head-fit/fit.json</code> 中缺一路后的变化。</li>
+</ol>
+<details><summary>从一对电容追到整板最小间隙</summary>
+<p><a href="RESEARCH-020-beni-eda.html#hd-shift">主控背面 C362、C363</a> 的初值为 0.1826 mm。暂时排除这对瓶颈，下一对 C259、C280 的间隙是 0.2080 mm。保持中点不动，每颗只需移动 <strong>（0.2080 − 0.1826）÷ 2 = 0.0127 mm</strong>。</p>
+<p><a href="../scripts/eda/head_spacing.py">solve</a> 让两颗各退这段距离，再扫正反面 51,463 对同面矩形包络，复核地孔铜环仍落在焊盘内。试移 0.25 mm 时铜环超界，整板最小间隙反降至 0.1158 mm，必须拒绝。该解只进入 KiCad 候选。贴装公差、器件真实外形和焊接性仍需核对。</p>
+</details>
+<details><summary>为什么走线看似通了还会退回</summary>
+<p>候选重排按同一连接清单尝试三轮。主控 796 条连接仍有 12、8、8 条没布通。影像板 615 条中分别有 41、44、50 条没布通。保留这两块旧板，不用一次局部成功代替新布线。主摄板的 92 条连接可进入下一环节。</p>
+<p><a href="../scripts/eda/head_geometry.py">choose</a> 先淘汰原生规则不符、铜间距不足、孔环过小或找不到连续参考面的候选。再比较最长有参考面直段的 <strong>|差分阻抗 − 100 Ω|</strong>。目标来自<a href="RESEARCH-020-beni-eda.html#si-field">同类接口参考</a>。板厂介质和原机设计目标都未确认。</p>
+<p>将线宽从 0.075 mm 试到 0.16 mm，线宽规则允许，但模型阻抗落到 68.73 Ω。改为 0.077 mm、中心距 0.35 mm 后为 100.26 Ω。故意让最佳候选违反工艺时，应退到 99.05 Ω 的次选。<a href="RESEARCH-020-beni-eda.html#si-return">换层处的回流缺口</a>仍要单独处理。</p>
+</details>
+<details><summary>什么时候由装配否决电路</summary>
+<p><a href="../deliveries/prototype/compute/peripherals/paths.csv">板间连接表</a>的 316 行包含 3 个别名。按源端、落点和引用关系去重后有 313 条路径，其中 7 条经过这组接头。统计时将连接路径、逐工况检查和确实发生过修改与复测的闭环分开。</p>
+<p>按 <a href="RESEARCH-020-beni-eda.html#head-fit">JI 与 JX 两端实际朝向</a>逐脚映射。装成同向编号必须失败。H2 孔偏 0.10 mm 仅剩 0.01 mm 名义径向间隙，偏 0.25 mm 就碰杆。先调整定位基准，再重新查螺柱、板框、支座、铜层和拆装空间。</p>
+<p>检查插入路径时，直推会碰卡座。导入轨迹取 11 个位置，另查成年男性第 50 和第 95 百分位捏持包络。指尖干涉时应退回安装顺序、辅助工具或接口位置。静态弯折通过不能推出反复弯折寿命。</p>
+<p>在 4 条供电、11 条回流铜带的理想模型中，断一条供电，往返电阻从 65.26 增到 81.22 mΩ，再恢复应回到 65.26 mΩ。实物还缺接触电阻、负载、温升和动作时的弯折测量。</p>
+</details>
+<details id="buildHead"><summary>从源码重画三板、重求主摄走线并试装</summary>
+<p>选择这个入口时才会解包 <a href="https://github.com/skeeto/w64devkit/releases/tag/v2.12.1">w64devkit 2.12.1</a>。编译器 g++ 16.2.0 只在构建进程内生效。三份原生工程、试验板图和 FreeCAD 试件写入新的目录。</p>
+<pre>powershell.exe -NoProfile -NonInteractive -File .\scripts\engineering_setup.ps1 -Mode Build -Suite head</pre>
+<p><a href="../scripts/eda/head_rebuild.py">构建程序</a>从原 CAD 板卡数据生成 <code>boards/head-review</code>，按重画后的板框、封装、网络和铜层核对。KiCad 会重新分配局部对象编号。只允许无引用且唯一的指定封装子对象更换编号，位置、轮廓、针号或网络变化仍会被拒绝。</p>
+<p>用新板编译并运行 <a href="../scripts/head_escape.cpp">布线程序</a>。<code>copper/head-routing</code> 保留主摄候选、主控与影像的失败清单及波形输入。用这些输出生成 <code>assembly/head-fit</code>，重新计算孔柱、端点、导入过程和失效样本。</p>
+<p>从 <code>boards/work</code> 查 KiCad 退出记录。仅对指定原生命令的异常退出在独立目录重试一次。退出码不符、缺记录、重试报告为空或与最终文件不同都会中止。通过时在 <code>restarts</code> 保留故障，另核网表、几何和所有测量。</p>
+<p>退出码为 0 且 <code>comparison.json</code> 可读时，才能确认与当前参考版重现一致。<code>unrouted</code> 保留未布通数量，<code>ready_to_fabricate</code> 为假。Build 每次使用新目录。只复验已有输入、需要断点接续时用 Run 与 Resume。</p>
+<p><a href="assets/engineering/rebuild-head.json">同一台 Windows 电脑的两次独立重建</a>都得到主控 438 件、影像 300 件、主摄 77 件。第二次清空原有工具路径，在含中文和空格的目录执行。两轮均核过原始文件的摘要和工程差异。</p>
+<p>主控三次试布还剩 12、8、8 组连接，影像还剩 41、44、50 组。试装后两端各 28 个触点，H2 偏移 0.25 mm 时重现 0.217 mm³ 干涉。</p>
+</details>
+<p>日常复验读取冻结的工程文件，重算候选、反例和验收量。重画与重新布线单独执行。导出制造文件前还要确认原厂焊球图、板厂层叠、孔制程、材料和装配实测。<a href="RESEARCH-030-beni-evidence.html#headTransfer">头部候选的交接限制</a>独立于下方试板。</p>
+</div></div>
+<h3>用旧模型的 27 针校验电路工具</h3>
+<p>在<a href="RESEARCH-020-beni-eda.html#test">试板上拖动针号</a>观察走线。选 <code>eda</code> 单独跑两项，或用 <code>bench</code> 和其他工况联查。整机原片的 <code>full</code> 不覆盖电路试板。</p>
+<div class="stack"><h3>复用本机环境</h3><div>
+<p>先按<a href="#start">单跑案例</a>设置 <code>$py</code>、<code>$homeDir</code> 和 FreeCAD。便携安装已含 <a href="https://www.kicad.org/download/windows/">KiCad 10.0.9</a> 与 <a href="https://librepcb.org/download/">LibrePCB 2.1.1</a>。自有安装改用对应目录，保留 bin、share、KiCad 的 etc/fonts 和 LibrePCB 的 share/librepcb/fontobene/newstroke.bene。</p>
+<pre>$env:BENI_EDA = Join-Path $homeDir 'tools'
+$env:KICAD_CLI = Join-Path $env:BENI_EDA 'kicad/bin/kicad-cli.exe'
+$env:LIBREPCB_CLI = Join-Path $env:BENI_EDA 'libre/bin/librepcb-cli.exe'
+&amp; $env:KICAD_CLI version
+&amp; $env:LIBREPCB_CLI --version</pre>
+<p>两项显式路径优先，然后查 PATH，最后在 BENI_EDA 下查同版目录。先核对两条输出。只装了一套就用 <code>--only jf_kicad</code> 或 <code>--only jf_librepcb</code> 做单项，双工具对照仍留空。</p>
+</div></div>
+<div class="stack"><h3>两轮独立生成</h3><div>
+<p><a href="../scripts/eda/coupon.py">读取接头</a>从 Sensor 与 ISP 的 JF 焊盘取尺寸、中心距和方向。保留这份原始对照表。<a href="../scripts/eda/kicad.py">KiCad</a> 与 <a href="../scripts/eda/libre.py">LibrePCB</a> 分别写入原生符号、封装、原理图和布线。每次核完退出码再继续。</p>
+<pre>$trialA = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+$trialB = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+$reportPath = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 scripts/engineering_loop.py --suite eda --out $trialA
+if ($LASTEXITCODE -ne 0) { throw 'trial A' }
+&amp; $py -X utf8 scripts/engineering_loop.py --suite eda --out $trialB
+if ($LASTEXITCODE -ne 0) { throw 'trial B' }
+&amp; $py -X utf8 scripts/eda/compare.py $trialA $trialB --out $reportPath</pre>
+<p>从每轮 <code>status.json</code> 的 <code>cases.jf_kicad.folder</code> 或 <code>cases.jf_librepcb.folder</code> 进入 <code>payload/trial</code>。在 reference 下打开 JF27.kicad_pro 或 JF27.lpp。要改设计先复制工程，直接保存会改变已验证的输出。</p>
+<p>在 <code>contacts.json</code> 核原始端点。<a href="../scripts/eda/bench.py">六种情形</a>各有 findings.json。reference 是正常板，erc 删原理图连线，open 断铜线，clearance 加宽中间走线。三种故障应分别报出两处悬空、一处断路和六处间距不足。</p>
+<p>swap 同时改错原理图和封装。即使电气和布线规则都通过，<a href="../scripts/eda/fabrication.py">制造文件读回</a>仍须从独立针序指出 J2 的第 14、15 脚。resize 只把板框加宽 1 mm。两孔和焊盘不能动，<a href="../scripts/eda/read_step.py">FreeCAD 重开</a>后体积增量须与各自的 STEP 板厚相符。</p>
+<p>正常板、换脚板和加宽板各有 out 和 readback.json。核顶铜、板框、钻孔、IPC-D-356 网表和 STEP。KiCad 还要比两份叠层。整轮结果见 measurements.json。</p>
+<p><a href="../scripts/eda/compare.py">跨轮对照</a>要求不同运行记录及同一套输入、代码、工具。拿一轮副本作第二轮会被拒绝。只忽略告警顺序和无向连接的两端顺序，保留具体脚位、间距、严重性和重复次数。</p>
+<p>打开新目录内的 data.js、diagnostics.json 和两张电路图 PDF，与<a href="RESEARCH-020-beni-eda.html#test">发布版</a>对照。各轮耗时和运行编号会变化。</p>
+</div></div>
+<div class="stack"><h3>中断和异常</h3><div>
+<p>第一轮中断就执行 <code>&amp; $py -X utf8 scripts/engineering_loop.py --resume $trialA</code>。试验接续时，可在第一轮原命令加 <code>--stop-after jf_kicad</code>，预期退出码为 3。恢复后只有 LibrePCB 重做。缺工具时先修路径，失败时读 payload/board.log，发现设计或读回不符时查 trial/rejection.json 和对应样本。</p>
+</div></div>
+<p>若 KiCad 导出进程以 0xC0000409 中断，保留 sheet.log.json 和原输入。自动重试仅有一次。<a href="../scripts/eda/check_sheet.py">导图反例</a>使用同一张电路图检验临时文件、重复异常、错图和输入变化。普通设计错误直接修图。</p>
+<div class="stack" id="solver"><h3>启动两种求解入口</h3><div>
+<p>使用 KiCad 同目录下的 ngspice.dll 和独立控制台程序。上方 bench 或 head 已备齐两者。手工安装时从<a href="https://sourceforge.net/projects/ngspice/files/ng-spice-rework/47/">官方 47 版归档</a>核对发布者摘要，提取 Windows 64 位包，保留 Spice64 文件树。使用命令行版 ngspice_con.exe。共享库由 64 位 Python 载入。</p>
+<pre>$sim = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 scripts/eda/spice.py --out $sim
+if ($LASTEXITCODE -ne 0) { throw 'ngspice' }
+$payload = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 scripts/eda/package_bench.py $trialA $trialB --out $payload
+if ($LASTEXITCODE -ne 0) { throw 'export' }
+&amp; $py -X utf8 scripts/eda/check_sheet.py (Join-Path $payload 'bench/kicad/JF27.kicad_sch') (Join-Path $payload 'pdf-test')</pre>
+<p><a href="../scripts/eda/spice.py">电路求解</a>读取 BENI_EDA 下的 kicad/bin/ngspice.dll 和 ngspice47/Spice64/bin/ngspice_con.exe。仿真单独启动进程，用临时启动文件隔开个人设置。测试只用电压源、电阻和电容。导入供应商模型前另核版本、单位和适用条件。</p>
+<p>在输出目录对照原始输入、命令行记录、共享库回调和两个向量。读数缺失、时间乱序、计算警告或电路恢复后电压不一致都要拒绝。电压在两入口间允许相差 10 nV，时间轴允许相差 0.1 ps。独立公式要求分压误差不超过 1 nV，充电曲线误差不超过 10 µV。</p>
+<p>本题设计值是 56 kΩ 与 5.1 kΩ 分压，另做一次 10 kΩ、100 nF 充电。错成 510 Ω 或 10 nF 要被公式筛掉。缺失电阻值的样本必须在两个入口都读到电阻无效的警告。查看<a href="RESEARCH-020-beni-eda.html#solver">读数与对照曲线</a>。</p>
+<p>打包命令在新目录生成 bench 和 jf27。前者包含两份可编辑工程，重开后须通过各自检查。后者为报告的读数与 PDF。替换报告前按运行记录核读诊断、改宽量和波形，不把一次试验改名当作第二次。</p>
+</div></div>
+<div class="stack" id="ports"><h3>复核电池仓试板</h3><div>
+<p><a href="RESEARCH-020-beni-eda.html#interfaces">Map18</a> 用于独立测试线测绘。<a href="RESEARCH-020-beni-eda.html#attachment">SenseC</a> 单独测配置线和 5 V 小负载。两个工程分开打开，不相连。保留本机的 KiCad、FreeCAD 和 ngspice 环境变量。</p>
+<p>在仓库根目录用外层 Python。这里需要 PyMuPDF、Pillow、Shapely 2、Gerbonara 与 sexpdata。优先复用本机隔离包，换机按相同版本在虚拟环境安装。FreeCAD 的 Python 只运行实体步骤。</p>
+<pre>$analysis = Join-Path $env:BENI_EDA 'analysis'
+$extra = Join-Path $env:BENI_EDA 'analysis2'
+$env:PYTHONPATH = "$analysis;$extra;$env:PYTHONPATH"
+$ports = 'deliveries/prototype/interfaces'
+$runner = 'scripts/eda/prototype_build.py'
+$repeat = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 $runner reopen $ports $repeat
+if ($LASTEXITCODE -ne 0) { throw 'interface replay' }
+&amp; $py -X utf8 scripts/eda/interface_view.py $ports --check docs/assets/engineering/interfaces/data.js
+if ($LASTEXITCODE -ne 0) { throw 'board view' }</pre>
+<p>第一条复核实体、铜面、孔位、插座方向和波形，复制工程到空目录，重开后再导出网络。第二条从同版结果重建阅读页数据，复算测试针落点和直径 5.6 mm 工具空间。只需离线核验时可运行 <code>check $ports</code>。</p>
+<p>Map18 的 M01 到 M18 须逐对相连，删去第 9 路必须定位到两端。SenseC 的 B5 开路、配置线搭接、旧孔距要触发具体原生告警。整排反向、A5 与 B5 同时换名、R2 错值和安装孔越界分别由实物方向、料值和钻孔轮廓核对拦截。</p>
+<p>KiCad 原始网表 <code>output/net.spice</code> 含接头和保护器件的占位记录。读回前先核接线与网名，用 <code>simulation</code> 下的独立 .cir 文件看标称分压、斜坡及失效样本。保护器件的 DPY 参考模型不随工程分发。</p>
+</div></div>
+<div class="stack"><h3>从头生成两块试板</h3><div>
+<p>取同版连接器和许可，另取 <a href="https://www.ti.com/lit/zip/slvmea8">TI 原模型包</a>。本机已有源文件时直接指定源目录。新目录按下列文件名准备。生成时逐件核对来源摘要，版本不同需先复核器件。</p>
+<pre>$sources = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+[void][IO.Directory]::CreateDirectory($sources)
+Copy-Item -LiteralPath "$ports/Map18/models/FH12.step","$ports/SenseC/models/GCT.step" -Destination $sources
+Copy-Item -LiteralPath "$ports/packages/KiCad-LICENSE.txt" -Destination "$sources/Ki3License"
+Invoke-WebRequest -Uri 'https://www.ti.com/lit/zip/slvmea8' -OutFile "$sources/esd-dpy.zip"
+$build = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 $runner build $sources $build
+if ($LASTEXITCODE -ne 0) { throw 'board build' }
+&amp; $py -X utf8 scripts/eda/interface_view.py "$build/interfaces" --out "$build/data.js"
+if ($LASTEXITCODE -ne 0) { throw 'report data' }</pre>
+<p>查 <code>interfaces</code> 内的原生工程、同名 PDF、两层铜和丝印、位号、物料、IPC-2581、Gerber、钻孔、IPC-D-356A 与两份 STEP。以板框中心线和左下钻孔原点为基准。KiCad 作业尺寸含 0.05 mm 图线宽，裸介质厚 1.51 mm，提议叠层总厚 1.60 mm。导出时保留过孔切除，体积要与钻孔、槽位合计相符。</p>
+<p>打开 <code>native.json</code> 检查异常退出记录。原生工具异常退出只对已识别的中断做一次同输入、隔离配置重跑。真实布线告警、换过的输入、失败的复跑都必须停在对应工程。重新生成时保留旧目录。</p>
+<p>对照 <code>faults.json</code> 和 <code>SenseC/simulation/cases.json</code>。检查原件、错误注入和恢复后的输入。只有同版端点、独立计算、铜层连通与实体都吻合，才替换报告里的工程和数据。这一步不产生供应商放行。</p>
+</div></div>
+<div class="stack" id="compute"><h3>原机与独立载板分开复核</h3><div>
+<p><a href="RESEARCH-020-beni-eda.html#x5">X5Bench</a> 是 RDK X5 Module 的试验载板。先核 <code>original</code> 的拆机位置和历史逻辑封装，再核 <code>platform</code> 的实连网络。两组编号不通用。使用上一节的两个依赖目录，另需 NumPy、SciPy、openpyxl 和 ezdxf。记录版本见 <a href="../deliveries/prototype/compute/platform/manifest.json">交付清单</a>。</p>
+<pre>$env:PYTHONPATH = "$(Join-Path $env:BENI_EDA 'pin-tables');$env:PYTHONPATH"
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:OMP_NUM_THREADS = '1'
+$cp = 'deliveries/prototype/compute'
+$unit = "$cp/platform"
+$tool = 'scripts/eda/x5_build.py'
+&amp; $py -X utf8 scripts/eda/beni_stack.py check "$cp/original"
+if ($LASTEXITCODE -ne 0) { throw 'Beni inputs' }
+&amp; $py -X utf8 $tool verify $unit
+if ($LASTEXITCODE -ne 0) { throw 'board and circuits' }
+&amp; $py -X utf8 scripts/eda/x5_view.py $unit --check docs/assets/engineering/compute/data.js
+if ($LASTEXITCODE -ne 0) { throw 'pin viewer' }
+$bad = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 scripts/eda/x5_selftest.py $unit $bad
+if ($LASTEXITCODE -ne 0) { throw 'negative controls' }</pre>
+<p>有原始照片、第一轮 CAD 和固件分析副本时，把 <code>check</code> 换成 <code>check-originals</code> 复核本文的旧源。读图时先选 MD 105，核 J2 第 5 脚，再切到相机时钟，确认 MD 72 未布线。板上原生 260 针、实际连接 103 针，复核电源、地与高速引脚时区分留空和断路。</p>
+<p>隔离运行中断、输入变化、空报告和正常诊断码。注入 J3 旋转、贴装换面、内层颠倒、孔位平移、抹去地针超限和输入欠压。每次都要命中具体原因，未改动的工程须仍可读回。</p>
+</div></div>
+<div class="stack"><h3>从原厂文件重算</h3><div>
+<p>保持 FreeCAD 自带 Python、KiCad 的 ngspice.dll 和独立 ngspice 47 的路径有效。运行 <code>x5_sources.py</code> 时默认只核本地原件。缺件时加 <code>--recover</code> 从<a href="https://archive.d-robotics.cc/downloads/hardware/rdk_x5_module/">地瓜机器人存档</a>取同版文件，拒绝覆盖或接收异版。</p>
+<pre>&amp; $py -X utf8 scripts/eda/x5_sources.py $unit
+if ($LASTEXITCODE -ne 0) { throw 'module inputs' }
+$again = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 $tool reopen $unit --work $again
+if ($LASTEXITCODE -ne 0) { throw 'independent replay' }
+$candidate = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+$run = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 $tool build $candidate --work $run
+if ($LASTEXITCODE -ne 0) { throw 'new candidate' }</pre>
+<p><code>reopen</code> 从交付工程重开，复核原厂 STEP、三处连接位置、总装实体、原理和铜面。<code>build</code> 另从设计参数创建一套候选。只需复跑时用前者。查 <code>verification</code> 中的功耗、阻抗、信号和诊断记录，原生中断查工作目录 <code>process-faults.json</code>。</p>
+<p>与 3 A 同工况窄线对照，分别看 11 个输入端和 71 个地脚，再查 64 组引线与容差变化、两组瞬态和复算、复位脉冲、串口错误及 USB 极性。接触电阻分布、三座配合、时钟与实机启动情况未证实，不能据此投板。</p>
+</div></div>
+<div class="stack" id="signals"><h3>把装配模型和板间信号对起来</h3><div>
+<p>在仓库根目录使用开头准备的 Python 3.12 和本章的电路环境。先确认首轮工程目录可读，跨盘位置按 <code>cad/engineering_paths.py</code> 解析。以下三条命令从实际装配表、逐板焊盘和线束重建路径，并验证<a href="RESEARCH-020-beni-eda.html#peripherals">逐点显示</a>。</p>
+<pre>$cp = 'deliveries/prototype/compute'
+$ports = "$cp/peripherals"
+$lib = $env:BENI_EDA
+$env:PYTHONPATH = "$PWD/cad;$PWD/scripts;$PWD/scripts/eda;$PWD/blender;$lib/analysis2;$lib/analysis"
+$env:OPENBLAS_NUM_THREADS = '1'
+$view = 'docs/assets/engineering/compute'
+$check = 'scripts/eda/peripheral_review.py'
+&amp; $py -X utf8 $check verify $ports --check "$view/links.js"
+if ($LASTEXITCODE -ne 0) { throw 'assembly or source changes' }
+&amp; $py -X utf8 scripts/eda/peripheral_view.py $ports --check "$view/landmarks.js"
+if ($LASTEXITCODE -ne 0) { throw 'terminal projection' }
+$scratch = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 $check reopen $ports --work $scratch --check "$view/links.js"
+if ($LASTEXITCODE -ne 0) { throw 'circuit replay' }</pre>
+<p>原件包括仓库的 <code>reference/beni-product-research</code> 实拍图及 <code>reference/official</code> 的五份器件手册。文件、页码和原地址见<a href="../deliveries/prototype/compute/peripherals/sources.json">取证清单</a>。缺少私有原件时可离线看图，不能声称已重做原始取证。</p>
+<p><code>verify</code> 回读板卡清单、贴装、坐标和记录。<code>reopen</code> 在新目录运行同版两种 ngspice 接口，检查原始轨迹与解析值，再逐个对照交付文件。每次使用新的工作目录。要改参数时用 <code>build</code> 另出候选，保留原件作基线。</p>
+<p>先看 <a href="../deliveries/prototype/compute/peripherals/inspection.csv">16 个模块的首检表</a>。未分配的 18P 表格只给样本编号。实物接触面与板号未确认前不分配针序。首轮 JF 与图 28 的双排观测不得混用。</p>
+<p>主动复查容易误判的三组情况。</p>
+<ul>
+<li>在存储里从 <code>microsd</code> 切到 <code>sdio_cpu</code>。两端同名的 SD_D0 分属 ISP 和 CPU 两块板，不能连成一根线。</li>
+<li>切换<a href="RESEARCH-020-beni-eda.html#lighting">灯板电容</a>，核 100 pF 标称波形和 10 pF 的过快反例。三麦的第二路边沿绑错也要阻断。</li>
+<li>将<a href="RESEARCH-020-beni-eda.html#actuator-bus">轮端终端移到膝板</a>，虽然仍是 60 Ω，因位置错误必须拒绝。再切换左右侧和髋端长度，检查两侧独立读取装配线长。</li>
+</ul>
+<p>需补测的边界包括电容负载、实际通信速率、反射、采样输入保护及控制器端点。两种 ngspice 调用共享同类求解器，另外以解析式、反射级数和时序不等式复核。通过范围限所列模型。</p>
+</div></div>
+<div class="stack"><h3>换成真实板卡时</h3><div>
+<p>试板的 T01 至 T27 只用于区分走线。先从实物或厂商资料取得板号、版本、物料号、原理图或实测连通表。用位号、焊盘号和网名对齐，独立核连接器朝向与共地关系。来源冲突就保留未决脚位，不能从测试网名推断芯片功能。</p>
+<p>导入真实板框、定位孔、器件高度、板厂叠层、公差与阻抗约束。用断网、短路和高度冲突检验判据。按器件包络和实际厚度装回 FreeCAD，复核外壳、排线和接口。对同版 Gerber、钻孔、装配图和物料表做回读。制造交接、上电、固件写入和串口调试各自单独放行。</p>
+</div></div>
+</section>
+<section id="prototype">
+<div class="eyebrow">PROTOTYPE　/　REVIEW ONLY</div>
+<h2>试板和结构件能否送样</h2>
+<p>打开<a href="RESEARCH-030-beni-evidence.html#handoff">工程图和逐板交接</a>。选择板卡，先看首件记录、计算反例和供应商待确认项。当前只可评审与准备断电测量。原机针序、真实配合、紧固与工作电流均未由样件确认。</p>
+<div class="stack row"><h3>先核交付版本</h3><div>
+<p>在仓库根目录运行。使用开头的 Python 3.12 环境和 LFS 实体。每次读取三份制板包、原生报告、结构输入、三类首件表和页面数据。先运行只读检查，保留第一处错误。</p>
+<pre>$proto = 'deliveries/prototype'
+$mech = "$proto/mechanics"
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:OMP_NUM_THREADS = '1'
+&amp; $py -X utf8 scripts/pilot_release.py
+&amp; $py -X utf8 scripts/pilot_observe.py
+&amp; $py -X utf8 scripts/pilot_current.py
+&amp; $py -X utf8 scripts/product_evidence.py --snapshot --selftest</pre>
+<p><code>review only</code> 表示交付内容一致，订货、上电、试装和烧录均未授权。看 <a href="RESEARCH-030-beni-evidence.html#pilotReadout">试板、手装和整机三类记录</a>。模板中的待测项目不计通过。把判断改成已放行、交换内层铜或抹掉超限记录，必须被对应检查拒绝。</p>
+<p>最后一条只核仓库快照。重验拆机输入要去掉 <code>--snapshot</code>，使用本机原件和固定版本的 Open-Beni。实拍编号 7、9、27、28，电池参数和旧头板记录影响外设路径。只增加无关视频时无需重建线路。</p>
+<p>飞书关联原件用 feishu 的 docio 在原应用核验。需要应用授权时由执行者按 Link16 的 link16-browser-auth 流程办理，再用原身份读正文。应用获权后若原件仍未分享，只记录该项缺口，取得阅读权后再比对正文、附件与版次。</p>
+</div></div>
+<div class="stack"><h3>重导三板与工程图</h3><div>
+<p>改动电路时，先按<a href="#ports">两块接口板</a>、<a href="#compute">独立载板</a>和<a href="#signals">装配线束</a>的原生流程在新目录复跑。复核 KiCad 已启用和忽略的检查项。真实器件、配座、极性和发热各自核对。</p>
+<p>从同版工程复出制造层、钻孔、贴片坐标和 STEP。图纸采用第一角投影，按实体量孔并回读 PDF、DXF。需要电路环境以及 simfang.ttf 和 GENISO.ttf。可用 <code>BENICN_FONT</code>、<code>BENIISO_FONT</code> 指定同版字体。</p>
+<pre>$lib = $env:BENI_EDA
+$env:PYTHONPATH = "$PWD/cad;$PWD/scripts;$PWD/scripts/eda;$PWD/blender;$lib/draw;$lib/analysis2;$lib/analysis"
+&amp; $py -X utf8 scripts/eda/handoff.py
+&amp; $py -X utf8 scripts/pilot_print_check.py
+&amp; $py -X utf8 scripts/eda/handoff_view.py</pre>
+<p>打开<a href="../deliveries/prototype/handoff/review.json">制板比对</a>查首脚和孔槽。用<a href="../deliveries/prototype/mechanics/drawings/report.json">四张图的回读</a>核漏箭头、改错尺寸和反向投影是否被识别。第三条将表格和图示与已交版本重比。此处不使用会写入交付目录的创建选项。</p>
+<p>结构件还需确认制造工艺、材料、配合公差和螺纹。图样只核了列明的投影和标注，不能宣称国标全项通过。制板方还需核定层叠、孔铜和贴装原点。先核接口，再谈打样。</p>
+</div></div>
+<div class="stack" id="fitReplay"><h3>在空目录重算试装</h3><div>
+<p>先确认原工程已接入，<code>cad/engineering_paths.py --selftest</code> 能找到同版档案。使用已核实的 FreeCAD 自带 Python。新建工作目录并记下 <code>$trial</code>，所有候选文件写在这里。首轮复算需要额外的实体、光学和运动原件。</p>
+<pre>$env:PYTHONPATH = "$PWD/scripts;$PWD/cad;$PWD/scripts/eda;$PWD/blender"
+$env:QT_QPA_PLATFORM = 'offscreen'
+$mech = 'deliveries/prototype/mechanics'
+$trial = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory -Path $trial
+$fc = $env:FREECAD_PYTHON
+$geometry = "$trial/geometry"
+$hand = "$trial/access"
+$fixtures = "$trial/hardware"
+function Invoke-BeniReview($engine, $job, [string[]]$parameters) {
+    $old = $env:PATH
+    try {
+        if ($engine -eq $fc) { $env:PATH = "$env:FREECAD_BIN;$old" }
+        &amp; $engine -X utf8 -u $job @parameters
+        if ($LASTEXITCODE -ne 0) { throw $job }
+    } finally { $env:PATH = $old }
+}
+Invoke-BeniReview $fc cad/pilot_pack.py @($mech,"$trial/stack.json","--readback")
+Invoke-BeniReview $fc cad/pilot_geometry.py @("extract",$geometry)
+Invoke-BeniReview $py scripts/pilot_clearance.py @($geometry)
+Invoke-BeniReview $fc cad/pilot_geometry.py @("verify",$geometry)
+Invoke-BeniReview $py scripts/pilot_checks.py @("$trial/checks","$geometry/articulation.json")
+Invoke-BeniReview $fc cad/pilot_inertia.py @("$trial/inertia.json")</pre>
+<p>先比 <code>stack.json</code> 的实体、坐标和可见状态，再核变更件与保留件。网格相交时从原实体求交集，螺钉贴合与穿透分别判定。旧实体与新图纸混用就停止。重算质量时保留每件的体积与坐标。</p>
+<pre>Invoke-BeniReview $fc cad/pilot_access.py @("cache",$hand)
+Invoke-BeniReview $fc cad/pilot_access.py @("gauges",$hand)
+Invoke-BeniReview $py scripts/pilot_assembly.py @($hand)
+Invoke-BeniReview $fc cad/pilot_access.py @("confirm",$hand)
+Invoke-BeniReview $fc cad/pilot_retention.py @($fixtures)
+Invoke-BeniReview $fc cad/pilot_balance.py @("$trial/cog.json")
+Invoke-BeniReview $fc cad/pilot_contacts.py @($hand,"$trial/contact.json")
+Invoke-BeniReview $py scripts/pilot_shake.py @($hand,"$trial/cog.json","$trial/contact.json")
+Invoke-BeniReview $py scripts/pilot_motion.py @()
+Invoke-BeniReview $py scripts/pilot_payload.py @()</pre>
+<p>在 <code>access/paths.json</code> 查夹持、退锁和撤出，<code>confirmed.json</code> 保留实体复核。<a href="../deliveries/prototype/mechanics/assembly/retention.json">紧固依据</a>区分夹紧力、啮合深度和实测缺项。量规重导后封装字节可变化，仍须重开逐件比姿态、拓扑、体积和结合面。</p>
+<p>后两条回放已保存的轨迹并复算电流、触地和回馈。要从头求带载 18.5 cm，另用系列环境的 CasADi 运行 <code>&amp; $py scripts/pilot_payload.py --solve 0.185 --out "$trial/load185"</code>。保留失败记录，求解结束后仍须加密时间点复核。</p>
+<p>对照<a href="RESEARCH-030-beni-evidence.html#handwork">带载和断簧试验</a>。相同电压、内阻、绕组温度下比较。已有轨迹越界和求解未收敛分别记录。模型余量不证明手能施加足够的力，也不能代替跌落、寿命、防水或电磁兼容测试。</p>
+</div></div>
+<div class="stack" id="measure18"><h3>首件记录与断电测绘</h3><div>
+<p>分别另存<a href="../deliveries/prototype/board-record.csv">试板表</a>、<a href="../deliveries/prototype/mechanics/assembly/fit-record.csv">手装表</a>和<a href="../deliveries/prototype/first-article.csv">整机表</a>。保持 UTF-8、表头与顺序。填写样件、两项版本、批次、条件、实际读数和同目录下的证据相对路径。原件与带实物身份的副本留在受权目录。</p>
+<p>举例，将试板表副本保存在 <code>$homeDir/sample/board-record.csv</code>。先登记已核对的样线与座子，保持和原机分离。只有同批的前置记录完整，后续项目才会转为待复核。</p>
+<ol>
+<li>另存<a href="../deliveries/prototype/map18-record.csv">通断矩阵</a>。第二行前四栏与试板表一致。填写仪表及判据来源。确认观察面和首脚后，方向栏填 <code>J1 同面首脚对 M01</code>。方向不明或接头不匹配即中止。</li>
+<li>按已核准的判据填写表笔底阻、扣底阻后的通路上限与隔离下限、原始量程上限。全部用 Ω。量程扣底阻后必须覆盖隔离下限。</li>
+<li>每个 J1 引脚占一行，每个测试孔占一列。填未扣底阻的原始电阻。仅仪表确认高于该量程时填 <code>OL</code>，空格不作开路。计算会扣除一次底阻。</li>
+<li>试板表 <code>map-path</code> 的原始记录写矩阵相对路径。同号超过通路上限、异号低于隔离下限或有漏测时，程序指出具体行列。即使全对，18 个编号仍只属于试板。</li>
+</ol>
+<pre>$sample = Join-Path $homeDir 'sample'
+&amp; $py -X utf8 scripts/pilot_observe.py --review "$sample/board-record.csv"</pre>
+<p>状态只可填待测、符合记录、偏差或中止。符合记录仍留待复核。偏差或中止要注明原因。保留失败的原始文件，后续项停止。不能在仓库模板上填写，也不能拿别的样件或批次补齐。</p>
+</div></div>
+<div class="stack" id="measureX5"><h3>X5Bench · 逐脚接触电阻</h3><div>
+<p>先确认独立试板与核心板版本。<a href="RESEARCH-030-beni-evidence.html?board=X5Bench#boardTrial">切换误差对照</a>看同一读数如何改判。没有合格的断电分离测量条件就保持待测。多脚并联总阻不能作为单脚值。</p>
+<p>另存<a href="../deliveries/prototype/x5-contacts.csv">逐脚表</a>，第二行填同样的四项身份、仪表与夹具、补偿及误差上界依据和温度。按表上模组号与焊盘一一对应。每行填已补偿的接触电阻和大于零的绝对误差上界，单位 mΩ。</p>
+<p>这版只接受 −20 至 85 ℃、接触电阻区间完全落在 0 至 90 mΩ 内的样本。范围来自模型。超出时单独评估新工况，不裁剪读数。试板表 <code>cpu-gnd</code> 的原始记录写逐脚表相对路径。</p>
+<pre>&amp; $py -X utf8 scripts/pilot_current.py --review "$sample/x5-contacts.csv"
+&amp; $py -X utf8 scripts/pilot_observe.py --review "$sample/board-record.csv"</pre>
+<p>第一条按两档铜面网格重算，<code>peaks</code> 标出供电和回流分别最重的一脚，<code>envelope</code> 列出 82 脚的逐脚上界，<code>blocked</code> 给出触及 300 mA 筛查线的脚号。不同脚的极值可来自不同组合，不能相加。第二条核对同批前置记录，拒绝把超限项填成符合记录。</p>
+<details><summary>怎样从铜面和接触误差算出电流上界</summary>
+<p>总电流固定为 3 A。将提取的铜面阻抗矩阵与各支路串联电阻相加，得到 A。解 A × y = 1，把各项 y 按总和归一后乘以 3 A，即为每针电流。每次求解都检查各脚压降相同和电流守恒。</p>
+<p>对称正定的 A，令 K = A⁻¹ − yyᵀ / ∑y。先在所有支路电阻下界核 K 对角为正、其余元素为负。第 j 路电阻增加 d 时，K 减去 d × K[:,j] × K[j,:] / (1 + d × K[j,j])。第 j 行列按正比例缩小，其他非对角项只会减小。</p>
+<p>电流对该电阻的变化率为 −K[:,j] × Iⱼ。于是本针取下界、其余针取上界时，本针分流最大。程序用完整求解复核逐针结果，供电侧另与 2,048 组端点穷举比对。前提失败时停止判读。</p>
+<p>供电侧计入 1.1 Ω 配平电阻的公差、温漂和线宽偏差。回流铜面分别取 0.8、1、1.25 倍。只讨论载板静态等电位模型。实际模组内回流、瞬态、接触老化、温升和保护仍需独立测量。具体设计比较见<a href="RESEARCH-020-beni-eda.html#x5-power">逐针回流</a>。</p>
+</details>
+</div></div>
+</section>
+<section id="resume">
+<div class="eyebrow">RECOVERY　/　RECEIPTS</div>
+<h2>断电后怎样找到断点</h2>
+<p>先核同一活动计划与最新纠正。把 <code>$run</code> 指回终端打印的原运行目录。先看 <code>run.json</code> 中的案例名，沿用相同套件、安装目录和缓存。若尚未写出 run.json，就修复启动错误后用新目录开始。</p>
+<pre>powershell.exe -NoProfile -NonInteractive -File .\scripts\engineering_setup.ps1 -Mode Resume -Suite bench -RunDir $run</pre>
+<p>上例对应机电联查。自选案例则在<a href="#start">单跑窗口</a>中先重设 <code>$py</code> 和引擎路径，再执行下方命令。未完成的尝试保留用于定位故障。</p>
+<pre>Get-Content -LiteralPath (Join-Path $run 'run.json') -Raw
+&amp; $py -X utf8 scripts/engineering_loop.py --resume $run
+$state = Get-Content -LiteralPath (Join-Path $run 'status.json') -Raw | ConvertFrom-Json
+$state.pending
+$state.cases</pre>
+<div class="grid">
+<article><h3>0　验证完成</h3><p>在 <code>status.json</code> 找每项的 folder。打开其中的 <code>record.json</code> 和 <code>payload/values.json</code>，对照 measured、negative 和 scope。只对本次检查覆盖的工况下结论。</p></article>
+<article><h3>1　判据拒绝</h3><p>读 <code>reason</code>，从输入版次、几何、残差或反例中找到第一个不一致。不要放松阈值掩盖变化。若设计已换版，单独建有来源的新基线。</p></article>
+<article><h3>2　无法判定</h3><p>区分 unavailable 缺工具或数据与 error 执行失败。核安装、真实文件和 <code>failure.txt</code> 或求解日志。父项缺失时 blocked 表明子项还没有独立结论。</p></article>
+<article><h3>3　按指定位置停下</h3><p>仅在 <code>--stop-after</code> 后仍有未执行项目时出现。真实崩溃可能没有退出记录。只要 <code>run.json</code> 已写入，恢复会检查历史成功记录和每一件输出。</p></article>
+</div>
+<p>程序按案例比较所读文件、求值函数、引擎、环境与父记录。无关结果可沿用，<code>reused</code> 为真时 <code>seconds</code> 是原执行耗时。删去一个输出、改一位网格数据或修改父项都会使相关记录失效。不要让两个进程同时写同一运行目录。</p>
+</section>
+<section id="repeat">
+<div class="eyebrow">REPRODUCIBILITY　/　RUNS</div>
+<h2>如何证明下一次还能做到</h2>
+<p>用同一版源码在两个独立运行目录复算。以下命令先生成两份完整记录，再离线比较。两个目录要分别执行，复制整份运行记录会被拒绝。</p>
+<pre>$homeDir = Join-Path $env:LOCALAPPDATA 'Beni/replay'
+$one = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+$two = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+$entry = '.\scripts\engineering_setup.ps1'
+powershell.exe -NoProfile -NonInteractive -File $entry -Suite bench -RunDir $one
+if ($LASTEXITCODE -ne 0) { throw 'A' }
+powershell.exe -NoProfile -NonInteractive -File $entry -Suite bench -RunDir $two -Offline
+if ($LASTEXITCODE -ne 0) { throw 'B' }
+powershell.exe -NoProfile -NonInteractive -File $entry -Mode Compare -Suite bench -RunDir $one -Against $two</pre>
+<p><a href="assets/engineering/replay-bench.json">本机两份独立环境的记录</a>覆盖 17 项。更改布线比较后，首轮沿用 14 项，只重算布线、信号和试装。另一轮从仓库文件重新取出证据，在不同安装目录从头执行。两轮读数与反例一致。目标机首次运行须单独保存自己的记录。</p>
+<p>中文路径下，Z3 直接打开 <code>timing.smt2</code> 曾报读取失败。同一份文件移到英文路径能求解。现由 Python 读取原文交给求解器，两套环境均只重跑接线与时序这一项。继续执行前查 <code>status.json</code>，工具出错与模型违例分开处理。</p>
+<p>下面保留整机与原片的中断试验。先在单跑窗口配置工具，取齐整机与原片，使用新的两个目录。第二次在接线和时序完成后主动中断，再恢复。</p>
+<pre>&amp; $py -X utf8 scripts/test_engineering_loop.py -v
+if ($LASTEXITCODE -ne 0) { throw 'Fault controls' }
+$run = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 scripts/engineering_loop.py --suite full --out $run
+if ($LASTEXITCODE -ne 0) { throw 'Reference' }
+$again = Join-Path $homeDir ([guid]::NewGuid().ToString('N'))
+&amp; $py -X utf8 scripts/engineering_loop.py --suite full --stop-after channels --out $again
+if ($LASTEXITCODE -ne 3) { throw 'Unexpected checkpoint' }
+&amp; $py -X utf8 scripts/engineering_loop.py --resume $again
+&amp; $py -X utf8 scripts/compare_engineering_runs.py $run $again</pre>
+<p><a href="../scripts/compare_engineering_runs.py">比较工具</a>核父记录、输出文件内容、程序、输入与运行目录的独立性。环境版本单列。比较 measured、negative、scope 的完整值。双工具试板只对告警顺序及无向端点次序作等价处理，保留方向、脚位、次数和限值。差异要逐项定位，绝不为通过而四舍五入。</p>
+<div class="grid">
+<article><div class="eyebrow">FRESH ENVIRONMENT</div><h3>独立工作区</h3><p>从仓库可携带的依赖生成副本，移除对原工程缓存的依赖。以新建 Python 环境复验，复用同一台机器上的 FreeCAD、Blender 与 CalculiX。</p></article>
+<article><div class="eyebrow">RESUME</div><h3>有意中断</h3><p>两次完整执行加一次中断接续，十二项读数及反例相同。接续时沿用前五项，重新执行余下七项。见<a href="assets/engineering/replay.json">同版对照与版本记录</a>。</p></article>
+<article><div class="eyebrow">CORRUPTION</div><h3>故障注入</h3><p>在测试副本翻转大腿网格的一个数据位，只有实体与渲染重做。伪造输入来源、重复零件、删去反例、移除工具或篡改结果，均由<a href="../scripts/test_engineering_loop.py">故障测试</a>区分。</p></article>
+</div>
+<h3>换版与新工况</h3>
+<ul>
+<li>新增案例先留真实旧缺陷、预期方向、否决条件与适用范围。在 <a href="../scripts/engineering_cases.py">engineering_cases</a> 接入原函数，在 <a href="../scripts/engineering_loop.py">CASES</a> 登记所有实际读取的输入、依赖和子进程。为新增判据补一个能改变结论的真实反例。</li>
+<li>已有装配或输入变更，先核 <a href="../reference/engineering/snapshot.json">原始来源</a>。只在原始材料齐全时才用 <code>python scripts/capture_loop_inputs.py --out 新目录</code> 生成候选。检查几何、单位、板卡摘要和基准后再采用，旧结果仍按旧模型解读。</li>
+<li>保留新旧结果和失败原因。确认旧案与新案同条件后再改展示数字。加删脚本、函数或工具依赖后用 <code>python scripts/engineering_catalog.py --out 新索引.js</code> 复核归类与函数，更新 <code>docs/assets/engineering/catalog.js</code> 后无参数运行检查一致性。</li>
+<li>引入新声学或电磁软件时，先找能复现的简化算例。记录版本、材料、激励、边界、网格和收敛误差。用独立解校验量级，堵孔或切断参考层应改变结果。只有可无界面执行、读回、发现已知错误并恢复时才纳入常规案例。</li>
+<li>新增电路板时按<a href="#eda">试板的选型与实物要求</a>先锁定版次、引脚和装配边界。没有专属证据的电气性能保留待验。</li>
+</ul>
+</section>
+</main>
+<footer><span>SOP-010　·　Beni 4K　/　多地形跟拍轮式机器人</span><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>

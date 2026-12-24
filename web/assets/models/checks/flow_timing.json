@@ -1,0 +1,920 @@
+{
+ "input_hashes": {
+  "CPU": "380875a0aa649b0e2ff9a936f861020d9756763d29b7216ac265949969ef45b4",
+  "Encoder": "048387277f7c83cd1f089db013870c05f74ce9073cec729fdf6b3129380c7ecd",
+  "EyeL": "d39e806b8a734906ed8f7bf9bd268c8efa2a91aa219591e68e5c85472b515167",
+  "EyeR": "9581f3e240e54abec454641468c683d5a4bed82d8dd052f96ee55124da07366e",
+  "ISP": "3796fba6c3507688fa966626bdeb9761331785e8063fe326854322092e2f659c",
+  "Mic1": "f92fe643b11c9741e4bf09f9b964be1aaef08ad9d2f3fc22b9a1107cfac76ef5",
+  "Mic2": "29f01e3a9c42ea41f2452658992abbe54481d71dc76bf926fe81bb274985872a",
+  "Mic3": "b326c9232eac44f6ae6a8e4bd490af390e4dab1b3af1db5fcd6fda9b7c3bdec6",
+  "Sensor": "24a380c55a66919575d8abe9bd4298cd1242387a63ed9ac5a8ab2e440c0c1c85",
+  "UWB": "1d1b4aeea5879c5f4702bfbf9e399e4e4a1f9309067c0e1437c1dbcf6c85b4ec",
+  "Yaw": "4238875dee7b57d5b3c339fe870491b27a247f9d61339b0932bba835eed3ad68",
+  "bc2": "fba97b925522178bfcd52e9e70ad89c4c9e8fa65f7a095bf8a907ea5959ca22b",
+  "foc_8323_left": "89d6d7fa8e9befcdbd85e1476020c4fd61f78969a4e2d7ecfb6efd102ba4c3f4",
+  "foc_8323_right": "24c87aa1b3fd426e8290f1e92c797ec4447ed392442ad0dfad0c49ca2b108436"
+ },
+ "sources": [
+  "Beni_ZH_V1.1.pdf pp85-86",
+  "T5838 DS-000383 1.2 pp8,33,34,table 26",
+  "AIC8800D40X2 p17 table 14",
+  "drv8323 sec 8.5.1, timing p19 and table 8-15",
+  "open_ineb/docs/hardware.md sec 3"
+ ],
+ "interfaces": {
+  "contacts": {
+   "ISP.D0+": [
+    "JF.5",
+    "U1.BND122"
+   ],
+   "Sensor.D0+": [
+    "U1.BND23",
+    "JF.23"
+   ],
+   "ISP.D0-": [
+    "JF.6",
+    "U1.BND123"
+   ],
+   "Sensor.D0-": [
+    "U1.BND22",
+    "JF.22"
+   ],
+   "ISP.D1+": [
+    "JF.8",
+    "U1.BND124"
+   ],
+   "Sensor.D1+": [
+    "U1.BND20",
+    "JF.20"
+   ],
+   "ISP.D1-": [
+    "JF.9",
+    "U1.BND125"
+   ],
+   "Sensor.D1-": [
+    "U1.BND19",
+    "JF.19"
+   ],
+   "ISP.D2+": [
+    "JF.11",
+    "U1.BND126"
+   ],
+   "Sensor.D2+": [
+    "U1.BND17",
+    "JF.17"
+   ],
+   "ISP.D2-": [
+    "JF.12",
+    "U1.BND127"
+   ],
+   "Sensor.D2-": [
+    "U1.BND16",
+    "JF.16"
+   ],
+   "ISP.D3+": [
+    "JF.14",
+    "U1.BND128"
+   ],
+   "Sensor.D3+": [
+    "U1.BND14",
+    "JF.14"
+   ],
+   "ISP.D3-": [
+    "JF.15",
+    "U1.BND129"
+   ],
+   "Sensor.D3-": [
+    "U1.BND13",
+    "JF.13"
+   ],
+   "ISP.CLK+": [
+    "JF.2",
+    "U1.BND120"
+   ],
+   "Sensor.CLK+": [
+    "U1.BND26",
+    "JF.26"
+   ],
+   "ISP.CLK-": [
+    "JF.3",
+    "U1.BND121"
+   ],
+   "Sensor.CLK-": [
+    "U1.BND25",
+    "JF.25"
+   ],
+   "ISP.XUSB+": [
+    "JX.2",
+    "U1.BND73"
+   ],
+   "CPU.XUSB+": [
+    "JI.27",
+    "U1.BND139"
+   ],
+   "ISP.XUSB-": [
+    "JX.3",
+    "U1.BND74"
+   ],
+   "CPU.XUSB-": [
+    "JI.26",
+    "U1.BND140"
+   ],
+   "CPU.SD_D0": [
+    "U5.27",
+    "R140.2",
+    "U1.BND133"
+   ],
+   "ISP.SD_D0": [
+    "JS.7",
+    "R114.2",
+    "U1.BND85"
+   ],
+   "CPU.SD_D1": [
+    "U5.28",
+    "R141.2",
+    "U1.BND134"
+   ],
+   "ISP.SD_D1": [
+    "JS.8",
+    "R115.2",
+    "U1.BND86"
+   ],
+   "CPU.SD_D2": [
+    "U5.23",
+    "R142.2",
+    "U1.BND129"
+   ],
+   "ISP.SD_D2": [
+    "JS.1",
+    "R110.2",
+    "U1.BND81"
+   ],
+   "CPU.SD_D3": [
+    "U5.24",
+    "R143.2",
+    "U1.BND130"
+   ],
+   "ISP.SD_D3": [
+    "JS.2",
+    "R111.2",
+    "U1.BND82"
+   ],
+   "CPU.SD_CMD": [
+    "U5.25",
+    "R144.2",
+    "U1.BND131"
+   ],
+   "ISP.SD_CMD": [
+    "JS.3",
+    "R112.2",
+    "U1.BND83"
+   ],
+   "ISP.A_CLK": [
+    "R113.1",
+    "U1.BND84"
+   ],
+   "ISP.SD_CLK": [
+    "JS.5",
+    "R113.2"
+   ],
+   "CPU.SD_CLK": [
+    "U5.26",
+    "U1.BND132"
+   ],
+   "ISP.A3_NRST": [
+    "JX.7",
+    "TP16.1",
+    "U1.BND77"
+   ],
+   "CPU.A3_NRST": [
+    "JI.22",
+    "R152.2",
+    "U1.BND143"
+   ],
+   "ISP.A3_FSYNC": [
+    "JX.10",
+    "U5.7",
+    "TP11.1",
+    "U1.BND79"
+   ],
+   "CPU.A3_FSYNC": [
+    "JI.19",
+    "U1.BND145"
+   ],
+   "ISP.X_TX": [
+    "JX.5",
+    "TP14.1",
+    "U1.BND75"
+   ],
+   "CPU.X_TX": [
+    "JI.24",
+    "U1.BND141"
+   ],
+   "ISP.X_RX": [
+    "JX.6",
+    "TP15.1",
+    "U1.BND76"
+   ],
+   "CPU.X_RX": [
+    "JI.23",
+    "U1.BND142"
+   ],
+   "CPU.PDM_CLK": [
+    "JM0.3",
+    "JM1.3",
+    "JM2.3",
+    "R137.1"
+   ],
+   "CPU.X_PDM_CLK": [
+    "R137.2",
+    "U1.BND184"
+   ],
+   "CPU.PDM0": [
+    "JM0.4",
+    "JM1.4",
+    "TP13.1",
+    "R138.1"
+   ],
+   "CPU.X_PDM0": [
+    "R138.2",
+    "U1.BND185"
+   ],
+   "CPU.PDM1": [
+    "JM2.4",
+    "TP14.1",
+    "R139.1"
+   ],
+   "CPU.X_PDM1": [
+    "R139.2",
+    "U1.BND186"
+   ],
+   "Mic1.IO_1V8": [
+    "U1.7",
+    "JP.2",
+    "C101.1"
+   ],
+   "Mic1.PDM_CLK": [
+    "U1.6",
+    "JP.3"
+   ],
+   "Mic1.PDM0": [
+    "U1.1",
+    "JP.4"
+   ],
+   "Mic1.GND": [
+    "U1.2",
+    "U1.3",
+    "JP.1",
+    "JP.5",
+    "C101.2",
+    "TP1.1"
+   ],
+   "Mic2.IO_1V8": [
+    "U1.2",
+    "U1.7",
+    "JP.2",
+    "C101.1"
+   ],
+   "Mic2.PDM_CLK": [
+    "U1.6",
+    "JP.3"
+   ],
+   "Mic2.PDM0": [
+    "U1.1",
+    "JP.4"
+   ],
+   "Mic2.GND": [
+    "U1.3",
+    "JP.1",
+    "JP.5",
+    "C101.2",
+    "TP1.1"
+   ],
+   "Mic3.IO_1V8": [
+    "U1.7",
+    "JP.2",
+    "C101.1"
+   ],
+   "Mic3.PDM_CLK": [
+    "U1.6",
+    "JP.3"
+   ],
+   "Mic3.PDM1": [
+    "U1.1",
+    "JP.4"
+   ],
+   "Mic3.GND": [
+    "U1.2",
+    "U1.3",
+    "JP.1",
+    "JP.5",
+    "C101.2",
+    "TP1.1"
+   ],
+   "CPU.RS_L_A": [
+    "U7L.6",
+    "R117.1",
+    "JB.10"
+   ],
+   "bc2.RS_L_A": [
+    "JL_HIP.1",
+    "JL_KNEE.1",
+    "JX.10",
+    "C_L-HIP_0.1",
+    "C_L-KNEE_0.1"
+   ],
+   "CPU.RS_L_B": [
+    "U7L.7",
+    "R117.2",
+    "JB.11"
+   ],
+   "bc2.RS_L_B": [
+    "JL_HIP.2",
+    "JL_KNEE.2",
+    "JX.11",
+    "C_L-HIP_1.1",
+    "C_L-KNEE_1.1"
+   ],
+   "foc_8323_left.A": [
+    "J1.3",
+    "U3.6",
+    "R7.1"
+   ],
+   "foc_8323_left.B": [
+    "J1.2",
+    "U3.7",
+    "R7.2"
+   ],
+   "foc_8323_left.GND": [
+    "J1.1",
+    "U1.2",
+    "U1.12",
+    "U1.13",
+    "U1.22",
+    "U1.27",
+    "U1.34",
+    "U1.35",
+    "U1.43",
+    "U1.49",
+    "U2.14",
+    "U2.16",
+    "U2.32",
+    "U2.33",
+    "U3.5",
+    "U3.9",
+    "R20.1",
+    "R21.1",
+    "R22.1",
+    "D1.1",
+    "C1.1",
+    "C2.1",
+    "C11.2",
+    "C19.2",
+    "C12.1",
+    "R5.1",
+    "C5.2",
+    "C6.2",
+    "C7.2",
+    "C8.2",
+    "C9.2",
+    "C10.2",
+    "C21.2",
+    "C13.1",
+    "C14.1",
+    "C15.1",
+    "C16.2",
+    "C17.1",
+    "C18.2",
+    "R3.2",
+    "R6.2",
+    "R8.2",
+    "R11.1",
+    "C22.2",
+    "C23.2",
+    "J3.5",
+    "TP.3"
+   ],
+   "foc_8323_left.VM": [
+    "J1.4",
+    "U1.6",
+    "U1.7",
+    "U1.47",
+    "Q1.8",
+    "Q1.7",
+    "Q1.6",
+    "Q1.5",
+    "Q1.9",
+    "Q3.8",
+    "Q3.7",
+    "Q3.6",
+    "Q3.5",
+    "Q3.9",
+    "Q5.8",
+    "Q5.7",
+    "Q5.6",
+    "Q5.5",
+    "Q5.9",
+    "C4.2",
+    "C11.1",
+    "C19.1",
+    "C12.2",
+    "C5.1",
+    "C6.1",
+    "C7.1",
+    "C8.1",
+    "C9.1",
+    "C10.1",
+    "C21.1",
+    "R10.1"
+   ],
+   "foc_8323_left.DIR": [
+    "U2.22",
+    "U3.2",
+    "U3.3",
+    "R6.1"
+   ],
+   "foc_8323_left.TX": [
+    "U2.29",
+    "U3.4"
+   ],
+   "foc_8323_left.RX": [
+    "U2.30",
+    "U3.1"
+   ],
+   "foc_8323_left.CS": [
+    "U1.32",
+    "U2.9",
+    "R9.1"
+   ],
+   "foc_8323_left.CK": [
+    "U1.31",
+    "U2.10"
+   ],
+   "foc_8323_left.SO": [
+    "U1.29",
+    "U2.11",
+    "R2.1"
+   ],
+   "foc_8323_left.DI": [
+    "U1.30",
+    "U2.12"
+   ],
+   "foc_8323_left.ENABLE": [
+    "U1.33",
+    "U2.21",
+    "R3.1"
+   ],
+   "foc_8323_left.FAULT": [
+    "U1.28",
+    "U2.31",
+    "R1.1"
+   ],
+   "foc_8323_left.EN": [
+    "U1.38",
+    "U1.40",
+    "U1.42",
+    "U2.13",
+    "R8.1"
+   ],
+   "foc_8323_left.HA": [
+    "U1.37",
+    "U2.18"
+   ],
+   "foc_8323_left.HB": [
+    "U1.39",
+    "U2.19"
+   ],
+   "foc_8323_left.HC": [
+    "U1.41",
+    "U2.20"
+   ],
+   "foc_8323_left.IA": [
+    "U1.25",
+    "U2.5"
+   ],
+   "foc_8323_left.IB": [
+    "U1.24",
+    "U2.6"
+   ],
+   "foc_8323_left.IC": [
+    "U1.23",
+    "U2.7"
+   ],
+   "foc_8323_left.U": [
+    "J2.1",
+    "U1.9",
+    "Q1.1",
+    "Q1.2",
+    "Q1.3",
+    "Q2.8",
+    "Q2.7",
+    "Q2.6",
+    "Q2.5",
+    "Q2.9"
+   ],
+   "foc_8323_left.V": [
+    "J2.2",
+    "U1.16",
+    "Q3.1",
+    "Q3.2",
+    "Q3.3",
+    "Q4.8",
+    "Q4.7",
+    "Q4.6",
+    "Q4.5",
+    "Q4.9"
+   ],
+   "foc_8323_left.W": [
+    "J2.3",
+    "U1.19",
+    "Q5.1",
+    "Q5.2",
+    "Q5.3",
+    "Q6.8",
+    "Q6.7",
+    "Q6.6",
+    "Q6.5",
+    "Q6.9"
+   ],
+   "CPU.RS_R_A": [
+    "U7R.6",
+    "R119.1",
+    "JB.13"
+   ],
+   "bc2.RS_R_A": [
+    "JR_HIP.1",
+    "JR_KNEE.1",
+    "JX.13",
+    "C_R-HIP_0.1",
+    "C_R-KNEE_0.1"
+   ],
+   "CPU.RS_R_B": [
+    "U7R.7",
+    "R119.2",
+    "JB.14"
+   ],
+   "bc2.RS_R_B": [
+    "JR_HIP.2",
+    "JR_KNEE.2",
+    "JX.14",
+    "C_R-HIP_1.1",
+    "C_R-KNEE_1.1"
+   ],
+   "foc_8323_right.A": [
+    "J1.3",
+    "U3.6",
+    "R7.1"
+   ],
+   "foc_8323_right.B": [
+    "J1.2",
+    "U3.7",
+    "R7.2"
+   ],
+   "foc_8323_right.GND": [
+    "J1.1",
+    "U1.2",
+    "U1.12",
+    "U1.13",
+    "U1.22",
+    "U1.27",
+    "U1.34",
+    "U1.35",
+    "U1.43",
+    "U1.49",
+    "U2.14",
+    "U2.16",
+    "U2.32",
+    "U2.33",
+    "U3.5",
+    "U3.9",
+    "R20.1",
+    "R21.1",
+    "R22.1",
+    "D1.1",
+    "C1.1",
+    "C2.1",
+    "C11.2",
+    "C19.2",
+    "C12.1",
+    "R5.1",
+    "C5.2",
+    "C6.2",
+    "C7.2",
+    "C8.2",
+    "C9.2",
+    "C10.2",
+    "C21.2",
+    "C13.1",
+    "C14.1",
+    "C15.1",
+    "C16.2",
+    "C17.1",
+    "C18.2",
+    "R3.2",
+    "R6.2",
+    "R8.2",
+    "R11.1",
+    "C22.2",
+    "C23.2",
+    "J3.5",
+    "TP.3"
+   ],
+   "foc_8323_right.VM": [
+    "J1.4",
+    "U1.6",
+    "U1.7",
+    "U1.47",
+    "Q1.8",
+    "Q1.7",
+    "Q1.6",
+    "Q1.5",
+    "Q1.9",
+    "Q3.8",
+    "Q3.7",
+    "Q3.6",
+    "Q3.5",
+    "Q3.9",
+    "Q5.8",
+    "Q5.7",
+    "Q5.6",
+    "Q5.5",
+    "Q5.9",
+    "C4.2",
+    "C11.1",
+    "C19.1",
+    "C12.2",
+    "C5.1",
+    "C6.1",
+    "C7.1",
+    "C8.1",
+    "C9.1",
+    "C10.1",
+    "C21.1",
+    "R10.1"
+   ],
+   "foc_8323_right.DIR": [
+    "U2.22",
+    "U3.2",
+    "U3.3",
+    "R6.1"
+   ],
+   "foc_8323_right.TX": [
+    "U2.29",
+    "U3.4"
+   ],
+   "foc_8323_right.RX": [
+    "U2.30",
+    "U3.1"
+   ],
+   "foc_8323_right.CS": [
+    "U1.32",
+    "U2.9",
+    "R9.1"
+   ],
+   "foc_8323_right.CK": [
+    "U1.31",
+    "U2.10"
+   ],
+   "foc_8323_right.SO": [
+    "U1.29",
+    "U2.11",
+    "R2.1"
+   ],
+   "foc_8323_right.DI": [
+    "U1.30",
+    "U2.12"
+   ],
+   "foc_8323_right.ENABLE": [
+    "U1.33",
+    "U2.21",
+    "R3.1"
+   ],
+   "foc_8323_right.FAULT": [
+    "U1.28",
+    "U2.31",
+    "R1.1"
+   ],
+   "foc_8323_right.EN": [
+    "U1.38",
+    "U1.40",
+    "U1.42",
+    "U2.13",
+    "R8.1"
+   ],
+   "foc_8323_right.HA": [
+    "U1.37",
+    "U2.18"
+   ],
+   "foc_8323_right.HB": [
+    "U1.39",
+    "U2.19"
+   ],
+   "foc_8323_right.HC": [
+    "U1.41",
+    "U2.20"
+   ],
+   "foc_8323_right.IA": [
+    "U1.25",
+    "U2.5"
+   ],
+   "foc_8323_right.IB": [
+    "U1.24",
+    "U2.6"
+   ],
+   "foc_8323_right.IC": [
+    "U1.23",
+    "U2.7"
+   ],
+   "foc_8323_right.U": [
+    "J2.1",
+    "U1.9",
+    "Q1.1",
+    "Q1.2",
+    "Q1.3",
+    "Q2.8",
+    "Q2.7",
+    "Q2.6",
+    "Q2.5",
+    "Q2.9"
+   ],
+   "foc_8323_right.V": [
+    "J2.2",
+    "U1.16",
+    "Q3.1",
+    "Q3.2",
+    "Q3.3",
+    "Q4.8",
+    "Q4.7",
+    "Q4.6",
+    "Q4.5",
+    "Q4.9"
+   ],
+   "foc_8323_right.W": [
+    "J2.3",
+    "U1.19",
+    "Q5.1",
+    "Q5.2",
+    "Q5.3",
+    "Q6.8",
+    "Q6.7",
+    "Q6.6",
+    "Q6.5",
+    "Q6.9"
+   ],
+   "CPU.RS_H_A": [
+    "U7H.6",
+    "R121.1",
+    "JB.16"
+   ],
+   "bc2.RS_H_A": [
+    "JGIM.1",
+    "JX.16",
+    "C_GIM_0.1"
+   ],
+   "CPU.RS_H_B": [
+    "U7H.7",
+    "R121.2",
+    "JB.17"
+   ],
+   "bc2.RS_H_B": [
+    "JGIM.2",
+    "JX.17",
+    "C_GIM_1.1"
+   ]
+  },
+  "microphone_slots": {
+   "PDM0.rise": "Mic1",
+   "PDM0.fall": "Mic2",
+   "PDM1.rise": "Mic3"
+  },
+  "matched_pins": 150,
+  "limits": [
+   "U1 on CPU, ISP and Sensor terminates at logical ports, not a manufacturer ball map",
+   "FPC mating order is modeled. Equality across the flex tail does not demonstrate signal quality.",
+   "Knee to wheel branch and gimbal terminate at harness model or connector, no gimbal board IC pin table"
+  ]
+ },
+ "model": {
+  "model": "proposed. Terminal evidence and declarations are separate from vendor electrical sign-off.",
+  "PDM": "3.072 MHz, 64:1 to 48 kHz, 16-bit x 3 PCM. 1.8 V. 54 pF fixture. Assumed host setup/hold 6/2 ns and skew ±2 ns. 6 ms typical wake, not a maximum.",
+  "SPI": "DRV8323RS 3.3 V digital. Mode 1, 5 MHz, launch rising capture falling, clock idle low, CS 100/100/500 ns. Control 0x1020.",
+  "SDIO": "AIC at 1.8 V I/O, negotiated HS 50 MHz x 4. Output captured on following edge. Assumed host setup/hold 3/1.5 ns, slew <3 ns. 20 MB/s only above or at 80% utilization.",
+  "microSD": "3.3 V domain. V30 card. 120 Mbit/s candidate target plus 256 kbit/s audio, media bandwidth only. Not bench throughput.",
+  "raw": "4K60 RAW10 with 20% blanking and overhead needs 5.97 Gbit/s, 4 x 2.0 Gbit/s assumed. Source bit depth not implied by HEVC format.",
+  "transport": "Hypothetical USB2 HS carrying encoded stream and 24 Mbit/s preview. Clock-domain handoff assumes buffered frames, not direct sampling of asynchronous data.",
+  "controls": "3 Mbaud 8N1 parallel left/right. Assumed 24-byte requests and replies, 12 us gaps, three addresses per 1 ms. 100 us is not a valid slot for the entire bus.",
+  "deadlines": "4 frames. 2-frame camera-to-command budget. Bounded buffered processing and 20 kHz PWM latch. 3 ms stale on low-level command, independent of video frame rate. No mechanical response estimate.",
+  "boot": "startup order relative to a ready host in simulation only, not cold boot latency. Firmware and active reset hold not demonstrated.",
+  "gaps": [
+   "X5, A350, OV50H balls",
+   "installed SD/eMMC and DDR timing",
+   "codec peak burst, FIFO crossing and synchronizers",
+   "SI, impedance, jitter, crosstalk and power rail transients",
+   "OEM register dump and measured latency"
+  ]
+ },
+ "solver": "5.5.0",
+ "domain": "sat",
+ "violation_search": "unsat",
+ "claims": {
+  "HQ_clock": "(and (>= (/ 15625.0 48.0) 208.0)\n     (<= (/ 15625.0 48.0) 2500.0)\n     (<= pdm_tr_ns 25.0)\n     (<= (* (/ 15625.0 48.0) 2.0) 1000.0)\n     (>= (* (/ 15625.0 48.0) 37.0) 10000.0))",
+  "pdm_rise": "(let ((a!1 (- (/ (* (- 100.0 mark_percent) (/ 15625.0 48.0)) 100.0) enable_ns)))\n  (and (>= (- a!1 pdm_skew_ns) 6.0)\n       (>= (+ disabled_ns pdm_skew_ns) 2.0)\n       (> (- (- enable_ns disabled_ns) (* 2.0 pdm_skew_ns)) 0.0)))",
+  "pdm_fall": "(let ((a!1 (- (- (/ (* mark_percent (/ 15625.0 48.0)) 100.0) enable_ns)\n              pdm_skew_ns)))\n  (and (>= a!1 6.0)\n       (>= (+ disabled_ns pdm_skew_ns) 2.0)\n       (> (- (- enable_ns disabled_ns) (* 2.0 pdm_skew_ns)) 0.0)))",
+  "spi_half": "(and (>= sclk_high_ns 50.0)\n     (>= (- 200.0 sclk_high_ns) 50.0)\n     (>= (+ (- 200.0 sclk_high_ns) sclk_high_ns) 100.0))",
+  "spi_data": "(and (>= (- (- sclk_high_ns mcu_launch_ns) spi_skew_ns) 20.0)\n     (>= (+ (- 200.0 sclk_high_ns) mcu_launch_ns spi_skew_ns) 30.0)\n     (>= (+ (- sclk_high_ns drv_sdo_ns) spi_skew_ns) 9.0))",
+  "spi_select": "(and (>= (- 100.0 spi_skew_ns) 50.0)\n     (>= (+ 100.0 spi_skew_ns) 50.0)\n     (>= (- 500.0 spi_skew_ns) 400.0)\n     (>= (- 500.0 spi_skew_ns) 10.0))",
+  "spi_word": "(and (= ((_ extract 15 11) spi_word) #b00010)\n     (= ((_ extract 6 5) spi_word) #b01)\n     true)",
+  "sdio_drive": "(let ((a!1 (>= (- (- (- 20.0 sdio_high_ns) sd_host_launch_ns) sd_skew_ns) 6.0)))\n  (and a!1 (>= (+ sdio_high_ns sd_host_launch_ns sd_skew_ns) 2.0)))",
+  "sdio_read": "(and (>= (+ 6.0 sd_skew_ns) 3.0) (>= (- (/ 5.0 2.0) sd_skew_ns) (/ 3.0 2.0)))",
+  "sdio_clock": "(and (>= sdio_high_ns 7.0) (>= (- 20.0 sdio_high_ns) 7.0) (<= sd_rise_ns 3.0))",
+  "raw_lane": "True",
+  "media_path": "(and true true)",
+  "wifi_path": "True",
+  "boot": "(and (<= power_good_us reset_release_us)\n     (<= (+ reset_release_us 5000.0) video_start_us)\n     (>= (- video_start_us power_good_us) 6000.0)\n     (>= drive_enable_us power_good_us)\n     (>= (- spi_begin_us drive_enable_us) 1000.0))",
+  "leg_uart": "True",
+  "leg_sample": "(let ((a!1 (< (+ (/ (* (/ 19.0 2.0) uart_skew_percent) 100.0) (/ 1.0 16.0))\n              (/ 1.0 2.0)))\n      (a!2 (> (- (/ (* (/ 19.0 2.0) uart_skew_percent) 100.0) (/ 1.0 16.0))\n              (- (/ 1.0 2.0)))))\n  (and a!1 a!2))",
+  "drive_after_init": "(and (> pwm_start_us\n        (+ spi_begin_us (/ 15600000000000001.0 1000000000000000.0)))\n     (> pwm_start_us drive_enable_us)\n     (> pwm_start_us power_good_us))",
+  "deadline_0": "(let ((a!1 (+ (+ (* (/ 50000.0 3.0) 0.0) video_start_us)\n              readout0\n              isp0\n              preview0\n              decision0)))\n(let ((a!2 (<= (- (+ a!1 schedule0 552.0 50.0)\n                  (+ (* (/ 50000.0 3.0) 0.0) video_start_us))\n               33333.0)))\n  (and a!2\n       (<= pwm_start_us (+ a!1 schedule0 552.0 50.0))\n       true\n       (<= (- (+ a!1 schedule0 552.0 50.0) a!1) 2000.0))))",
+  "deadline_1": "(let ((a!1 (+ (+ (* (/ 50000.0 3.0) 1.0) video_start_us)\n              readout1\n              isp1\n              preview1\n              decision1)))\n(let ((a!2 (<= (- (+ a!1 schedule1 552.0 50.0)\n                  (+ (* (/ 50000.0 3.0) 1.0) video_start_us))\n               33333.0)))\n  (and a!2\n       (<= pwm_start_us (+ a!1 schedule1 552.0 50.0))\n       true\n       (<= (- (+ a!1 schedule1 552.0 50.0) a!1) 2000.0))))",
+  "deadline_2": "(let ((a!1 (+ (+ (* (/ 50000.0 3.0) 2.0) video_start_us)\n              readout2\n              isp2\n              preview2\n              decision2)))\n(let ((a!2 (<= (- (+ a!1 schedule2 552.0 50.0)\n                  (+ (* (/ 50000.0 3.0) 2.0) video_start_us))\n               33333.0)))\n  (and a!2\n       (<= pwm_start_us (+ a!1 schedule2 552.0 50.0))\n       true\n       (<= (- (+ a!1 schedule2 552.0 50.0) a!1) 2000.0))))",
+  "deadline_3": "(let ((a!1 (+ (+ (* (/ 50000.0 3.0) 3.0) video_start_us)\n              readout3\n              isp3\n              preview3\n              decision3)))\n(let ((a!2 (<= (- (+ a!1 schedule3 552.0 50.0)\n                  (+ (* (/ 50000.0 3.0) 3.0) video_start_us))\n               33333.0)))\n  (and a!2\n       (<= pwm_start_us (+ a!1 schedule3 552.0 50.0))\n       true\n       (<= (- (+ a!1 schedule3 552.0 50.0) a!1) 2000.0))))",
+  "watchdog": "(=> (or (>= stale_us 3000.0) (not crc) (not seqgood) driver_fault)\n    (not (and crc seqgood (< stale_us 3000.0) (not driver_fault))))",
+  "live": "(=> (and (<= stale_us 2000.0) crc seqgood (not driver_fault))\n    (and crc seqgood (< stale_us 3000.0) (not driver_fault)))"
+ },
+ "negative_controls": {
+  "phase": "('PDM contention', 'PDM0.rise', 'Mic2', 'Mic1')",
+  "polarity": "('bc2', 'RS_R_A', ('JX', 'JR_HIP.1', 'JR_KNEE.1'), ['JR_KNEE.1', 'JX.13', 'C_R-HIP_0.1', 'C_R-KNEE_0.1'])",
+  "pdm_skew": {
+   "pdm_rise": {
+    "mark_percent": "45",
+    "disabled_ns": "5",
+    "pdm_skew_ns": "-7/2",
+    "enable_ns": "30"
+   },
+   "pdm_fall": {
+    "mark_percent": "45",
+    "disabled_ns": "5",
+    "pdm_skew_ns": "-7/2",
+    "enable_ns": "30"
+   }
+  },
+  "incomplete": {
+   "spi_word": {
+    "spi_word": "4128"
+   }
+  },
+  "sd_setup": {
+   "sdio_drive": {
+    "sd_skew_ns": "9/20",
+    "sdio_high_ns": "21/2",
+    "sd_host_launch_ns": "81/20"
+   }
+  },
+  "lane": {
+   "raw_lane": {}
+  },
+  "raw_on_usb": {
+   "media_path": {}
+  },
+  "sdio_payload": {
+   "wifi_path": {}
+  },
+  "reset": {
+   "boot": {
+    "video_start_us": "17900",
+    "power_good_us": "5100",
+    "drive_enable_us": "5300",
+    "spi_begin_us": "8000",
+    "reset_release_us": "19900"
+   }
+  },
+  "drop": {
+   "deadline_2": {
+    "preview2": "1400",
+    "video_start_us": "17900",
+    "pwm_start_us": "20000",
+    "readout2": "12100",
+    "isp2": "1350",
+    "decision2": "2400",
+    "schedule2": "0"
+   }
+  },
+  "early": {
+   "drive_after_init": {
+    "power_good_us": "3200",
+    "pwm_start_us": "2000",
+    "drive_enable_us": "6630",
+    "spi_begin_us": "8000"
+   }
+  },
+  "watchdog": {
+   "watchdog": {
+    "seqgood": "True",
+    "stale_us": "3000",
+    "crc": "True",
+    "driver_fault": "False"
+   }
+  }
+ }
+}

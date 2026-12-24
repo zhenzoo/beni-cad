@@ -1,0 +1,913 @@
+{
+  "code": "A05",
+  "name": "A05-battery-pack.mp4",
+  "bytes": 171599113,
+  "sha256": "62c312ccc1585f451e4f6819df9a371567e9812316a0305563cafc22fd5171f5",
+  "input": "a2cf839a1d8173771cd079aad3211e1d27ae6bf674e43b96061e735589660bf4",
+  "seconds": 255.5,
+  "fps": 24,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "intro": 132,
+  "outro": 5988,
+  "motion": {
+    "stages": {
+      "cover": 132,
+      "find": 264,
+      "gauge": 336,
+      "shell": 312,
+      "catch": 384,
+      "margin": 312,
+      "pull": 240,
+      "flip": 360,
+      "contact": 360,
+      "inside": 312,
+      "cap": 336,
+      "holes": 360,
+      "pad": 360,
+      "board": 312,
+      "logic": 312,
+      "grid": 360,
+      "watts": 312,
+      "timing": 264,
+      "home": 360,
+      "closing": 144
+    },
+    "camera": {
+      "az": [
+        3.171222,
+        0.142794
+      ],
+      "el": [
+        1.539201,
+        0.058057
+      ],
+      "log_span": [
+        0.0316434,
+        0.0011498
+      ],
+      "cx": [
+        0.000449,
+        0.000018
+      ],
+      "cy": [
+        0.000208,
+        0.000009
+      ]
+    }
+  },
+  "negative": {
+    "overlap": 0,
+    "crop": 0,
+    "brand": 0,
+    "duration": -1,
+    "camera": 145,
+    "picture": 0,
+    "mark-pixels": 0,
+    "dark": 0,
+    "cut": 3,
+    "abrupt": 3
+  },
+  "picture": {
+    "decoded": 6132,
+    "max_color_error": 2.6598,
+    "logo_min": 134,
+    "scene_peak_min": 118,
+    "change_p50_p95_p99_peak": [
+      0.8451,
+      3.862,
+      5.6147,
+      6.6177
+    ],
+    "busiest_frame": 276,
+    "isolated_max": 2.5867,
+    "isolated_frame": 5336
+  },
+  "sound": {
+    "rate": 48000,
+    "padding_samples": 0,
+    "rms_db": -25,
+    "peak_db": -10
+  },
+  "content": {
+    "ep2": {
+      "t": 25.72,
+      "digest": "709829072287259f1170c506a4dd50f7d99de7d116d0ec2b5aaeee8ae2fdc1ee",
+      "crop": [
+        625,
+        164,
+        672,
+        802
+      ],
+      "map": 1.1218697829716193
+    },
+    "gauges": [
+      {
+        "source": "JD 01, crop (636,1300)",
+        "apparent": {
+          "body_mm": 52.47629083245521,
+          "grip_mm": 63.145416227608,
+          "tab_mm": 31.533192834562694,
+          "led_z_mm": 19.834694415173868,
+          "led_pitch_mm": 9.971022128556376,
+          "button_z_mm": -17.939936775553214,
+          "button_outer_mm": 12.439409905163329,
+          "pixels_mm": 12.653333333333334
+        },
+        "model_minus_projection": {
+          "body_mm": 0.124,
+          "grip_mm": -0.145,
+          "tab_mm": 0.467,
+          "led_z_mm": 0.015,
+          "led_pitch_mm": 0.029,
+          "button_z_mm": -0.11,
+          "button_outer_mm": 0.081
+        }
+      },
+      {
+        "source": "Mondo EP2 25.72 s, analysis crop 599 x 714",
+        "apparent": {
+          "body_mm": 53.13653136531365,
+          "grip_mm": 62.40774907749078,
+          "tab_mm": 32.38007380073801,
+          "led_z_mm": 20.24792435424354,
+          "led_pitch_mm": 10.244464944649446,
+          "button_z_mm": -18.81918819188192,
+          "button_outer_mm": 12.509225092250924,
+          "pixels_mm": 7.226666666666667
+        },
+        "model_minus_projection": {
+          "body_mm": -0.537,
+          "grip_mm": 0.592,
+          "tab_mm": -0.38,
+          "led_z_mm": -0.398,
+          "led_pitch_mm": -0.244,
+          "button_z_mm": 0.769,
+          "button_outer_mm": 0.011
+        }
+      },
+      {
+        "source": "User rear installed, crop 825 x 609",
+        "apparent": {
+          "body_mm": 52.333333333333336,
+          "grip_mm": 60.166666666666664,
+          "tab_mm": 32,
+          "led_z_mm": 18.833333333333332,
+          "led_pitch_mm": 10.166666666666666,
+          "button_z_mm": -20,
+          "button_outer_mm": 12.6,
+          "pixels_mm": 6
+        },
+        "model_minus_projection": {
+          "body_mm": 0.267,
+          "grip_mm": 2.833,
+          "tab_mm": 0,
+          "led_z_mm": 1.017,
+          "led_pitch_mm": -0.167,
+          "button_z_mm": 1.95,
+          "button_outer_mm": -0.08
+        }
+      }
+    ],
+    "overall_mm": [
+      72.4000015258789,
+      63
+    ],
+    "face_mm": 52.6,
+    "versions": {
+      "0": "b7a68ceed897b9a4ece6a5d79371155e7ec459fd1f88995ef4b58cb5466d22f3",
+      "6": "87b6aebd4d5e9a8fb5ab4922193af1bcc6ffb7eb352113bee24d1f133a7208f0",
+      "8": "d767aea9675d3bcad4764181c9f1e835939fd5511b4ebae9753b5ea86455e8a4",
+      "9": "13b069fdf6f8e11f33f4e88669272e08d481cafb95a78fb9eb73bcf52dc04414"
+    },
+    "pack_count": 208,
+    "mounted": 205,
+    "pairs": {
+      "outer": 39,
+      "inside": 749,
+      "contact": 274
+    },
+    "circuit": {
+      "parts": 69,
+      "nets": 58,
+      "lands": 217,
+      "vias": 203,
+      "foil_layers": 6
+    },
+    "contacts": {
+      "sha256": "55538d13fcf5c0b08d7018de6797187c985de8de5e3083f3c6acda4604f522f3",
+      "freecad": [
+        "1",
+        "1",
+        "4"
+      ],
+      "latch": [
+        [
+          0,
+          20.293349999999734
+        ],
+        [
+          0.086,
+          18.98186694795235
+        ],
+        [
+          0.172,
+          17.78442126175115
+        ],
+        [
+          0.258,
+          16.597191261751192
+        ],
+        [
+          0.344,
+          15.40996126175118
+        ],
+        [
+          0.42999999999999994,
+          14.222731261751221
+        ],
+        [
+          0.516,
+          13.035501261751257
+        ],
+        [
+          0.602,
+          11.848271261751249
+        ],
+        [
+          0.688,
+          10.661041261751286
+        ],
+        [
+          0.7739999999999999,
+          9.473811261751276
+        ],
+        [
+          0.8599999999999999,
+          8.286581261751314
+        ],
+        [
+          0.946,
+          7.099351261751303
+        ],
+        [
+          1.032,
+          5.9121212617513415
+        ],
+        [
+          1.1179999999999999,
+          4.724891261751381
+        ],
+        [
+          1.204,
+          3.5376612617513703
+        ],
+        [
+          1.2899999999999998,
+          2.350431261751409
+        ],
+        [
+          1.376,
+          1.1703237077831767
+        ],
+        [
+          1.462,
+          0.08539295889812086
+        ],
+        [
+          1.5479999999999998,
+          0
+        ],
+        [
+          1.634,
+          0
+        ],
+        [
+          1.72,
+          0
+        ]
+      ],
+      "turned_mm3": 5.949608260909972,
+      "terminal_mm": [
+        0,
+        0,
+        0,
+        0,
+        1.3877787807814457e-17,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reversed_clearance_mm": 6.140000000000015,
+      "reverse_leaves_mm": 57.30711995502033,
+      "misplug_mm3": 39.219754993739315,
+      "tests": {
+        "6": [
+          [
+            0,
+            1,
+            "Pack_Tap_B1",
+            0.03946720018851934
+          ],
+          [
+            3,
+            2,
+            "Pack_Tap_KT",
+            0.010740079115030825
+          ]
+        ],
+        "9": []
+      },
+      "probe_centers": [
+        [
+          -62.01919697472146,
+          13.51080302527855,
+          34.435
+        ],
+        [
+          -69.74080302527855,
+          13.51080302527855,
+          34.434999999999995
+        ],
+        [
+          -69.74080302527857,
+          5.789196974721451,
+          34.434999999999995
+        ],
+        [
+          -62.01919697472146,
+          5.789196974721451,
+          34.435
+        ],
+        [
+          -43.14919697472144,
+          13.51080302527855,
+          -30.43499999999999
+        ],
+        [
+          -50.87080302527855,
+          13.51080302527855,
+          -30.43499999999999
+        ],
+        [
+          -50.87080302527855,
+          5.789196974721451,
+          -30.43499999999999
+        ],
+        [
+          -43.14919697472144,
+          5.789196974721451,
+          -30.43499999999999
+        ],
+        [
+          -43.14919697472144,
+          -5.789196974721451,
+          34.435
+        ],
+        [
+          -50.87080302527854,
+          -5.789196974721451,
+          34.435
+        ],
+        [
+          -50.87080302527854,
+          -13.51080302527855,
+          34.435
+        ],
+        [
+          -43.14919697472144,
+          -13.51080302527855,
+          34.435
+        ],
+        [
+          -62.01919697472146,
+          -5.789196974721451,
+          -30.435
+        ],
+        [
+          -69.74080302527854,
+          -5.789196974721451,
+          -30.43499999999999
+        ],
+        [
+          -69.74080302527854,
+          -13.51080302527855,
+          -30.43499999999999
+        ],
+        [
+          -62.019196974721446,
+          -13.51080302527855,
+          -30.43499999999999
+        ]
+      ],
+      "probe_count": 16,
+      "foam": {
+        "6": {
+          "gap": 0,
+          "points": [
+            [
+              -64.7,
+              15.45,
+              37.77417
+            ],
+            [
+              -64.70000000000002,
+              15.45,
+              37.77417
+            ]
+          ]
+        },
+        "8": {
+          "gap": 0.8207982226073084,
+          "points": [
+            [
+              -63.58,
+              16.31,
+              37.6795
+            ],
+            [
+              -64.39500000000001,
+              16.310089215389997,
+              37.77688949777009
+            ]
+          ]
+        },
+        "9": {
+          "gap": 0,
+          "points": [
+            [
+              -71.91,
+              12.74,
+              37.70928
+            ],
+            [
+              -71.91,
+              12.74,
+              37.70928
+            ]
+          ]
+        }
+      },
+      "withdrawn": [
+        [
+          0,
+          1.72,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          0.18,
+          1.72,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          0.36,
+          1.72,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          0.86,
+          1.72,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2.1,
+          1.72,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          1.72,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6.5,
+          1.72,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8.8,
+          1.72,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          12,
+          0,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          24,
+          0,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          39,
+          0,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          50,
+          0,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          55,
+          0,
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "power": {
+      "cad": "55538d13fcf5c0b08d7018de6797187c985de8de5e3083f3c6acda4604f522f3",
+      "layout": "4701ec241a7af6221446ef1e6448dfb1dce6c02db6f94a6b5c278a1f21866316",
+      "release": {
+        "source": "13b069fdf6f8e11f33f4e88669272e08d481cafb95a78fb9eb73bcf52dc04414",
+        "assumptions": "Axial blind insertion with two mirrored releases, gate and catch offsets ±0.06 mm, travel 1.72 ±0.03 mm and spring length ±0.1 mm are design scenarios. No tooling study, drop or fatigue qualification.",
+        "checks": {
+          "blocked_both_closed": {
+            "violation": "unsat",
+            "example": null
+          },
+          "released_with_clearance": {
+            "violation": "unsat",
+            "example": null
+          },
+          "no_spring_bind": {
+            "violation": "unsat",
+            "example": null
+          },
+          "retains_preload": {
+            "violation": "unsat",
+            "example": null
+          },
+          "engagement_first": {
+            "violation": "unsat",
+            "example": null
+          },
+          "short_travel": {
+            "violation": "sat",
+            "example": "[boss_offset_mm = 0,\n gate_offset_mm = 0,\n spring_length_error_mm = 0,\n travel_mm = 7/5]"
+          },
+          "loose_tooling": {
+            "violation": "sat",
+            "example": "[boss_offset_mm = 9/50,\n gate_offset_mm = -3/20,\n travel_mm = 43/25]"
+          }
+        },
+        "spring_N_mm": 1.0317024547862166,
+        "spring": [
+          {
+            "stroke": 0,
+            "length": 7.19,
+            "force_one_N": 0.5468023010366941,
+            "two_paddles_N": 2.1872092041467766,
+            "estimated_peak_wire_MPa": 103.82656969486825
+          },
+          {
+            "stroke": 0.17200000000000001,
+            "length": 7.018000000000001,
+            "force_one_N": 0.724255123259923,
+            "two_paddles_N": 2.897020493039692,
+            "estimated_peak_wire_MPa": 137.5212300486745
+          },
+          {
+            "stroke": 0.34400000000000003,
+            "length": 6.846,
+            "force_one_N": 0.9017079454831529,
+            "two_paddles_N": 3.6068317819326117,
+            "estimated_peak_wire_MPa": 171.21589040248097
+          },
+          {
+            "stroke": 0.516,
+            "length": 6.674,
+            "force_one_N": 1.079160767706382,
+            "two_paddles_N": 4.316643070825528,
+            "estimated_peak_wire_MPa": 204.91055075628728
+          },
+          {
+            "stroke": 0.6880000000000001,
+            "length": 6.502000000000001,
+            "force_one_N": 1.256613589929611,
+            "two_paddles_N": 5.026454359718444,
+            "estimated_peak_wire_MPa": 238.6052111100936
+          },
+          {
+            "stroke": 0.86,
+            "length": 6.33,
+            "force_one_N": 1.4340664121528408,
+            "two_paddles_N": 5.736265648611363,
+            "estimated_peak_wire_MPa": 272.29987146390005
+          },
+          {
+            "stroke": 1.032,
+            "length": 6.158,
+            "force_one_N": 1.6115192343760696,
+            "two_paddles_N": 6.446076937504278,
+            "estimated_peak_wire_MPa": 305.9945318177063
+          },
+          {
+            "stroke": 1.2040000000000002,
+            "length": 5.986000000000001,
+            "force_one_N": 1.7889720565992986,
+            "two_paddles_N": 7.155888226397194,
+            "estimated_peak_wire_MPa": 339.68919217151256
+          },
+          {
+            "stroke": 1.3760000000000001,
+            "length": 5.814,
+            "force_one_N": 1.9664248788225285,
+            "two_paddles_N": 7.865699515290114,
+            "estimated_peak_wire_MPa": 373.38385252531907
+          },
+          {
+            "stroke": 1.548,
+            "length": 5.642,
+            "force_one_N": 2.1438777010457573,
+            "two_paddles_N": 8.575510804183029,
+            "estimated_peak_wire_MPa": 407.07851287912536
+          },
+          {
+            "stroke": 1.72,
+            "length": 5.470000000000001,
+            "force_one_N": 2.3213305232689865,
+            "two_paddles_N": 9.285322093075946,
+            "estimated_peak_wire_MPa": 440.77317323293164
+          }
+        ],
+        "material": "Tempered spring wire, design assumption",
+        "mean_pin_wipe_mm": {
+          "outer": 3.269999999999996,
+          "inner": 2.239999999999995
+        },
+        "blade_mm": 0.24,
+        "slot_open_mm": 0.17,
+        "effective_press_per_finger_mm": 0.03499999999999999,
+        "min_release_clearance_mm": 0.10000000000000497
+      },
+      "timing": {
+        "inputs": "Host-side pull-up 2.2 kΩ ±5%, 300 Ω series ±5%, 50% duty, ±1% clock, 600–620 ns hold, 100 Ω sink; design bounds only",
+        "scope": "SLUSCS4C §7.33 normal mode. Host start/stop/free time 6 µs minimum. Excludes arbitration, analog threshold, firmware and transient fault behavior.",
+        "chosen_kHz": 80,
+        "bus_pF": [
+          45,
+          140
+        ],
+        "normal": {
+          "prohibited": "unsat",
+          "example": null
+        },
+        "counter_clock": {
+          "prohibited": "sat",
+          "example": "[pullup_ohm = 2091,\n series_ohm = 286,\n hold_ns = 601,\n clock_khz = 201/2,\n start_stop_free_ns = 6001,\n C_pf = 46,\n /0 = [(500000, 201/2) -> 1000000/201, else -> 0]]"
+        },
+        "counter_cap": {
+          "prohibited": "sat",
+          "example": "[pullup_ohm = 9239/4,\n series_ohm = 305,\n hold_ns = 601,\n clock_khz = 80,\n start_stop_free_ns = 6001,\n C_pf = 174,\n /0 = [(500000, 80) -> 6250, else -> 0]]"
+        }
+      },
+      "unplugged": [
+        [
+          "open",
+          "MC",
+          [
+            "R40.1"
+          ]
+        ]
+      ],
+      "grid": [
+        {
+          "pitch_mm": 0.124,
+          "domains": {
+            "PLUS": {
+              "milliohm": 0.9540072155111214,
+              "nodes": 64238,
+              "dangling_pct": 0,
+              "max_kcl_error": 1.9099388737231493e-11
+            },
+            "MINUS": {
+              "milliohm": 1.3468792420547773,
+              "nodes": 68589,
+              "dangling_pct": 0.2988817448862062,
+              "max_kcl_error": 1.000444171950221e-11
+            },
+            "B4": {
+              "milliohm": 0.1846040687775109,
+              "nodes": 11063,
+              "dangling_pct": 0,
+              "max_kcl_error": 1.0913936421275139e-11
+            },
+            "B0": {
+              "milliohm": 0.4129831703967118,
+              "nodes": 24498,
+              "dangling_pct": 0.008163931749530574,
+              "max_kcl_error": 1.6370904631912708e-11
+            },
+            "FUSED": {
+              "milliohm": 0.23123201854287745,
+              "nodes": 8393,
+              "dangling_pct": 0,
+              "max_kcl_error": 8.640199666842818e-12
+            },
+            "DD": {
+              "milliohm": 0.17911028333592888,
+              "nodes": 8671,
+              "dangling_pct": 1.1302041287048783,
+              "max_kcl_error": 7.73070496506989e-12
+            }
+          },
+          "series_mohm": 3.3088159986189276
+        },
+        {
+          "pitch_mm": 0.094,
+          "domains": {
+            "PLUS": {
+              "milliohm": 0.9505078563929986,
+              "nodes": 110963,
+              "dangling_pct": 0,
+              "max_kcl_error": 9.094947017729282e-12
+            },
+            "MINUS": {
+              "milliohm": 1.3384285884711826,
+              "nodes": 119998,
+              "dangling_pct": 0.27917131952199203,
+              "max_kcl_error": 1.3642420526593924e-11
+            },
+            "B4": {
+              "milliohm": 0.18663036612218709,
+              "nodes": 19224,
+              "dangling_pct": 0,
+              "max_kcl_error": 9.094947017729282e-12
+            },
+            "B0": {
+              "milliohm": 0.4145782682120236,
+              "nodes": 42506,
+              "dangling_pct": 0.018820872347433303,
+              "max_kcl_error": 1.4551915228366852e-11
+            },
+            "FUSED": {
+              "milliohm": 0.22629948175608458,
+              "nodes": 14575,
+              "dangling_pct": 0,
+              "max_kcl_error": 1.1823431123048067e-11
+            },
+            "DD": {
+              "milliohm": 0.17374798405237185,
+              "nodes": 15307,
+              "dangling_pct": 0,
+              "max_kcl_error": 9.094947017729282e-12
+            }
+          },
+          "series_mohm": 3.2901925450068483
+        }
+      ],
+      "relative_change": 0.005660292933415745,
+      "model": {
+        "milliohm": {
+          "PCB": 3.2901925450068483,
+          "connector_leads": 3.683571078431373,
+          "end_taps": 0.7805007888850153,
+          "nickel_centres": 5.687574468085107,
+          "shunt": 1.01,
+          "FET_pair": 4.6,
+          "fuse": 3
+        },
+        "conductors_only_mohm": 13.441838880408344,
+        "modeled_sum_mohm": 22.051838880408344,
+        "cases": [
+          {
+            "load_A": 1.4733333333333334,
+            "drop_mV": 32.48970928380163,
+            "heat_W": 0.047868171678134404,
+            "shunt_W": 0.0021924182222222226,
+            "max_K_per_W_for_20K_rise": 417.81416124434423,
+            "missing_parallel_tab_extra_W": 0.0039979843342592605
+          },
+          {
+            "load_A": 3,
+            "drop_mV": 66.15551664122503,
+            "heat_W": 0.1984665499236751,
+            "shunt_W": 0.00909,
+            "max_K_per_W_for_20K_rise": 100.77264913251861,
+            "missing_parallel_tab_extra_W": 0.01657606985294118
+          },
+          {
+            "load_A": 8,
+            "drop_mV": 176.41471104326675,
+            "heat_W": 1.411317688346134,
+            "shunt_W": 0.06464,
+            "max_K_per_W_for_20K_rise": 14.171153784260431,
+            "missing_parallel_tab_extra_W": 0.11787427450980394
+          },
+          {
+            "load_A": 15,
+            "drop_mV": 330.77758320612514,
+            "heat_W": 4.961663748091877,
+            "shunt_W": 0.22725,
+            "max_K_per_W_for_20K_rise": 4.030905965300745,
+            "missing_parallel_tab_extra_W": 0.41440174632352944
+          }
+        ],
+        "inputs": "Cu 17.24 nΩ m, Ni 69.9 nΩ m at room temperature. Uniform strips, ideal welds. SLPS489A 25 °C at 10 V gate, 25 A drain. ITV4030 L1415 max column. Shunt nominal +1%.",
+        "limitations": "Design scenarios only. 2.21/1.5 A is a runtime equivalent, not measured. Excludes weld, blade, cell, board interface, temperature dependence and local heat spreading. No fuse trip, thermal or abuse rating."
+      },
+      "at_8A": {
+        "load_A": 8,
+        "drop_mV": 176.41471104326675,
+        "heat_W": 1.411317688346134,
+        "shunt_W": 0.06464,
+        "max_K_per_W_for_20K_rise": 14.171153784260431,
+        "missing_parallel_tab_extra_W": 0.11787427450980394
+      },
+      "plus_mV": 7.604063034057617,
+      "planes": [
+        7013,
+        46704,
+        188,
+        188,
+        46813,
+        10057
+      ]
+    },
+    "board_axes": [
+      -1,
+      1
+    ],
+    "board_center_mm": [
+      -75.44196319580078,
+      -0.009938240051269531,
+      105.84848022460938
+    ],
+    "relative_to_hip_mm": [
+      -11.85,
+      0,
+      -4.05
+    ]
+  },
+  "checks": {
+    "review.py": "5b8a971d4f484eb469ab53dc74278f9615c664b991dad4d86774a4557345b3e6",
+    "encode.py": "929a3c494bca75a428fdfd05e142c99cab9182b358abd2342195b409753844cc",
+    "score.py": "9036a17c4514894cd776b265c5fa7d86a94dc7df40967eccb140c4bc0d55992c"
+  }
+}

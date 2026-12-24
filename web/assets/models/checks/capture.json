@@ -1,0 +1,177 @@
+{
+ "seconds": 6.0,
+ "manual": "https://cdn.shopify.com/s/files/1/0764/0999/5403/files/Beni_User_Manual_ZH_V1.1.pdf?v=1795408260",
+ "input": {
+  "base_mm": [
+   [
+    21.44,
+    27.75,
+    99.02777316059016
+   ],
+   [
+    21.44,
+    -27.75,
+    99.02777313260044
+   ],
+   [
+    -31.87,
+    0.0,
+    97.66999816894531
+   ]
+  ],
+  "source": "run1236.wav",
+  "source_sha": "855f8cf18e4674c017ec126752342ac1667d02dc045f3c9f942473198ff6402e",
+  "source_window_s": [
+   3.04,
+   9.04
+  ],
+  "peak_at_1m_Pa_assumed": 0.91,
+  "differential_us": 173.25403222031437,
+  "aperture_limit_us": 176.675143576647,
+  "closest_m": [
+   0.770523978021259,
+   0.7191704328094899,
+   0.7433771788068102
+  ],
+  "peak_x_m": 13.250640000000002,
+  "approach_speed": 2.74,
+  "closest_time": 4.836,
+  "hypothesis": "Illustrative fixed-height rig and uniform approach. Spatial delay with propagation at retarded time. Licensed field recording, no calibrated absolute levels.",
+  "source_z_m": 0.016,
+  "reference_z_m": 0.199,
+  "transducer": "T5838 HQ typical 1 kHz -41 dBFS at 94 dB SPL, input noise shape simplified. Not measured on a unit.",
+  "timing_samples": [
+   2.561834538362621,
+   34.56694811759841
+  ],
+  "stall_limit_seconds": 0.00017667514357664702
+ },
+ "authority": "Beni manual 11.5, E.2, E.4",
+ "scope": "Candidate fifth-order PDM simulation at 3.072 MHz with two clock slots per lane. 1025-tap lowpass and 64:1 decimation with delay compensation. T5838 internal modulator, host, gain, 183/366 Hz notch and 3-to-2 mix are illustrative. Bluetooth source selection only, no radio transport or positioning.",
+ "filter": {
+  "dll": "fef1458bdee4e53b0abac2a2cf195d52cca0decf6c0f62099d326b49d1113cc6",
+  "tones_Hz": [
+   500,
+   1375,
+   3840
+  ],
+  "correlation": [
+   [
+    0.9999999869705892,
+    0.0008797873600005096,
+    -0.00034411021584643806
+   ],
+   [
+    0.0008806132319186057,
+    0.9999989971975313,
+    0.0002730691981447945
+   ],
+   [
+    -0.0003437167975152802,
+    0.00027310522658975303,
+    0.9999999872418843
+   ]
+  ],
+  "swapped": [
+   [
+    0.0008797873600005096,
+    0.9999999869705892,
+    -0.00034411021584643806
+   ],
+   [
+    0.9999989971975313,
+    0.0008806132319186057,
+    0.0002730691981447945
+   ],
+   [
+    0.00027310522658975303,
+    -0.0003437167975152802,
+    0.9999999872418843
+   ]
+  ],
+  "wire_cut_DC": -0.9999999999999994,
+  "taps": 1025,
+  "latency_clocks": 512,
+  "compensated_delay_s": 0.00016666666666666666
+ },
+ "pdm_samples": 18432000,
+ "pdm_hash": "8dd061020cb022a05f47f75fa877cbc1e7223626edfa4064f20cec405e7e271c",
+ "rejection_db": -49.48,
+ "input_to_lowpass_error_db": [
+  -41.0,
+  -40.87,
+  -40.84
+ ],
+ "profiles": [
+  {
+   "mode": 0,
+   "signal_hash": "b292f4103bb5fe7fc0d85cc2f3cf53ec60d603595d424c755873fd4c54fa34d3",
+   "rejection_db": 0.0
+  },
+  {
+   "mode": 1,
+   "signal_hash": "840a8a4dd5d285589e2e88dec0ecf58799400429eda7be19abe417f427246758",
+   "rejection_db": -4.73
+  },
+  {
+   "mode": 2,
+   "signal_hash": "51d49b3ae897d2ebd0a705092b352974d77ffd9e5b501aab9417e7b8aa0f1fc8",
+   "rejection_db": -13.98
+  },
+  {
+   "mode": 3,
+   "signal_hash": "a24681e0fad501c6b5bce48e46b7ff5bbe883fb6cc585d0d28a705501fcee100",
+   "rejection_db": -33.98
+  }
+ ],
+ "approach_db": 17.5,
+ "enabled": true,
+ "codec": {
+  "info": {
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "start_time": "0.000000",
+   "duration_ts": 288000,
+   "bit_rate": "254773",
+   "nb_frames": "283"
+  },
+  "error_db": -40.09,
+  "lag_samples": -0.0012562919823699108,
+  "peak": -2.76,
+  "file_sha": "e19bd7aafcce5cd425aadef4e3d459ee4596b9df090d2c8879c1b7548ae71115",
+  "pcm_sha": "4d63942307c47cc2939e54aee89d97b5229499481e66791b7accc07100b44736"
+ },
+ "rms": [
+  0.006521258503198624,
+  0.007255774922668934,
+  0.004902035929262638,
+  0.009276987053453922,
+  0.009082655422389507,
+  0.00618922570720315,
+  0.008638342842459679,
+  0.007491183467209339,
+  0.006176486611366272,
+  0.019743870943784714,
+  0.03270979970693588,
+  0.007641479838639498,
+  0.019847385585308075,
+  0.02448265440762043,
+  0.012547507882118225,
+  0.05589745193719864,
+  0.04506160691380501,
+  0.04618707299232483,
+  0.05124281346797943,
+  0.12086640298366547,
+  0.0886622816324234,
+  0.03669751435518265,
+  0.041235774755477905,
+  0.028830504044890404
+ ],
+ "transducer_lowpass_Hz": 7100.0,
+ "origins": {
+  "digital.json": "37984c9db1b7d8df70da35243b7890c2fe991d41dd71ae5351bbfea8fccc702b",
+  "aperture.json": "64827802395ab83f54a114971af534f592e1e114fdbfd9b5853c0b6da099afeb",
+  "response.json": "ccfcb69ee3c606799081a68f4e54f9c4b732421b85a70d3daf05e1a173e1af8f"
+ }
+}

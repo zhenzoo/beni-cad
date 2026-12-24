@@ -1,0 +1,121 @@
+{
+  "7zr": {
+    "file": "7zr.exe",
+    "sha256": "e80db2dad715a6c5adabe292d31ed54e11f4e9b99ca349827b50573b175891bc",
+    "urls": [
+      "https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe"
+    ]
+  },
+  "7zip": {
+    "file": "7z2606-x64.exe",
+    "sha256": "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
+    "urls": [
+      "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe"
+    ],
+    "files": {
+      "7z.dll": "500db9eb17f3c21b729ba41dd02ecfe1823da05028c7e4ba129084cc74cc364e",
+      "7z.exe": "dc0493429fe28136fcb177a0e77c9875cbb3b0bff5f2f8eeba4df302e98cef76"
+    },
+    "include": [
+      "7z.exe",
+      "7z.dll"
+    ]
+  },
+  "fc": {
+    "file": "FreeCAD_1.1.3-Windows-x86_64-py311.7z",
+    "sha256": "9c6959dc9c4dba64dd818a62447e3dfedb4221d776fb044b239d462f150bcec4",
+    "urls": [
+      "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.3/FreeCAD_1.1.3-Windows-x86_64-py311.7z"
+    ],
+    "files": {
+      "FreeCAD_1.1.3-Windows-x86_64-py311/bin/ccx.exe": "2ff89a72b6aac9c361cb716e44220dfcd01d2bb3e66abd6b6455b01b7250f350",
+      "FreeCAD_1.1.3-Windows-x86_64-py311/bin/FreeCAD.pyd": "153c1a59cb202dbe7f4ce9bed4d6a4e0756a7a14c8f8236e0c23ddab032f3e09",
+      "FreeCAD_1.1.3-Windows-x86_64-py311/bin/python.exe": "3b2eaf311193e32938526426a451d60a0f1d1b52aa42a343e33da04dacb53d39",
+      "FreeCAD_1.1.3-Windows-x86_64-py311/lib/Part.pyd": "ebb14dc2d3fedd1609393e75742d9f8bf745bffc88b2ffded018c229dce4acfb"
+    }
+  },
+  "kicad": {
+    "file": "kicad-10.0.9-x86_64.exe",
+    "sha256": "57fbbddd41a2a5b9d12d7c650bb159033d508396088582be2e79ac9c1286130a",
+    "urls": [
+      "https://github.com/KiCad/kicad-source-mirror/releases/download/10.0.9/kicad-10.0.9-x86_64.exe",
+      "https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe",
+      "https://mirror.tuna.tsinghua.edu.cn/kicad/windows/stable/kicad-10.0.9-x86_64.exe"
+    ],
+    "files": {
+      "bin/_eeschema.dll": "9fbe1c5fbaa447bf49b12832291e01a1fe22b6e53191b94ea2def99d5bd88261",
+      "bin/_pcbnew.dll": "855f8044bacebd1360bb2ce927a03b49bffa4b7617c0f1a82edc82b5ee19bc5e",
+      "bin/kicad-cli.exe": "f2c96a96cecfee3a029f65c6fa269bcf979abd341306a27ade2cd12b65e892cc",
+      "bin/kicommon.dll": "ec7c67d3bf3ff510ad3f45f60e84fcbf8a818016e05e658058b994ad39185146",
+      "bin/ngspice.dll": "62fba2c44a0233fa8e3e37f93c49ef28c2a4639f48ac0ad8502f05116b70f658"
+    },
+    "include": [
+      "bin",
+      "etc",
+      "share\\kicad\\resources",
+      "share\\kicad\\schemas",
+      "share\\kicad\\template"
+    ]
+  },
+  "libre": {
+    "file": "librepcb-2.1.1-windows-x86_64.zip",
+    "sha256": "5fed82a57ede5e807bca4a737108389c64fbd323d29b967dbb2eafa63b6cb3ae",
+    "urls": [
+      "https://download.librepcb.org/releases/2.1.1/librepcb-2.1.1-windows-x86_64.zip"
+    ],
+    "files": {
+      "bin/librepcb-cli.exe": "d4403b87370bc721e431c270e92e242f1d4126466f108788caca3a83fbce9e5a",
+      "share/librepcb/fontobene/newstroke.bene": "b1541d76a23fffeb19be0d5ce061a103df2651d1d359945e4611946c8917d779"
+    }
+  },
+  "ngspice47": {
+    "file": "ngspice-47_64.7z",
+    "sha256": "59225971bd68cdd1199443649aa4615a9e6d684933f205ab49006a3942518f5a",
+    "urls": [
+      "https://sourceforge.net/projects/ngspice/files/ng-spice-rework/47/ngspice-47_64.7z/download",
+      "https://downloads.sourceforge.net/project/ngspice/ng-spice-rework/47/ngspice-47_64.7z"
+    ],
+    "files": {
+      "Spice64/bin/ngspice_con.exe": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab"
+    }
+  },
+  "compiler": {
+    "file": "w64devkit-x64-2.12.1.7z.exe",
+    "sha256": "4b83a2d99084cd47a63d7845cfcf6cb21423a2b941ef59f7b17d152d82e3333a",
+    "urls": [
+      "https://github.com/skeeto/w64devkit/releases/download/v2.12.1/w64devkit-x64-2.12.1.7z.exe"
+    ],
+    "files": {
+      "w64devkit/bin/as.exe": "f378e705553ec63b594c0d3af43a906ab8a55fc9398bd474c2e8b3d7ce5d25a8",
+      "w64devkit/bin/g++.exe": "fc84e165194b4c2ddc9ffbcc5a9e2e9c65a0bafc6f8a5d7c75ce8566b4eede68",
+      "w64devkit/bin/ld.exe": "85ef49d9b483b25910b6d3406de034c7f67f02a6c48217cc19471918cf94e4b0",
+      "w64devkit/libexec/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe": "c03acf76374bfb66443b2d48e3b9b86da6384b536242d90881a82a5b8f888375",
+      "w64devkit/libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe": "8cf284d5a15c25aa16b58cd35e1ffe21735d47a20a8152a01cec40d1f3b22503"
+    }
+  },
+  "ffmpeg": {
+    "file": "ffmpeg-9.1-essentials_build.zip",
+    "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+    "urls": [
+      "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip"
+    ],
+    "include": [
+      "ffmpeg-9.1-essentials_build/bin/ffmpeg.exe",
+      "ffmpeg-9.1-essentials_build/bin/ffprobe.exe"
+    ],
+    "files": {
+      "ffmpeg-9.1-essentials_build/bin/ffmpeg.exe": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+      "ffmpeg-9.1-essentials_build/bin/ffprobe.exe": "df0199f606faa88e9ad192732a7c3987acfb647663534c297772e17730611a08"
+    }
+  },
+  "blender": {
+    "file": "blender-5.3.1-windows-x64.zip",
+    "sha256": "7545c1e6e505297e8ba63d2cd6939daeba6c90c91946a8f6b7ef741e334b8005",
+    "urls": [
+      "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.zip"
+    ],
+    "files": {
+      "blender-5.3.1-windows-x64/blender.exe": "ec3f3c8b219a91de7bd6afe48d2e5dd46ce2b4e39d057b9ce6a39ba6a2df6820"
+    }
+  }
+}

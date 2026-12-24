@@ -1,0 +1,257 @@
+{
+ "old": {
+  "Yaw_1": {
+   "seat": [
+    13.22289680818844,
+    13.22289680818844,
+    45.13
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "length": 8.0,
+   "head_d": 3.37,
+   "head_h": 1.119,
+   "drive": "six lobe",
+   "clearance_d": 2.2800000000000002,
+   "thread_pitch": 0.4,
+   "thread_type": "metric major envelope",
+   "nominal_engagement": 2.3799999999999955,
+   "grip": 5.6200000000000045,
+   "secured": "Neck_Yaw_Seat",
+   "tap": "Neck_Backing_Ring",
+   "body_inferred": true,
+   "issues": [],
+   "driver_mm3": 0.0,
+   "insert_mm3": 0.0,
+   "head_mm3": 0.0,
+   "shaft_mm3": 0.0,
+   "tap_mm3": 0.0,
+   "seat_fraction": 1.0,
+   "thread_fraction": 1.0,
+   "edge_fraction": 1.0
+  },
+  "Yaw_2": {
+   "seat": [
+    -13.222896808188437,
+    13.22289680818844,
+    45.13
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "length": 8.0,
+   "head_d": 3.37,
+   "head_h": 1.119,
+   "drive": "six lobe",
+   "clearance_d": 2.2800000000000002,
+   "thread_pitch": 0.4,
+   "thread_type": "metric major envelope",
+   "nominal_engagement": 2.3799999999999955,
+   "grip": 5.6200000000000045,
+   "secured": "Neck_Yaw_Seat",
+   "tap": "Neck_Backing_Ring",
+   "body_inferred": true,
+   "issues": [],
+   "driver_mm3": 0.0,
+   "insert_mm3": 0.0,
+   "head_mm3": 0.0,
+   "shaft_mm3": 0.0,
+   "tap_mm3": 0.0,
+   "seat_fraction": 1.0,
+   "thread_fraction": 1.0,
+   "edge_fraction": 1.0
+  },
+  "Yaw_3": {
+   "seat": [
+    -13.222896808188441,
+    -13.222896808188437,
+    45.13
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "length": 8.0,
+   "head_d": 3.37,
+   "head_h": 1.119,
+   "drive": "six lobe",
+   "clearance_d": 2.2800000000000002,
+   "thread_pitch": 0.4,
+   "thread_type": "metric major envelope",
+   "nominal_engagement": 2.3799999999999955,
+   "grip": 5.6200000000000045,
+   "secured": "Neck_Yaw_Seat",
+   "tap": "Neck_Backing_Ring",
+   "body_inferred": true,
+   "issues": [],
+   "driver_mm3": 0.0,
+   "insert_mm3": 0.0,
+   "head_mm3": 0.0,
+   "shaft_mm3": 0.0,
+   "tap_mm3": 0.0,
+   "seat_fraction": 1.0,
+   "thread_fraction": 1.0,
+   "edge_fraction": 1.0
+  },
+  "Yaw_4": {
+   "seat": [
+    13.222896808188436,
+    -13.222896808188441,
+    45.13
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "length": 8.0,
+   "head_d": 3.37,
+   "head_h": 1.119,
+   "drive": "six lobe",
+   "clearance_d": 2.2800000000000002,
+   "thread_pitch": 0.4,
+   "thread_type": "metric major envelope",
+   "nominal_engagement": 2.3799999999999955,
+   "grip": 5.6200000000000045,
+   "secured": "Neck_Yaw_Seat",
+   "tap": "Neck_Backing_Ring",
+   "body_inferred": true,
+   "issues": [],
+   "driver_mm3": 0.0,
+   "insert_mm3": 0.0,
+   "head_mm3": 0.0,
+   "shaft_mm3": 0.0,
+   "tap_mm3": 0.0,
+   "seat_fraction": 1.0,
+   "thread_fraction": 1.0,
+   "edge_fraction": 1.0
+  }
+ },
+ "current": {
+  "Yaw_1": {
+   "seat": [
+    18.7,
+    0.0,
+    38.28
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "diameter": 2.0,
+   "length": 8.0,
+   "head_d": 3.472,
+   "head_h": 1.316,
+   "drive": "six lobe",
+   "clearance_d": 2.2800000000000002,
+   "thread_pitch": 0.4,
+   "thread_type": "metric major envelope",
+   "nominal_engagement": 1.9399999999999977,
+   "grip": 6.060000000000002,
+   "secured": "Neck_Backing_Ring",
+   "tap": "Neck_Yaw_Seat",
+   "body_inferred": true,
+   "issues": [],
+   "driver_mm3": 0.0,
+   "insert_mm3": 0.0,
+   "head_mm3": 0.0,
+   "shaft_mm3": 0.0,
+   "tap_mm3": 0.0,
+   "seat_fraction": 1.0,
+   "thread_fraction": 1.0,
+   "edge_fraction": 1.0,
+   "case_penetration": 0.0,
+   "shim_penetration": 0.0,
+   "target_error_mm": 9.771372079525609e-16
+  },
+  "Yaw_2": {
+   "seat": [
+    -9.349999999999996,
+    16.194675050769003,
+    38.28
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "diameter": 2.0,
+   "length": 8.0,
+   "head_d": 3.472,
+   "head_h": 1.316,
+   "drive": "six lobe",
+   "clearance_d": 2.2800000000000002,
+   "thread_pitch": 0.4,
+   "thread_type": "metric major envelope",
+   "nominal_engagement": 1.9399999999999977,
+   "grip": 6.060000000000002,
+   "secured": "Neck_Backing_Ring",
+   "tap": "Neck_Yaw_Seat",
+   "body_inferred": true,
+   "issues": [],
+   "driver_mm3": 0.0,
+   "insert_mm3": 0.0,
+   "head_mm3": 0.0,
+   "shaft_mm3": 0.0,
+   "tap_mm3": 0.0,
+   "seat_fraction": 1.0,
+   "thread_fraction": 1.0,
+   "edge_fraction": 1.0,
+   "case_penetration": 0.0,
+   "shim_penetration": 0.0,
+   "target_error_mm": 3.552713678800501e-15
+  },
+  "Yaw_3": {
+   "seat": [
+    -9.350000000000009,
+    -16.194675050769,
+    38.28
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "diameter": 2.0,
+   "length": 8.0,
+   "head_d": 3.472,
+   "head_h": 1.316,
+   "drive": "six lobe",
+   "clearance_d": 2.2800000000000002,
+   "thread_pitch": 0.4,
+   "thread_type": "metric major envelope",
+   "nominal_engagement": 1.9399999999999977,
+   "grip": 6.060000000000002,
+   "secured": "Neck_Backing_Ring",
+   "tap": "Neck_Yaw_Seat",
+   "body_inferred": true,
+   "issues": [],
+   "driver_mm3": 0.0,
+   "insert_mm3": 0.0,
+   "head_mm3": 0.0,
+   "shaft_mm3": 0.0,
+   "tap_mm3": 0.0,
+   "seat_fraction": 1.0,
+   "thread_fraction": 1.0,
+   "edge_fraction": 1.0,
+   "case_penetration": 0.0,
+   "shim_penetration": 0.0,
+   "target_error_mm": 3.552713678800501e-15
+  }
+ },
+ "revision": "d34c654aff1e802c396ca70e05705082e4e0532f84a6be88b68e951aabf4b0ef",
+ "short": [
+  "short_thread"
+ ]
+}

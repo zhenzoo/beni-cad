@@ -1,0 +1,162 @@
+{
+  "kicad": {
+    "clearance": {
+      "drc": [
+        {
+          "items": [
+            "Track [/T14] on F.Cu, length 8.0000 mm",
+            "Track [/T13] on F.Cu, length 8.0000 mm"
+          ],
+          "message": "Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)",
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "items": [
+            "Track [/T15] on F.Cu, length 8.0000 mm",
+            "Track [/T14] on F.Cu, length 8.0000 mm"
+          ],
+          "message": "Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)",
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "items": [
+            "Pad 13 [/T13] of J1 on F.Cu",
+            "Track [/T14] on F.Cu, length 8.0000 mm"
+          ],
+          "message": "Clearance violation ( clearance 0.1500 mm; actual 0.0705 mm)",
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "items": [
+            "Track [/T14] on F.Cu, length 8.0000 mm",
+            "Pad 15 [/T15] of J1 on F.Cu"
+          ],
+          "message": "Clearance violation ( clearance 0.1500 mm; actual 0.0705 mm)",
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "items": [
+            "Track [/T14] on F.Cu, length 8.0000 mm",
+            "Pad 15 [/T13] of J2 on F.Cu"
+          ],
+          "message": "Clearance violation ( clearance 0.1500 mm; actual 0.0705 mm)",
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "items": [
+            "Track [/T14] on F.Cu, length 8.0000 mm",
+            "Pad 13 [/T15] of J2 on F.Cu"
+          ],
+          "message": "Clearance violation ( clearance 0.1500 mm; actual 0.0705 mm)",
+          "severity": "error",
+          "type": "clearance"
+        }
+      ],
+      "erc": []
+    },
+    "erc": {
+      "erc": [
+        {
+          "items": [
+            "Symbol J1 Pin 14 [P14, Passive, Line]"
+          ],
+          "message": "Pin not connected",
+          "severity": "error",
+          "type": "pin_not_connected"
+        },
+        {
+          "items": [
+            "Symbol J2 Pin 14 [P14, Passive, Line]"
+          ],
+          "message": "Pin not connected",
+          "severity": "error",
+          "type": "pin_not_connected"
+        }
+      ]
+    },
+    "open": {
+      "drc": [
+        {
+          "items": [
+            "Pad 14 [/T14] of J2 on F.Cu",
+            "Pad 14 [/T14] of J1 on F.Cu"
+          ],
+          "message": "Missing connection between items",
+          "severity": "error",
+          "type": "unconnected_items"
+        }
+      ],
+      "erc": []
+    },
+    "swap": {
+      "independent": [
+        [
+          "J2",
+          14,
+          "T14",
+          "T13"
+        ],
+        [
+          "J2",
+          15,
+          "T13",
+          "T14"
+        ]
+      ],
+      "native": {
+        "drc": [],
+        "erc": []
+      }
+    }
+  },
+  "librepcb": {
+    "clearance": {
+      "drc": [
+        "Clearance on 'Top Copper': 'T13' trace ↔ 'T14' trace < 0.15 mm",
+        "Clearance on 'Top Copper': 'T14' trace ↔ 'J1:13' < 0.15 mm",
+        "Clearance on 'Top Copper': 'T14' trace ↔ 'J1:15' < 0.15 mm",
+        "Clearance on 'Top Copper': 'T14' trace ↔ 'J2:13' < 0.15 mm",
+        "Clearance on 'Top Copper': 'T14' trace ↔ 'J2:15' < 0.15 mm",
+        "Clearance on 'Top Copper': 'T14' trace ↔ 'T15' trace < 0.15 mm"
+      ],
+      "erc": []
+    },
+    "erc": {
+      "erc": [
+        "Unconnected component signal: 'J1:14'",
+        "Unconnected component signal: 'J2:14'"
+      ]
+    },
+    "open": {
+      "drc": [
+        "Missing connection in 'T14': 'J2:14' ↔ 'J1:14'"
+      ],
+      "erc": []
+    },
+    "swap": {
+      "independent": [
+        [
+          "J2",
+          14,
+          "T14",
+          "T13"
+        ],
+        [
+          "J2",
+          15,
+          "T13",
+          "T14"
+        ]
+      ],
+      "native": {
+        "drc": [],
+        "erc": []
+      }
+    }
+  }
+}

@@ -1,0 +1,1367 @@
+{
+  "product": {
+    "name": "Mondo Robotics Beni 4K Camera Robot",
+    "model": "LZA5211",
+    "codename": "LZ100 / LZ110",
+    "manufacturer": "Shenzhen Mondo Technology Co., Ltd. (妙动科技)",
+    "fcc_id": "2BXIE-LZA5211",
+    "tracker_fcc_id": "2BXIE-MTA9100",
+    "ic_id": "36011-LZA5211",
+    "prototype_standard": "SLA/MJF 3D打印 + CNC 6061-T6 + ISO M2.5/M2/M1.6/M4 滚花热熔铜螺母体系"
+  },
+  "summary": {
+    "line_items": 54,
+    "std_total_pieces": 201,
+    "std_total_mass_g": 1816.0,
+    "official_mass_g": 1800.0,
+    "delta_pct": 0.89,
+    "fastener_standard": "M2.5 (主承力) / M2 (壳体主板) / M1.6 (微光学灯板) / M4 (头部社区外设)"
+  },
+  "items": [
+    {
+      "part_no": "BN-SH-01",
+      "cad_id": "Front_Torso_Shell",
+      "module_id": "outer_shell",
+      "name_zh": "前躯干主外壳（带止口/加强筋/拉栓柱）",
+      "name_en": "Front Torso Outer Shell",
+      "spec": "壁厚 2.2mm · 止口 1.0×1.8mm · 双目/颈座开孔",
+      "qty": 1,
+      "material": "PC+ABS (样机 SLA韧性树脂/PA12)",
+      "density": 1.18,
+      "process": "SLA/MJF 3D打印 · 量产注塑",
+      "unit_g": 56.0,
+      "fastening": "阶梯止口 + 4×M2×8 沉头螺钉锁入主骨架铜螺母",
+      "evidence": "实拆+参考壳体DFM",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 05:55 (底壳 4 颗螺钉开盖)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=355s"
+        },
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 56.0
+    },
+    {
+      "part_no": "BN-SH-02",
+      "cad_id": "Rear_Service_Cover",
+      "module_id": "outer_shell",
+      "name_zh": "后背主板与电池仓护罩（带止口/检修孔）",
+      "name_en": "Rear Service Cover",
+      "spec": "壁厚 2.2mm · 电池窗 64.5×76.5mm · 4×M2 沉头孔",
+      "qty": 1,
+      "material": "PC+ABS (样机 SLA韧性树脂/PA12)",
+      "density": 1.18,
+      "process": "SLA/MJF 3D打印 · 量产注塑",
+      "unit_g": 30.0,
+      "fastening": "与前壳止口对接 + 4×M2×8 锁入主骨架后柱",
+      "evidence": "实拆+参考壳体DFM",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 05:55 (底壳 4 颗螺钉开盖)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=355s"
+        },
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 30.0
+    },
+    {
+      "part_no": "BN-SH-03",
+      "cad_id": "Chest_Protection_Plate",
+      "module_id": "outer_shell",
+      "name_zh": "前胸可拆防撞护甲",
+      "name_en": "Snap-on Chest Armor",
+      "spec": "壁厚 2.2mm · 双目防撞护圈 Ø14.8mm",
+      "qty": 1,
+      "material": "PA12 / ABS 炭黑高韧",
+      "density": 1.18,
+      "process": "FDM/MJF 打印 · 官方开源STL",
+      "unit_g": 18.0,
+      "fastening": "4 处弹性卡扣快拆扣合于前躯干外壳",
+      "evidence": "实拆+官方开源",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 01:35 (前胸护甲与双目窗)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=95s"
+        },
+        {
+          "label": "Mondo Robotics 支持中心 FAQ",
+          "url": "https://www.mondorobotics.com/pages/support/product-tutorials"
+        }
+      ],
+      "total_g": 18.0
+    },
+    {
+      "part_no": "BN-SH-04",
+      "cad_id": "Mondo_Brand_Badge",
+      "module_id": "outer_shell",
+      "name_zh": "Mondo 品牌橙红铭牌",
+      "name_en": "Mondo Brand Badge",
+      "spec": "13.5×4.6×2.2mm",
+      "qty": 1,
+      "material": "PC+ABS 活力橙红",
+      "density": 1.18,
+      "process": "SLA 喷漆 / 注塑",
+      "unit_g": 0.4,
+      "fastening": "前壳右上定位槽 3M 背胶嵌装",
+      "evidence": "官方图实证",
+      "sources": [
+        {
+          "label": "Mondo Robotics 官方规格页",
+          "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+        }
+      ],
+      "total_g": 0.4
+    },
+    {
+      "part_no": "BN-FR-01",
+      "cad_id": "Main_Structural_Frame",
+      "module_id": "inner_frame",
+      "name_zh": "中壳一体化承力主骨架（含筋格/FPC槽/轴承座）",
+      "name_en": "Main Load-Bearing Structural Frame",
+      "spec": "侧壁 4.5mm · 髋轴承座 Ø52H7 · 网格加强筋 1.5mm",
+      "qty": 1,
+      "material": "PA6-GF30 (30%玻纤尼龙)",
+      "density": 1.36,
+      "process": "SLS PA12-GF / CNC POM / 注塑",
+      "unit_g": 102.0,
+      "fastening": "全机主结构基准，预埋 20 颗 M2.5/M2 热熔铜螺母",
+      "evidence": "实拆+FEM验证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 06:55 (双宽 FPC 槽与线卡)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=415s"
+        },
+        {
+          "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+        },
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 102.0
+    },
+    {
+      "part_no": "BN-FR-02",
+      "cad_id": "Central_Hip_Motor_Bracket",
+      "module_id": "inner_frame",
+      "name_zh": "中置双髋电机刚性支架",
+      "name_en": "Central Dual-Hip Motor Cradle",
+      "spec": "36×58×32mm · 底厚 4.0mm · 轴孔 Ø15mm",
+      "qty": 1,
+      "material": "PA6-GF30 / 6061-T6 Al",
+      "density": 1.36,
+      "process": "SLS PA12-GF / CNC",
+      "unit_g": 22.0,
+      "fastening": "4×M2.5×8 锁固于主骨架底板铜螺母",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 07:55 (中置髋电机与主动小带轮)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=475s"
+        },
+        {
+          "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+        }
+      ],
+      "total_g": 22.0
+    },
+    {
+      "part_no": "BN-FR-03",
+      "cad_id": "Battery_Bay_Housing",
+      "module_id": "inner_frame",
+      "name_zh": "后置电池滑轨仓与止挡锁扣",
+      "name_en": "Battery Bay Guide Rails",
+      "spec": "适配 63×51×75mm 电池 · 导轨厚 2.5mm",
+      "qty": 1,
+      "material": "PA6-GF30 / PC+ABS",
+      "density": 1.36,
+      "process": "SLS / SLA 打印",
+      "unit_g": 18.0,
+      "fastening": "4×M2×6 螺钉固联主骨架后隔板",
+      "evidence": "实拆+FCC实证",
+      "sources": [
+        {
+          "label": "FCC ID 标签与仓位实拍 (2BXIE-LZA5211)",
+          "url": "https://fccid.io/2BXIE-LZA5211/Label/ID-Label-and-Location-9694879"
+        },
+        {
+          "label": "kpopRC 拆解 08:50 (9 针镀金刀片电池座)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=530s"
+        }
+      ],
+      "total_g": 18.0
+    },
+    {
+      "part_no": "BN-FR-04",
+      "cad_id": "Hip_Bearing_Clamp_Left / Right",
+      "module_id": "inner_frame",
+      "name_zh": "左/右髋主轴承压盖法兰环",
+      "name_en": "Hip Bearing Retention Flanges",
+      "spec": "OD Ø60mm / ID Ø46mm / 厚 3.0mm",
+      "qty": 2,
+      "material": "6061-T6 铝合金",
+      "density": 2.7,
+      "process": "CNC 铣削阳极氧化",
+      "unit_g": 7.5,
+      "fastening": "每侧 4×M2.5×8 螺栓压紧 Ø52 薄壁轴承外圈",
+      "evidence": "工程样机DFM规范",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:37 (同轴膝电机定子与大轴承)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=517s"
+        },
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 15.0
+    },
+    {
+      "part_no": "BN-FR-05",
+      "cad_id": "FCC_ID_Label_Plate",
+      "module_id": "inner_frame",
+      "name_zh": "电池仓 FCC 认证铭牌贴片",
+      "name_en": "FCC ID Rating Label",
+      "spec": "60.2×36.4×0.3mm · 2BXIE-LZA5211",
+      "qty": 1,
+      "material": "耐高温阻燃 PET 铭牌",
+      "density": 1.38,
+      "process": "丝印背胶",
+      "unit_g": 0.8,
+      "fastening": "贴装于电池仓前隔板内壁",
+      "evidence": "FCC原厂图纸",
+      "sources": [
+        {
+          "label": "FCC ID 标签与仓位实拍 (2BXIE-LZA5211)",
+          "url": "https://fccid.io/2BXIE-LZA5211/Label/ID-Label-and-Location-9694879"
+        }
+      ],
+      "total_g": 0.8
+    },
+    {
+      "part_no": "BN-DR-01",
+      "cad_id": "Hip_Drive_Motor_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右髋关节无刷电机与 16T 金属主动带轮",
+      "name_en": "Hip Brushless Motor + 16T Pinion",
+      "spec": "Ø28×24mm 电机 + Ø12mm 16T 钢/铝小带轮 · ±1.375 N·m",
+      "qty": 2,
+      "material": "硅钢/紫铜/7075带轮",
+      "density": 6.2,
+      "process": "标准外购 OTS + 定制轴",
+      "unit_g": 46.0,
+      "fastening": "每颗 4×M2.5×6 端面螺栓锁固于中置支架",
+      "evidence": "实拆+URDF实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 07:55 (中置髋电机与主动小带轮)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=475s"
+        },
+        {
+          "label": "Open-Beni 官方 MuJoCo (beni.xml)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/mjcf/beni.xml"
+        }
+      ],
+      "total_g": 92.0
+    },
+    {
+      "part_no": "BN-DR-02",
+      "cad_id": "Hip_Timing_Belt_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右髋闭环齿形同步带 (104/105)",
+      "name_en": "Hip Closed-Loop Timing Belt",
+      "spec": "宽 8.5mm · 厚 2.0mm · 玻纤绳芯氯丁橡胶",
+      "qty": 2,
+      "material": "氯丁橡胶 + 玻纤芯",
+      "density": 1.2,
+      "process": "标准外购 OTS",
+      "unit_g": 5.0,
+      "fastening": "张紧啮合于 16T 主动轮与 36T 从动大轮",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:02 (齿形同步带 104/105)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=482s"
+        }
+      ],
+      "total_g": 10.0
+    },
+    {
+      "part_no": "BN-DR-03",
+      "cad_id": "Hip_Driven_Pulley_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右髋 6 辐外齿大从动带轮 (丝印 M2)",
+      "name_en": "Hip Driven Toothed Pulley (6-Spoke)",
+      "spec": "Ø56×12mm · 36T · 6 辐加强筋",
+      "qty": 2,
+      "material": "POM / PA6-GF30 高耐磨",
+      "density": 1.41,
+      "process": "CNC POM / SLS / 注塑",
+      "unit_g": 22.0,
+      "fastening": "6×M2.5×10 螺栓与大腿承力壳刚性同轴固联",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:37 (同轴膝电机定子与大轴承)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=517s"
+        },
+        {
+          "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+        }
+      ],
+      "total_g": 44.0
+    },
+    {
+      "part_no": "BN-DR-04",
+      "cad_id": "Hip_Main_Bearing_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右髋大直径薄壁主轴承",
+      "name_en": "Thin-Section Hip Bearing",
+      "spec": "Ø52×Ø38×9mm (6808 / 交叉滚子类)",
+      "qty": 2,
+      "material": "GCr15 高碳轴承钢",
+      "density": 7.85,
+      "process": "标准外购 OTS",
+      "unit_g": 28.0,
+      "fastening": "外圈压装于主骨架轴承座+压盖，内圈配大带轮轴颈",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:05 (弹簧推杆与金属小腿)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=485s"
+        },
+        {
+          "label": "kpopRC 拆解 08:37 (同轴膝电机定子与大轴承)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=517s"
+        }
+      ],
+      "total_g": 56.0
+    },
+    {
+      "part_no": "BN-DR-05",
+      "cad_id": "Knee_Coaxial_Motor_Rotor_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右膝同轴高扭矩外转子无刷电机壳",
+      "name_en": "Coaxial Knee Outrunner Rotor",
+      "spec": "Ø46×16mm · 峰值力矩 ±3.60 N·m",
+      "qty": 2,
+      "material": "6061-T6 铝壳 + NdFeB 磁钢",
+      "density": 5.5,
+      "process": "定制外购电机",
+      "unit_g": 48.0,
+      "fastening": "同轴嵌装于髋部从动轮内腔，输出端连杆驱动后膝",
+      "evidence": "实拆+URDF实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:37 (同轴膝电机定子与大轴承)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=517s"
+        },
+        {
+          "label": "Open-Beni 官方 MuJoCo (beni.xml)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/mjcf/beni.xml"
+        }
+      ],
+      "total_g": 96.0
+    },
+    {
+      "part_no": "BN-DR-06",
+      "cad_id": "Knee_Motor_Copper_Stator_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右膝电机 12 槽紫铜绕组定子",
+      "name_en": "Knee Motor 12-Slot Stator",
+      "spec": "Ø39×11mm · 12 槽高槽满率绕组",
+      "qty": 2,
+      "material": "硅钢叠片 + 漆包紫铜",
+      "density": 8.4,
+      "process": "定制外购电机",
+      "unit_g": 44.0,
+      "fastening": "4×M2 螺钉锁固于大腿内部同轴定子座",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:37 (同轴膝电机定子与大轴承)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=517s"
+        }
+      ],
+      "total_g": 88.0
+    },
+    {
+      "part_no": "BN-DR-07",
+      "cad_id": "Thigh_Outer_Shell_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右大腿承力主结构壳（含悬架腔与加强筋）",
+      "name_en": "Thigh Load-Bearing Core Shell",
+      "spec": "连杆中心距 70.0mm · 壁厚 2.8mm · 内筋 1.5mm",
+      "qty": 2,
+      "material": "PA6-GF30 高刚度尼龙",
+      "density": 1.36,
+      "process": "SLS PA12-GF / CNC / 注塑",
+      "unit_g": 46.0,
+      "fastening": "前端 6×M2.5 接髋大轮，后端双耳铰接小腿膝销轴",
+      "evidence": "实拆+URDF+FEM",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:05 (弹簧推杆与金属小腿)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=485s"
+        },
+        {
+          "label": "Open-Beni 官方 URDF (beni.urdf)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+        }
+      ],
+      "total_g": 92.0
+    },
+    {
+      "part_no": "BN-DR-08",
+      "cad_id": "Thigh_Service_Cover_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右大腿外侧检修护盖（带止口）",
+      "name_en": "Thigh Side Service Cover",
+      "spec": "壁厚 2.0mm · 止口 0.9×1.5mm · 4×M2 沉头孔",
+      "qty": 2,
+      "material": "PC+ABS 磨砂白",
+      "density": 1.18,
+      "process": "SLA/MJF 3D打印 · 量产注塑",
+      "unit_g": 15.0,
+      "fastening": "阶梯止口 + 4×M2×6 螺钉锁入大腿主壳铜螺母",
+      "evidence": "工程样机DFM规范",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:05 (弹簧推杆与金属小腿)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=485s"
+        },
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 30.0
+    },
+    {
+      "part_no": "BN-DR-09",
+      "cad_id": "Knee_Spring_Suspension_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右膝弹簧储能推杆与高强铰链销轴",
+      "name_en": "Active Spring Strut & Knee Pin",
+      "spec": "推杆筒 Ø13mm · 弹簧丝径 Ø2.1mm · 膝轴 Ø8mm",
+      "qty": 2,
+      "material": "65Mn 弹簧钢 + 304 销轴 + 6061 筒",
+      "density": 5.2,
+      "process": "CNC 车铣 + 定制弹簧",
+      "unit_g": 24.0,
+      "fastening": "推杆两端球头/双耳销轴连接大腿腔与后膝摇臂",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:05 (弹簧推杆与金属小腿)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=485s"
+        }
+      ],
+      "total_g": 48.0
+    },
+    {
+      "part_no": "BN-DR-10",
+      "cad_id": "Shin_Metal_Link_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右小腿 CNC 金属工字连杆与轮端电机座",
+      "name_en": "CNC Aluminum Shin Link & Hub Pod",
+      "spec": "中心距 75.0mm · 工字减重筋 · 轮座 Ø44×20mm",
+      "qty": 2,
+      "material": "6061-T6 阳极氧化铝合金",
+      "density": 2.7,
+      "process": "CNC 3/5 轴精密加工",
+      "unit_g": 44.9,
+      "fastening": "上端双轴承铰接膝轴，下端 3×M2.5 锁固轮毂定子",
+      "evidence": "实拆+URDF+FEM",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:05 (弹簧推杆与金属小腿)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=485s"
+        },
+        {
+          "label": "Open-Beni 官方 URDF (beni.urdf)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+        }
+      ],
+      "total_g": 89.8
+    },
+    {
+      "part_no": "BN-DR-11",
+      "cad_id": "Wheel_Hub_Motor_Core_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "左/右轮毂无刷驱动电机定子组件",
+      "name_en": "Wheel Hub Brushless Motor Core",
+      "spec": "Ø32×12mm · 峰值力矩 ±0.60 N·m · 400 rad/s",
+      "qty": 2,
+      "material": "硅钢 + 漆包紫铜 + 霍尔编码器",
+      "density": 7.6,
+      "process": "定制外购电机",
+      "unit_g": 38.0,
+      "fastening": "压装并 3×M2 螺钉锁固于小腿轮端电机座",
+      "evidence": "URDF+实拆实证",
+      "sources": [
+        {
+          "label": "Open-Beni 官方 MuJoCo (beni.xml)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/mjcf/beni.xml"
+        },
+        {
+          "label": "kpopRC 拆解 08:05 (弹簧推杆与金属小腿)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=485s"
+        }
+      ],
+      "total_g": 76.0
+    },
+    {
+      "part_no": "BN-DR-12",
+      "cad_id": "Wheel_Standard_Tire / Hub_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "标准静音快拆轮组（三辐轮毂+硅胶胎，配对）",
+      "name_en": "Standard Quiet Quick-Release Wheel",
+      "spec": "Ø80×21.8mm · 32 格静音胎纹 · 单轮 52g（含快拆轴总成 ~77g）",
+      "qty": 2,
+      "material": "高耐磨硅橡胶 + PC/ABS 轮毂",
+      "density": 1.22,
+      "process": "双色包胶注塑 / 样机TPU+SLA",
+      "unit_g": 77.0,
+      "fastening": "三叶旋锁快拆卡口直装轮毂电机输出法兰",
+      "evidence": "官方+URDF+实拆",
+      "sources": [
+        {
+          "label": "Mondo Robotics 官方规格页",
+          "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+        },
+        {
+          "label": "Open-Beni 官方 URDF (beni.urdf)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+        },
+        {
+          "label": "kpopRC 拆解 02:22 (静音胎 vs 越野胎)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=142s"
+        }
+      ],
+      "total_g": 154.0
+    },
+    {
+      "part_no": "BN-DR-13",
+      "cad_id": "Wheel_OffRoad_Tire / Hub_Left / Right",
+      "module_id": "locomotion",
+      "name_zh": "越野大钉快拆轮组（选配互换）",
+      "name_en": "Off-Road Knobby Wheel (Optional)",
+      "spec": "Ø100×26.0mm · 24×3 排深钉 · 单轮 72g（不计入标配总重）",
+      "qty": 2,
+      "material": "高抓地硅橡胶 + PA12 轮毂",
+      "density": 1.22,
+      "process": "包胶注塑 / 样机TPU+MJF",
+      "unit_g": 72.0,
+      "fastening": "免工具旋锁互换",
+      "evidence": "官方+实拆实证",
+      "sources": [
+        {
+          "label": "Mondo Robotics 官方规格页",
+          "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+        },
+        {
+          "label": "kpopRC 拆解 02:22 (静音胎 vs 越野胎)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=142s"
+        }
+      ],
+      "optional": true,
+      "total_g": 144.0
+    },
+    {
+      "part_no": "BN-OP-01",
+      "cad_id": "Head_Neck_Gimbal_Motor",
+      "module_id": "gimbal_cam",
+      "name_zh": "颈部中空轴无刷云台电机 (GIM 0x023F)",
+      "name_en": "Hollow-Shaft Neck Gimbal Motor",
+      "spec": "Ø42×16mm · 中空过线孔 Ø12mm · ±298° / ±0.1 N·m",
+      "qty": 1,
+      "material": "6061-T6 铝壳 + 铜绕组 + 磁编码器",
+      "density": 5.2,
+      "process": "定制外购云台电机",
+      "unit_g": 52.0,
+      "fastening": "下法兰 4×M2.5 锁主骨架顶座，上法兰 4×M2.5 锁头部下壳",
+      "evidence": "URDF+固件+实拆",
+      "sources": [
+        {
+          "label": "Open-Beni 官方 URDF (beni.urdf)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/blob/main/assets/beni_base/urdf/beni.urdf"
+        },
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        },
+        {
+          "label": "kpopRC 拆解 09:12 (顶盖 7 孔蜂窝扬声器与散热栅)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=552s"
+        }
+      ],
+      "total_g": 52.0
+    },
+    {
+      "part_no": "BN-OP-02",
+      "cad_id": "Head_Upper_Shell",
+      "module_id": "gimbal_cam",
+      "name_zh": "头部双圆筒上壳（含 7 孔蜂窝音口+散热栅+止口）",
+      "name_en": "Head Upper Shell",
+      "spec": "壁厚 2.2mm · 止口 1.0×1.6mm · 7孔扬声器口+8条散热栅",
+      "qty": 1,
+      "material": "PC+ABS 磨砂白",
+      "density": 1.18,
+      "process": "SLA/MJF 3D打印 · 量产注塑",
+      "unit_g": 42.0,
+      "fastening": "阶梯止口 + 4×M2×8 拉栓柱锁入头部下壳铜螺母",
+      "evidence": "实拆+参考壳体DFM",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 09:12 (顶盖 7 孔蜂窝扬声器与散热栅)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=552s"
+        },
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 42.0
+    },
+    {
+      "part_no": "BN-OP-03",
+      "cad_id": "Head_Lower_Shell",
+      "module_id": "gimbal_cam",
+      "name_zh": "头部双圆筒下壳（含颈座法兰/电路柱/M4耳座）",
+      "name_en": "Head Lower Shell",
+      "spec": "壁厚 2.2mm · 内置 A350/LED/镜头柱 · 双侧 M4 嵌件凸台",
+      "qty": 1,
+      "material": "PC+ABS / PA12-GF",
+      "density": 1.18,
+      "process": "SLA/MJF 3D打印 · 量产注塑",
+      "unit_g": 44.0,
+      "fastening": "底面 4×M2.5 锁固于颈部云台电机上法兰",
+      "evidence": "实拆+参考壳体DFM",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 09:10 (头部主摄矩形框)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=550s"
+        },
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 44.0
+    },
+    {
+      "part_no": "BN-OP-04",
+      "cad_id": "Main_Camera_OV50H_Module",
+      "module_id": "gimbal_cam",
+      "name_zh": "4K 主相机模组 (OmniVision OV50H 1/1.3\")",
+      "name_en": "Main 4K Camera Module (OV50H)",
+      "spec": "50MP 1/1.3\" CMOS · 20×18mm 矩形框 · 4K60 HDR",
+      "qty": 1,
+      "material": "铝合金镜座 + FR-4 传感器板",
+      "density": 2.4,
+      "process": "外购定制模组",
+      "unit_g": 22.0,
+      "fastening": "4×M1.6×4 螺钉锁固于头部前桥架定位柱",
+      "evidence": "固件+实拆实证",
+      "sources": [
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        },
+        {
+          "label": "kpopRC 拆解 09:10 (头部主摄矩形框)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=550s"
+        }
+      ],
+      "total_g": 22.0
+    },
+    {
+      "part_no": "BN-OP-05",
+      "cad_id": "Main_Camera_Front_Optics",
+      "module_id": "gimbal_cam",
+      "name_zh": "主相机 155° f/2.8 超广角光学镜组",
+      "name_en": "155° f/2.8 Wide-Angle Optics",
+      "spec": "多片镀膜玻璃 · 曲面前镜无外平面保护片",
+      "qty": 1,
+      "material": "多层 AR 镀膜光学玻璃",
+      "density": 2.5,
+      "process": "光学冷加工 + AA 主动对准",
+      "unit_g": 11.0,
+      "fastening": "主动对准胶合/旋入 OV50H 镜筒",
+      "evidence": "固件+官方实证",
+      "sources": [
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        },
+        {
+          "label": "Mondo Robotics 官方规格页",
+          "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+        }
+      ],
+      "total_g": 11.0
+    },
+    {
+      "part_no": "BN-OP-06",
+      "cad_id": "Stereo_Vision_Bar",
+      "module_id": "stereo_vision",
+      "name_zh": "前双目避障一体刚性横梁 (2×SC035HGS)",
+      "name_en": "Front Stereo Vision Bar",
+      "spec": "74×11×14mm · 精确基线 60.07mm · 640×480 全局快门",
+      "qty": 1,
+      "material": "6061-T6 铝合金/碳纤尼龙 + PCBA",
+      "density": 2.2,
+      "process": "CNC 支架 + SMT 模组",
+      "unit_g": 20.0,
+      "fastening": "2×Ø2.0 定位销 + 2×M2×6 螺钉锁固于主骨架前下基准座",
+      "evidence": "Kalibr+实拆实证",
+      "sources": [
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        },
+        {
+          "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+        }
+      ],
+      "total_g": 20.0
+    },
+    {
+      "part_no": "BN-OP-07",
+      "cad_id": "Stereo_Vision_Lenses",
+      "module_id": "stereo_vision",
+      "name_zh": "双目 150° 鱼眼避障光学镜组",
+      "name_en": "Stereo Fisheye Lenses (Pair)",
+      "spec": "2× Ø12.6mm 等距畸变鱼眼镜组",
+      "qty": 2,
+      "material": "光学玻璃 + 金属镜筒",
+      "density": 2.5,
+      "process": "光学外购 + Kalibr 出厂标定",
+      "unit_g": 4.0,
+      "fastening": "AA 对准固联于双目横梁传感器座",
+      "evidence": "Kalibr实证",
+      "sources": [
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        }
+      ],
+      "total_g": 8.0
+    },
+    {
+      "part_no": "BN-EL-01",
+      "cad_id": "Compute_Mainboard_X5",
+      "module_id": "compute_elec",
+      "name_zh": "主控计算板 (Sunrise X5 + 32GB eMMC + IP2369 + PMU + IMU)",
+      "name_en": "Main Compute PCBA (Sunrise X5)",
+      "spec": "58×66×1.6mm · 8 层 HDI 沉金 · USB-C / microSD / 射频罩",
+      "qty": 1,
+      "material": "FR-4 (Tg170) + 电子元器件",
+      "density": 2.3,
+      "process": "SMT 8层 HDI 沉金 PCBA",
+      "unit_g": 38.0,
+      "fastening": "4×M2×5 螺钉锁固于主骨架 4 处 Ø5.6mm 铜柱",
+      "evidence": "固件+实拆实证",
+      "sources": [
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        },
+        {
+          "label": "open_ineb X5 OS 与总线 (x5_os_and_services.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/x5_os_and_services.md"
+        }
+      ],
+      "total_g": 38.0
+    },
+    {
+      "part_no": "BN-EL-02",
+      "cad_id": "Sunrise_X5_SoC_Heatsink",
+      "module_id": "compute_elec",
+      "name_zh": "Sunrise X5 铝合金 6 鳍片散热器与导热硅脂垫",
+      "name_en": "Sunrise X5 Finned Aluminum Heatsink",
+      "spec": "22×22×6.5mm · 6 鳍片阳极氧化 + 导热垫",
+      "qty": 1,
+      "material": "6061-T6 铝合金 + 6 W/mK 导热垫",
+      "density": 2.7,
+      "process": "CNC 铣削 / 型材挤压",
+      "unit_g": 12.0,
+      "fastening": "导热背胶/弹性压片贴合于 Sunrise X5 SoC 顶面",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 06:27 (BC-2 载板丝印与点胶)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=387s"
+        },
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        }
+      ],
+      "total_g": 12.0
+    },
+    {
+      "part_no": "BN-EL-03",
+      "cad_id": "Head_A350_ISP_Board",
+      "module_id": "compute_elec",
+      "name_zh": "头部 A350 影像副板 (ISP + 头部 IMU + AW88166 功放)",
+      "name_en": "Head A350 Vision & Audio PCBA",
+      "spec": "26×68×1.6mm · 6 层沉金 · SPI-NAND + LPDDR5",
+      "qty": 1,
+      "material": "FR-4 + 电子元器件",
+      "density": 2.25,
+      "process": "SMT 6层沉金 PCBA",
+      "unit_g": 16.0,
+      "fastening": "4×M1.6×4 螺钉锁固于头部下壳定位柱",
+      "evidence": "固件+实拆实证",
+      "sources": [
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        },
+        {
+          "label": "open_ineb 固件包清单 (firmware_architecture.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/firmware_architecture.md"
+        }
+      ],
+      "total_g": 16.0
+    },
+    {
+      "part_no": "BN-EL-04",
+      "cad_id": "PDB_Carrier_Board",
+      "module_id": "compute_elec",
+      "name_zh": "主电源配电与电机载板 (BC-2 E466435)",
+      "name_en": "Power Distribution Board (BC-2)",
+      "spec": "60×52×1.6mm · 2oz 厚铜 · 4 块导电泡棉 + 6 路接口",
+      "qty": 1,
+      "material": "FR-4 2oz 厚铜 + 镀镍泡棉",
+      "density": 2.4,
+      "process": "SMT 4层厚铜 PCBA",
+      "unit_g": 24.0,
+      "fastening": "3×M2×6 橡胶减震螺钉锁入主骨架后隔板铜螺母",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 06:27 (BC-2 载板丝印与点胶)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=387s"
+        },
+        {
+          "label": "kpopRC 拆解 08:55 (配电载板脱壳全貌)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=535s"
+        }
+      ],
+      "total_g": 24.0
+    },
+    {
+      "part_no": "BN-EL-05",
+      "cad_id": "Leg_FOC_ESC_Board_Left / Right",
+      "module_id": "compute_elec",
+      "name_zh": "左/右腿 3 路分布式 FOC 电调板 (0x0200/01/02)",
+      "name_en": "3-Axis Leg FOC ESC PCBA",
+      "spec": "26×16×2.0mm · 3×ARM Cortex-M · 3Mbps UART",
+      "qty": 2,
+      "material": "FR-4 2oz 厚铜 + MOSFET",
+      "density": 2.5,
+      "process": "SMT 4层厚铜 PCBA",
+      "unit_g": 9.5,
+      "fastening": "每板 3×M1.6×4 螺钉锁固于大腿主壳内壁柱",
+      "evidence": "固件+总线实证",
+      "sources": [
+        {
+          "label": "open_ineb X5 OS 与总线 (x5_os_and_services.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/x5_os_and_services.md"
+        }
+      ],
+      "total_g": 19.0
+    },
+    {
+      "part_no": "BN-EL-06",
+      "cad_id": "FPC_Bus_Cables",
+      "module_id": "compute_elec",
+      "name_zh": "主控/云台/双目屏蔽 FPC 排线组（3 条）",
+      "name_en": "EMI-Shielded FPC Ribbon Harness",
+      "spec": "12mm 主干 FPC + 9mm 过颈部 FPC + 14mm 双目 FPC",
+      "qty": 3,
+      "material": "聚酰亚胺 PI + 黑色 EMI 屏蔽膜",
+      "density": 1.5,
+      "process": "双层/四层挠性 FPC 加工",
+      "unit_g": 3.5,
+      "fastening": "沿中壳防磨凹槽走线，ZIF/BTB 插接后点涂热熔胶防脱",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 06:55 (双宽 FPC 槽与线卡)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=415s"
+        }
+      ],
+      "total_g": 10.5
+    },
+    {
+      "part_no": "BN-EL-07",
+      "cad_id": "Wire_Harness_Motor_Power",
+      "module_id": "compute_elec",
+      "name_zh": "电机大电流红黑硅胶电源线束",
+      "name_en": "High-Current Silicone Motor Harness",
+      "spec": "18 AWG 超软硅胶线 · 焊盘点涂防震硅胶",
+      "qty": 1,
+      "material": "镀锡无氧铜 + 硅胶外皮",
+      "density": 2.4,
+      "process": "定制线束加工",
+      "unit_g": 16.0,
+      "fastening": "焊接于 BC-2 载板大电流焊盘，醋酸布胶带压线",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 06:27 (BC-2 载板丝印与点胶)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=387s"
+        }
+      ],
+      "total_g": 16.0
+    },
+    {
+      "part_no": "BN-EL-08",
+      "cad_id": "Wire_Harness_Signal_UART",
+      "module_id": "compute_elec",
+      "name_zh": "四芯绞合编码器 / 3Mbps UART 信号线束",
+      "name_en": "4-Wire Twisted UART Signal Harness",
+      "spec": "28 AWG 4 芯绞合（红/绿/蓝/黑）+ GH1.25 端子",
+      "qty": 1,
+      "material": "镀锡铜 + PVC/硅胶",
+      "density": 2.1,
+      "process": "定制线束加工",
+      "unit_g": 8.0,
+      "fastening": "卡入中壳左右两侧注塑线卡槽",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 06:55 (双宽 FPC 槽与线卡)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=415s"
+        }
+      ],
+      "total_g": 8.0
+    },
+    {
+      "part_no": "BN-PW-01",
+      "cad_id": "Battery_Pack_Housing",
+      "module_id": "power_bms",
+      "name_zh": "4S 智能电池包阻燃外盒（含查电按键/锁扣）",
+      "name_en": "4S Smart Battery Enclosure",
+      "spec": "63×51×75mm · 壁厚 1.8mm · 9 针母口防呆槽",
+      "qty": 1,
+      "material": "PC+ABS UL94 V-0 阻燃白",
+      "density": 1.2,
+      "process": "SLA阻燃树脂 / 注塑超声焊",
+      "unit_g": 48.0,
+      "fastening": "沿电池仓滑轨插入并由底部弹性锁扣锁紧",
+      "evidence": "官方+实拆实证",
+      "sources": [
+        {
+          "label": "Mondo Robotics 官方规格页",
+          "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+        },
+        {
+          "label": "kpopRC 拆解 09:20 (全机 Knolling 爆炸平铺)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=560s"
+        }
+      ],
+      "total_g": 48.0
+    },
+    {
+      "part_no": "BN-PW-02",
+      "cad_id": "Battery_Cells_4S_18650",
+      "module_id": "power_bms",
+      "name_zh": "4S 2210mAh 18650 动力串联电芯组",
+      "name_en": "4S 18650 Li-ion Cell Pack",
+      "spec": "4× Ø18×65mm · 14.4V / 31.83Wh · 镍片点焊",
+      "qty": 4,
+      "material": "NMC 18650 锂离子电芯",
+      "density": 2.65,
+      "process": "电芯分容配对 + 镍片点焊",
+      "unit_g": 46.5,
+      "fastening": "2×2 电芯支架固定于电池盒内腔",
+      "evidence": "官方+FCC实证",
+      "sources": [
+        {
+          "label": "Mondo Robotics 官方规格页",
+          "url": "https://www.mondorobotics.com/products/beni-camera-robot#yg-product-details"
+        },
+        {
+          "label": "FCC ID 标签与仓位实拍 (2BXIE-LZA5211)",
+          "url": "https://fccid.io/2BXIE-LZA5211/Label/ID-Label-and-Location-9694879"
+        }
+      ],
+      "total_g": 186.0
+    },
+    {
+      "part_no": "BN-PW-03",
+      "cad_id": "Battery_BMS_NB401",
+      "module_id": "power_bms",
+      "name_zh": "智能电池 BMS 保护板 (NB401 STM32)",
+      "name_en": "Smart Battery BMS (NB401)",
+      "spec": "42×52×1.6mm · STM32 0x0A00 · I2C 0x16 · 4 LED",
+      "qty": 1,
+      "material": "FR-4 + 保护 MOS + 镍片",
+      "density": 2.2,
+      "process": "SMT PCBA",
+      "unit_g": 15.0,
+      "fastening": "2×M1.6 螺钉固定于电芯顶支架，点焊连接电芯总正负与均衡线",
+      "evidence": "固件实证",
+      "sources": [
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        },
+        {
+          "label": "open_ineb 固件包清单 (firmware_architecture.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/firmware_architecture.md"
+        }
+      ],
+      "total_g": 15.0
+    },
+    {
+      "part_no": "BN-PW-04",
+      "cad_id": "Battery_9Pin_Blade_Contacts",
+      "module_id": "power_bms",
+      "name_zh": "9 针镀金刀片式防呆电池连接器",
+      "name_en": "9-Pin Gold Blade Battery Connector",
+      "spec": "9× 镀金紫铜/黄铜刀片 + LCP 高温塑壳",
+      "qty": 1,
+      "material": "镀金黄铜 + LCP 塑胶",
+      "density": 6.5,
+      "process": "标准外购 OTS",
+      "unit_g": 7.0,
+      "fastening": "直焊于 BC-2 配电载板底缘，盲插对接电池包",
+      "evidence": "实拆+FCC实证",
+      "sources": [
+        {
+          "label": "kpopRC 拆解 08:50 (9 针镀金刀片电池座)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=530s"
+        },
+        {
+          "label": "FCC ID 标签与仓位实拍 (2BXIE-LZA5211)",
+          "url": "https://fccid.io/2BXIE-LZA5211/Label/ID-Label-and-Location-9694879"
+        }
+      ],
+      "total_g": 7.0
+    },
+    {
+      "part_no": "BN-RF-01",
+      "cad_id": "Antenna_WiFi6_MIMO_1 / 2",
+      "module_id": "rf_uwb",
+      "name_zh": "Wi-Fi 6 FPC 天线 (INPAQ WA-F-LB-02-403)",
+      "name_en": "Wi-Fi 6 MIMO FPC Antenna",
+      "spec": "30.1×10.1×0.13mm + 65mm RF1.13 同轴线 + IPEX",
+      "qty": 2,
+      "material": "聚酰亚胺 FPC + RF1.13 同轴",
+      "density": 1.6,
+      "process": "标准外购天线",
+      "unit_g": 1.6,
+      "fastening": "3M467 背胶贴于前躯干左右内壁高净空区，IPEX 扣接主板",
+      "evidence": "FCC原厂图纸",
+      "sources": [
+        {
+          "label": "FCC Wi-Fi FPC 天线原厂图纸 (WA-F-LB-02-403)",
+          "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Antenna-Gain-Info-Bluetooth-WiFi-9694820"
+        }
+      ],
+      "total_g": 3.2
+    },
+    {
+      "part_no": "BN-RF-02",
+      "cad_id": "Antenna_BLE_Trace",
+      "module_id": "rf_uwb",
+      "name_zh": "蓝牙 BLE 5.4 板载 FR-4 走线天线",
+      "name_en": "BLE 5.4 PCB Trace Antenna",
+      "spec": "14.40×5.21mm · 50Ω · 1.2 dBi（蚀刻于主板）",
+      "qty": 1,
+      "material": "PCB 覆铜蚀刻（含于主板）",
+      "density": 8.96,
+      "process": "随主控 PCB 一体蚀刻",
+      "unit_g": 0.1,
+      "fastening": "主控板前缘射频净空区一体成型",
+      "evidence": "FCC原厂图纸",
+      "sources": [
+        {
+          "label": "FCC 蓝牙板载天线图纸与 S11",
+          "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Antenna-Gain-Info-9683546"
+        }
+      ],
+      "total_g": 0.1
+    },
+    {
+      "part_no": "BN-RF-03",
+      "cad_id": "Antenna_UWB_Brass_Pin",
+      "module_id": "rf_uwb",
+      "name_zh": "UWB 黄铜立柱天线 (INPAQ WAG-M-UWB-00-001)",
+      "name_en": "UWB Brass Monopole Antenna",
+      "spec": "总高 7.00mm · 杆 Ø2.00 · 法兰 Ø2.50×0.50 · 6489.6 MHz",
+      "qty": 1,
+      "material": "H59 黄铜镀黑镍",
+      "density": 8.5,
+      "process": "精密车削外购",
+      "unit_g": 0.4,
+      "fastening": "通孔直焊于主控板 UWB 射频焊盘",
+      "evidence": "FCC原厂图纸",
+      "sources": [
+        {
+          "label": "FCC UWB 黄铜柱天线图纸 (WAG-M-UWB-00-001)",
+          "url": "https://fccid.io/2BXIE-LZA5211/Test-Report/Antenna-Gain-Info-WBT-9694877"
+        }
+      ],
+      "total_g": 0.4
+    },
+    {
+      "part_no": "BN-IN-01",
+      "cad_id": "Head_LED_Eye_Left / Right",
+      "module_id": "interaction",
+      "name_zh": "左/右眼 RGBW 乳白柔光扩散罩",
+      "name_en": "RGBW LED Eye Diffuser Lens",
+      "spec": "Ø40.6×3.0mm · 高雾度透光 PC",
+      "qty": 2,
+      "material": "乳白光学扩散 PC",
+      "density": 1.2,
+      "process": "光学注塑 / 磨砂光敏树脂",
+      "unit_g": 5.0,
+      "fastening": "卡扣嵌装于头部前圆筒阶梯槽",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 实拍 05:00 (侧面比例与发光眼)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=300s"
+        }
+      ],
+      "total_g": 10.0
+    },
+    {
+      "part_no": "BN-IN-02",
+      "cad_id": "Head_LED_PCB_Left / Right",
+      "module_id": "interaction",
+      "name_zh": "左/右眼环形 RGBW LED 驱动灯板",
+      "name_en": "RGBW LED Ring PCBA",
+      "spec": "Ø37×1.4mm · 距扩散罩 6.5mm",
+      "qty": 2,
+      "material": "白色阻焊 FR-4 + RGBW LED",
+      "density": 2.0,
+      "process": "SMT PCBA",
+      "unit_g": 4.2,
+      "fastening": "每板 3×M1.6×4 螺钉锁固于眼筒内部定位柱",
+      "evidence": "实拆实证",
+      "sources": [
+        {
+          "label": "kpopRC 实拍 05:00 (侧面比例与发光眼)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=300s"
+        },
+        {
+          "label": "open_ineb 系统架构 (architecture.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/architecture.md"
+        }
+      ],
+      "total_g": 8.4
+    },
+    {
+      "part_no": "BN-IN-03",
+      "cad_id": "Head_Speaker_MD20N",
+      "module_id": "interaction",
+      "name_zh": "1W 8Ω 腔体扬声器 (MD20N)",
+      "name_en": "1W 8Ω Cavity Speaker (MD20N)",
+      "spec": "Ø20×5.5mm · 密封泡棉环",
+      "qty": 1,
+      "material": "NdFeB 磁路 + PC 音腔",
+      "density": 2.4,
+      "process": "标准外购 OTS",
+      "unit_g": 7.5,
+      "fastening": "压装贴合于头部上壳 7 孔蜂窝出音口正下方",
+      "evidence": "固件+实拆实证",
+      "sources": [
+        {
+          "label": "open_ineb 硬件逆向 (hardware.md)",
+          "url": "https://github.com/k5njm/open_ineb/blob/main/docs/hardware.md"
+        },
+        {
+          "label": "kpopRC 拆解 09:12 (顶盖 7 孔蜂窝扬声器与散热栅)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=552s"
+        }
+      ],
+      "total_g": 7.5
+    },
+    {
+      "part_no": "BN-IN-04",
+      "cad_id": "Head_Ear_Left / Right",
+      "module_id": "interaction",
+      "name_zh": "头部左/右橙红可换耳朵与一字手拧栓",
+      "name_en": "Swappable Orange Ears & Thumb Bolts",
+      "spec": "18×9.5×42mm · M4 螺纹防转定位槽",
+      "qty": 2,
+      "material": "PC+ABS 橙红 + 304 M4 螺柱",
+      "density": 1.22,
+      "process": "SLA/FDM 打印 · MakerWorld 兼容",
+      "unit_g": 8.5,
+      "fastening": "手拧旋入头部双侧 M4 黄铜热熔嵌件",
+      "evidence": "官方+MakerWorld",
+      "sources": [
+        {
+          "label": "MakerWorld 头部金属嵌件手拧螺栓模型",
+          "url": "https://makerworld.com/en/models/3499819-beni-the-robot-head-bolt-and-thumb-bolt"
+        },
+        {
+          "label": "MakerWorld 镂空替换耳模型",
+          "url": "https://makerworld.com/en/models/3452394-beni-robot-open-frame-ear-mondo-robotics"
+        }
+      ],
+      "total_g": 17.0
+    },
+    {
+      "part_no": "BN-HW-01",
+      "cad_id": "Fasteners_M25_Structural",
+      "module_id": "fasteners",
+      "name_zh": "M2.5×8 304 不锈钢内六角圆柱头螺钉 (ISO 4762)",
+      "name_en": "M2.5x8 304 SS SHCS",
+      "spec": "M2.5×8mm · 承力骨架/髋轴承压盖/电机架/颈云台座",
+      "qty": 24,
+      "material": "304 不锈钢 (A2-70)",
+      "density": 7.93,
+      "process": "标准外购 OTS",
+      "unit_g": 0.42,
+      "fastening": "旋入 M2.5×4.5 滚花热熔铜螺母或 6061 螺纹孔",
+      "evidence": "工程样机DFM规范",
+      "sources": [
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 10.1
+    },
+    {
+      "part_no": "BN-HW-02",
+      "cad_id": "Brass_Inserts_M25",
+      "module_id": "fasteners",
+      "name_zh": "M2.5×4.5×OD3.8 mm 滚花热熔黄铜螺母",
+      "name_en": "M2.5x4.5 Brass Heat-Set Insert",
+      "spec": "ID M2.5 / OD Ø3.8mm / L 4.5mm（底孔 Ø3.5mm）",
+      "qty": 20,
+      "material": "H59 环保黄铜",
+      "density": 8.5,
+      "process": "标准外购 OTS（热熔预埋）",
+      "unit_g": 0.28,
+      "fastening": "220°C 恒温烙铁垂直压入主骨架与大腿主壳 Ø3.5mm 预留孔",
+      "evidence": "参考壳体实测对标",
+      "sources": [
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 5.6
+    },
+    {
+      "part_no": "BN-HW-03",
+      "cad_id": "Fasteners_M2_Enclosure",
+      "module_id": "fasteners",
+      "name_zh": "M2×6 / M2×8 304 不锈钢内六角盘头螺钉 (ISO 7380)",
+      "name_en": "M2x6/8 304 SS BHCS",
+      "spec": "M2×6/8mm · 外壳合模/X5主板/PDB减震/双目/腿盖/头壳",
+      "qty": 32,
+      "material": "304 不锈钢 (A2-70)",
+      "density": 7.93,
+      "process": "标准外购 OTS",
+      "unit_g": 0.24,
+      "fastening": "穿过外沉头 Ø4.4mm 过孔旋入 M2×4 铜螺母",
+      "evidence": "参考壳体实测对标",
+      "sources": [
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        },
+        {
+          "label": "kpopRC 拆解 05:55 (底壳 4 颗螺钉开盖)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=355s"
+        }
+      ],
+      "total_g": 7.7
+    },
+    {
+      "part_no": "BN-HW-04",
+      "cad_id": "Brass_Inserts_M2",
+      "module_id": "fasteners",
+      "name_zh": "M2×4.0×OD3.2 mm 滚花热熔黄铜螺母",
+      "name_en": "M2x4.0 Brass Heat-Set Insert",
+      "spec": "ID M2 / OD Ø3.2mm / L 4.0mm（对标底壳_1112 实测 Ø3.2 嵌件）",
+      "qty": 32,
+      "material": "H59 环保黄铜",
+      "density": 8.5,
+      "process": "标准外购 OTS（热熔预埋）",
+      "unit_g": 0.17,
+      "fastening": "热熔预埋于主骨架、头下壳、大腿主壳 Ø3.0mm 预留孔",
+      "evidence": "参考壳体实测对标",
+      "sources": [
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 5.4
+    },
+    {
+      "part_no": "BN-HW-05",
+      "cad_id": "Fasteners_M16_Micro",
+      "module_id": "fasteners",
+      "name_zh": "M1.6×4 304 不锈钢微型螺钉",
+      "name_en": "M1.6x4 Micro SS Screw",
+      "spec": "M1.6×4mm · A350副板/OV50H镜头/LED眼板/腿电调板",
+      "qty": 20,
+      "material": "304 不锈钢",
+      "density": 7.93,
+      "process": "标准外购 OTS",
+      "unit_g": 0.11,
+      "fastening": "旋入 Ø1.36mm 微柱底孔（对标参考壳体实测 Ø1.36 孔）",
+      "evidence": "参考壳体实测对标",
+      "sources": [
+        {
+          "label": "Mondo-Robotics/Open-Beni 外形基准 (meshes)",
+          "url": "https://github.com/Mondo-Robotics/Open-Beni/tree/main/assets/beni_base/meshes"
+        }
+      ],
+      "total_g": 2.2
+    },
+    {
+      "part_no": "BN-HW-06",
+      "cad_id": "Head_Brass_Inserts",
+      "module_id": "fasteners",
+      "name_zh": "M4×6×OD6.0 mm 头部外设滚花热熔黄铜螺母",
+      "name_en": "M4x6 Head Accessory Brass Insert",
+      "spec": "ID M4 / OD Ø6.0mm / L 6.0mm · MakerWorld 兼容",
+      "qty": 2,
+      "material": "H59 黄铜",
+      "density": 8.5,
+      "process": "标准外购 OTS（热熔预埋）",
+      "unit_g": 0.95,
+      "fastening": "热熔预埋于头部双侧耳座加强凸台",
+      "evidence": "实拆+MakerWorld",
+      "sources": [
+        {
+          "label": "MakerWorld 头部金属嵌件手拧螺栓模型",
+          "url": "https://makerworld.com/en/models/3499819-beni-the-robot-head-bolt-and-thumb-bolt"
+        },
+        {
+          "label": "kpopRC 实拍 05:00 (侧面比例与发光眼)",
+          "url": "https://www.youtube.com/watch?v=Ds3sKpndzTA&t=300s"
+        }
+      ],
+      "total_g": 1.9
+    }
+  ]
+}

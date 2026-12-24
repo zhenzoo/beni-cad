@@ -1,0 +1,1578 @@
+{
+  "name": "Camera",
+  "label": "主摄光学座与引出排线",
+  "version": [
+    "1",
+    "1",
+    "3"
+  ],
+  "source": "0b3aff466891c4a40ced5411cfcacd0ea3e565ace9fc34809110b8be509c8ce4",
+  "parts": [
+    {
+      "id": "SeatBond",
+      "title": "基座胶环",
+      "material_key": "PSA",
+      "cmf": {
+        "hex": "353e46"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "fixed",
+      "basis": "Head_Prime_Escutcheon",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          54.93,
+          -9.08,
+          61.97
+        ],
+        [
+          55.02,
+          9.08,
+          75.53
+        ]
+      ],
+      "centroid_mm": [
+        54.97499999999993,
+        -3.4758332284006676e-16,
+        68.74999999999994
+      ],
+      "volume_mm3": 3.0073408972768636,
+      "solids": 1,
+      "faces": 18
+    },
+    {
+      "id": "GuardFrame",
+      "title": "前框 · 矩形通光孔",
+      "material_key": "AL6061",
+      "cmf": {
+        "hex": "1d2329"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "fixed",
+      "basis": "Head_Prime_Escutcheon",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          55.02,
+          -9.08,
+          61.97
+        ],
+        [
+          56.08,
+          9.08,
+          75.53
+        ]
+      ],
+      "centroid_mm": [
+        55.550000000000054,
+        -1.6835643872171534e-15,
+        68.75000000000009
+      ],
+      "volume_mm3": 35.419792790148186,
+      "solids": 1,
+      "faces": 18
+    },
+    {
+      "id": "ChangeSeal",
+      "title": "镜片可替换胶环",
+      "material_key": "PSA",
+      "cmf": {
+        "hex": "202c32"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "lift",
+      "basis": "Head_Prime_Escutcheon",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          56.08,
+          -9.08,
+          61.97
+        ],
+        [
+          56.18,
+          9.08,
+          75.53
+        ]
+      ],
+      "centroid_mm": [
+        56.129999999999946,
+        -1.5067802401165648e-15,
+        68.74999999999993
+      ],
+      "volume_mm3": 3.341489885863104,
+      "solids": 1,
+      "faces": 18
+    },
+    {
+      "id": "ChangeGlass",
+      "title": "独立平保护片",
+      "material_key": "COVER_GLASS",
+      "cmf": {
+        "hex": "90b8c4"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "lift",
+      "basis": "Head_Prime_Escutcheon",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          56.18,
+          -9.08,
+          61.97
+        ],
+        [
+          56.48,
+          9.08,
+          75.53
+        ]
+      ],
+      "centroid_mm": [
+        56.33,
+        1.8787172326319812e-16,
+        68.74999999999999
+      ],
+      "volume_mm3": 73.52835812240046,
+      "solids": 1,
+      "faces": 10
+    },
+    {
+      "id": "PrimeTie1",
+      "title": "侧耳 · M1.6 螺钉包络",
+      "material_key": "SS304",
+      "cmf": {
+        "hex": "84878b"
+      },
+      "display_default": true,
+      "geometry": "Part::Feature",
+      "role": "screw",
+      "basis": "CameraLug",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          40.26,
+          -11.65873,
+          67.444211
+        ],
+        [
+          46.57,
+          -8.74873,
+          70.354211
+        ]
+      ],
+      "centroid_mm": [
+        42.71877282225047,
+        -10.20373027259684,
+        68.89921090387375
+      ],
+      "volume_mm3": 17.776020037067738,
+      "solids": 1,
+      "faces": 22
+    },
+    {
+      "id": "PrimeTie2",
+      "title": "侧耳 · M1.6 螺钉包络",
+      "material_key": "SS304",
+      "cmf": {
+        "hex": "84878b"
+      },
+      "display_default": true,
+      "geometry": "Part::Feature",
+      "role": "screw",
+      "basis": "CameraLug",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          40.26,
+          8.266664,
+          67.306478
+        ],
+        [
+          46.57,
+          11.176664,
+          70.216478
+        ]
+      ],
+      "centroid_mm": [
+        42.71877282225044,
+        9.721664275466276,
+        68.76147776183642
+      ],
+      "volume_mm3": 17.776020037067738,
+      "solids": 1,
+      "faces": 22
+    },
+    {
+      "id": "CameraSeatFilm",
+      "title": "前框内缘 · 双侧接合面",
+      "material_key": "PSA",
+      "cmf": {
+        "hex": "777266"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "fixed",
+      "basis": "Head_Prime_Escutcheon",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          50.83,
+          -8.955,
+          63.65
+        ],
+        [
+          50.93,
+          8.955,
+          73.85
+        ]
+      ],
+      "centroid_mm": [
+        50.88000000000001,
+        2.2945437438152427e-15,
+        68.75
+      ],
+      "volume_mm3": 2.3224968068553196,
+      "solids": 2,
+      "faces": 20
+    },
+    {
+      "id": "CameraLug",
+      "title": "主摄 · 非对称双耳与斜槽",
+      "material_key": "AL6061",
+      "cmf": {
+        "hex": "202326"
+      },
+      "display_default": true,
+      "geometry": "Part::Cut",
+      "role": "camera",
+      "basis": "Head_Prime_Carrier",
+      "change": "candidate",
+      "replaces": [
+        "Head_Prime_Carrier",
+        "Head_Prime_M14_1",
+        "Head_Prime_M14_2",
+        "Head_Prime_M14_3",
+        "Head_Prime_M14_4"
+      ],
+      "box": [
+        [
+          41.57,
+          -12.086083,
+          60.841822
+        ],
+        [
+          44.05,
+          11.581062,
+          76.658178
+        ]
+      ],
+      "centroid_mm": [
+        42.80999999999999,
+        -0.2842732573678226,
+        68.71944710047963
+      ],
+      "volume_mm3": 477.2880884210596,
+      "solids": 1,
+      "faces": 32
+    },
+    {
+      "id": "CameraRegister",
+      "title": "镜头座 · 一圆一槽定位",
+      "material_key": "AL6061",
+      "cmf": {
+        "hex": "414850"
+      },
+      "display_default": true,
+      "geometry": "Part::MultiFuse",
+      "role": "fixed",
+      "basis": "Head_Prime_Barrel",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          41.92,
+          -12.128,
+          60.841822
+        ],
+        [
+          50.83,
+          12.128,
+          76.658178
+        ]
+      ],
+      "centroid_mm": [
+        45.88930874927804,
+        0.0023218050889730166,
+        68.74930886097016
+      ],
+      "volume_mm3": 817.8652420182135,
+      "solids": 1,
+      "faces": 37
+    },
+    {
+      "id": "CameraCore",
+      "title": "成像基板 · 尺度候选",
+      "material_key": "FR4",
+      "cmf": {
+        "hex": "303736"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "PCB_Sensor_Core",
+      "change": "candidate",
+      "replaces": [
+        "PCB_Sensor_Core",
+        "PCB_Sensor_Vias",
+        "PCB_Sensor_Copper_01",
+        "PCB_Sensor_Copper_02",
+        "PCB_Sensor_Copper_03",
+        "PCB_Sensor_Copper_04",
+        "PCB_Sensor_Copper_05",
+        "PCB_Sensor_Copper_06",
+        "PCB_Sensor_Copper_07",
+        "PCB_Sensor_Copper_08",
+        "PCB_Sensor_Mask_F",
+        "PCB_Sensor_Mask_B",
+        "PCB_Sensor_Lands_F",
+        "PCB_Sensor_Lands_B",
+        "PCB_Sensor_Set_B_joint_Wet",
+        "PCB_Sensor_Set_B_term_Term",
+        "PCB_Sensor_Set_F_joint_Wet",
+        "PCB_Sensor_Set_F_C_Case",
+        "PCB_Sensor_Set_F_C_Cap",
+        "PCB_Sensor_Set_B_C_Case",
+        "PCB_Sensor_Set_B_C_Cap",
+        "PCB_Sensor_JF_Case",
+        "PCB_Sensor_JF_Latch",
+        "PCB_Sensor_JF_Fingers"
+      ],
+      "box": [
+        [
+          39.53,
+          -8.0,
+          60.841822
+        ],
+        [
+          40.23,
+          8.0,
+          76.658178
+        ]
+      ],
+      "centroid_mm": [
+        39.88000000000002,
+        -5.977894605749549e-17,
+        68.75000000000001
+      ],
+      "volume_mm3": 177.09265063842707,
+      "solids": 1,
+      "faces": 10
+    },
+    {
+      "id": "MinusSeat",
+      "title": "主摄板侧支承",
+      "material_key": "AL6061",
+      "cmf": {
+        "hex": "41454b"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "CameraLug",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          40.27,
+          -8.0,
+          63.25
+        ],
+        [
+          41.57,
+          -7.04,
+          74.25
+        ]
+      ],
+      "centroid_mm": [
+        40.92000000000001,
+        -7.520000000000001,
+        68.75000000000001
+      ],
+      "volume_mm3": 13.72799999999997,
+      "solids": 1,
+      "faces": 6
+    },
+    {
+      "id": "MinusTape",
+      "title": "侧支承绝缘胶",
+      "material_key": "PSA",
+      "cmf": {
+        "hex": "a4977d"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "CameraCore",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          40.23,
+          -8.0,
+          63.25
+        ],
+        [
+          40.27,
+          -7.04,
+          74.25
+        ]
+      ],
+      "centroid_mm": [
+        40.25000000000001,
+        -7.5200000000000005,
+        68.75000000000003
+      ],
+      "volume_mm3": 0.4223999999999909,
+      "solids": 1,
+      "faces": 6
+    },
+    {
+      "id": "PlusSeat",
+      "title": "主摄板侧支承",
+      "material_key": "AL6061",
+      "cmf": {
+        "hex": "41454b"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "CameraLug",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          40.27,
+          7.04,
+          63.25
+        ],
+        [
+          41.57,
+          8.0,
+          74.25
+        ]
+      ],
+      "centroid_mm": [
+        40.92000000000001,
+        7.520000000000001,
+        68.75000000000001
+      ],
+      "volume_mm3": 13.72799999999997,
+      "solids": 1,
+      "faces": 6
+    },
+    {
+      "id": "PlusTape",
+      "title": "侧支承绝缘胶",
+      "material_key": "PSA",
+      "cmf": {
+        "hex": "a4977d"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "CameraCore",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          40.23,
+          7.04,
+          63.25
+        ],
+        [
+          40.27,
+          8.0,
+          74.25
+        ]
+      ],
+      "centroid_mm": [
+        40.25000000000001,
+        7.5200000000000005,
+        68.75000000000003
+      ],
+      "volume_mm3": 0.4223999999999909,
+      "solids": 1,
+      "faces": 6
+    },
+    {
+      "id": "CamAttach",
+      "title": "感光封装 · 接合面",
+      "material_key": "SAC",
+      "cmf": {
+        "hex": "989c9a"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "PCB_Sensor_U1_Pixel",
+      "change": "datum",
+      "replaces": [],
+      "box": [
+        [
+          40.23,
+          -5.37,
+          64.61
+        ],
+        [
+          40.27,
+          5.37,
+          72.89
+        ]
+      ],
+      "centroid_mm": [
+        40.25000000000001,
+        -4.43982068524572e-17,
+        68.75
+      ],
+      "volume_mm3": 3.556744637061362,
+      "solids": 1,
+      "faces": 10
+    },
+    {
+      "id": "CamDieFoot",
+      "title": "感光封装 · 底垫",
+      "material_key": "CU",
+      "cmf": {
+        "hex": "9a784b"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "PCB_Sensor_U1_Pixel",
+      "change": "datum",
+      "replaces": [
+        "PCB_Sensor_U1_DiePad"
+      ],
+      "box": [
+        [
+          40.27,
+          -5.37,
+          64.61
+        ],
+        [
+          40.312,
+          5.37,
+          72.89
+        ]
+      ],
+      "centroid_mm": [
+        40.29099999999999,
+        -2.976637083671429e-17,
+        68.75
+      ],
+      "volume_mm3": 3.7345818689140193,
+      "solids": 1,
+      "faces": 10
+    },
+    {
+      "id": "CamPackage",
+      "title": "感光封装 · 继承焦面",
+      "material_key": "LCP",
+      "cmf": {
+        "hex": "252d32"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "PCB_Sensor_U1_Pixel",
+      "change": "datum",
+      "replaces": [
+        "PCB_Sensor_U1_Case"
+      ],
+      "box": [
+        [
+          40.312,
+          -5.47,
+          64.51
+        ],
+        [
+          40.454,
+          5.47,
+          72.99
+        ]
+      ],
+      "centroid_mm": [
+        40.38300000000001,
+        -1.6012976258711327e-17,
+        68.75000000000001
+      ],
+      "volume_mm3": 13.172291461568367,
+      "solids": 1,
+      "faces": 10
+    },
+    {
+      "id": "CamPixel",
+      "title": "靶面 · 继承原光轴",
+      "material_key": "SILICON",
+      "cmf": {
+        "hex": "326986"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "PCB_Sensor_U1_Pixel",
+      "change": "datum",
+      "replaces": [
+        "PCB_Sensor_U1_Pixel"
+      ],
+      "box": [
+        [
+          40.454,
+          -4.92206,
+          65.03452
+        ],
+        [
+          40.462,
+          4.92206,
+          72.46548
+        ]
+      ],
+      "centroid_mm": [
+        40.458,
+        7.794067302126986e-17,
+        68.75
+      ],
+      "volume_mm3": 0.5851414230540829,
+      "solids": 1,
+      "faces": 10
+    },
+    {
+      "id": "CameraTail",
+      "title": "PF00024-02 · 弯折包络",
+      "material_key": "PI",
+      "cmf": {
+        "hex": "423935"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "CameraCore",
+      "change": "candidate",
+      "replaces": [
+        "Head_Flex_Image",
+        "Head_Flex_Image_Lanes",
+        "Head_Flex_Image_Seal"
+      ],
+      "box": [
+        [
+          13.58,
+          -4.775,
+          63.5575
+        ],
+        [
+          39.43,
+          4.775,
+          72.4325
+        ]
+      ],
+      "centroid_mm": [
+        28.032433526544917,
+        -1.1546319456101628e-14,
+        67.54490531529694
+      ],
+      "volume_mm3": 34.363470497728336,
+      "solids": 1,
+      "faces": 18
+    },
+    {
+      "id": "CameraBond",
+      "title": "板端固定片",
+      "material_key": "PSA",
+      "cmf": {
+        "hex": "bbbcb9"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "camera",
+      "basis": "CameraCore",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          39.43,
+          -4.625,
+          66.59
+        ],
+        [
+          39.53,
+          4.625,
+          68.9
+        ]
+      ],
+      "centroid_mm": [
+        39.480000000000004,
+        1.8774063592822302e-17,
+        67.74500000000002
+      ],
+      "volume_mm3": 2.136750000000032,
+      "solids": 1,
+      "faces": 6
+    },
+    {
+      "id": "CameraBTB",
+      "title": "双列接口 · 仅占位",
+      "material_key": "LCP",
+      "cmf": {
+        "hex": "252b2c"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "fixed",
+      "basis": "PCB_ISP_Core",
+      "change": "candidate",
+      "replaces": [
+        "PCB_ISP_JF_Case",
+        "PCB_ISP_JF_Fingers",
+        "PCB_ISP_JF_Latch"
+      ],
+      "box": [
+        [
+          14.31,
+          -3.955,
+          71.08
+        ],
+        [
+          16.65,
+          3.955,
+          72.3275
+        ]
+      ],
+      "centroid_mm": [
+        15.479999999999993,
+        1.3931095346001748e-16,
+        71.70374999999997
+      ],
+      "volume_mm3": 13.243460000000006,
+      "solids": 2,
+      "faces": 16
+    },
+    {
+      "id": "CameraContacts",
+      "title": "可见位置 · 每排二十处",
+      "material_key": "CU",
+      "cmf": {
+        "hex": "d4a551"
+      },
+      "display_default": true,
+      "geometry": "Part::Extrusion",
+      "role": "fixed",
+      "basis": "CameraBTB",
+      "change": "candidate",
+      "replaces": [],
+      "box": [
+        [
+          14.825,
+          -2.924,
+          71.08
+        ],
+        [
+          16.135,
+          2.924,
+          72.3275
+        ]
+      ],
+      "centroid_mm": [
+        15.480000000000008,
+        1.503308000629848e-17,
+        71.70375
+      ],
+      "volume_mm3": 1.8463000000000023,
+      "solids": 40,
+      "faces": 240
+    }
+  ],
+  "variables_mm": {
+    "EarBlankDepth": 2.479999999999997,
+    "LugRadius": 6.382,
+    "GuideRadius": 6.54,
+    "GuideSupport": 3.809999999999995,
+    "SeatBondDepth": 0.09000000000000341,
+    "GuardFrameDepth": 1.0599999999999952,
+    "ChangeSealDepth": 0.10000000000000142,
+    "ChangeGlassDepth": 0.29999999999999716,
+    "CameraCoreDepth": 0.6999999999999957,
+    "CameraBondDepth": 0.10000000000000142,
+    "CameraSeatFilmDepth": 0.10000000000000142,
+    "CamAttachDepth": 0.04000000000000625,
+    "CamDieFootDepth": 0.041999999999994486,
+    "CamPackageDepth": 0.142000000000003,
+    "CamPixelDepth": 0.008000000000002672,
+    "PlusSeatDepth": 1.2999999999999972,
+    "PlusTapeDepth": 0.04000000000000625,
+    "MinusSeatDepth": 1.2999999999999972,
+    "MinusTapeDepth": 0.04000000000000625,
+    "RibbonWidth": 9.55,
+    "MezzanineHeight": 1.2475000000000023
+  },
+  "layout": {
+    "layout": {
+      "axis": 68.75,
+      "width": 16.0,
+      "core": 0.7,
+      "sensor_back": 39.53,
+      "ear_start": 41.57,
+      "ear_end": 44.05,
+      "axis_bore": 6.382,
+      "rear_clearance": 6.54,
+      "glass_x": 56.18,
+      "cover": 0.3,
+      "clear_w": 16.72,
+      "clear_h": 12.68,
+      "collar_w": 18.16,
+      "collar_h": 13.56,
+      "terminal_pitch": 0.3,
+      "fpc_radius": 1.85,
+      "fpc_thickness": 0.105,
+      "fpc_width": 9.55,
+      "bend_floor": 63.61
+    },
+    "window": {
+      "raw": "Research §1.3 · cut away after abrasion",
+      "material": "SCHOTT D 263 T eco",
+      "inner_x": 56.18,
+      "outer_x": 56.48,
+      "clear_yz": [
+        16.72,
+        12.68
+      ],
+      "n_d": 1.5231,
+      "coating_assumed": false,
+      "sealing_claim": false,
+      "field_tested": false
+    },
+    "linkage": {
+      "photo": "27-img12.jpg",
+      "scale_mm_px": 0.02295552367288379,
+      "pixel_bounds": [
+        289,
+        287,
+        986,
+        976
+      ],
+      "measured_width_mm": null,
+      "design_width": 16.0,
+      "method": "rear view rotated to downward flex",
+      "y_axis_pixels": "+u",
+      "z_axis_pixels": "+v",
+      "hardware": [
+        {
+          "photo_main": [
+            193.0,
+            638.0
+          ],
+          "photo_locator": [
+            193.0,
+            409.0
+          ],
+          "axis": [
+            -10.203730272596843,
+            68.89921090387375
+          ],
+          "locator": [
+            -10.203730272596843,
+            63.642395982783356
+          ],
+          "locator_form": "oblique_slot"
+        },
+        {
+          "photo_main": [
+            1061.0,
+            632.0
+          ],
+          "photo_locator": [
+            1065.0,
+            861.0
+          ],
+          "axis": [
+            9.721664275466283,
+            68.76147776183645
+          ],
+          "locator": [
+            9.81348637015782,
+            74.01829268292683
+          ],
+          "locator_form": "round"
+        }
+      ],
+      "outer_datum_unconfirmed": true
+    },
+    "contacts": {
+      "photo": "28-img14.jpg",
+      "markings": [
+        "PF00024-02",
+        "LT2634",
+        "Camera Core"
+      ],
+      "observed_array": [
+        2,
+        20
+      ],
+      "spacing_design_only_mm": 0.3,
+      "electrical_count": null,
+      "path_xz": [
+        [
+          39.3775,
+          68.9
+        ],
+        [
+          39.3775,
+          63.61
+        ],
+        [
+          28.85,
+          63.61
+        ],
+        [
+          21.84,
+          72.38
+        ],
+        [
+          13.58,
+          72.38
+        ]
+      ],
+      "radius": 1.85,
+      "stack_mm": 0.105,
+      "old_reference": "Sensor.JF and ISP.JF · 27 contacts at 0.4 mm",
+      "installed_mapping": null,
+      "compatibility": "replace both interfaces before fab",
+      "internal_copper": null
+    }
+  },
+  "cad_camera": {
+    "position": "-261.72994889 -373.06965003 276.48196422",
+    "orientation": "0.84329768 -0.29449813 -0.44957743 1.32084034",
+    "height": 51.59393
+  },
+  "release": false,
+  "files": {
+    "Camera.FCStd": "acc1ae60f55554d2e15e3fac1c9ad563b018e8b5302b1c45c9139f82896d18fc",
+    "Camera.step": "341c7d196e482c415df14f46ca9e7835af1a02f1b20885ffecb24207518d1e31"
+  },
+  "checks": {
+    "native": {
+      "start": {
+        "SeatBond": {
+          "volume_delta_mm3": 7.993605777301127e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 4.26475133378607e-14
+        },
+        "GuardFrame": {
+          "volume_delta_mm3": 2.1316282072803006e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 4.7692635119010436e-14
+        },
+        "ChangeSeal": {
+          "volume_delta_mm3": 1.2878587085651816e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 4.0198644522856345e-14
+        },
+        "ChangeGlass": {
+          "volume_delta_mm3": 2.842170943040401e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.588917692969725e-14
+        },
+        "PrimeTie1": {
+          "volume_delta_mm3": 3.552713678800501e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.5888218580782548e-14
+        },
+        "PrimeTie2": {
+          "volume_delta_mm3": 3.552713678800501e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 6.07087979554246e-14
+        },
+        "CameraSeatFilm": {
+          "volume_delta_mm3": 5.773159728050814e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 3.185917277135702e-14
+        },
+        "CameraLug": {
+          "volume_delta_mm3": 1.6484591469634324e-12,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 4.496554018232217e-14
+        },
+        "CameraRegister": {
+          "volume_delta_mm3": 2.2737367544323206e-13,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.249298682249694e-14
+        },
+        "CameraCore": {
+          "volume_delta_mm3": 1.7621459846850485e-12,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.421244710945942e-14
+        },
+        "MinusSeat": {
+          "volume_delta_mm3": 1.7763568394002505e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 2.930988785010413e-14
+        },
+        "MinusTape": {
+          "volume_delta_mm3": 7.333023077649159e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.591302455776226e-14
+        },
+        "PlusSeat": {
+          "volume_delta_mm3": 1.7763568394002505e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 2.930988785010413e-14
+        },
+        "PlusTape": {
+          "volume_delta_mm3": 7.333023077649159e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.591302455776226e-14
+        },
+        "CamAttach": {
+          "volume_delta_mm3": 6.17284001691587e-13,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 8.846861623974626e-18
+        },
+        "CamDieFoot": {
+          "volume_delta_mm3": 2.842170943040401e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.5889179243247385e-14
+        },
+        "CamPackage": {
+          "volume_delta_mm3": 3.552713678800501e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.5888221922932626e-14
+        },
+        "CamPixel": {
+          "volume_delta_mm3": 1.587618925213974e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.4211566232276902e-14
+        },
+        "CameraTail": {
+          "volume_delta_mm3": 6.394884621840902e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 2.360080643133418e-14
+        },
+        "CameraBond": {
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 2.5619002087169728e-14
+        },
+        "CameraBTB": {
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 5.72865188822324e-14
+        },
+        "CameraContacts": {
+          "volume_delta_mm3": 3.3306690738754696e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.6113036252838834e-13
+        }
+      },
+      "edit": {
+        "field": "LugRadius",
+        "default_mm": 6.382,
+        "delta_mm": 0.025,
+        "delta_volumes_mm3": {
+          "SeatBond": -1.3322676295501878e-15,
+          "GuardFrame": 7.105427357601002e-15,
+          "ChangeSeal": 8.881784197001252e-16,
+          "ChangeGlass": 0.0,
+          "PrimeTie1": -3.552713678800501e-15,
+          "PrimeTie2": -3.552713678800501e-15,
+          "CameraSeatFilm": 0.0,
+          "CameraLug": -2.491025363700885,
+          "CameraRegister": 0.0,
+          "CameraCore": -1.7905676941154525e-12,
+          "MinusSeat": 0.0,
+          "MinusTape": 7.543965452327939e-14,
+          "PlusSeat": 0.0,
+          "PlusTape": 7.543965452327939e-14,
+          "CamAttach": 6.346034808757395e-13,
+          "CamDieFoot": 8.881784197001252e-16,
+          "CamPackage": -3.552713678800501e-15,
+          "CamPixel": 1.2212453270876722e-15,
+          "CameraTail": 6.394884621840902e-14,
+          "CameraBond": 0.0,
+          "CameraBTB": 0.0,
+          "CameraContacts": 3.3306690738754696e-15
+        },
+        "max_restore_volume_error_mm3": 1.9895196601282805e-12
+      },
+      "checks": {
+        "contacts": {
+          "Head_Cowl_Dorsal/ChangeGlass": {
+            "clearance_mm": 0.265,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                56.24106,
+                9.345,
+                70.70949
+              ],
+              [
+                56.24106,
+                9.08,
+                70.70949
+              ]
+            ]
+          },
+          "Head_Prime_Glass_7/ChangeGlass": {
+            "clearance_mm": 0.1999382,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                55.98006,
+                0.0,
+                68.75
+              ],
+              [
+                56.18,
+                0.0,
+                68.75
+              ]
+            ]
+          },
+          "Head_Prime_Escutcheon/SeatBond": {
+            "clearance_mm": 0.0,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                54.93,
+                -9.08,
+                63.13
+              ],
+              [
+                54.93,
+                -9.08,
+                63.13
+              ]
+            ]
+          },
+          "Head_Prime_Escutcheon/CameraSeatFilm": {
+            "clearance_mm": 0.0,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                50.93,
+                -8.955,
+                64.02
+              ],
+              [
+                50.93,
+                -8.955,
+                64.02
+              ]
+            ]
+          },
+          "Head_Prime_Lip/GuardFrame": {
+            "clearance_mm": 1.257,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                55.23,
+                0.0,
+                73.833
+              ],
+              [
+                55.23,
+                0.0,
+                75.09
+              ]
+            ]
+          },
+          "Head_Prime_Barrel/CameraRegister": {
+            "clearance_mm": 0.164,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                47.02,
+                -0.0,
+                62.374
+              ],
+              [
+                47.02,
+                -0.0,
+                62.21
+              ]
+            ]
+          },
+          "Head_Prime_Pad/CamPackage": {
+            "clearance_mm": 0.1405,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                40.312,
+                5.6105,
+                64.61
+              ],
+              [
+                40.312,
+                5.47,
+                64.61
+              ]
+            ]
+          },
+          "Head_Prime_Pad/CameraCore": {
+            "clearance_mm": 0.04,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                40.27,
+                -5.6105,
+                64.6055
+              ],
+              [
+                40.23,
+                -5.6105,
+                64.6055
+              ]
+            ]
+          },
+          "Head_Speaker_Rear/CameraTail": {
+            "clearance_mm": 0.5585,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                37.5275,
+                -4.775,
+                62.999
+              ],
+              [
+                37.5275,
+                -4.775,
+                63.5575
+              ]
+            ]
+          },
+          "Head_Cowl_Ventral/CameraRegister": {
+            "clearance_mm": 1.214962,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                48.02254,
+                12.55358,
+                61.11405
+              ],
+              [
+                47.02,
+                11.96015,
+                61.45886
+              ]
+            ]
+          },
+          "Head_Cowl_Dorsal/CameraRegister": {
+            "clearance_mm": 2.3257691,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                51.18733,
+                -11.25316,
+                64.02
+              ],
+              [
+                50.83,
+                -8.955,
+                64.02
+              ]
+            ]
+          },
+          "Head_EyeL_Mount/CameraRegister": {
+            "clearance_mm": 0.55,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                47.57,
+                12.128,
+                75.41818
+              ],
+              [
+                47.02,
+                12.128,
+                75.41818
+              ]
+            ]
+          },
+          "CameraRegister/CameraSeatFilm": {
+            "clearance_mm": 0.0,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                50.83,
+                -8.955,
+                64.02
+              ],
+              [
+                50.83,
+                -8.955,
+                64.02
+              ]
+            ]
+          },
+          "CamPixel/Head_Prime_Barrel": {
+            "clearance_mm": 2.684,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                40.462,
+                -4.90974,
+                72.41357
+              ],
+              [
+                43.146,
+                -4.90978,
+                72.4136
+              ]
+            ]
+          },
+          "PlusSeat/CameraLug": {
+            "clearance_mm": 0.0,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                41.57,
+                8.0,
+                63.25
+              ],
+              [
+                41.57,
+                8.0,
+                63.25
+              ]
+            ]
+          },
+          "MinusSeat/CameraLug": {
+            "clearance_mm": 0.0,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                41.57,
+                -8.0,
+                74.25
+              ],
+              [
+                41.57,
+                -8.0,
+                74.25
+              ]
+            ]
+          },
+          "CameraBTB/CameraTail": {
+            "clearance_mm": 0.0,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                14.31,
+                3.955,
+                72.3275
+              ],
+              [
+                14.31,
+                3.955,
+                72.3275
+              ]
+            ]
+          },
+          "CameraContacts/CameraTail": {
+            "clearance_mm": 0.0,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                14.825,
+                -2.776,
+                72.3275
+              ],
+              [
+                14.825,
+                -2.776,
+                72.3275
+              ]
+            ]
+          }
+        },
+        "local_close_pairs": {
+          "SeatBond/GuardFrame": 0.0,
+          "GuardFrame/ChangeSeal": 0.0,
+          "GuardFrame/ChangeGlass": 0.1,
+          "ChangeSeal/ChangeGlass": 0.0,
+          "PrimeTie1/CameraLug": 0.0,
+          "PrimeTie1/CameraRegister": 0.01,
+          "PrimeTie2/CameraLug": 0.0,
+          "PrimeTie2/CameraRegister": 0.01,
+          "CameraSeatFilm/CameraRegister": 0.0,
+          "CameraLug/CameraRegister": 0.0,
+          "CameraLug/MinusSeat": 0.0,
+          "CameraLug/PlusSeat": 0.0,
+          "CameraCore/MinusSeat": 0.04,
+          "CameraCore/MinusTape": 0.0,
+          "CameraCore/PlusSeat": 0.04,
+          "CameraCore/PlusTape": 0.0,
+          "CameraCore/CamAttach": 0.0,
+          "CameraCore/CamDieFoot": 0.04,
+          "CameraCore/CamPackage": 0.082,
+          "CameraCore/CameraTail": 0.1,
+          "CameraCore/CameraBond": 0.0,
+          "MinusSeat/MinusTape": 0.0,
+          "PlusSeat/PlusTape": 0.0,
+          "CamAttach/CamDieFoot": 0.0,
+          "CamAttach/CamPackage": 0.042,
+          "CamAttach/CamPixel": 0.184,
+          "CamDieFoot/CamPackage": 0.0,
+          "CamDieFoot/CamPixel": 0.142,
+          "CamPackage/CamPixel": 0.0,
+          "CameraTail/CameraBond": 0.0,
+          "CameraTail/CameraBTB": 0.0,
+          "CameraTail/CameraContacts": 0.0,
+          "CameraBTB/CameraContacts": 0.095
+        },
+        "assembly_fault": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 1.16297046,
+          "closest": [
+            [
+              44.05,
+              6.91,
+              76.65818
+            ],
+            [
+              44.05,
+              6.91,
+              76.65818
+            ]
+          ]
+        }
+      }
+    },
+    "step": {
+      "components": {
+        "SeatBond": {
+          "volume_delta_mm3": 9.769962616701378e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 2.0197732545281508e-13
+        },
+        "GuardFrame": {
+          "volume_delta_mm3": 8.526512829121202e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 4.766709839577231e-14
+        },
+        "ChangeSeal": {
+          "volume_delta_mm3": 7.993605777301127e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 4.495285428500715e-14
+        },
+        "ChangeGlass": {
+          "volume_delta_mm3": 2.842170943040401e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.5890779469729414e-14
+        },
+        "PrimeTie1": {
+          "volume_delta_mm3": 7.744915819785092e-12,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.1063654341331894e-12
+        },
+        "PrimeTie2": {
+          "volume_delta_mm3": 2.1316282072803006e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 5.353203931458492e-13
+        },
+        "CameraSeatFilm": {
+          "volume_delta_mm3": 9.325873406851315e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.6341979622512607e-14
+        },
+        "CameraLug": {
+          "volume_delta_mm3": 9.669065548223443e-11,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.6606693327295253e-12
+        },
+        "CameraRegister": {
+          "volume_delta_mm3": 6.662048690486699e-11,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 4.6374417426684857e-14
+        },
+        "CameraCore": {
+          "volume_delta_mm3": 1.2079226507921703e-11,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 2.0097269072984547e-14
+        },
+        "MinusSeat": {
+          "volume_delta_mm3": 0.0,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 8.881784197001252e-16
+        },
+        "MinusTape": {
+          "volume_delta_mm3": 7.51620987671231e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 4.7697744712485075e-14
+        },
+        "PlusSeat": {
+          "volume_delta_mm3": 0.0,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 8.881784197001252e-16
+        },
+        "PlusTape": {
+          "volume_delta_mm3": 7.510658761589184e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 3.178884740892812e-14
+        },
+        "CamAttach": {
+          "volume_delta_mm3": 6.301625887772389e-13,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.5889566276402376e-14
+        },
+        "CamDieFoot": {
+          "volume_delta_mm3": 1.7763568394002505e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 3.552884857689306e-14
+        },
+        "CamPackage": {
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 3.1776468420647926e-14
+        },
+        "CamPixel": {
+          "volume_delta_mm3": 4.440892098500626e-16,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.107541978251165e-17
+        },
+        "CameraTail": {
+          "volume_delta_mm3": 2.6901147975877393e-11,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 2.2419300634428154e-12
+        },
+        "CameraBond": {
+          "volume_delta_mm3": 4.440892098500626e-16,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 3.1776452814645947e-14
+        },
+        "CameraBTB": {
+          "volume_delta_mm3": 1.5987211554602254e-14,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.108861839670217e-15
+        },
+        "CameraContacts": {
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 8.74754412082915e-14
+        }
+      },
+      "solids": 63,
+      "volume_mm3": 1726.3570395425565
+    }
+  }
+}

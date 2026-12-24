@@ -1,0 +1,10 @@
+SenseC bench
+C1 vbus 0 2.2e-06
+R1 cc1 0 5100
+R2 cc2 0 5100
+R3 vbus 0 1000
+V1 vbus 0 5
+V2 src 0 5
+Rp src cc2 10000
+.op
+.end

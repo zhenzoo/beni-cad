@@ -1,0 +1,2730 @@
+{
+ "basis": "918db77331b2f487a6276c8276a7911c4a91017d827b92d568325f52042d9f16",
+ "runs": {
+  "take20_trace": {
+   "power": {
+    "pack_loss_J": {
+     "PCB": 0.1993328678573504,
+     "connector_leads": 0.22316529412067898,
+     "end_taps": 0.047285822481568686,
+     "nickel_centres": 0.3445757396770495,
+     "shunt": 0.06118979171643126,
+     "FET_pair": 0.2786861800946374,
+     "fuse": 0.1817518565834592
+    },
+    "pulses": [
+     {
+      "start": 0.29123520710059153,
+      "end": 0.29789201183431935,
+      "peak_A": 16.359368256668226
+     },
+     {
+      "start": 0.30565828402366846,
+      "end": 0.3727810650887572,
+      "peak_A": 25.77514544701609
+     },
+     {
+      "start": 0.7517531376033899,
+      "end": 0.7639422097023232,
+      "peak_A": 21.617216276713883
+     },
+     {
+      "start": 0.7761313776023748,
+      "end": 0.78776651273751,
+      "peak_A": 19.440161384013734
+     }
+    ],
+    "reading_A": 25.77514544701609,
+    "time": 0.3117603550295856,
+    "i2t_A2s": 60.58395219448639,
+    "over15_ms": 99.82136327433,
+    "lead_pair_nominal_A": 12.887572723508045,
+    "lost_parallel_A": 25.77514544701609,
+    "sensitivity": [
+     {
+      "V_oc": 16.22,
+      "temp": 35.0,
+      "cell_mohm": 17.0,
+      "field": 0.85,
+      "evaluated": 708,
+      "solved": 708,
+      "max_current_A": 24.997117775743785,
+      "faults": {
+       "above_15A_design_envelope": 61
+      }
+     },
+     {
+      "V_oc": 15.95,
+      "temp": 45.0,
+      "cell_mohm": 17.0,
+      "field": 0.82,
+      "evaluated": 708,
+      "solved": 708,
+      "max_current_A": 28.829204799976264,
+      "faults": {
+       "above_15A_design_envelope": 66
+      }
+     },
+     {
+      "V_oc": 14.4,
+      "temp": 80.0,
+      "cell_mohm": 22.0,
+      "field": 0.75,
+      "evaluated": 708,
+      "solved": 654,
+      "max_current_A": 39.629733201496414,
+      "faults": {
+       "above_15A_design_envelope": 34,
+       "Left_Wheel:modulation": 7,
+       "Right_Wheel:modulation": 6,
+       "DC_equilibrium_unavailable": 54,
+       "Left_Knee:modulation": 7,
+       "Right_Knee:modulation": 7
+      }
+     }
+    ],
+    "support": [
+     "https://www.molicel.com/wp-content/uploads/Product-Data-Sheet-of-INR-18650-P30B-80111-1.pdf",
+     "https://www.littelfuse.com/assetdocs/littelfuse_itv4030_12a_15a_datasheet.pdf?assetguid=395a7ef1-7753-4b9f-ab36-cd3d0ea00512"
+    ],
+    "limits": "15 A continuous comparison. A P30B type resistance is a design scenario, not a battery identification. No inferred trip time from fuse rating, no connector, contact thermal or discharge approval."
+   },
+   "loss": {
+    "peak_demand_t": 0.7827800262510235,
+    "no_motor_torque_deficit_Nm": [
+     0.4788849545294533,
+     2.9539120667520464,
+     0.4510964672075337
+    ],
+    "peak_support_N": 114.9987856697187,
+    "spring_at_contact_Nm": 0.2063274172286743,
+    "left_plus_right_max_drive_deficit_Nm": 6.248912039612369,
+    "max_kinetic_J": 7.201570005684365,
+    "scope": "Removes motor contribution at the intact trajectory state, no continued powered pose or braking assumed. Does not predict fall time or impact survivability."
+   },
+   "mechanism": {
+    "central_load_share": 0.65,
+    "sagittal_force_N": 76.39369734161377,
+    "outer_N": 255.04002054976812,
+    "static_factor": 2.7838768145858572,
+    "hypotheses": {
+     "both": {
+      "mass_kg": 1.9063142450400001,
+      "share_limit": 0.5,
+      "min_stroke_mm": 52.14902048527407,
+      "contact_limit_mm": 29.0,
+      "mount_mm": [
+       -1.18,
+       7.86
+      ],
+      "drop_m": 0.1924713926050921,
+      "force_N": 87.69234998676005,
+      "bearings_N": [
+       -205.0681724247906,
+       292.76052241155065
+      ],
+      "static_factor": 2.425190371131772,
+      "overload": "unsat",
+      "witness": null
+     },
+     "biased": {
+      "mass_kg": 1.9063142450400001,
+      "share_limit": 0.65,
+      "min_stroke_mm": 52.14902048527407,
+      "contact_limit_mm": 29.0,
+      "mount_mm": [
+       -1.18,
+       7.86
+      ],
+      "drop_m": 0.1924713926050921,
+      "force_N": 114.00005498278806,
+      "bearings_N": [
+       -266.58862415222774,
+       380.5886791350158
+      ],
+      "static_factor": 1.8655310547167478,
+      "overload": "unsat",
+      "witness": null
+     },
+     "one": {
+      "mass_kg": 1.9063142450400001,
+      "share_limit": 1.0,
+      "min_stroke_mm": 52.14902048527407,
+      "contact_limit_mm": 29.0,
+      "mount_mm": [
+       -1.18,
+       7.86
+      ],
+      "drop_m": 0.1924713926050921,
+      "force_N": 175.3846999735201,
+      "bearings_N": [
+       -410.1363448495812,
+       585.5210448231013
+      ],
+      "static_factor": 1.212595185565886,
+      "overload": "sat",
+      "witness": "[actual_mass = 61/32,\n peak_share = 63/64,\n center_y = 24,\n bound_mass = 19063142450400001/10000000000000000,\n stroke_mm = 53,\n fall_m = 197/1024]"
+     },
+     "standard_edge": {
+      "mass_kg": 1.9063142450400001,
+      "share_limit": 0.65,
+      "min_stroke_mm": 52.14902048527407,
+      "contact_limit_mm": 34.57,
+      "mount_mm": [
+       -1.18,
+       7.86
+      ],
+      "drop_m": 0.1924713926050921,
+      "force_N": 114.00005498278806,
+      "bearings_N": [
+       -336.82980847237485,
+       450.8298634551629
+      ],
+      "static_factor": 1.5748734889888516,
+      "overload": "unsat",
+      "witness": null
+     }
+    },
+    "pin_support": {
+     "Input": {
+      "reaction_N": 220.08611255896744,
+      "clearance_closed_at_2um": true,
+      "unseated_baseline": {
+       "case": "mKneeCr74n2free",
+       "probe_mm": 0.031129063698292082,
+       "p99_MPa": 367.3487689407684,
+       "p999_MPa": 551.269307207642,
+       "local_MPa": 772.1269664393941,
+       "away_from_fixed_MPa": 597.1538105360775,
+       "max_mm": 0.0589533394334647,
+       "peak_ratio": 1.4848595508449887,
+       "volume_err": 0.0003952204842481155,
+       "equilibrium_N": 2.505743124638757e-05
+      },
+      "piloted": [
+       {
+        "case": "mInputSt74n2brace03qpiloted",
+        "probe_mm": 0.002191247092788594,
+        "p99_MPa": 76.58248238076553,
+        "p999_MPa": 149.84454202259488,
+        "local_MPa": 300.7581592675693,
+        "away_from_fixed_MPa": 110.45606472378083,
+        "max_mm": 0.005396784038246773,
+        "peak_ratio": 0.5783810755145563,
+        "volume_err": 0.0009791374203008685,
+        "equilibrium_N": 1.8362447637433635e-06
+       },
+       {
+        "case": "mInputSt59n2brace03qpiloted",
+        "probe_mm": 0.0021591918054538893,
+        "p99_MPa": 76.31637763887107,
+        "p999_MPa": 147.73483240288846,
+        "local_MPa": 319.67817835002336,
+        "away_from_fixed_MPa": 98.03050024671376,
+        "max_mm": 0.005344711802730113,
+        "peak_ratio": 0.6147657275961987,
+        "volume_err": 0.000283408617915204,
+        "equilibrium_N": 1.923650361779427e-06
+       },
+       {
+        "case": "mInputSt48n2brace03qpiloted",
+        "probe_mm": 0.002142154562124172,
+        "p99_MPa": 76.33175404675038,
+        "p999_MPa": 141.80696611895627,
+        "local_MPa": 360.4909944657323,
+        "away_from_fixed_MPa": 99.52952735026935,
+        "max_mm": 0.005339650437581284,
+        "peak_ratio": 0.6932519124341006,
+        "volume_err": 0.00010480104252807987,
+        "equilibrium_N": 5.7916862126577875e-06
+       }
+      ],
+      "unseated_new": {
+       "case": "mInputSt74n2brace03qloose",
+       "probe_mm": 0.021278727724021295,
+       "p99_MPa": 237.16709286155066,
+       "p999_MPa": 559.1667515385727,
+       "local_MPa": 1015.2381821287615,
+       "away_from_fixed_MPa": 479.9369204960739,
+       "max_mm": 0.03827869398706771,
+       "peak_ratio": 1.9523811194783876,
+       "volume_err": 0.0009791374203008685,
+       "equilibrium_N": 2.2082984087397965e-05
+      },
+      "gap_sensitivity": [
+       {
+        "radial_gap_mm": 0.0,
+        "first_contact_load_N": 0.0,
+        "load_before_contact_N": 0.0,
+        "p999_MPa": 149.84454202259482,
+        "vM_upper_MPa": 300.7581592675692,
+        "probe_mm": 0.002191247092788594
+       },
+       {
+        "radial_gap_mm": 0.002,
+        "first_contact_load_N": 49.84098800803511,
+        "load_before_contact_N": 49.84098800803511,
+        "p999_MPa": 161.90277030061097,
+        "vM_upper_MPa": 267.4124709785621,
+        "probe_mm": 0.006513822843632393
+       },
+       {
+        "radial_gap_mm": 0.004,
+        "first_contact_load_N": 99.68197601607022,
+        "load_before_contact_N": 99.68197601607022,
+        "p999_MPa": 253.9293762094484,
+        "vM_upper_MPa": 460.80503915162603,
+        "probe_mm": 0.010836398594476191
+       },
+       {
+        "radial_gap_mm": 0.008,
+        "first_contact_load_N": 199.36395203214045,
+        "load_before_contact_N": 199.36395203214045,
+        "p999_MPa": 506.63385630781835,
+        "vM_upper_MPa": 919.8174356324636,
+        "probe_mm": 0.019481550096163792
+       },
+       {
+        "radial_gap_mm": 0.012,
+        "first_contact_load_N": 299.04592804821067,
+        "load_before_contact_N": 220.08611255896744,
+        "p999_MPa": 559.1667515385726,
+        "vM_upper_MPa": 1015.2381821287613,
+        "probe_mm": 0.021278727724021295
+       },
+       {
+        "radial_gap_mm": 0.024,
+        "first_contact_load_N": 598.0918560964213,
+        "load_before_contact_N": 220.08611255896744,
+        "p999_MPa": 559.1667515385726,
+        "vM_upper_MPa": 1015.2381821287613,
+        "probe_mm": 0.021278727724021295
+       }
+      ],
+      "mesh_fractional_range": [
+       0.02268393868987884,
+       0.05487819143635183,
+       0.1826827530780506
+      ],
+      "arm_press_MPa": 18.36217674847715,
+      "bush_projected_MPa": 11.893769268958138,
+      "diametral_assembly_gap_mm": 0.004,
+      "scope": "C3D10 elastic single-part screens. Fully seated and loss of register are limiting fixtures. Two-slope gap sensitivity combines the free motion to first contact with a constrained motion increment. Scalar stress upper estimates apply only to this trial superposition. No thread root, fit, plasticity or preload test."
+     },
+     "Output": {
+      "reaction_N": 220.08611255896744,
+      "clearance_closed_at_2um": true,
+      "unseated_baseline": {
+       "case": "mKneeCo74n2base",
+       "probe_mm": 0.016870646328256075,
+       "p99_MPa": 195.36370383148505,
+       "p999_MPa": 399.27341745386354,
+       "local_MPa": 592.0611629942081,
+       "away_from_fixed_MPa": 411.6591118217897,
+       "max_mm": 0.030246911666921894,
+       "peak_ratio": 1.1385791596042463,
+       "volume_err": 0.00016835743220477983,
+       "equilibrium_N": 1.9054954488091705e-05
+      },
+      "piloted": [
+       {
+        "case": "mOutputSt74n2brace03qpiloted",
+        "probe_mm": 0.0021756460927779414,
+        "p99_MPa": 75.28109314316606,
+        "p999_MPa": 150.27235790840942,
+        "local_MPa": 320.24449422028636,
+        "away_from_fixed_MPa": 108.9899161935308,
+        "max_mm": 0.005389572020607521,
+        "peak_ratio": 0.6158547965774738,
+        "volume_err": 0.00097979634941181,
+        "equilibrium_N": 2.908671375702951e-06
+       },
+       {
+        "case": "mOutputSt59n2brace03qpiloted",
+        "probe_mm": 0.002152896899080422,
+        "p99_MPa": 75.68630496110741,
+        "p999_MPa": 143.75242451501757,
+        "local_MPa": 320.060679377861,
+        "away_from_fixed_MPa": 103.9336556040696,
+        "max_mm": 0.005355770634355972,
+        "peak_ratio": 0.6155013064958865,
+        "volume_err": 0.0003330646578417751,
+        "equilibrium_N": 4.650060898381851e-06
+       },
+       {
+        "case": "mOutputSt48n2brace03qpiloted",
+        "probe_mm": 0.0021432498559047965,
+        "p99_MPa": 75.59256261327928,
+        "p999_MPa": 140.1063636279732,
+        "local_MPa": 398.5699681181305,
+        "away_from_fixed_MPa": 99.40761225231864,
+        "max_mm": 0.005334764281602227,
+        "peak_ratio": 0.7664807079194816,
+        "volume_err": 0.00019455669409673693,
+        "equilibrium_N": 5.340383155430679e-06
+       }
+      ],
+      "unseated_new": {
+       "case": "mOutputSt74n2brace03qloose",
+       "probe_mm": 0.021379161414359846,
+       "p99_MPa": 231.03517059712507,
+       "p999_MPa": 565.5827478612713,
+       "local_MPa": 1057.9867062060864,
+       "away_from_fixed_MPa": 484.43225418288876,
+       "max_mm": 0.03853939050043687,
+       "peak_ratio": 2.0345898196270893,
+       "volume_err": 0.00097979634941181,
+       "equilibrium_N": 5.685124908693331e-06
+      },
+      "gap_sensitivity": [
+       {
+        "radial_gap_mm": 0.0,
+        "first_contact_load_N": 0.0,
+        "load_before_contact_N": 0.0,
+        "p999_MPa": 150.2723579084093,
+        "vM_upper_MPa": 320.24449422028613,
+        "probe_mm": 0.0021756460927779414
+       },
+       {
+        "radial_gap_mm": 0.002,
+        "first_contact_load_N": 49.39198720454744,
+        "load_before_contact_N": 49.39198720454744,
+        "p999_MPa": 155.26890022692135,
+        "vM_upper_MPa": 285.39964132791084,
+        "probe_mm": 0.006485321846588958
+       },
+       {
+        "radial_gap_mm": 0.004,
+        "first_contact_load_N": 98.78397440909488,
+        "load_before_contact_N": 98.78397440909488,
+        "p999_MPa": 254.41279195476255,
+        "vM_upper_MPa": 475.76622552590123,
+        "probe_mm": 0.010794997600399975
+       },
+       {
+        "radial_gap_mm": 0.008,
+        "first_contact_load_N": 197.56794881818976,
+        "load_before_contact_N": 197.56794881818976,
+        "p999_MPa": 507.81809403747764,
+        "vM_upper_MPa": 949.9050489727052,
+        "probe_mm": 0.019414349108022005
+       },
+       {
+        "radial_gap_mm": 0.012,
+        "first_contact_load_N": 296.35192322728466,
+        "load_before_contact_N": 220.08611255896744,
+        "p999_MPa": 565.5827478612708,
+        "vM_upper_MPa": 1057.9867062060857,
+        "probe_mm": 0.02137916141435985
+       },
+       {
+        "radial_gap_mm": 0.024,
+        "first_contact_load_N": 592.7038464545693,
+        "load_before_contact_N": 220.08611255896744,
+        "p999_MPa": 565.5827478612708,
+        "vM_upper_MPa": 1057.9867062060857,
+        "probe_mm": 0.02137916141435985
+       }
+      ],
+      "mesh_fractional_range": [
+       0.015017277732093335,
+       0.07025062154305274,
+       0.22671431509247947
+      ],
+      "arm_press_MPa": 18.36217674847715,
+      "bush_projected_MPa": 11.893769268958138,
+      "diametral_assembly_gap_mm": 0.004,
+      "scope": "C3D10 elastic single-part screens. Fully seated and loss of register are limiting fixtures. Two-slope gap sensitivity combines the free motion to first contact with a constrained motion increment. Scalar stress upper estimates apply only to this trial superposition. No thread root, fit, plasticity or preload test."
+     }
+    },
+    "output_link": {
+     "case": "mKneeDr96n2qbase",
+     "probe_mm": 0.0130489345818444,
+     "p99_MPa": 28.03519484678668,
+     "p999_MPa": 48.20385526771925,
+     "local_MPa": 58.312341005071836,
+     "away_from_fixed_MPa": 58.312341005071836,
+     "max_mm": 0.016575889408767475,
+     "peak_ratio": 0.21127659784446318,
+     "volume_err": 4.592404137415684e-05,
+     "equilibrium_N": 2.1758204497412097e-06
+    },
+    "hub_shaft": {
+     "case": "mWheelHu74n2base",
+     "probe_mm": 0.005591133273250947,
+     "p99_MPa": 42.605454133487775,
+     "p999_MPa": 61.50124097828823,
+     "local_MPa": 77.3147926207683,
+     "away_from_fixed_MPa": 77.3147926207683,
+     "max_mm": 0.008204428925227662,
+     "peak_ratio": 0.1486822935014775,
+     "volume_err": 1.7919665694643427e-05,
+     "equilibrium_N": 3.2315761818652403e-06
+    },
+    "nominal_m2p2_shear_MPa": 6.698862012663369,
+    "maximum_tension_due_to_pair_N": 88.42206158518502,
+    "nominal_bolt_group": [
+     {
+      "remaining": 1,
+      "axial_N": 265.26618475555506,
+      "direct_shear_N": 124.96275234512585,
+      "combined_MPa": 90.06437719400077
+     },
+     {
+      "remaining": 2,
+      "axial_N": 132.63309237777753,
+      "direct_shear_N": 62.481376172562925,
+      "combined_MPa": 45.032188597000385
+     },
+     {
+      "remaining": 3,
+      "axial_N": 88.42206158518502,
+      "direct_shear_N": 41.65425078170862,
+      "combined_MPa": 30.02145906466692
+     }
+    ],
+    "screw_limit_scope": "Solid diameter, idealized even group pressure. One screw does not constrain the face. No friction, thread strip, preload or bearing compliance credit.",
+    "radial_gap_undeformed_mm": 0.4,
+    "shaft_only_shift_mm": 0.008204428925227662,
+    "axle_clearance_est_mm": 0.39179557107477236,
+    "link_peak_shear_spring_MPa": 815.8955579301199,
+    "belt_min_initial_tension_N": 15.264705099833785,
+    "pinion_wrap_teeth": 5.425921484609355,
+    "skin_sections": [
+     {
+      "level_mm": -15.200000000000005,
+      "area_mm2": 43.58403990252391,
+      "bending_axial_MPa": 74.18339696481047,
+      "at": 0.7800097559807533,
+      "direct_shear_MPa": 1.3261946464740813,
+      "torsion_Nmm": 1427.926797313293,
+      "regions": 1
+     },
+     {
+      "level_mm": -18.699999999999996,
+      "area_mm2": 77.51962567362465,
+      "bending_axial_MPa": 29.84303339561509,
+      "at": 0.7800097559807533,
+      "direct_shear_MPa": 0.7456295085040148,
+      "torsion_Nmm": 1441.0575597146108,
+      "regions": 1
+     },
+     {
+      "level_mm": -21.900000000000002,
+      "area_mm2": 68.61801900279073,
+      "bending_axial_MPa": 35.38564006137555,
+      "at": 0.7794557019266992,
+      "direct_shear_MPa": 0.8423577542815562,
+      "torsion_Nmm": 1412.273991457889,
+      "regions": 1
+     },
+     {
+      "level_mm": -22.20000000000002,
+      "area_mm2": 78.25014223800544,
+      "bending_axial_MPa": 28.557295485492205,
+      "at": 0.7794557019266992,
+      "direct_shear_MPa": 0.7386685664370144,
+      "torsion_Nmm": 1421.4154801172008,
+      "regions": 1
+     },
+     {
+      "level_mm": -23.800000000000004,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 28.7858668476648,
+      "at": 0.7794557019266992,
+      "direct_shear_MPa": 0.746546499363553,
+      "torsion_Nmm": 1419.676758857587,
+      "regions": 1
+     },
+     {
+      "level_mm": -25.600000000000005,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 28.403873160682753,
+      "at": 0.7794557019266992,
+      "direct_shear_MPa": 0.746546499363553,
+      "torsion_Nmm": 1419.676758857587,
+      "regions": 1
+     },
+     {
+      "level_mm": -26.200000000000003,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 28.27654193168874,
+      "at": 0.7794557019266992,
+      "direct_shear_MPa": 0.746546499363553,
+      "torsion_Nmm": 1419.676758857587,
+      "regions": 1
+     },
+     {
+      "level_mm": -28.500000000000007,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 27.788687561257174,
+      "at": 0.7789016478726452,
+      "direct_shear_MPa": 0.7465464993635538,
+      "torsion_Nmm": 1419.6767588575867,
+      "regions": 1
+     },
+     {
+      "level_mm": -29.9,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 27.493999227538314,
+      "at": 0.7789016478726452,
+      "direct_shear_MPa": 0.746546499363553,
+      "torsion_Nmm": 1419.676758857587,
+      "regions": 1
+     },
+     {
+      "level_mm": -32.29999999999999,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 26.9888192268829,
+      "at": 0.7789016478726452,
+      "direct_shear_MPa": 0.7465464993635538,
+      "torsion_Nmm": 1419.6767588575867,
+      "regions": 1
+     },
+     {
+      "level_mm": -36.1,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 26.18895089251009,
+      "at": 0.7789016478726452,
+      "direct_shear_MPa": 0.746546499363553,
+      "torsion_Nmm": 1419.676758857587,
+      "regions": 1
+     },
+     {
+      "level_mm": -40.30000000000001,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 25.30488589136125,
+      "at": 0.7789016478726452,
+      "direct_shear_MPa": 0.7465464993635538,
+      "torsion_Nmm": 1419.6767588575867,
+      "regions": 1
+     },
+     {
+      "level_mm": -43.70000000000003,
+      "area_mm2": 77.48997041443121,
+      "bending_axial_MPa": 24.561296908182847,
+      "at": 0.7789016478726452,
+      "direct_shear_MPa": 0.7459148594496752,
+      "torsion_Nmm": 1419.7862936191832,
+      "regions": 1
+     },
+     {
+      "level_mm": -46.5,
+      "area_mm2": 82.93050753761173,
+      "bending_axial_MPa": 21.63112861191104,
+      "at": 0.7789016478726452,
+      "direct_shear_MPa": 0.6969801838512241,
+      "torsion_Nmm": 1429.3714100598404,
+      "regions": 1
+     },
+     {
+      "level_mm": -49.300000000000026,
+      "area_mm2": 110.16046293308418,
+      "bending_axial_MPa": 12.567265854419617,
+      "at": 0.7789016478726452,
+      "direct_shear_MPa": 0.524697508084643,
+      "torsion_Nmm": 1477.6993688876157,
+      "regions": 1
+     },
+     {
+      "level_mm": -51.20000000000002,
+      "area_mm2": 166.13046935772394,
+      "bending_axial_MPa": 6.085452815361963,
+      "at": 0.7789016478726452,
+      "direct_shear_MPa": 0.34792486058640393,
+      "torsion_Nmm": 1555.6594645263556,
+      "regions": 1
+     },
+     {
+      "level_mm": -53.90000000000005,
+      "area_mm2": 125.32902006886911,
+      "bending_axial_MPa": 7.518451900794624,
+      "at": 0.7783475938185911,
+      "direct_shear_MPa": 0.4611934279760423,
+      "torsion_Nmm": 1783.7404654259108,
+      "regions": 1
+     },
+     {
+      "level_mm": -56.099999999999994,
+      "area_mm2": 140.15036740234325,
+      "bending_axial_MPa": 7.932774467575549,
+      "at": 0.7783475938185911,
+      "direct_shear_MPa": 0.41242075537701045,
+      "torsion_Nmm": 1861.3295905860405,
+      "regions": 1
+     }
+    ],
+    "section_bending_max_MPa": 74.18339696481047,
+    "scope": "Quasistatic sagittal reaction through CAD slices, no sharp cutout concentration or transient tire deformation. Bearing, screw and spindle capacities are independent screens. The small-wheel tilting direction is reprojected; friction, wire fatigue, wear and material curves require specimens."
+   },
+   "pack": {
+    "kg": 0.233766261432,
+    "com_mm": [
+     -69.49971482616954,
+     -1.8487491111595402
+    ],
+    "outward_N": 4.131515748869754,
+    "inward_N": 3.485337455566734,
+    "at": 0.37721619492707853,
+    "guide_N": 18.648628927745527,
+    "blade_release_mm": 0.10000000000000497,
+    "extraction_faces": [
+     {
+      "x": -68.46,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 5.0553486823436735,
+      "double_hook_MPa": 2.5276743411718368
+     },
+     {
+      "x": -67.39999999999999,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 5.0553486823436735,
+      "double_hook_MPa": 2.5276743411718368
+     },
+     {
+      "x": -66.83,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 5.0553486823436735,
+      "double_hook_MPa": 2.5276743411718368
+     },
+     {
+      "x": -65.75,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 5.0553486823436735,
+      "double_hook_MPa": 2.5276743411718368
+     },
+     {
+      "x": -65.08999999999999,
+      "area": 23.84499999999998,
+      "single_hook_MPa": 1.4973786537271754,
+      "double_hook_MPa": 0.7486893268635877
+     },
+     {
+      "x": -64.55,
+      "area": 23.84499999999998,
+      "single_hook_MPa": 1.4973786537271754,
+      "double_hook_MPa": 0.7486893268635877
+     }
+    ],
+    "blocked_checks": {
+     "blocked_both_closed": {
+      "violation": "unsat",
+      "example": null
+     },
+     "released_with_clearance": {
+      "violation": "unsat",
+      "example": null
+     },
+     "no_spring_bind": {
+      "violation": "unsat",
+      "example": null
+     },
+     "retains_preload": {
+      "violation": "unsat",
+      "example": null
+     },
+     "engagement_first": {
+      "violation": "unsat",
+      "example": null
+     },
+     "short_travel": {
+      "violation": "sat",
+      "example": "[boss_offset_mm = 0,\n gate_offset_mm = 0,\n spring_length_error_mm = 0,\n travel_mm = 7/5]"
+     },
+     "loose_tooling": {
+      "violation": "sat",
+      "example": "[boss_offset_mm = 9/50,\n gate_offset_mm = -3/20,\n travel_mm = 43/25]"
+     }
+    },
+    "both_held_contact_MPa": 0.06096378558166967,
+    "side_loss_MPa": 0.12192757116333934,
+    "release_pullthrough_N": 0.0,
+    "scope": "Axial extraction through grip sections. Guide inertia carried separately by rails. Excludes local plastic creep, peel, impact on the lid, molding defects and screw preload."
+   }
+  },
+  "eco05_trace": {
+   "power": {
+    "pack_loss_J": {
+     "PCB": 0.10157362840188627,
+     "connector_leads": 0.11371786750910197,
+     "end_taps": 0.02409533667502144,
+     "nickel_centres": 0.17558473178296324,
+     "shunt": 0.031180352907185745,
+     "FET_pair": 0.14200952809213307,
+     "fuse": 0.09261490962530419
+    },
+    "pulses": [],
+    "reading_A": 13.380714731526242,
+    "time": 0.29900147928994064,
+    "i2t_A2s": 30.871636541768062,
+    "over15_ms": 0.0,
+    "lead_pair_nominal_A": 6.690357365763121,
+    "lost_parallel_A": 13.380714731526242,
+    "sensitivity": [
+     {
+      "V_oc": 16.22,
+      "temp": 35.0,
+      "cell_mohm": 17.0,
+      "field": 0.85,
+      "evaluated": 673,
+      "solved": 673,
+      "max_current_A": 12.19224564061702,
+      "faults": {}
+     },
+     {
+      "V_oc": 15.95,
+      "temp": 45.0,
+      "cell_mohm": 17.0,
+      "field": 0.82,
+      "evaluated": 673,
+      "solved": 673,
+      "max_current_A": 13.25982985234431,
+      "faults": {}
+     },
+     {
+      "V_oc": 14.4,
+      "temp": 80.0,
+      "cell_mohm": 22.0,
+      "field": 0.75,
+      "evaluated": 673,
+      "solved": 670,
+      "max_current_A": 34.5215948173141,
+      "faults": {
+       "above_15A_design_envelope": 91,
+       "Left_Wheel:modulation": 6,
+       "Right_Wheel:modulation": 5,
+       "DC_equilibrium_unavailable": 3
+      }
+     }
+    ],
+    "support": [
+     "https://www.molicel.com/wp-content/uploads/Product-Data-Sheet-of-INR-18650-P30B-80111-1.pdf",
+     "https://www.littelfuse.com/assetdocs/littelfuse_itv4030_12a_15a_datasheet.pdf?assetguid=395a7ef1-7753-4b9f-ab36-cd3d0ea00512"
+    ],
+    "limits": "15 A continuous comparison. A P30B type resistance is a design scenario, not a battery identification. No inferred trip time from fuse rating, no connector, contact thermal or discharge approval."
+   },
+   "loss": {
+    "peak_demand_t": 0.7353499819861125,
+    "no_motor_torque_deficit_Nm": [
+     0.29840849820579013,
+     2.355657825790877,
+     0.2893359179791337
+    ],
+    "peak_support_N": 87.65882242385396,
+    "spring_at_contact_Nm": 0.1135062874758293,
+    "left_plus_right_max_drive_deficit_Nm": 4.868924946423238,
+    "max_kinetic_J": 5.8476458731453524,
+    "scope": "Removes motor contribution at the intact trajectory state, no continued powered pose or braking assumed. Does not predict fall time or impact survivability."
+   },
+   "mechanism": {
+    "central_load_share": 0.65,
+    "sagittal_force_N": 58.1664089546771,
+    "outer_N": 194.1882989216986,
+    "static_factor": 3.656245015495445,
+    "hypotheses": {
+     "both": {
+      "mass_kg": 1.9063142450400001,
+      "share_limit": 0.5,
+      "min_stroke_mm": 51.632075599273435,
+      "contact_limit_mm": 29.0,
+      "mount_mm": [
+       -1.18,
+       7.86
+      ],
+      "drop_m": 0.14271137096669168,
+      "force_N": 70.36642470348724,
+      "bearings_N": [
+       -164.55157281324338,
+       234.91799751673062
+      ],
+      "static_factor": 3.0223312283659087,
+      "overload": "unsat",
+      "witness": null
+     },
+     "biased": {
+      "mass_kg": 1.9063142450400001,
+      "share_limit": 0.65,
+      "min_stroke_mm": 51.632075599273435,
+      "contact_limit_mm": 29.0,
+      "mount_mm": [
+       -1.18,
+       7.86
+      ],
+      "drop_m": 0.14271137096669168,
+      "force_N": 91.47635211453341,
+      "bearings_N": [
+       -213.91704465721637,
+       305.3933967717498
+      ],
+      "static_factor": 2.324870175666084,
+      "overload": "unsat",
+      "witness": null
+     },
+     "one": {
+      "mass_kg": 1.9063142450400001,
+      "share_limit": 1.0,
+      "min_stroke_mm": 51.632075599273435,
+      "contact_limit_mm": 29.0,
+      "mount_mm": [
+       -1.18,
+       7.86
+      ],
+      "drop_m": 0.14271137096669168,
+      "force_N": 140.73284940697448,
+      "bearings_N": [
+       -329.10314562648676,
+       469.83599503346124
+      ],
+      "static_factor": 1.5111656141829544,
+      "overload": "unsat",
+      "witness": null
+     },
+     "standard_edge": {
+      "mass_kg": 1.9063142450400001,
+      "share_limit": 0.65,
+      "min_stroke_mm": 51.632075599273435,
+      "contact_limit_mm": 34.57,
+      "mount_mm": [
+       -1.18,
+       7.86
+      ],
+      "drop_m": 0.14271137096669168,
+      "force_N": 91.47635211453341,
+      "bearings_N": [
+       -270.2802394888481,
+       361.75659160338154
+      ],
+      "static_factor": 1.9626456475972702,
+      "overload": "unsat",
+      "witness": null
+     }
+    },
+    "pin_support": {
+     "Input": {
+      "reaction_N": 192.5191076573947,
+      "clearance_closed_at_2um": true,
+      "unseated_baseline": {
+       "case": "mKneeCr74n2free",
+       "probe_mm": 0.027229976011320153,
+       "p99_MPa": 321.33630047452823,
+       "p999_MPa": 482.2197723815497,
+       "local_MPa": 675.4137862165014,
+       "away_from_fixed_MPa": 522.3569874624258,
+       "max_mm": 0.05156910706082477,
+       "peak_ratio": 1.2988726658009642,
+       "volume_err": 0.0003952204842481155,
+       "equilibrium_N": 2.505743124638757e-05
+      },
+      "piloted": [
+       {
+        "case": "mInputSt74n2brace03qpiloted",
+        "probe_mm": 0.001916781254644101,
+        "p99_MPa": 66.99010218640167,
+        "p999_MPa": 131.07568297746067,
+        "local_MPa": 263.0865335828924,
+        "away_from_fixed_MPa": 96.62083067722973,
+        "max_mm": 0.004720806938623016,
+        "peak_ratio": 0.5059356415055624,
+        "volume_err": 0.0009791374203008685,
+        "equilibrium_N": 1.8362447637433635e-06
+       },
+       {
+        "case": "mInputSt59n2brace03qpiloted",
+        "probe_mm": 0.0018887410696382197,
+        "p99_MPa": 66.75732853768181,
+        "p999_MPa": 129.23022617566778,
+        "local_MPa": 279.6367154560854,
+        "away_from_fixed_MPa": 85.75163699003856,
+        "max_mm": 0.004675257039091272,
+        "peak_ratio": 0.5377629143386258,
+        "volume_err": 0.000283408617915204,
+        "equilibrium_N": 1.923650361779427e-06
+       },
+       {
+        "case": "mInputSt48n2brace03qpiloted",
+        "probe_mm": 0.001873837835423929,
+        "p99_MPa": 66.77077896528709,
+        "p999_MPa": 124.04485798489105,
+        "local_MPa": 315.33750024538665,
+        "away_from_fixed_MPa": 87.06290264408318,
+        "max_mm": 0.004670829637967907,
+        "peak_ratio": 0.6064182697026667,
+        "volume_err": 0.00010480104252807987,
+        "equilibrium_N": 5.7916862126577875e-06
+       }
+      ],
+      "unseated_new": {
+       "case": "mInputSt74n2brace03qloose",
+       "probe_mm": 0.018613449189874065,
+       "p99_MPa": 207.46060054639193,
+       "p999_MPa": 489.128018057239,
+       "local_MPa": 888.0739752753699,
+       "away_from_fixed_MPa": 419.8221622956164,
+       "max_mm": 0.03348407549661401,
+       "peak_ratio": 1.7078345678372497,
+       "volume_err": 0.0009791374203008685,
+       "equilibrium_N": 2.2082984087397965e-05
+      },
+      "gap_sensitivity": [
+       {
+        "radial_gap_mm": 0.0,
+        "first_contact_load_N": 0.0,
+        "load_before_contact_N": 0.0,
+        "p999_MPa": 131.07568297746064,
+        "vM_upper_MPa": 263.08653358289234,
+        "probe_mm": 0.001916781254644101
+       },
+       {
+        "radial_gap_mm": 0.002,
+        "first_contact_load_N": 49.84098800803511,
+        "load_before_contact_N": 49.84098800803511,
+        "p999_MPa": 150.59490609661114,
+        "vM_upper_MPa": 231.07430248523485,
+        "probe_mm": 0.006239357005487899
+       },
+       {
+        "radial_gap_mm": 0.004,
+        "first_contact_load_N": 99.68197601607022,
+        "load_before_contact_N": 99.68197601607022,
+        "p999_MPa": 253.77595118546392,
+        "vM_upper_MPa": 460.58050072565356,
+        "probe_mm": 0.010561932756331698
+       },
+       {
+        "radial_gap_mm": 0.008,
+        "first_contact_load_N": 199.36395203214045,
+        "load_before_contact_N": 192.5191076573947,
+        "p999_MPa": 489.1280180572389,
+        "vM_upper_MPa": 888.0739752753698,
+        "probe_mm": 0.018613449189874065
+       },
+       {
+        "radial_gap_mm": 0.012,
+        "first_contact_load_N": 299.04592804821067,
+        "load_before_contact_N": 192.5191076573947,
+        "p999_MPa": 489.1280180572389,
+        "vM_upper_MPa": 888.0739752753698,
+        "probe_mm": 0.018613449189874065
+       },
+       {
+        "radial_gap_mm": 0.024,
+        "first_contact_load_N": 598.0918560964213,
+        "load_before_contact_N": 192.5191076573947,
+        "p999_MPa": 489.1280180572389,
+        "vM_upper_MPa": 888.0739752753698,
+        "probe_mm": 0.018613449189874065
+       }
+      ],
+      "mesh_fractional_range": [
+       0.02268393868987863,
+       0.05487819143635167,
+       0.1826827530780507
+      ],
+      "arm_press_MPa": 16.062212382060384,
+      "bush_projected_MPa": 10.404008775107364,
+      "diametral_assembly_gap_mm": 0.004,
+      "scope": "C3D10 elastic single-part screens. Fully seated and loss of register are limiting fixtures. Two-slope gap sensitivity combines the free motion to first contact with a constrained motion increment. Scalar stress upper estimates apply only to this trial superposition. No thread root, fit, plasticity or preload test."
+     },
+     "Output": {
+      "reaction_N": 192.5191076573947,
+      "clearance_closed_at_2um": true,
+      "unseated_baseline": {
+       "case": "mKneeCo74n2base",
+       "probe_mm": 0.014757504410230108,
+       "p99_MPa": 170.8933175881504,
+       "p999_MPa": 349.2622098949617,
+       "local_MPa": 517.9022222390561,
+       "away_from_fixed_MPa": 360.09652742506705,
+       "max_mm": 0.026458318409107544,
+       "peak_ratio": 0.9959658119981848,
+       "volume_err": 0.00016835743220477983,
+       "equilibrium_N": 1.9054954488091705e-05
+      },
+      "piloted": [
+       {
+        "case": "mOutputSt74n2brace03qpiloted",
+        "probe_mm": 0.001903134366316201,
+        "p99_MPa": 65.8517191606646,
+        "p999_MPa": 131.44991255342543,
+        "local_MPa": 280.13209712613985,
+        "away_from_fixed_MPa": 95.3383253730329,
+        "max_mm": 0.004714498266148527,
+        "peak_ratio": 0.5387155713964228,
+        "volume_err": 0.00097979634941181,
+        "equilibrium_N": 2.908671375702951e-06
+       },
+       {
+        "case": "mOutputSt59n2brace03qpiloted",
+        "probe_mm": 0.0018832346351625687,
+        "p99_MPa": 66.20617595348655,
+        "p999_MPa": 125.74663693877194,
+        "local_MPa": 279.9713061110847,
+        "away_from_fixed_MPa": 90.91538943469418,
+        "max_mm": 0.004684930690788736,
+        "peak_ratio": 0.538406357905932,
+        "volume_err": 0.0003330646578417751,
+        "equilibrium_N": 4.650060898381851e-06
+       },
+       {
+        "case": "mOutputSt48n2brace03qpiloted",
+        "probe_mm": 0.0018747959375904704,
+        "p99_MPa": 66.12417535406779,
+        "p999_MPa": 122.55726537744617,
+        "local_MPa": 348.64687148572324,
+        "away_from_fixed_MPa": 86.95625808757512,
+        "max_mm": 0.004666555500095119,
+        "peak_ratio": 0.6704747528571601,
+        "volume_err": 0.00019455669409673693,
+        "equilibrium_N": 5.340383155430679e-06
+       }
+      ],
+      "unseated_new": {
+       "case": "mOutputSt74n2brace03qloose",
+       "probe_mm": 0.018701303004082976,
+       "p99_MPa": 202.09673551717327,
+       "p999_MPa": 494.74037529512736,
+       "local_MPa": 925.4680098800395,
+       "away_from_fixed_MPa": 423.7544305334678,
+       "max_mm": 0.03371211832739361,
+       "peak_ratio": 1.7797461728462298,
+       "volume_err": 0.00097979634941181,
+       "equilibrium_N": 5.685124908693331e-06
+      },
+      "gap_sensitivity": [
+       {
+        "radial_gap_mm": 0.0,
+        "first_contact_load_N": 0.0,
+        "load_before_contact_N": 0.0,
+        "p999_MPa": 131.44991255342535,
+        "vM_upper_MPa": 280.1320971261397,
+        "probe_mm": 0.001903134366316201
+       },
+       {
+        "radial_gap_mm": 0.002,
+        "first_contact_load_N": 49.39198720454744,
+        "load_before_contact_N": 49.39198720454744,
+        "p999_MPa": 147.38773400243628,
+        "vM_upper_MPa": 245.2872442337644,
+        "probe_mm": 0.006212810120127217
+       },
+       {
+        "radial_gap_mm": 0.004,
+        "first_contact_load_N": 98.78397440909488,
+        "load_before_contact_N": 98.78397440909488,
+        "p999_MPa": 254.2865982666734,
+        "vM_upper_MPa": 475.56238439949084,
+        "probe_mm": 0.010522485873938232
+       },
+       {
+        "radial_gap_mm": 0.008,
+        "first_contact_load_N": 197.56794881818976,
+        "load_before_contact_N": 192.5191076573947,
+        "p999_MPa": 494.740375295127,
+        "vM_upper_MPa": 925.4680098800388,
+        "probe_mm": 0.018701303004082976
+       },
+       {
+        "radial_gap_mm": 0.012,
+        "first_contact_load_N": 296.35192322728466,
+        "load_before_contact_N": 192.5191076573947,
+        "p999_MPa": 494.740375295127,
+        "vM_upper_MPa": 925.4680098800388,
+        "probe_mm": 0.018701303004082976
+       },
+       {
+        "radial_gap_mm": 0.024,
+        "first_contact_load_N": 592.7038464545693,
+        "load_before_contact_N": 192.5191076573947,
+        "p999_MPa": 494.740375295127,
+        "vM_upper_MPa": 925.4680098800388,
+        "probe_mm": 0.018701303004082976
+       }
+      ],
+      "mesh_fractional_range": [
+       0.01501727773209331,
+       0.07025062154305259,
+       0.22671431509247947
+      ],
+      "arm_press_MPa": 16.062212382060384,
+      "bush_projected_MPa": 10.404008775107364,
+      "diametral_assembly_gap_mm": 0.004,
+      "scope": "C3D10 elastic single-part screens. Fully seated and loss of register are limiting fixtures. Two-slope gap sensitivity combines the free motion to first contact with a constrained motion increment. Scalar stress upper estimates apply only to this trial superposition. No thread root, fit, plasticity or preload test."
+     }
+    },
+    "output_link": {
+     "case": "mKneeDr96n2qbase",
+     "probe_mm": 0.011414483232799708,
+     "p99_MPa": 24.523631373871748,
+     "p999_MPa": 42.166055340275456,
+     "local_MPa": 51.00839723679658,
+     "away_from_fixed_MPa": 51.00839723679658,
+     "max_mm": 0.01449966742789628,
+     "peak_ratio": 0.1848130334666543,
+     "volume_err": 4.592404137415684e-05,
+     "equilibrium_N": 2.1758204497412097e-06
+    },
+    "hub_shaft": {
+     "case": "mWheelHu74n2base",
+     "probe_mm": 0.004257107010251521,
+     "p99_MPa": 32.439930976848274,
+     "p999_MPa": 46.82724437287578,
+     "local_MPa": 58.867733887988585,
+     "away_from_fixed_MPa": 58.867733887988585,
+     "max_mm": 0.006246878796432044,
+     "peak_ratio": 0.1132071805538242,
+     "volume_err": 1.7919665694643427e-05,
+     "equilibrium_N": 3.2315761818652403e-06
+    },
+    "nominal_m2p2_shear_MPa": 5.100535265587628,
+    "maximum_tension_due_to_pair_N": 67.3248445062218,
+    "nominal_bolt_group": [
+     {
+      "remaining": 1,
+      "axial_N": 201.9745335186654,
+      "direct_shear_N": 104.82032482323348,
+      "combined_MPa": 71.44343009261218
+     },
+     {
+      "remaining": 2,
+      "axial_N": 100.9872667593327,
+      "direct_shear_N": 52.41016241161674,
+      "combined_MPa": 35.72171504630609
+     },
+     {
+      "remaining": 3,
+      "axial_N": 67.3248445062218,
+      "direct_shear_N": 34.94010827441116,
+      "combined_MPa": 23.814476697537387
+     }
+    ],
+    "screw_limit_scope": "Solid diameter, idealized even group pressure. One screw does not constrain the face. No friction, thread strip, preload or bearing compliance credit.",
+    "radial_gap_undeformed_mm": 0.4,
+    "shaft_only_shift_mm": 0.006246878796432044,
+    "axle_clearance_est_mm": 0.393753121203568,
+    "link_peak_shear_spring_MPa": 815.8955555980634,
+    "belt_min_initial_tension_N": 12.587905315930884,
+    "pinion_wrap_teeth": 5.425921484609355,
+    "skin_sections": [
+     {
+      "level_mm": -15.200000000000005,
+      "area_mm2": 43.58403990252391,
+      "bending_axial_MPa": 56.73107112484299,
+      "at": 0.73091754955368,
+      "direct_shear_MPa": 1.0722109459326177,
+      "torsion_Nmm": 1154.4600531606363,
+      "regions": 1
+     },
+     {
+      "level_mm": -18.699999999999996,
+      "area_mm2": 77.51962567362465,
+      "bending_axial_MPa": 22.631666628734003,
+      "at": 0.73091754955368,
+      "direct_shear_MPa": 0.6028316603101196,
+      "torsion_Nmm": 1165.0761020283985,
+      "regions": 1
+     },
+     {
+      "level_mm": -21.900000000000002,
+      "area_mm2": 68.61801900279073,
+      "bending_axial_MPa": 26.2549587038963,
+      "at": 0.7287013333374638,
+      "direct_shear_MPa": 0.6810351760453698,
+      "torsion_Nmm": 1141.8049652990294,
+      "regions": 1
+     },
+     {
+      "level_mm": -22.20000000000002,
+      "area_mm2": 78.25014223800544,
+      "bending_axial_MPa": 21.10543197718966,
+      "at": 0.7287013333374638,
+      "direct_shear_MPa": 0.5972038301133352,
+      "torsion_Nmm": 1149.195738764065,
+      "regions": 1
+     },
+     {
+      "level_mm": -23.800000000000004,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 21.233113355711676,
+      "at": 0.7287013333374638,
+      "direct_shear_MPa": 0.6035730353711117,
+      "torsion_Nmm": 1147.7900054718668,
+      "regions": 1
+     },
+     {
+      "level_mm": -25.600000000000005,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 20.925290797698405,
+      "at": 0.7287013333374638,
+      "direct_shear_MPa": 0.6035730353711117,
+      "torsion_Nmm": 1147.7900054718668,
+      "regions": 1
+     },
+     {
+      "level_mm": -26.200000000000003,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 20.822683278360646,
+      "at": 0.7287013333374638,
+      "direct_shear_MPa": 0.6035730353711117,
+      "torsion_Nmm": 1147.7900054718668,
+      "regions": 1
+     },
+     {
+      "level_mm": -28.500000000000007,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 20.429354454233636,
+      "at": 0.7287013333374638,
+      "direct_shear_MPa": 0.6035730353711123,
+      "torsion_Nmm": 1147.7900054718666,
+      "regions": 1
+     },
+     {
+      "level_mm": -29.9,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 20.189936909110394,
+      "at": 0.7287013333374638,
+      "direct_shear_MPa": 0.6035730353711117,
+      "torsion_Nmm": 1147.7900054718668,
+      "regions": 1
+     },
+     {
+      "level_mm": -32.29999999999999,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 19.779506831760127,
+      "at": 0.7287013333374638,
+      "direct_shear_MPa": 0.6035730353711123,
+      "torsion_Nmm": 1147.7900054718666,
+      "regions": 1
+     },
+     {
+      "level_mm": -36.1,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 19.132196385229808,
+      "at": 0.7281472792834098,
+      "direct_shear_MPa": 0.6035730353711117,
+      "torsion_Nmm": 1147.7900054718668,
+      "regions": 1
+     },
+     {
+      "level_mm": -40.30000000000001,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 18.4255122331958,
+      "at": 0.7253770090131395,
+      "direct_shear_MPa": 0.6035730353711123,
+      "torsion_Nmm": 1147.7900054718666,
+      "regions": 1
+     },
+     {
+      "level_mm": -43.70000000000003,
+      "area_mm2": 77.48997041443121,
+      "bending_axial_MPa": 17.844583023765935,
+      "at": 0.7253770090131395,
+      "direct_shear_MPa": 0.6030623628002727,
+      "torsion_Nmm": 1147.8785628873682,
+      "regions": 1
+     },
+     {
+      "level_mm": -46.5,
+      "area_mm2": 82.93050753761173,
+      "bending_axial_MPa": 15.707521625278755,
+      "at": 0.719836468472599,
+      "direct_shear_MPa": 0.5634993205637374,
+      "torsion_Nmm": 1155.628003584505,
+      "regions": 1
+     },
+     {
+      "level_mm": -49.300000000000026,
+      "area_mm2": 110.16046293308418,
+      "bending_axial_MPa": 9.12406286577636,
+      "at": 0.719836468472599,
+      "direct_shear_MPa": 0.4242110409415813,
+      "torsion_Nmm": 1194.7005232839988,
+      "regions": 1
+     },
+     {
+      "level_mm": -51.20000000000002,
+      "area_mm2": 166.13046935772394,
+      "bending_axial_MPa": 4.429741149118128,
+      "at": 0.7253770090131395,
+      "direct_shear_MPa": 0.2812926781710644,
+      "torsion_Nmm": 1257.7302362390678,
+      "regions": 1
+     },
+     {
+      "level_mm": -53.90000000000005,
+      "area_mm2": 125.32902006886911,
+      "bending_axial_MPa": 5.485827388489064,
+      "at": 0.7176202522563827,
+      "direct_shear_MPa": 0.37286882659555604,
+      "torsion_Nmm": 1442.1307285604262,
+      "regions": 1
+     },
+     {
+      "level_mm": -56.099999999999994,
+      "area_mm2": 140.15036740234325,
+      "bending_axial_MPa": 5.8133860195896006,
+      "at": 0.7170661982023286,
+      "direct_shear_MPa": 0.3334367616553875,
+      "torsion_Nmm": 1504.8605167579633,
+      "regions": 1
+     }
+    ],
+    "section_bending_max_MPa": 56.73107112484299,
+    "scope": "Quasistatic sagittal reaction through CAD slices, no sharp cutout concentration or transient tire deformation. Bearing, screw and spindle capacities are independent screens. The small-wheel tilting direction is reprojected; friction, wire fatigue, wear and material curves require specimens."
+   },
+   "pack": {
+    "kg": 0.233766261432,
+    "com_mm": [
+     -69.49971482616954,
+     -1.8487491111595402
+    ],
+    "outward_N": 3.6475019348879205,
+    "inward_N": 2.991159423992369,
+    "at": 0.3772176485285558,
+    "guide_N": 15.468357098775426,
+    "blade_release_mm": 0.10000000000000497,
+    "extraction_faces": [
+     {
+      "x": -68.46,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 4.463106332204121,
+      "double_hook_MPa": 2.2315531661020604
+     },
+     {
+      "x": -67.39999999999999,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 4.463106332204121,
+      "double_hook_MPa": 2.2315531661020604
+     },
+     {
+      "x": -66.83,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 4.463106332204121,
+      "double_hook_MPa": 2.2315531661020604
+     },
+     {
+      "x": -65.75,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 4.463106332204121,
+      "double_hook_MPa": 2.2315531661020604
+     },
+     {
+      "x": -65.08999999999999,
+      "area": 23.84499999999998,
+      "single_hook_MPa": 1.3219583002252573,
+      "double_hook_MPa": 0.6609791501126286
+     },
+     {
+      "x": -64.55,
+      "area": 23.84499999999998,
+      "single_hook_MPa": 1.3219583002252573,
+      "double_hook_MPa": 0.6609791501126286
+     }
+    ],
+    "blocked_checks": {
+     "blocked_both_closed": {
+      "violation": "unsat",
+      "example": null
+     },
+     "released_with_clearance": {
+      "violation": "unsat",
+      "example": null
+     },
+     "no_spring_bind": {
+      "violation": "unsat",
+      "example": null
+     },
+     "retains_preload": {
+      "violation": "unsat",
+      "example": null
+     },
+     "engagement_first": {
+      "violation": "unsat",
+      "example": null
+     },
+     "short_travel": {
+      "violation": "sat",
+      "example": "[boss_offset_mm = 0,\n gate_offset_mm = 0,\n spring_length_error_mm = 0,\n travel_mm = 7/5]"
+     },
+     "loose_tooling": {
+      "violation": "sat",
+      "example": "[boss_offset_mm = 9/50,\n gate_offset_mm = -3/20,\n travel_mm = 43/25]"
+     }
+    },
+    "both_held_contact_MPa": 0.053821778587692486,
+    "side_loss_MPa": 0.10764355717538497,
+    "release_pullthrough_N": 0.0,
+    "scope": "Axial extraction through grip sections. Guide inertia carried separately by rails. Excludes local plastic creep, peel, impact on the lid, molding defects and screw preload."
+   }
+  },
+  "sprint02": {
+   "power": {
+    "pack_loss_J": {
+     "PCB": 0.2187819588858312,
+     "connector_leads": 0.24493973687267356,
+     "end_taps": 0.05189954361891146,
+     "nickel_centres": 0.37819631113233504,
+     "shunt": 0.06716013590451729,
+     "FET_pair": 0.3058778466938411,
+     "fuse": 0.1994855521916355
+    },
+    "pulses": [],
+    "reading_A": 7.910557944236527,
+    "time": 2.1166666666666667,
+    "i2t_A2s": 66.4951840638785,
+    "over15_ms": 0.0,
+    "lead_pair_nominal_A": 3.9552789721182635,
+    "lost_parallel_A": 7.910557944236527,
+    "sensitivity": [
+     {
+      "V_oc": 16.22,
+      "temp": 35.0,
+      "cell_mohm": 17.0,
+      "field": 0.85,
+      "evaluated": 874,
+      "solved": 874,
+      "max_current_A": 6.660964166778358,
+      "faults": {}
+     },
+     {
+      "V_oc": 15.95,
+      "temp": 45.0,
+      "cell_mohm": 17.0,
+      "field": 0.82,
+      "evaluated": 874,
+      "solved": 874,
+      "max_current_A": 7.028826371175346,
+      "faults": {}
+     },
+     {
+      "V_oc": 14.4,
+      "temp": 80.0,
+      "cell_mohm": 22.0,
+      "field": 0.75,
+      "evaluated": 874,
+      "solved": 874,
+      "max_current_A": 9.01261179563414,
+      "faults": {}
+     }
+    ],
+    "support": [
+     "https://www.molicel.com/wp-content/uploads/Product-Data-Sheet-of-INR-18650-P30B-80111-1.pdf",
+     "https://www.littelfuse.com/assetdocs/littelfuse_itv4030_12a_15a_datasheet.pdf?assetguid=395a7ef1-7753-4b9f-ab36-cd3d0ea00512"
+    ],
+    "limits": "15 A continuous comparison. A P30B type resistance is a design scenario, not a battery identification. No inferred trip time from fuse rating, no connector, contact thermal or discharge approval."
+   },
+   "loss": {
+    "peak_demand_t": 2.8633333333333333,
+    "no_motor_torque_deficit_Nm": [
+     0.05190627858390818,
+     0.3648024789345788,
+     0.03196077909994087
+    ],
+    "peak_support_N": 18.969305774327978,
+    "spring_at_contact_Nm": 0.061687496638017036,
+    "left_plus_right_max_drive_deficit_Nm": 0.8529799511451917,
+    "max_kinetic_J": 63.68008910910508,
+    "scope": "Removes motor contribution at the intact trajectory state, no continued powered pose or braking assumed. Does not predict fall time or impact survivability."
+   },
+   "mechanism": {
+    "central_load_share": 0.65,
+    "sagittal_force_N": 13.311663947997825,
+    "outer_N": 44.44093118922283,
+    "static_factor": 15.976262895503389,
+    "hypotheses": {},
+    "pin_support": {
+     "Input": {
+      "reaction_N": 28.71609693230874,
+      "clearance_closed_at_2um": false,
+      "unseated_baseline": {
+       "case": "mKneeCr74n2free",
+       "probe_mm": 0.0040616157020478315,
+       "p99_MPa": 47.93043383889594,
+       "p999_MPa": 71.92776807914191,
+       "local_MPa": 100.7445338305137,
+       "away_from_fixed_MPa": 77.91462399635554,
+       "max_mm": 0.007692033767923872,
+       "peak_ratio": 0.19373948813560327,
+       "volume_err": 0.0003952204842481155,
+       "equilibrium_N": 2.505743124638757e-05
+      },
+      "piloted": [
+       {
+        "case": "mInputSt74n2brace03qpiloted",
+        "probe_mm": 0.00028590656260647887,
+        "p99_MPa": 9.99222514220961,
+        "p999_MPa": 19.55121267519939,
+        "local_MPa": 39.24191469553207,
+        "away_from_fixed_MPa": 14.411936421111637,
+        "max_mm": 0.0007041542592720781,
+        "peak_ratio": 0.0754652205683309,
+        "volume_err": 0.0009791374203008685,
+        "equilibrium_N": 1.8362447637433635e-06
+       },
+       {
+        "case": "mInputSt59n2brace03qpiloted",
+        "probe_mm": 0.00028172409635454876,
+        "p99_MPa": 9.957504689049076,
+        "p999_MPa": 19.275944848283316,
+        "local_MPa": 41.710535253257234,
+        "away_from_fixed_MPa": 12.790690492354958,
+        "max_mm": 0.000697360048836934,
+        "peak_ratio": 0.08021256779472545,
+        "volume_err": 0.000283408617915204,
+        "equilibrium_N": 1.923650361779427e-06
+       },
+       {
+        "case": "mInputSt48n2brace03qpiloted",
+        "probe_mm": 0.0002795011340548062,
+        "p99_MPa": 9.959510951116224,
+        "p999_MPa": 18.502496760932722,
+        "local_MPa": 47.035654453339355,
+        "away_from_fixed_MPa": 12.986278515194552,
+        "max_mm": 0.0006966996589080392,
+        "peak_ratio": 0.09045318164103722,
+        "volume_err": 0.00010480104252807987,
+        "equilibrium_N": 5.7916862126577875e-06
+       }
+      ],
+      "unseated_new": {
+       "case": "mInputSt74n2brace03qloose",
+       "probe_mm": 0.0027763769408916477,
+       "p99_MPa": 30.944765885405072,
+       "p999_MPa": 72.95820009635408,
+       "local_MPa": 132.46486890252703,
+       "away_from_fixed_MPa": 62.620557790380516,
+       "max_mm": 0.004994475454148923,
+       "peak_ratio": 0.25474013250485966,
+       "volume_err": 0.0009791374203008685,
+       "equilibrium_N": 2.2082984087397965e-05
+      },
+      "gap_sensitivity": [
+       {
+        "radial_gap_mm": 0.0,
+        "first_contact_load_N": 0.0,
+        "load_before_contact_N": 0.0,
+        "p999_MPa": 19.55121267519939,
+        "vM_upper_MPa": 39.24191469553207,
+        "probe_mm": 0.00028590656260647887
+       },
+       {
+        "radial_gap_mm": 0.002,
+        "first_contact_load_N": 49.84098800803511,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 72.95820009635406,
+        "vM_upper_MPa": 132.464868902527,
+        "probe_mm": 0.0027763769408916477
+       },
+       {
+        "radial_gap_mm": 0.004,
+        "first_contact_load_N": 99.68197601607022,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 72.95820009635406,
+        "vM_upper_MPa": 132.464868902527,
+        "probe_mm": 0.0027763769408916477
+       },
+       {
+        "radial_gap_mm": 0.008,
+        "first_contact_load_N": 199.36395203214045,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 72.95820009635406,
+        "vM_upper_MPa": 132.464868902527,
+        "probe_mm": 0.0027763769408916477
+       },
+       {
+        "radial_gap_mm": 0.012,
+        "first_contact_load_N": 299.04592804821067,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 72.95820009635406,
+        "vM_upper_MPa": 132.464868902527,
+        "probe_mm": 0.0027763769408916477
+       },
+       {
+        "radial_gap_mm": 0.024,
+        "first_contact_load_N": 598.0918560964213,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 72.95820009635406,
+        "vM_upper_MPa": 132.464868902527,
+        "probe_mm": 0.0027763769408916477
+       }
+      ],
+      "mesh_fractional_range": [
+       0.022683938689878533,
+       0.05487819143635164,
+       0.18268275307805085
+      ],
+      "arm_press_MPa": 2.395835163184952,
+      "bush_projected_MPa": 1.5518590757352198,
+      "diametral_assembly_gap_mm": 0.004,
+      "scope": "C3D10 elastic single-part screens. Fully seated and loss of register are limiting fixtures. Two-slope gap sensitivity combines the free motion to first contact with a constrained motion increment. Scalar stress upper estimates apply only to this trial superposition. No thread root, fit, plasticity or preload test."
+     },
+     "Output": {
+      "reaction_N": 28.71609693230874,
+      "clearance_closed_at_2um": false,
+      "unseated_baseline": {
+       "case": "mKneeCo74n2base",
+       "probe_mm": 0.0022012252824134887,
+       "p99_MPa": 25.490400057735023,
+       "p999_MPa": 52.095854776058886,
+       "local_MPa": 77.25015244586085,
+       "away_from_fixed_MPa": 53.71189858685601,
+       "max_mm": 0.003946515467201927,
+       "peak_ratio": 0.14855798547280932,
+       "volume_err": 0.00016835743220477983,
+       "equilibrium_N": 1.9054954488091705e-05
+      },
+      "piloted": [
+       {
+        "case": "mOutputSt74n2brace03qpiloted",
+        "probe_mm": 0.00028387099651219923,
+        "p99_MPa": 9.822424244465292,
+        "p999_MPa": 19.60703265540346,
+        "local_MPa": 41.78442624635849,
+        "away_from_fixed_MPa": 14.220638284112914,
+        "max_mm": 0.0007032132594279794,
+        "peak_ratio": 0.08035466585838172,
+        "volume_err": 0.00097979634941181,
+        "equilibrium_N": 2.908671375702951e-06
+       },
+       {
+        "case": "mOutputSt59n2brace03qpiloted",
+        "probe_mm": 0.00028090275810881165,
+        "p99_MPa": 9.875294921796211,
+        "p999_MPa": 18.756333639732162,
+        "local_MPa": 41.76044270295673,
+        "away_from_fixed_MPa": 13.560914380983506,
+        "max_mm": 0.0006988029680526624,
+        "peak_ratio": 0.08030854365953217,
+        "volume_err": 0.0003330646578417751,
+        "equilibrium_N": 4.650060898381851e-06
+       },
+       {
+        "case": "mOutputSt48n2brace03qpiloted",
+        "probe_mm": 0.00027964404430937904,
+        "p99_MPa": 9.863063735032105,
+        "p999_MPa": 18.280607858418204,
+        "local_MPa": 52.004071068868065,
+        "away_from_fixed_MPa": 12.970371442596655,
+        "max_mm": 0.0006960621296832754,
+        "peak_ratio": 0.10000782897859244,
+        "volume_err": 0.00019455669409673693,
+        "equilibrium_N": 5.340383155430679e-06
+       }
+      ],
+      "unseated_new": {
+       "case": "mOutputSt74n2brace03qloose",
+       "probe_mm": 0.0027894811915574343,
+       "p99_MPa": 30.144693258925972,
+       "p999_MPa": 73.795337752055,
+       "local_MPa": 138.04255277746344,
+       "away_from_fixed_MPa": 63.20709383480749,
+       "max_mm": 0.005028490259811948,
+       "peak_ratio": 0.26546644764896815,
+       "volume_err": 0.00097979634941181,
+       "equilibrium_N": 5.685124908693331e-06
+      },
+      "gap_sensitivity": [
+       {
+        "radial_gap_mm": 0.0,
+        "first_contact_load_N": 0.0,
+        "load_before_contact_N": 0.0,
+        "p999_MPa": 19.607032655403447,
+        "vM_upper_MPa": 41.784426246358464,
+        "probe_mm": 0.00028387099651219923
+       },
+       {
+        "radial_gap_mm": 0.002,
+        "first_contact_load_N": 49.39198720454744,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 73.79533775205496,
+        "vM_upper_MPa": 138.04255277746336,
+        "probe_mm": 0.0027894811915574347
+       },
+       {
+        "radial_gap_mm": 0.004,
+        "first_contact_load_N": 98.78397440909488,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 73.79533775205496,
+        "vM_upper_MPa": 138.04255277746336,
+        "probe_mm": 0.0027894811915574347
+       },
+       {
+        "radial_gap_mm": 0.008,
+        "first_contact_load_N": 197.56794881818976,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 73.79533775205496,
+        "vM_upper_MPa": 138.04255277746336,
+        "probe_mm": 0.0027894811915574347
+       },
+       {
+        "radial_gap_mm": 0.012,
+        "first_contact_load_N": 296.35192322728466,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 73.79533775205496,
+        "vM_upper_MPa": 138.04255277746336,
+        "probe_mm": 0.0027894811915574347
+       },
+       {
+        "radial_gap_mm": 0.024,
+        "first_contact_load_N": 592.7038464545693,
+        "load_before_contact_N": 28.71609693230874,
+        "p999_MPa": 73.79533775205496,
+        "vM_upper_MPa": 138.04255277746336,
+        "probe_mm": 0.0027894811915574347
+       }
+      ],
+      "mesh_fractional_range": [
+       0.015017277732093312,
+       0.07025062154305277,
+       0.22671431509247947
+      ],
+      "arm_press_MPa": 2.395835163184952,
+      "bush_projected_MPa": 1.5518590757352198,
+      "diametral_assembly_gap_mm": 0.004,
+      "scope": "C3D10 elastic single-part screens. Fully seated and loss of register are limiting fixtures. Two-slope gap sensitivity combines the free motion to first contact with a constrained motion increment. Scalar stress upper estimates apply only to this trial superposition. No thread root, fit, plasticity or preload test."
+     }
+    },
+    "output_link": {
+     "case": "mKneeDr96n2qbase",
+     "probe_mm": 0.001702581166793078,
+     "p99_MPa": 3.6579380833072315,
+     "p999_MPa": 6.289477170023315,
+     "local_MPa": 7.608398445416846,
+     "away_from_fixed_MPa": 7.608398445416846,
+     "max_mm": 0.002162766389332557,
+     "peak_ratio": 0.027566661034119005,
+     "volume_err": 4.592404137415684e-05,
+     "equilibrium_N": 2.1758204497412097e-06
+    },
+    "hub_shaft": {
+     "case": "mWheelHu74n2base",
+     "probe_mm": 0.0009742595241746873,
+     "p99_MPa": 7.42403506457701,
+     "p999_MPa": 10.716641303887332,
+     "local_MPa": 13.472165550183183,
+     "away_from_fixed_MPa": 13.472165550183183,
+     "max_mm": 0.0014296284188142232,
+     "peak_ratio": 0.025908010673429197,
+     "volume_err": 1.7919665694643427e-05,
+     "equilibrium_N": 3.2315761818652403e-06
+    },
+    "nominal_m2p2_shear_MPa": 1.1672821587339,
+    "maximum_tension_due_to_pair_N": 15.407616208804464,
+    "nominal_bolt_group": [
+     {
+      "remaining": 1,
+      "axial_N": 46.22284862641339,
+      "direct_shear_N": 30.349334593792868,
+      "combined_MPa": 18.414242068180645
+     },
+     {
+      "remaining": 2,
+      "axial_N": 23.111424313206694,
+      "direct_shear_N": 15.174667296896434,
+      "combined_MPa": 9.207121034090322
+     },
+     {
+      "remaining": 3,
+      "axial_N": 15.407616208804464,
+      "direct_shear_N": 10.116444864597623,
+      "combined_MPa": 6.13808068939355
+     }
+    ],
+    "screw_limit_scope": "Solid diameter, idealized even group pressure. One screw does not constrain the face. No friction, thread strip, preload or bearing compliance credit.",
+    "radial_gap_undeformed_mm": 0.4,
+    "shaft_only_shift_mm": 0.0014296284188142232,
+    "axle_clearance_est_mm": 0.3985703715811858,
+    "link_peak_shear_spring_MPa": 813.1205964275872,
+    "belt_min_initial_tension_N": 1.6317730501176226,
+    "pinion_wrap_teeth": 5.425921484609355,
+    "skin_sections": [
+     {
+      "level_mm": -15.200000000000005,
+      "area_mm2": 43.58403990252391,
+      "bending_axial_MPa": 11.913444233972163,
+      "at": 2.8633333333333333,
+      "direct_shear_MPa": 0.20375633599125278,
+      "torsion_Nmm": 219.3864475760173,
+      "regions": 1
+     },
+     {
+      "level_mm": -18.699999999999996,
+      "area_mm2": 77.51962567362465,
+      "bending_axial_MPa": 4.8414399200602904,
+      "at": 2.158888888888889,
+      "direct_shear_MPa": 0.11455839990280485,
+      "torsion_Nmm": 221.4038558371481,
+      "regions": 1
+     },
+     {
+      "level_mm": -21.900000000000002,
+      "area_mm2": 68.61801900279073,
+      "bending_axial_MPa": 6.3791439577885605,
+      "at": 0.8666666666666667,
+      "direct_shear_MPa": 0.12941971230433882,
+      "torsion_Nmm": 216.98155295699664,
+      "regions": 1
+     },
+     {
+      "level_mm": -22.20000000000002,
+      "area_mm2": 78.25014223800544,
+      "bending_axial_MPa": 5.250668939754339,
+      "at": 0.8911111111111111,
+      "direct_shear_MPa": 0.11348892186321974,
+      "torsion_Nmm": 218.38604983057328,
+      "regions": 1
+     },
+     {
+      "level_mm": -23.800000000000004,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.343568407387703,
+      "at": 0.8911111111111111,
+      "direct_shear_MPa": 0.11469928623361138,
+      "torsion_Nmm": 218.11891297090423,
+      "regions": 1
+     },
+     {
+      "level_mm": -25.600000000000005,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.304795519841286,
+      "at": 0.8911111111111111,
+      "direct_shear_MPa": 0.11469928623361138,
+      "torsion_Nmm": 218.11891297090423,
+      "regions": 1
+     },
+     {
+      "level_mm": -26.200000000000003,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.291871223992481,
+      "at": 0.8911111111111111,
+      "direct_shear_MPa": 0.11469928623361138,
+      "torsion_Nmm": 218.11891297090423,
+      "regions": 1
+     },
+     {
+      "level_mm": -28.500000000000007,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 5.242328089905736,
+      "at": 0.8911111111111111,
+      "direct_shear_MPa": 0.11469928623361149,
+      "torsion_Nmm": 218.1189129709042,
+      "regions": 1
+     },
+     {
+      "level_mm": -29.9,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.212171399591282,
+      "at": 0.8911111111111111,
+      "direct_shear_MPa": 0.11469928623361138,
+      "torsion_Nmm": 218.11891297090423,
+      "regions": 1
+     },
+     {
+      "level_mm": -32.29999999999999,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 5.160474216196296,
+      "at": 0.8911111111111111,
+      "direct_shear_MPa": 0.11469928623361149,
+      "torsion_Nmm": 218.1189129709042,
+      "regions": 1
+     },
+     {
+      "level_mm": -36.1,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.0786206806104675,
+      "at": 0.8922222222222222,
+      "direct_shear_MPa": 0.11469928623361138,
+      "torsion_Nmm": 218.11891297090423,
+      "regions": 1
+     },
+     {
+      "level_mm": -40.30000000000001,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 4.988180450888322,
+      "at": 0.8922222222222222,
+      "direct_shear_MPa": 0.11469928623361149,
+      "torsion_Nmm": 218.1189129709042,
+      "regions": 1
+     },
+     {
+      "level_mm": -43.70000000000003,
+      "area_mm2": 77.48997041443121,
+      "bending_axial_MPa": 4.909608960299548,
+      "at": 0.8922222222222222,
+      "direct_shear_MPa": 0.11460224117702052,
+      "torsion_Nmm": 218.13574187437317,
+      "regions": 1
+     },
+     {
+      "level_mm": -46.5,
+      "area_mm2": 82.93050753761173,
+      "bending_axial_MPa": 4.381174720342633,
+      "at": 0.8922222222222222,
+      "direct_shear_MPa": 0.10708392534806589,
+      "torsion_Nmm": 219.60839765019784,
+      "regions": 1
+     },
+     {
+      "level_mm": -49.300000000000026,
+      "area_mm2": 110.16046293308418,
+      "bending_axial_MPa": 2.5358348556039583,
+      "at": 0.8922222222222222,
+      "direct_shear_MPa": 0.0806144422580106,
+      "torsion_Nmm": 227.03349761034616,
+      "regions": 1
+     },
+     {
+      "level_mm": -51.20000000000002,
+      "area_mm2": 166.13046935772394,
+      "bending_axial_MPa": 1.2018631534111737,
+      "at": 0.8922222222222222,
+      "direct_shear_MPa": 0.05345512062036407,
+      "torsion_Nmm": 239.01127438927523,
+      "regions": 1
+     },
+     {
+      "level_mm": -53.90000000000005,
+      "area_mm2": 125.32902006886911,
+      "bending_axial_MPa": 1.6190950719604287,
+      "at": 0.9055555555555556,
+      "direct_shear_MPa": 0.07085768542158012,
+      "torsion_Nmm": 274.0536033385493,
+      "regions": 1
+     },
+     {
+      "level_mm": -56.099999999999994,
+      "area_mm2": 140.15036740234325,
+      "bending_axial_MPa": 1.7585161967117373,
+      "at": 0.91,
+      "direct_shear_MPa": 0.0633642597078654,
+      "torsion_Nmm": 285.97438427174524,
+      "regions": 1
+     }
+    ],
+    "section_bending_max_MPa": 11.913444233972163,
+    "scope": "Quasistatic sagittal reaction through CAD slices, no sharp cutout concentration or transient tire deformation. Bearing, screw and spindle capacities are independent screens. The small-wheel tilting direction is reprojected; friction, wire fatigue, wear and material curves require specimens."
+   },
+   "pack": {
+    "kg": 0.233766261432,
+    "com_mm": [
+     -69.49971482616954,
+     -1.8487491111595402
+    ],
+    "outward_N": 0.7234006938210743,
+    "inward_N": 0.2607751888321793,
+    "at": 0.8922222222222222,
+    "guide_N": 2.4243350219444864,
+    "blade_release_mm": 0.10000000000000497,
+    "extraction_faces": [
+     {
+      "x": -68.46,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 0.8851576434908456,
+      "double_hook_MPa": 0.4425788217454228
+     },
+     {
+      "x": -67.39999999999999,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 0.8851576434908456,
+      "double_hook_MPa": 0.4425788217454228
+     },
+     {
+      "x": -66.83,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 0.8851576434908456,
+      "double_hook_MPa": 0.4425788217454228
+     },
+     {
+      "x": -65.75,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 0.8851576434908456,
+      "double_hook_MPa": 0.4425788217454228
+     },
+     {
+      "x": -65.08999999999999,
+      "area": 23.84499999999998,
+      "single_hook_MPa": 0.26218095799717905,
+      "double_hook_MPa": 0.13109047899858953
+     },
+     {
+      "x": -64.55,
+      "area": 23.84499999999998,
+      "single_hook_MPa": 0.26218095799717905,
+      "double_hook_MPa": 0.13109047899858953
+     }
+    ],
+    "blocked_checks": {
+     "blocked_both_closed": {
+      "violation": "unsat",
+      "example": null
+     },
+     "released_with_clearance": {
+      "violation": "unsat",
+      "example": null
+     },
+     "no_spring_bind": {
+      "violation": "unsat",
+      "example": null
+     },
+     "retains_preload": {
+      "violation": "unsat",
+      "example": null
+     },
+     "engagement_first": {
+      "violation": "unsat",
+      "example": null
+     },
+     "short_travel": {
+      "violation": "sat",
+      "example": "[boss_offset_mm = 0,\n gate_offset_mm = 0,\n spring_length_error_mm = 0,\n travel_mm = 7/5]"
+     },
+     "loose_tooling": {
+      "violation": "sat",
+      "example": "[boss_offset_mm = 9/50,\n gate_offset_mm = -3/20,\n travel_mm = 43/25]"
+     }
+    },
+    "both_held_contact_MPa": 0.010674349916202953,
+    "side_loss_MPa": 0.021348699832405907,
+    "release_pullthrough_N": 0.0,
+    "scope": "Axial extraction through grip sections. Guide inertia carried separately by rails. Excludes local plastic creep, peel, impact on the lid, molding defects and screw preload."
+   }
+  },
+  "sprint51": {
+   "power": {
+    "pack_loss_J": {
+     "PCB": 0.1457996435567091,
+     "connector_leads": 0.1632315868766212,
+     "end_taps": 0.03458664964391275,
+     "nickel_centres": 0.25203580605259746,
+     "shunt": 0.044756541745787005,
+     "FET_pair": 0.2038416752778418,
+     "fuse": 0.13294022300728814
+    },
+    "pulses": [],
+    "reading_A": 7.1264812751587225,
+    "time": 1.6866666666666668,
+    "i2t_A2s": 44.313407669096044,
+    "over15_ms": 0.0,
+    "lead_pair_nominal_A": 3.5632406375793613,
+    "lost_parallel_A": 7.1264812751587225,
+    "sensitivity": [
+     {
+      "V_oc": 16.22,
+      "temp": 35.0,
+      "cell_mohm": 17.0,
+      "field": 0.85,
+      "evaluated": 766,
+      "solved": 766,
+      "max_current_A": 5.542173117717784,
+      "faults": {}
+     },
+     {
+      "V_oc": 15.95,
+      "temp": 45.0,
+      "cell_mohm": 17.0,
+      "field": 0.82,
+      "evaluated": 766,
+      "solved": 766,
+      "max_current_A": 5.963863023341636,
+      "faults": {}
+     },
+     {
+      "V_oc": 14.4,
+      "temp": 80.0,
+      "cell_mohm": 22.0,
+      "field": 0.75,
+      "evaluated": 766,
+      "solved": 766,
+      "max_current_A": 8.091142496280927,
+      "faults": {}
+     }
+    ],
+    "support": [
+     "https://www.molicel.com/wp-content/uploads/Product-Data-Sheet-of-INR-18650-P30B-80111-1.pdf",
+     "https://www.littelfuse.com/assetdocs/littelfuse_itv4030_12a_15a_datasheet.pdf?assetguid=395a7ef1-7753-4b9f-ab36-cd3d0ea00512"
+    ],
+    "limits": "15 A continuous comparison. A P30B type resistance is a design scenario, not a battery identification. No inferred trip time from fuse rating, no connector, contact thermal or discharge approval."
+   },
+   "loss": {
+    "peak_demand_t": 2.508888888888889,
+    "no_motor_torque_deficit_Nm": [
+     0.05233019371469795,
+     0.3077020415189045,
+     0.02354449142962492
+    ],
+    "peak_support_N": 19.387738154936507,
+    "spring_at_contact_Nm": 0.2874294151568751,
+    "left_plus_right_max_drive_deficit_Nm": 0.852788817425632,
+    "max_kinetic_J": 25.44324696349209,
+    "scope": "Removes motor contribution at the intact trajectory state, no continued powered pose or braking assumed. Does not predict fall time or impact survivability."
+   },
+   "mechanism": {
+    "central_load_share": 0.65,
+    "sagittal_force_N": 13.508280463736044,
+    "outer_N": 45.097334557030294,
+    "static_factor": 15.743724257187102,
+    "hypotheses": {},
+    "pin_support": {
+     "Input": {
+      "reaction_N": 22.269965538715724,
+      "clearance_closed_at_2um": false,
+      "unseated_baseline": {
+       "case": "mKneeCr74n2free",
+       "probe_mm": 0.0031498724192682145,
+       "p99_MPa": 37.17110693573941,
+       "p999_MPa": 55.78156809315527,
+       "local_MPa": 78.12960451791939,
+       "away_from_fixed_MPa": 60.424506695705965,
+       "max_mm": 0.005965341576123794,
+       "peak_ratio": 0.1502492394575373,
+       "volume_err": 0.0003952204842481155,
+       "equilibrium_N": 2.505743124638757e-05
+      },
+      "piloted": [
+       {
+        "case": "mInputSt74n2brace03qpiloted",
+        "probe_mm": 0.00022172683535467662,
+        "p99_MPa": 7.749190640240885,
+        "p999_MPa": 15.162395974047385,
+        "local_MPa": 30.432969006991698,
+        "away_from_fixed_MPa": 11.176774065113657,
+        "max_mm": 0.0005460871345048877,
+        "peak_ratio": 0.05852494039806096,
+        "volume_err": 0.0009791374203008685,
+        "equilibrium_N": 1.8362447637433635e-06
+       },
+       {
+        "case": "mInputSt59n2brace03qpiloted",
+        "probe_mm": 0.00021848324067268035,
+        "p99_MPa": 7.722264164223046,
+        "p999_MPa": 14.94891971250012,
+        "local_MPa": 32.34743861190693,
+        "away_from_fixed_MPa": 9.919462145311204,
+        "max_mm": 0.0005408180746946318,
+        "peak_ratio": 0.06220661271520564,
+        "volume_err": 0.000283408617915204,
+        "equilibrium_N": 1.923650361779427e-06
+       },
+       {
+        "case": "mInputSt48n2brace03qpiloted",
+        "probe_mm": 0.00021675928445656127,
+        "p99_MPa": 7.723820064636753,
+        "p999_MPa": 14.34909368837552,
+        "local_MPa": 36.477185817975005,
+        "away_from_fixed_MPa": 10.071144964138947,
+        "max_mm": 0.0005403059277620849,
+        "peak_ratio": 0.07014843426533655,
+        "volume_err": 0.00010480104252807987,
+        "equilibrium_N": 5.7916862126577875e-06
+       }
+      ],
+      "unseated_new": {
+       "case": "mInputSt74n2brace03qloose",
+       "probe_mm": 0.0021531414572771093,
+       "p99_MPa": 23.998347390178942,
+       "p999_MPa": 56.58069081402496,
+       "local_MPa": 102.72942289140677,
+       "away_from_fixed_MPa": 48.56362155672699,
+       "max_mm": 0.0038733256998696023,
+       "peak_ratio": 0.19755658248347455,
+       "volume_err": 0.0009791374203008685,
+       "equilibrium_N": 2.2082984087397965e-05
+      },
+      "gap_sensitivity": [
+       {
+        "radial_gap_mm": 0.0,
+        "first_contact_load_N": 0.0,
+        "load_before_contact_N": 0.0,
+        "p999_MPa": 15.162395974047383,
+        "vM_upper_MPa": 30.432969006991694,
+        "probe_mm": 0.00022172683535467662
+       },
+       {
+        "radial_gap_mm": 0.002,
+        "first_contact_load_N": 49.84098800803511,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 56.58069081402495,
+        "vM_upper_MPa": 102.72942289140674,
+        "probe_mm": 0.0021531414572771093
+       },
+       {
+        "radial_gap_mm": 0.004,
+        "first_contact_load_N": 99.68197601607022,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 56.58069081402495,
+        "vM_upper_MPa": 102.72942289140674,
+        "probe_mm": 0.0021531414572771093
+       },
+       {
+        "radial_gap_mm": 0.008,
+        "first_contact_load_N": 199.36395203214045,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 56.58069081402495,
+        "vM_upper_MPa": 102.72942289140674,
+        "probe_mm": 0.0021531414572771093
+       },
+       {
+        "radial_gap_mm": 0.012,
+        "first_contact_load_N": 299.04592804821067,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 56.58069081402495,
+        "vM_upper_MPa": 102.72942289140674,
+        "probe_mm": 0.0021531414572771093
+       },
+       {
+        "radial_gap_mm": 0.024,
+        "first_contact_load_N": 598.0918560964213,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 56.58069081402495,
+        "vM_upper_MPa": 102.72942289140674,
+        "probe_mm": 0.0021531414572771093
+       }
+      ],
+      "mesh_fractional_range": [
+       0.022683938689878773,
+       0.05487819143635178,
+       0.1826827530780506
+      ],
+      "arm_press_MPa": 1.858022928615409,
+      "bush_projected_MPa": 1.2035008872909527,
+      "diametral_assembly_gap_mm": 0.004,
+      "scope": "C3D10 elastic single-part screens. Fully seated and loss of register are limiting fixtures. Two-slope gap sensitivity combines the free motion to first contact with a constrained motion increment. Scalar stress upper estimates apply only to this trial superposition. No thread root, fit, plasticity or preload test."
+     },
+     "Output": {
+      "reaction_N": 22.269965538715724,
+      "clearance_closed_at_2um": false,
+      "unseated_baseline": {
+       "case": "mKneeCo74n2base",
+       "probe_mm": 0.0017070986805015264,
+       "p99_MPa": 19.768366578228996,
+       "p999_MPa": 40.401482600772574,
+       "local_MPa": 59.909194375725434,
+       "away_from_fixed_MPa": 41.65476016353964,
+       "max_mm": 0.0030606096524806977,
+       "peak_ratio": 0.11520998918408737,
+       "volume_err": 0.00016835743220477983,
+       "equilibrium_N": 1.9054954488091705e-05
+      },
+      "piloted": [
+       {
+        "case": "mOutputSt74n2brace03qpiloted",
+        "probe_mm": 0.00022014820902261465,
+        "p99_MPa": 7.617506304792274,
+        "p999_MPa": 15.205685597927912,
+        "local_MPa": 32.404742704237634,
+        "away_from_fixed_MPa": 11.02841814722466,
+        "max_mm": 0.0005453573684036862,
+        "peak_ratio": 0.06231681289276468,
+        "volume_err": 0.00097979634941181,
+        "equilibrium_N": 2.908671375702951e-06
+       },
+       {
+        "case": "mOutputSt59n2brace03qpiloted",
+        "probe_mm": 0.00021784627477612026,
+        "p99_MPa": 7.658508679346992,
+        "p999_MPa": 14.545949777719564,
+        "local_MPa": 32.38614293817916,
+        "away_from_fixed_MPa": 10.516787732325593,
+        "max_mm": 0.0005419370903214829,
+        "peak_ratio": 0.062281044111883004,
+        "volume_err": 0.0003330646578417751,
+        "equilibrium_N": 4.650060898381851e-06
+       },
+       {
+        "case": "mOutputSt48n2brace03qpiloted",
+        "probe_mm": 0.0002168701145060617,
+        "p99_MPa": 7.649023124663974,
+        "p999_MPa": 14.177013958178552,
+        "local_MPa": 40.33030231464339,
+        "away_from_fixed_MPa": 10.058808679043794,
+        "max_mm": 0.0005398115098090155,
+        "peak_ratio": 0.07755827368200652,
+        "volume_err": 0.00019455669409673693,
+        "equilibrium_N": 5.340383155430679e-06
+       }
+      ],
+      "unseated_new": {
+       "case": "mOutputSt74n2brace03qloose",
+       "probe_mm": 0.0021633040922419407,
+       "p99_MPa": 23.37787344965144,
+       "p999_MPa": 57.2299095009366,
+       "local_MPa": 107.05503956464376,
+       "away_from_fixed_MPa": 49.01849317550562,
+       "max_mm": 0.0038997049307137976,
+       "peak_ratio": 0.2058750760858534,
+       "volume_err": 0.00097979634941181,
+       "equilibrium_N": 5.685124908693331e-06
+      },
+      "gap_sensitivity": [
+       {
+        "radial_gap_mm": 0.0,
+        "first_contact_load_N": 0.0,
+        "load_before_contact_N": 0.0,
+        "p999_MPa": 15.205685597927902,
+        "vM_upper_MPa": 32.40474270423761,
+        "probe_mm": 0.00022014820902261465
+       },
+       {
+        "radial_gap_mm": 0.002,
+        "first_contact_load_N": 49.39198720454744,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 57.229909500936564,
+        "vM_upper_MPa": 107.05503956464368,
+        "probe_mm": 0.0021633040922419407
+       },
+       {
+        "radial_gap_mm": 0.004,
+        "first_contact_load_N": 98.78397440909488,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 57.229909500936564,
+        "vM_upper_MPa": 107.05503956464368,
+        "probe_mm": 0.0021633040922419407
+       },
+       {
+        "radial_gap_mm": 0.008,
+        "first_contact_load_N": 197.56794881818976,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 57.229909500936564,
+        "vM_upper_MPa": 107.05503956464368,
+        "probe_mm": 0.0021633040922419407
+       },
+       {
+        "radial_gap_mm": 0.012,
+        "first_contact_load_N": 296.35192322728466,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 57.229909500936564,
+        "vM_upper_MPa": 107.05503956464368,
+        "probe_mm": 0.0021633040922419407
+       },
+       {
+        "radial_gap_mm": 0.024,
+        "first_contact_load_N": 592.7038464545693,
+        "load_before_contact_N": 22.269965538715724,
+        "p999_MPa": 57.229909500936564,
+        "vM_upper_MPa": 107.05503956464368,
+        "probe_mm": 0.0021633040922419407
+       }
+      ],
+      "mesh_fractional_range": [
+       0.015017277732093328,
+       0.07025062154305256,
+       0.2267143150924793
+      ],
+      "arm_press_MPa": 1.858022928615409,
+      "bush_projected_MPa": 1.2035008872909527,
+      "diametral_assembly_gap_mm": 0.004,
+      "scope": "C3D10 elastic single-part screens. Fully seated and loss of register are limiting fixtures. Two-slope gap sensitivity combines the free motion to first contact with a constrained motion increment. Scalar stress upper estimates apply only to this trial superposition. No thread root, fit, plasticity or preload test."
+     }
+    },
+    "output_link": {
+     "case": "mKneeDr96n2qbase",
+     "probe_mm": 0.0013203891880128088,
+     "p99_MPa": 2.8368115364018736,
+     "p999_MPa": 4.877628048238286,
+     "local_MPa": 5.900480541755462,
+     "away_from_fixed_MPa": 5.900480541755462,
+     "max_mm": 0.0016772729619998635,
+     "peak_ratio": 0.02137855268751979,
+     "volume_err": 4.592404137415684e-05,
+     "equilibrium_N": 2.1758204497412097e-06
+    },
+    "hub_shaft": {
+     "case": "mWheelHu74n2base",
+     "probe_mm": 0.0009886495744205704,
+     "p99_MPa": 7.533689869026535,
+     "p999_MPa": 10.874928703705859,
+     "local_MPa": 13.67115271364173,
+     "away_from_fixed_MPa": 13.67115271364173,
+     "max_mm": 0.0014507443784422356,
+     "peak_ratio": 0.026290678295464866,
+     "volume_err": 1.7919665694643427e-05,
+     "equilibrium_N": 3.2315761818652403e-06
+    },
+    "nominal_m2p2_shear_MPa": 1.1845232002618575,
+    "maximum_tension_due_to_pair_N": 15.635190449458467,
+    "nominal_bolt_group": [
+     {
+      "remaining": 1,
+      "axial_N": 46.905571348375396,
+      "direct_shear_N": 33.89701834963484,
+      "combined_MPa": 19.768770360213225
+     },
+     {
+      "remaining": 2,
+      "axial_N": 23.452785674187698,
+      "direct_shear_N": 16.94850917481742,
+      "combined_MPa": 9.884385180106612
+     },
+     {
+      "remaining": 3,
+      "axial_N": 15.635190449458467,
+      "direct_shear_N": 11.299006116544946,
+      "combined_MPa": 6.589590120071076
+     }
+    ],
+    "screw_limit_scope": "Solid diameter, idealized even group pressure. One screw does not constrain the face. No friction, thread strip, preload or bearing compliance credit.",
+    "radial_gap_undeformed_mm": 0.4,
+    "shaft_only_shift_mm": 0.0014507443784422356,
+    "axle_clearance_est_mm": 0.3985492556215578,
+    "link_peak_shear_spring_MPa": 805.1258453835396,
+    "belt_min_initial_tension_N": 1.6704420336457784,
+    "pinion_wrap_teeth": 5.425921484609355,
+    "skin_sections": [
+     {
+      "level_mm": -15.200000000000005,
+      "area_mm2": 43.58403990252391,
+      "bending_axial_MPa": 12.179557901017315,
+      "at": 0.04111111111111111,
+      "direct_shear_MPa": 0.21083272343650983,
+      "torsion_Nmm": 227.00566341896965,
+      "regions": 1
+     },
+     {
+      "level_mm": -18.699999999999996,
+      "area_mm2": 77.51962567362465,
+      "bending_axial_MPa": 4.917246675379822,
+      "at": 0.04111111111111111,
+      "direct_shear_MPa": 0.11853697371685178,
+      "torsion_Nmm": 229.0931355749068,
+      "regions": 1
+     },
+     {
+      "level_mm": -21.900000000000002,
+      "area_mm2": 68.61801900279073,
+      "bending_axial_MPa": 6.431152879759722,
+      "at": 0.8633333333333333,
+      "direct_shear_MPa": 0.13391441438495788,
+      "torsion_Nmm": 224.51724763725034,
+      "regions": 1
+     },
+     {
+      "level_mm": -22.20000000000002,
+      "area_mm2": 78.25014223800544,
+      "bending_axial_MPa": 5.305175304846575,
+      "at": 0.8644444444444445,
+      "direct_shear_MPa": 0.1174303530729129,
+      "torsion_Nmm": 225.97052220401986,
+      "regions": 1
+     },
+     {
+      "level_mm": -23.800000000000004,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.404730432180174,
+      "at": 0.8644444444444445,
+      "direct_shear_MPa": 0.11868275298145434,
+      "torsion_Nmm": 225.6941077731247,
+      "regions": 1
+     },
+     {
+      "level_mm": -25.600000000000005,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.369074771071127,
+      "at": 0.8644444444444445,
+      "direct_shear_MPa": 0.11868275298145434,
+      "torsion_Nmm": 225.6941077731247,
+      "regions": 1
+     },
+     {
+      "level_mm": -26.200000000000003,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.357189550701444,
+      "at": 0.8644444444444445,
+      "direct_shear_MPa": 0.11868275298145434,
+      "torsion_Nmm": 225.6941077731247,
+      "regions": 1
+     },
+     {
+      "level_mm": -28.500000000000007,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 5.311788983467664,
+      "at": 0.8733333333333333,
+      "direct_shear_MPa": 0.11868275298145445,
+      "torsion_Nmm": 225.69410777312467,
+      "regions": 1
+     },
+     {
+      "level_mm": -29.9,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.284298227504504,
+      "at": 0.8777777777777778,
+      "direct_shear_MPa": 0.11868275298145434,
+      "torsion_Nmm": 225.6941077731247,
+      "regions": 1
+     },
+     {
+      "level_mm": -32.29999999999999,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 5.237356102917194,
+      "at": 0.8844444444444445,
+      "direct_shear_MPa": 0.11868275298145445,
+      "torsion_Nmm": 225.69410777312467,
+      "regions": 1
+     },
+     {
+      "level_mm": -36.1,
+      "area_mm2": 77.42440750806075,
+      "bending_axial_MPa": 5.163354162023004,
+      "at": 0.8933333333333333,
+      "direct_shear_MPa": 0.11868275298145434,
+      "torsion_Nmm": 225.6941077731247,
+      "regions": 1
+     },
+     {
+      "level_mm": -40.30000000000001,
+      "area_mm2": 77.42440750806068,
+      "bending_axial_MPa": 5.081832294566437,
+      "at": 0.8988888888888888,
+      "direct_shear_MPa": 0.11868275298145445,
+      "torsion_Nmm": 225.69410777312467,
+      "regions": 1
+     },
+     {
+      "level_mm": -43.70000000000003,
+      "area_mm2": 77.48997041443121,
+      "bending_axial_MPa": 5.010518083494465,
+      "at": 0.9033333333333333,
+      "direct_shear_MPa": 0.11858233758343707,
+      "torsion_Nmm": 225.711521138621,
+      "regions": 1
+     },
+     {
+      "level_mm": -46.5,
+      "area_mm2": 82.93050753761173,
+      "bending_axial_MPa": 4.478522773824515,
+      "at": 0.9044444444444445,
+      "direct_shear_MPa": 0.11080291323246928,
+      "torsion_Nmm": 227.23532174286308,
+      "regions": 1
+     },
+     {
+      "level_mm": -49.300000000000026,
+      "area_mm2": 110.16046293308418,
+      "bending_axial_MPa": 2.5909791710262398,
+      "at": 0.9044444444444445,
+      "direct_shear_MPa": 0.08341415410169763,
+      "torsion_Nmm": 234.91829286997245,
+      "regions": 1
+     },
+     {
+      "level_mm": -51.20000000000002,
+      "area_mm2": 166.13046935772394,
+      "bending_axial_MPa": 1.2247194082301782,
+      "at": 0.9,
+      "direct_shear_MPa": 0.055311598567920436,
+      "torsion_Nmm": 247.31205371540017,
+      "regions": 1
+     },
+     {
+      "level_mm": -53.90000000000005,
+      "area_mm2": 125.32902006886911,
+      "bending_axial_MPa": 1.667052085125206,
+      "at": 0.9055555555555556,
+      "direct_shear_MPa": 0.07331854845721485,
+      "torsion_Nmm": 283.5713906925368,
+      "regions": 1
+     },
+     {
+      "level_mm": -56.099999999999994,
+      "area_mm2": 140.15036740234325,
+      "bending_axial_MPa": 1.8164038035596712,
+      "at": 0.9111111111111111,
+      "direct_shear_MPa": 0.06556487864662564,
+      "torsion_Nmm": 295.90617624611883,
+      "regions": 1
+     }
+    ],
+    "section_bending_max_MPa": 12.179557901017315,
+    "scope": "Quasistatic sagittal reaction through CAD slices, no sharp cutout concentration or transient tire deformation. Bearing, screw and spindle capacities are independent screens. The small-wheel tilting direction is reprojected; friction, wire fatigue, wear and material curves require specimens."
+   },
+   "pack": {
+    "kg": 0.233766261432,
+    "com_mm": [
+     -69.49971482616954,
+     -1.8487491111595402
+    ],
+    "outward_N": 0.649169038331635,
+    "inward_N": 0.16319988918927703,
+    "at": 0.9455555555555556,
+    "guide_N": 2.4241688346567445,
+    "blade_release_mm": 0.10000000000000497,
+    "extraction_faces": [
+     {
+      "x": -68.46,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 0.7943273224714019,
+      "double_hook_MPa": 0.39716366123570096
+     },
+     {
+      "x": -67.39999999999999,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 0.7943273224714019,
+      "double_hook_MPa": 0.39716366123570096
+     },
+     {
+      "x": -66.83,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 0.7943273224714019,
+      "double_hook_MPa": 0.39716366123570096
+     },
+     {
+      "x": -65.75,
+      "area": 14.564999999999975,
+      "single_hook_MPa": 0.7943273224714019,
+      "double_hook_MPa": 0.39716366123570096
+     },
+     {
+      "x": -65.08999999999999,
+      "area": 23.84499999999998,
+      "single_hook_MPa": 0.2352772976659498,
+      "double_hook_MPa": 0.1176386488329749
+     },
+     {
+      "x": -64.55,
+      "area": 23.84499999999998,
+      "single_hook_MPa": 0.2352772976659498,
+      "double_hook_MPa": 0.1176386488329749
+     }
+    ],
+    "blocked_checks": {
+     "blocked_both_closed": {
+      "violation": "unsat",
+      "example": null
+     },
+     "released_with_clearance": {
+      "violation": "unsat",
+      "example": null
+     },
+     "no_spring_bind": {
+      "violation": "unsat",
+      "example": null
+     },
+     "retains_preload": {
+      "violation": "unsat",
+      "example": null
+     },
+     "engagement_first": {
+      "violation": "unsat",
+      "example": null
+     },
+     "short_travel": {
+      "violation": "sat",
+      "example": "[boss_offset_mm = 0,\n gate_offset_mm = 0,\n spring_length_error_mm = 0,\n travel_mm = 7/5]"
+     },
+     "loose_tooling": {
+      "violation": "sat",
+      "example": "[boss_offset_mm = 9/50,\n gate_offset_mm = -3/20,\n travel_mm = 43/25]"
+     }
+    },
+    "both_held_contact_MPa": 0.009579003074098197,
+    "side_loss_MPa": 0.019158006148196394,
+    "release_pullthrough_N": 0.0,
+    "scope": "Axial extraction through grip sections. Guide inertia carried separately by rails. Excludes local plastic creep, peel, impact on the lid, molding defects and screw preload."
+   }
+  }
+ },
+ "risks": [
+  "Rear impact touches the pack and both fins. Nominal clearance or a static recovery pose gives no drop rating.",
+  "Battery rails and gate retain axial load only while engaged. Test latch release, leakage paths through connector, dust on microSD seal, vents and microphone inlet.",
+  "Solar heating, copper work hardening, connector creep, adhesive aging, water and corrosion qualification are not available. No waterproof claim.",
+  "Residual bearing motion, spring stress, belt preload, thread loss and cutoff timing remain test items."
+ ]
+}

@@ -1,0 +1,76 @@
+{
+  "cad_sha256": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+  "installed_mass_g": {
+    "Wheel_Standard_": 46.14,
+    "Wheel_OffRoad_": 66.73
+  },
+  "geometry": {
+    "Wheel_Standard_Tread_Right": {
+      "radius_mm": 40.00324630737305,
+      "axial_mm": [
+        -26.56639862060547,
+        -6.633602142333984
+      ],
+      "count": 493,
+      "rows": [
+        54,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        54
+      ]
+    },
+    "Wheel_OffRoad_Tread_Right": {
+      "radius_mm": 50.01710510253906,
+      "axial_mm": [
+        -31.484073638916016,
+        -6.515926361083984
+      ],
+      "count": 183,
+      "rows": [
+        36,
+        37,
+        37,
+        37,
+        36
+      ]
+    }
+  },
+  "reference_g_offroad": 72.0,
+  "release_deg_each": 20.5,
+  "configuration": "right",
+  "cases": {
+    "Wheel_Standard_": {
+      "samples": 87,
+      "overlap": []
+    },
+    "Wheel_OffRoad_": {
+      "samples": 87,
+      "overlap": []
+    }
+  },
+  "tests": {
+    "Wheel_Standard_": {
+      "locked_axial_1p06_mm": {
+        "Wheel_Standard_Grip_A_Right/Wheel_Quick_Plate_Right": 3.314572,
+        "Wheel_Standard_Grip_B_Right/Wheel_Quick_Plate_Right": 3.314572
+      },
+      "rotated_9deg": {
+        "Wheel_Standard_Hub_Right/Wheel_Quick_Plate_Right": 46.725453
+      }
+    },
+    "Wheel_OffRoad_": {
+      "locked_axial_1p06_mm": {
+        "Wheel_OffRoad_Grip_A_Right/Wheel_Quick_Plate_Right": 3.314572,
+        "Wheel_OffRoad_Grip_B_Right/Wheel_Quick_Plate_Right": 3.314572
+      },
+      "rotated_9deg": {
+        "Wheel_OffRoad_Hub_Right/Wheel_Quick_Plate_Right": 46.725453
+      }
+    }
+  }
+}

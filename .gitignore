@@ -1,0 +1,69 @@
+# Secrets & OS / Editor junk
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.FCBak
+*.partial
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# Temporary verification captures
+deliveries/feishu_media_*_verify_*/
+deliveries/feishu_media_*receipt*.json
+
+# Cloned external reference repositories (managed by their own git repos)
+reference/repos/
+
+# Raw large media & downloaded audio/video scratch (keep transcripts, catalogs & embedded web evidence)
+/beni-product-research.zip
+/beni-product-research/
+/reference/beni-product-research/
+reference/videos/kpopRC_teardown/*.mp4
+reference/videos/kpopRC_teardown/*.mp3
+reference/videos/kpopRC_teardown/*_raw.json
+reference/videos/kpopRC_frames/
+reference/fcc/*.pdf
+assets_audio/
+deliveries/*.mp4
+!deliveries/modules/beni_video1_teardown.mp4
+!deliveries/beni_video2_capabilities.mp4
+deliveries/*.wav
+deliveries/video1_frames/
+deliveries/video2_main_frames/
+deliveries/video2_pov_frames/
+deliveries/video1_preview/
+deliveries/video2_preview/
+deliveries/overlays_cache/
+reference/microdock_x/
+reference/videos/official_launch/
+reference/videos/kpopRC_teardown_detail/
+reference/user_images_20261212/
+reference/xhs_notes/
+blender/*.blend
+!blender/beni_video1_teardown.blend
+blender/*.blend1
+reference/xhs_notes/*/*.mp4
+reference/xhs_notes/*/frames/
+
+# Reproducible build outputs (regenerated from cad/*.py & scripts/pack_*.py)
+web/assets/models/*.glb
+
+# Verification screenshots, browser profiles & logs
+scripts/verify_shots/
+scripts/verify_shots_v2/
+scripts/verify_shots_v3/
+scripts/demo_spotchecks/
+scripts/probe_out/
+scripts/*.log
+web/_selftest_*.html

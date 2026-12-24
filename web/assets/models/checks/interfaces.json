@@ -1,0 +1,1032 @@
+{
+ "links": {
+  "EyeCamL.FT.1 > Pair.JL.1": [
+   "GND",
+   "GND"
+  ],
+  "EyeCamL.FT.2 > Pair.JL.2": [
+   "LC+",
+   "LC+"
+  ],
+  "EyeCamL.FT.3 > Pair.JL.3": [
+   "LC-",
+   "LC-"
+  ],
+  "EyeCamL.FT.4 > Pair.JL.4": [
+   "GND",
+   "GND"
+  ],
+  "EyeCamL.FT.5 > Pair.JL.5": [
+   "LD+",
+   "LD+"
+  ],
+  "EyeCamL.FT.6 > Pair.JL.6": [
+   "LD-",
+   "LD-"
+  ],
+  "EyeCamL.FT.7 > Pair.JL.7": [
+   "GND",
+   "GND"
+  ],
+  "EyeCamL.FT.8 > Pair.JL.8": [
+   "XCLK",
+   "XCLK"
+  ],
+  "EyeCamL.FT.9 > Pair.JL.9": [
+   "VSYNC",
+   "VSYNC"
+  ],
+  "EyeCamL.FT.10 > Pair.JL.10": [
+   "RESET",
+   "RESET"
+  ],
+  "EyeCamL.FT.11 > Pair.JL.11": [
+   "I2C_D",
+   "I2C_D"
+  ],
+  "EyeCamL.FT.12 > Pair.JL.12": [
+   "I2C_C",
+   "I2C_C"
+  ],
+  "EyeCamL.FT.13 > Pair.JL.13": [
+   "DOVDD",
+   "DOVDD"
+  ],
+  "EyeCamL.FT.14 > Pair.JL.14": [
+   "DVDD",
+   "DVDD"
+  ],
+  "EyeCamL.FT.15 > Pair.JL.15": [
+   "AVDD",
+   "AVDD"
+  ],
+  "EyeCamL.FT.16 > Pair.JL.16": [
+   "GND",
+   "GND"
+  ],
+  "EyeCamR.FT.1 > Pair.JR.1": [
+   "GND",
+   "GND"
+  ],
+  "EyeCamR.FT.2 > Pair.JR.2": [
+   "RC+",
+   "RC+"
+  ],
+  "EyeCamR.FT.3 > Pair.JR.3": [
+   "RC-",
+   "RC-"
+  ],
+  "EyeCamR.FT.4 > Pair.JR.4": [
+   "GND",
+   "GND"
+  ],
+  "EyeCamR.FT.5 > Pair.JR.5": [
+   "RD+",
+   "RD+"
+  ],
+  "EyeCamR.FT.6 > Pair.JR.6": [
+   "RD-",
+   "RD-"
+  ],
+  "EyeCamR.FT.7 > Pair.JR.7": [
+   "GND",
+   "GND"
+  ],
+  "EyeCamR.FT.8 > Pair.JR.8": [
+   "XCLK",
+   "XCLK"
+  ],
+  "EyeCamR.FT.9 > Pair.JR.9": [
+   "VSYNC",
+   "VSYNC"
+  ],
+  "EyeCamR.FT.10 > Pair.JR.10": [
+   "RESET",
+   "RESET"
+  ],
+  "EyeCamR.FT.11 > Pair.JR.11": [
+   "I2C_D",
+   "I2C_D"
+  ],
+  "EyeCamR.FT.12 > Pair.JR.12": [
+   "I2C_C",
+   "I2C_C"
+  ],
+  "EyeCamR.FT.13 > Pair.JR.13": [
+   "DOVDD",
+   "DOVDD"
+  ],
+  "EyeCamR.FT.14 > Pair.JR.14": [
+   "DVDD",
+   "DVDD"
+  ],
+  "EyeCamR.FT.15 > Pair.JR.15": [
+   "AVDD",
+   "AVDD"
+  ],
+  "EyeCamR.FT.16 > Pair.JR.16": [
+   "GND",
+   "GND"
+  ],
+  "Pair.FV.1 > bc2.JF1.1": [
+   "GND",
+   "GND"
+  ],
+  "Pair.FV.2 > bc2.JF1.2": [
+   "LC+",
+   "LC+"
+  ],
+  "Pair.FV.3 > bc2.JF1.3": [
+   "LC-",
+   "LC-"
+  ],
+  "Pair.FV.4 > bc2.JF1.4": [
+   "LD+",
+   "LD+"
+  ],
+  "Pair.FV.5 > bc2.JF1.5": [
+   "LD-",
+   "LD-"
+  ],
+  "Pair.FV.6 > bc2.JF1.6": [
+   "GND",
+   "GND"
+  ],
+  "Pair.FV.7 > bc2.JF1.7": [
+   "RC+",
+   "RC+"
+  ],
+  "Pair.FV.8 > bc2.JF1.8": [
+   "RC-",
+   "RC-"
+  ],
+  "Pair.FV.9 > bc2.JF1.9": [
+   "RD+",
+   "RD+"
+  ],
+  "Pair.FV.10 > bc2.JF1.10": [
+   "RD-",
+   "RD-"
+  ],
+  "Pair.FV.11 > bc2.JF1.11": [
+   "XCLK",
+   "XCLK"
+  ],
+  "Pair.FV.12 > bc2.JF1.12": [
+   "VSYNC",
+   "VSYNC"
+  ],
+  "Pair.FV.13 > bc2.JF1.13": [
+   "I2C_D",
+   "I2C_D"
+  ],
+  "Pair.FV.14 > bc2.JF1.14": [
+   "I2C_C",
+   "I2C_C"
+  ],
+  "Pair.FV.15 > bc2.JF1.15": [
+   "RESET",
+   "RESET"
+  ],
+  "Pair.FV.16 > bc2.JF1.16": [
+   "3V3",
+   "3V3"
+  ],
+  "Pair.FV.17 > bc2.JF1.17": [
+   "3V3",
+   "3V3"
+  ],
+  "Pair.FV.18 > bc2.JF1.18": [
+   "GND",
+   "GND"
+  ],
+  "Pair.FV.19 > bc2.JF1.19": [
+   "EN",
+   "EN"
+  ],
+  "Pair.FV.20 > bc2.JF1.20": [
+   "GND",
+   "GND"
+  ],
+  "IMU.FI.1 > bc2.JF2.1": [
+   "GND",
+   "GND"
+  ],
+  "IMU.FI.2 > bc2.JF2.2": [
+   "IMU_MOSI",
+   "IMU_MOSI"
+  ],
+  "IMU.FI.3 > bc2.JF2.3": [
+   "IMU_MISO",
+   "IMU_MISO"
+  ],
+  "IMU.FI.4 > bc2.JF2.4": [
+   "IMU_CLK",
+   "IMU_CLK"
+  ],
+  "IMU.FI.5 > bc2.JF2.5": [
+   "IMU_SS",
+   "IMU_SS"
+  ],
+  "IMU.FI.6 > bc2.JF2.6": [
+   "IMU_IRQ",
+   "IMU_IRQ"
+  ],
+  "IMU.FI.7 > bc2.JF2.7": [
+   "GND",
+   "GND"
+  ],
+  "IMU.FI.8 > bc2.JF2.8": [
+   "3V3",
+   "3V3"
+  ],
+  "IMU.FI.9 > bc2.JF2.9": [
+   "3V3",
+   "3V3"
+  ],
+  "IMU.FI.10 > bc2.JF2.10": [
+   "GND",
+   "GND"
+  ],
+  "IMU.FI.11 > bc2.JF2.11": [
+   "FSYNC",
+   "FSYNC"
+  ],
+  "IMU.FI.12 > bc2.JF2.12": [
+   "GND",
+   "GND"
+  ],
+  "Charge.JF.1 > bc2.JC.1": [
+   "GND",
+   "GND"
+  ],
+  "Charge.JF.2 > bc2.JC.2": [
+   "VBUS",
+   "VBUS"
+  ],
+  "Charge.JF.3 > bc2.JC.3": [
+   "CC1",
+   "CC1"
+  ],
+  "Charge.JF.4 > bc2.JC.4": [
+   "DPC",
+   "DPC"
+  ],
+  "Charge.JF.5 > bc2.JC.5": [
+   "DMC",
+   "DMC"
+  ],
+  "Charge.JF.6 > bc2.JC.6": [
+   "SBU1",
+   "SBU1"
+  ],
+  "Charge.JF.7 > bc2.JC.7": [
+   "VBUS",
+   "VBUS"
+  ],
+  "Charge.JF.8 > bc2.JC.8": [
+   "GND",
+   "GND"
+  ],
+  "Charge.JF.9 > bc2.JC.9": [
+   "GND",
+   "GND"
+  ],
+  "Charge.JF.10 > bc2.JC.10": [
+   "VBUS",
+   "VBUS"
+  ],
+  "Charge.JF.11 > bc2.JC.11": [
+   "SBU2",
+   "SBU2"
+  ],
+  "Charge.JF.12 > bc2.JC.12": [
+   "DMC",
+   "DMC"
+  ],
+  "Charge.JF.13 > bc2.JC.13": [
+   "DPC",
+   "DPC"
+  ],
+  "Charge.JF.14 > bc2.JC.14": [
+   "CC2",
+   "CC2"
+  ],
+  "Charge.JF.15 > bc2.JC.15": [
+   "VBUS",
+   "VBUS"
+  ],
+  "Charge.JF.16 > bc2.JC.16": [
+   "GND",
+   "GND"
+  ],
+  "CPU.JFAN.1 > Fan.W1.1": [
+   "HEAD_5V",
+   "5V"
+  ],
+  "CPU.JFAN.2 > Fan.W1.2": [
+   "GND",
+   "GND"
+  ],
+  "CPU.JFAN.3 > Fan.W1.3": [
+   "TACH",
+   "TACH"
+  ],
+  "CPU.JFAN.4 > Fan.W1.4": [
+   "PWM",
+   "PWM"
+  ],
+  "gauge_4s.J1.1 > bc2.JB.1": [
+   "PLUS",
+   "PACK"
+  ],
+  "gauge_4s.J1.2 > bc2.JB.2": [
+   "PLUS",
+   "PACK"
+  ],
+  "gauge_4s.J1.3 > bc2.JB.3": [
+   "SCL",
+   "BAT_SCL"
+  ],
+  "gauge_4s.J1.4 > bc2.JB.4": [
+   "SDA",
+   "BAT_SDA"
+  ],
+  "gauge_4s.J1.5 > bc2.JB.5": [
+   "PRES",
+   "PRES"
+  ],
+  "gauge_4s.J1.6 > bc2.JB.6": [
+   "ALERT",
+   "ALERT"
+  ],
+  "gauge_4s.J1.7 > bc2.JB.7": [
+   "ID",
+   "ID"
+  ],
+  "gauge_4s.J1.8 > bc2.JB.8": [
+   "MINUS",
+   "GND"
+  ],
+  "gauge_4s.J1.9 > bc2.JB.9": [
+   "MINUS",
+   "GND"
+  ],
+  "bc2.JGIM.1 > Yaw.JG.1": [
+   "RS_H_A",
+   "RS_H_A"
+  ],
+  "bc2.JGIM.2 > Yaw.JG.2": [
+   "RS_H_B",
+   "RS_H_B"
+  ],
+  "bc2.JGIM.3 > Yaw.JG.3": [
+   "GND",
+   "GND"
+  ],
+  "bc2.JGIM.4 > Yaw.JG.4": [
+   "PACK",
+   "PACK"
+  ],
+  "Charge.J1.A1 > Charge.JF.1": [
+   "GND",
+   "GND"
+  ],
+  "Charge.J1.A4 > Charge.JF.2": [
+   "VBUS",
+   "VBUS"
+  ],
+  "Charge.J1.A5 > Charge.JF.3": [
+   "CC1",
+   "CC1"
+  ],
+  "Charge.J1.A6 > Charge.JF.4": [
+   "DPC",
+   "DPC"
+  ],
+  "Charge.J1.A7 > Charge.JF.5": [
+   "DMC",
+   "DMC"
+  ],
+  "Charge.J1.A8 > Charge.JF.6": [
+   "SBU1",
+   "SBU1"
+  ],
+  "Charge.J1.A9 > Charge.JF.7": [
+   "VBUS",
+   "VBUS"
+  ],
+  "Charge.J1.A12 > Charge.JF.8": [
+   "GND",
+   "GND"
+  ],
+  "Charge.J1.B12 > Charge.JF.9": [
+   "GND",
+   "GND"
+  ],
+  "Charge.J1.B9 > Charge.JF.10": [
+   "VBUS",
+   "VBUS"
+  ],
+  "Charge.J1.B8 > Charge.JF.11": [
+   "SBU2",
+   "SBU2"
+  ],
+  "Charge.J1.B7 > Charge.JF.12": [
+   "DMC",
+   "DMC"
+  ],
+  "Charge.J1.B6 > Charge.JF.13": [
+   "DPC",
+   "DPC"
+  ],
+  "Charge.J1.B5 > Charge.JF.14": [
+   "CC2",
+   "CC2"
+  ],
+  "Charge.J1.B4 > Charge.JF.15": [
+   "VBUS",
+   "VBUS"
+  ],
+  "Charge.J1.B1 > Charge.JF.16": [
+   "GND",
+   "GND"
+  ],
+  "bc2.JL_HIP.1 > foc_8323_left.J1.3": [
+   "RS_L_A",
+   "A"
+  ],
+  "bc2.JL_HIP.2 > foc_8323_left.J1.2": [
+   "RS_L_B",
+   "B"
+  ],
+  "bc2.JL_HIP.3 > foc_8323_left.J1.1": [
+   "GND",
+   "GND"
+  ],
+  "bc2.JL_HIP.4 > foc_8323_left.J1.4": [
+   "PACK",
+   "VM"
+  ],
+  "bc2.JL_KNEE.1 > foc_knee_left.J1.3": [
+   "RS_L_A",
+   "A"
+  ],
+  "foc_knee_left.J1.3 > foc_8323_left.J1.3": [
+   "A",
+   "A"
+  ],
+  "bc2.JL_KNEE.2 > foc_knee_left.J1.2": [
+   "RS_L_B",
+   "B"
+  ],
+  "foc_knee_left.J1.2 > foc_8323_left.J1.2": [
+   "B",
+   "B"
+  ],
+  "bc2.JL_KNEE.3 > foc_knee_left.J1.1": [
+   "GND",
+   "GND"
+  ],
+  "foc_knee_left.J1.1 > foc_8323_left.J1.1": [
+   "GND",
+   "GND"
+  ],
+  "bc2.JL_KNEE.4 > foc_knee_left.J1.4": [
+   "PACK",
+   "VM"
+  ],
+  "foc_knee_left.J1.4 > foc_8323_left.J1.4": [
+   "VM",
+   "VM"
+  ],
+  "bc2.JR_HIP.1 > foc_8323_right.J1.3": [
+   "RS_R_A",
+   "A"
+  ],
+  "bc2.JR_HIP.2 > foc_8323_right.J1.2": [
+   "RS_R_B",
+   "B"
+  ],
+  "bc2.JR_HIP.3 > foc_8323_right.J1.1": [
+   "GND",
+   "GND"
+  ],
+  "bc2.JR_HIP.4 > foc_8323_right.J1.4": [
+   "PACK",
+   "VM"
+  ],
+  "bc2.JR_KNEE.1 > foc_knee_right.J1.3": [
+   "RS_R_A",
+   "A"
+  ],
+  "foc_knee_right.J1.3 > foc_8323_right.J1.3": [
+   "A",
+   "A"
+  ],
+  "bc2.JR_KNEE.2 > foc_knee_right.J1.2": [
+   "RS_R_B",
+   "B"
+  ],
+  "foc_knee_right.J1.2 > foc_8323_right.J1.2": [
+   "B",
+   "B"
+  ],
+  "bc2.JR_KNEE.3 > foc_knee_right.J1.1": [
+   "GND",
+   "GND"
+  ],
+  "foc_knee_right.J1.1 > foc_8323_right.J1.1": [
+   "GND",
+   "GND"
+  ],
+  "bc2.JR_KNEE.4 > foc_knee_right.J1.4": [
+   "PACK",
+   "VM"
+  ],
+  "foc_knee_right.J1.4 > foc_8323_right.J1.4": [
+   "VM",
+   "VM"
+  ]
+ },
+ "checked": {
+  "IMU.U1.1": "IMU_MISO",
+  "IMU.U1.4": "IMU_IRQ",
+  "IMU.U1.12": "IMU_SS",
+  "IMU.U1.13": "IMU_CLK",
+  "IMU.U1.14": "IMU_MOSI",
+  "Fan.W1.1": "5V",
+  "Fan.UF.1": "5V",
+  "Fan.W1.2": "GND",
+  "Fan.UF.2": "GND",
+  "Fan.W1.3": "TACH",
+  "Fan.UF.3": "TACH",
+  "Fan.W1.4": "PWM",
+  "Fan.UF.4": "PWM",
+  "Fan.T1.1": "COIL_A",
+  "Fan.UF.7": "COIL_A",
+  "Fan.T1.2": "COIL_B",
+  "Fan.UF.5": "COIL_B",
+  "Pair.U1.1": "AVDD",
+  "Pair.U1.2": "GND",
+  "Pair.U1.3": "EN",
+  "Pair.U1.4": "3V3",
+  "Pair.U1.5": "GND",
+  "Pair.U2.1": "DOVDD",
+  "Pair.U2.2": "GND",
+  "Pair.U2.3": "EN",
+  "Pair.U2.4": "3V3",
+  "Pair.U2.5": "GND",
+  "Pair.U3.1": "DVDD",
+  "Pair.U3.2": "GND",
+  "Pair.U3.3": "EN",
+  "Pair.U3.4": "3V3",
+  "Pair.U3.5": "GND",
+  "EyeCamL.S1.C6": "GND",
+  "EyeCamL.S1.G4": "LC+",
+  "EyeCamL.S1.H3": "LC-",
+  "EyeCamL.S1.F3": "LD+",
+  "EyeCamL.S1.G2": "LD-",
+  "EyeCamL.S1.D1": "XCLK",
+  "EyeCamL.S1.B3": "VSYNC",
+  "EyeCamL.S1.B7": "RESET",
+  "EyeCamL.S1.C2": "I2C_D",
+  "EyeCamL.S1.D3": "I2C_C",
+  "bc2.JL_HIP.1": "RS_L_A",
+  "foc_8323_left.J1.3": "A",
+  "bc2.JL_HIP.2": "RS_L_B",
+  "foc_8323_left.J1.2": "B",
+  "bc2.JL_HIP.3": "GND",
+  "foc_8323_left.J1.1": "GND",
+  "bc2.JL_HIP.4": "PACK",
+  "foc_8323_left.J1.4": "VM",
+  "foc_8323_left.J2.1": "U",
+  "foc_8323_left.J2.2": "V",
+  "foc_8323_left.J2.3": "W",
+  "foc_8323_left.U3.6": "A",
+  "foc_8323_left.U3.7": "B",
+  "bc2.JL_KNEE.1": "RS_L_A",
+  "foc_knee_left.J1.3": "A",
+  "bc2.JL_KNEE.2": "RS_L_B",
+  "foc_knee_left.J1.2": "B",
+  "bc2.JL_KNEE.3": "GND",
+  "foc_knee_left.J1.1": "GND",
+  "bc2.JL_KNEE.4": "PACK",
+  "foc_knee_left.J1.4": "VM",
+  "foc_knee_left.J2.1": "U",
+  "foc_knee_left.J2.2": "V",
+  "foc_knee_left.J2.3": "W",
+  "foc_knee_left.U3.6": "A",
+  "foc_knee_left.U3.7": "B",
+  "EyeCamR.S1.C6": "DOVDD",
+  "EyeCamR.S1.G4": "RC+",
+  "EyeCamR.S1.H3": "RC-",
+  "EyeCamR.S1.F3": "RD+",
+  "EyeCamR.S1.G2": "RD-",
+  "EyeCamR.S1.D1": "XCLK",
+  "EyeCamR.S1.B3": "VSYNC",
+  "EyeCamR.S1.B7": "RESET",
+  "EyeCamR.S1.C2": "I2C_D",
+  "EyeCamR.S1.D3": "I2C_C",
+  "bc2.JR_HIP.1": "RS_R_A",
+  "foc_8323_right.J1.3": "A",
+  "bc2.JR_HIP.2": "RS_R_B",
+  "foc_8323_right.J1.2": "B",
+  "bc2.JR_HIP.3": "GND",
+  "foc_8323_right.J1.1": "GND",
+  "bc2.JR_HIP.4": "PACK",
+  "foc_8323_right.J1.4": "VM",
+  "foc_8323_right.J2.1": "U",
+  "foc_8323_right.J2.2": "V",
+  "foc_8323_right.J2.3": "W",
+  "foc_8323_right.U3.6": "A",
+  "foc_8323_right.U3.7": "B",
+  "bc2.JR_KNEE.1": "RS_R_A",
+  "foc_knee_right.J1.3": "A",
+  "bc2.JR_KNEE.2": "RS_R_B",
+  "foc_knee_right.J1.2": "B",
+  "bc2.JR_KNEE.3": "GND",
+  "foc_knee_right.J1.1": "GND",
+  "bc2.JR_KNEE.4": "PACK",
+  "foc_knee_right.J1.4": "VM",
+  "foc_knee_right.J2.1": "U",
+  "foc_knee_right.J2.2": "V",
+  "foc_knee_right.J2.3": "W",
+  "foc_knee_right.U3.6": "A",
+  "foc_knee_right.U3.7": "B",
+  "bc2.JX.35": "XCLK",
+  "CPU.JB.35": "XCLK",
+  "CPU.U1.BND163": "XCLK",
+  "bc2.JF1.11": "XCLK",
+  "bc2.JX.36": "VSYNC",
+  "CPU.JB.36": "VSYNC",
+  "CPU.U1.BND164": "VSYNC",
+  "bc2.JF1.12": "VSYNC",
+  "bc2.JX.39": "RESET",
+  "CPU.JB.39": "RESET",
+  "CPU.U1.BND167": "RESET",
+  "bc2.JF1.15": "RESET",
+  "bc2.JX.43": "EN",
+  "CPU.JB.43": "EN",
+  "CPU.U1.BND168": "EN",
+  "bc2.JF1.19": "EN",
+  "bc2.JX.37": "I2C_D",
+  "CPU.JB.37": "I2C_D",
+  "CPU.U1.BND165": "I2C_D",
+  "bc2.JF1.13": "I2C_D",
+  "bc2.JX.38": "I2C_C",
+  "CPU.JB.38": "I2C_C",
+  "CPU.U1.BND166": "I2C_C",
+  "bc2.JF1.14": "I2C_C",
+  "bc2.JX.48": "IMU_CLK",
+  "CPU.JB.48": "IMU_CLK",
+  "CPU.U1.BND171": "IMU_CLK",
+  "bc2.JF2.4": "IMU_CLK",
+  "bc2.JX.47": "IMU_MISO",
+  "CPU.JB.47": "IMU_MISO",
+  "CPU.U1.BND170": "IMU_MISO",
+  "bc2.JF2.3": "IMU_MISO",
+  "bc2.JX.46": "IMU_MOSI",
+  "CPU.JB.46": "IMU_MOSI",
+  "CPU.U1.BND169": "IMU_MOSI",
+  "bc2.JF2.2": "IMU_MOSI",
+  "bc2.JX.50": "IMU_IRQ",
+  "CPU.JB.50": "IMU_IRQ",
+  "CPU.U1.BND173": "IMU_IRQ",
+  "bc2.JF2.6": "IMU_IRQ",
+  "bc2.JX.49": "IMU_SS",
+  "CPU.JB.49": "IMU_SS",
+  "CPU.U1.BND172": "IMU_SS",
+  "bc2.JF2.5": "IMU_SS",
+  "bc2.JX.28": "LD+",
+  "CPU.JB.28": "LD+",
+  "CPU.U1.BND157": "LD+",
+  "bc2.JF1.4": "LD+",
+  "bc2.JX.29": "LD-",
+  "CPU.JB.29": "LD-",
+  "CPU.U1.BND158": "LD-",
+  "bc2.JF1.5": "LD-",
+  "bc2.JX.26": "LC+",
+  "CPU.JB.26": "LC+",
+  "CPU.U1.BND155": "LC+",
+  "bc2.JF1.2": "LC+",
+  "bc2.JX.27": "LC-",
+  "CPU.JB.27": "LC-",
+  "CPU.U1.BND156": "LC-",
+  "bc2.JF1.3": "LC-",
+  "bc2.JX.33": "RD+",
+  "CPU.JB.33": "RD+",
+  "CPU.U1.BND161": "RD+",
+  "bc2.JF1.9": "RD+",
+  "bc2.JX.34": "RD-",
+  "CPU.JB.34": "RD-",
+  "CPU.U1.BND162": "RD-",
+  "bc2.JF1.10": "RD-",
+  "bc2.JX.31": "RC+",
+  "CPU.JB.31": "RC+",
+  "CPU.U1.BND159": "RC+",
+  "bc2.JF1.7": "RC+",
+  "bc2.JX.32": "RC-",
+  "CPU.JB.32": "RC-",
+  "CPU.U1.BND160": "RC-",
+  "bc2.JF1.8": "RC-"
+ },
+ "negative": {
+  "reversed_csi": "('EyeCamR.FT.5', 'RD+', 'Pair.JR.5', 'RD-')",
+  "shorted_address": "('EyeCamR.S1.C6', 'GND', 'DOVDD')",
+  "missing_miso": "'IMU.U1.1'",
+  "cc_pair": "('Charge.J1.A5', 'CC2', 'Charge.JF.3', 'CC1')",
+  "swapped_fan": "('CPU.JFAN.1', 'HEAD_5V', 'Fan.W1.1', 'GND')",
+  "battery_polarity": "('gauge_4s.J1.1', 'MINUS', 'bc2.JB.1', 'PACK')",
+  "knee_polarity": "('foc_knee_left.J1.2', 'A', 'B')"
+ },
+ "boards": {
+  "CPU": "380875a0aa649b0e2ff9a936f861020d9756763d29b7216ac265949969ef45b4",
+  "Encoder": "048387277f7c83cd1f089db013870c05f74ce9073cec729fdf6b3129380c7ecd",
+  "EyeL": "d39e806b8a734906ed8f7bf9bd268c8efa2a91aa219591e68e5c85472b515167",
+  "EyeR": "9581f3e240e54abec454641468c683d5a4bed82d8dd052f96ee55124da07366e",
+  "ISP": "3796fba6c3507688fa966626bdeb9761331785e8063fe326854322092e2f659c",
+  "Mic1": "f92fe643b11c9741e4bf09f9b964be1aaef08ad9d2f3fc22b9a1107cfac76ef5",
+  "Mic2": "29f01e3a9c42ea41f2452658992abbe54481d71dc76bf926fe81bb274985872a",
+  "Mic3": "b326c9232eac44f6ae6a8e4bd490af390e4dab1b3af1db5fcd6fda9b7c3bdec6",
+  "Sensor": "24a380c55a66919575d8abe9bd4298cd1242387a63ed9ac5a8ab2e440c0c1c85",
+  "UWB": "1d1b4aeea5879c5f4702bfbf9e399e4e4a1f9309067c0e1437c1dbcf6c85b4ec",
+  "Yaw": "4238875dee7b57d5b3c339fe870491b27a247f9d61339b0932bba835eed3ad68",
+  "bc2": "fba97b925522178bfcd52e9e70ad89c4c9e8fa65f7a095bf8a907ea5959ca22b",
+  "foc_8323_left": "89d6d7fa8e9befcdbd85e1476020c4fd61f78969a4e2d7ecfb6efd102ba4c3f4",
+  "foc_8323_right": "24c87aa1b3fd426e8290f1e92c797ec4447ed392442ad0dfad0c49ca2b108436",
+  "Charge": "0759578d7560b0431afbadcd9724084c981defae00620952e4098b8ffcc90b03",
+  "EyeCamL": "f1984bd286376b359e315a03c05d7d2c121638719957733c8c0cf550ddd59d71",
+  "EyeCamR": "8b3a7919c3026ae4d4c4a9a49ff4a2aea28decc0fe22009acc0835116959a8a1",
+  "Fan": "e277f982885d34791d51d231903e49f2215f01c1536bbe32d5ba320ca94b0d72",
+  "IMU": "f4a748f39843f9216bd59d91e8e79d8b3ba1f8bf76c8b4d07cd6b2f8b047f8c7",
+  "Pair": "eb014968e8ba3e602c9ac621c16d3f72cea8bc386c296737792ddb64fed3dad1",
+  "gauge_4s": "4701ec241a7af6221446ef1e6448dfb1dce6c02db6f94a6b5c278a1f21866316",
+  "foc_knee_left": "f5574af298fe4aee3fad6bdd0c14f120cef3cbb18fa1177c5b747f603eaf71ed",
+  "foc_knee_right": "1a74ecc272fa863e36970cd98e8e6b0800748fb784476964cde8eff6fbc46ea8"
+ },
+ "installation": {
+  "trunk02": "205c348b3e3613ac0724e01e48ed3556963f983c25e5493efc066b43a1625153",
+  "esc03L": "3b4fbd54d9956611ce1f869a782bdc4c8b5b14f03e3eb832429aace6c3f8a5a7",
+  "esc02R": "5500ce497d4c6d53e68e41fe577ebdb936943d4f42f0db1da64aac480630fe59",
+  "planet01": "c3295cf7050661c631545e49d9075a244d770728174d6d5d0b18d016b866df9d",
+  "coil01": "05b3fd661e120c83566f8493995f013331ca9e34da71458b53d68ce505b2cea4",
+  "tails01": "c9de282b32f52c0fda34b4aa88ce93782f16fc1fd35ccecaabf9a987e1f40471",
+  "seat01": "d34c654aff1e802c396ca70e05705082e4e0532f84a6be88b68e951aabf4b0ef",
+  "nest03": "1a88703912608d503915e1eac66c3763f252edff6db3611164619be609b011f4",
+  "pocket01": "a1a551f9ac953ac53ab0bcaf8fa45101d10f8525fe2d6faef8072d4376280955",
+  "cap03": "e5bd36b877411244e98d30e52421a1ab00e0fcd09420826528125a0cb2fc84a0",
+  "visor03": "ca638c31cb422b28a5c148b43dfde3214d5b0de8cccf3b490df3aac581eeb878",
+  "lens05": "34883372a643d3a4f36f514b2d6ee1fc982e59389da878ee9cacdf628506b6f1",
+  "ears05": "fcbddb0eebcf56fcd6340ca44b4ae74a0300fc83fabcf1370f90dd79c920eea9",
+  "voice04": "b9a6d6f4bce089a21f6720ddf6cbf0f7291270552692f3102ef160bdf89271a6",
+  "roof04": "58512783e121b0d24580bc6b79d9d1ddd797c78cffd2095d673f3971d78bd1c0",
+  "swivel02": "9cbb5ac9ea4a9ddc281380f66736f8f347b0f9092d488df11a07a369fd26ecd4",
+  "swind01": "4da22719490c3ef2957b9f31658ef2eea83252b15999b9ecd314522bbc37ea55",
+  "yawpcb03": "92a15823d72e2ce8ed41e8ce3f4d3b27bd8b398752e872e34f88e919a420b64d",
+  "hall02": "701dda90f81165495550a7b0ce675c802d57ab560bf466437a57949705fa0d0e",
+  "yw03": "511bf5c99bf32d3f27b3fb704b3ee929a84d4166235d316ca7c5f59528a835ef",
+  "clock01": "02c62ce3c679141e1bf5ef9ae6ff0cc99e30de48e4be28a022b7326a70031573",
+  "pigtail01": "80f6dd17bb48cc0dcb40534c61c318250a941ced32b7309f8ec885ccfe17052e",
+  "recess01": "9f16f5ab441a785e7afaa0c55dbbe6956564fac4910db70d4d1fd9f03b19549d",
+  "brace03": "445cad7c614e6e68ce3fbe16a03347152509f579f411d80724fdeeeabb2e0dfa",
+  "second03": "aa569c6e13b3f134f342dbd564334a33bebe2f94cbc9389e1964a32ea16d95a5",
+  "anchor01": "3cd1623a5295524b946004e5abbe9b0aa96921f454ea07444f7f7b74f89d59a0",
+  "clear02": "5e455f6be2b8a7a6002986996547d26f500b4001accd829cf1a6600d114eeb50",
+  "taps01": "fe5230b5ce436b9e6969e9dd0b56e97db4d6cbb83830b3936a9b03d969a9f614",
+  "gel01": "fbdf41af9d716ea13dd56d7a754d4c7517cc4f4c54e7e72f6cea43b7cecacd7f",
+  "term01": "69ab615a9477f629636d1e1b579a10762aa357ca388703386f88bf5ba3c077a9",
+  "iris01": "e02b2f089e1731971245f509983acc8e01177f0b48a90b4618124d3166a807d4"
+ },
+ "drive": {
+  "Left": {
+   "termination_clearance_mm": [
+    [
+     "Hip_Drop_VM",
+     0.514
+    ],
+    [
+     "Hip_Drop_GND",
+     0.514
+    ],
+    [
+     "Hip_Drop_A",
+     0.344
+    ],
+    [
+     "Hip_Drop_B",
+     0.344
+    ],
+    [
+     "Hip_Phase_U",
+     0.452
+    ],
+    [
+     "Hip_Phase_V",
+     0.452
+    ],
+    [
+     "Hip_Phase_W",
+     0.452
+    ],
+    [
+     "Knee_Drop_VM",
+     0.507
+    ],
+    [
+     "Knee_Drop_GND",
+     0.507
+    ],
+    [
+     "Knee_Drop_A",
+     0.337
+    ],
+    [
+     "Knee_Drop_B",
+     0.337
+    ],
+    [
+     "Knee_Phase_U",
+     0.032
+    ],
+    [
+     "Knee_Phase_V",
+     0.452
+    ],
+    [
+     "Knee_Phase_W",
+     0.392
+    ],
+    [
+     "Shin_Harness_VM",
+     0.504
+    ],
+    [
+     "Shin_Harness_GND",
+     0.504
+    ],
+    [
+     "Shin_Harness_A",
+     0.344
+    ],
+    [
+     "Shin_Harness_B",
+     0.344
+    ],
+    [
+     "Wheel_Power_U",
+     0.323
+    ],
+    [
+     "Wheel_Power_V",
+     0.323
+    ],
+    [
+     "Wheel_Power_W",
+     0.323
+    ]
+   ],
+   "phase_feedthrough_mm": {
+    "U": {
+     "bore_diameter": 0.654,
+     "annular_min": 0.5549999999999999,
+     "other_net": 0.15066179759960613,
+     "projected": 0.032
+    },
+    "V": {
+     "bore_diameter": 0.654,
+     "annular_min": 0.4279999999999999,
+     "other_net": 0.15066179759960613,
+     "projected": 0.452
+    },
+    "W": {
+     "bore_diameter": 0.654,
+     "annular_min": 0.3679999999999998,
+     "other_net": 0.15066179759960596,
+     "projected": 0.392
+    }
+   },
+   "former_tap": [
+    "swapped via A",
+    "L6 tap A"
+   ]
+  },
+  "Right": {
+   "termination_clearance_mm": [
+    [
+     "Hip_Drop_VM",
+     0.514
+    ],
+    [
+     "Hip_Drop_GND",
+     0.514
+    ],
+    [
+     "Hip_Drop_A",
+     0.344
+    ],
+    [
+     "Hip_Drop_B",
+     0.344
+    ],
+    [
+     "Hip_Phase_U",
+     0.452
+    ],
+    [
+     "Hip_Phase_V",
+     0.452
+    ],
+    [
+     "Hip_Phase_W",
+     0.452
+    ],
+    [
+     "Knee_Drop_VM",
+     0.507
+    ],
+    [
+     "Knee_Drop_GND",
+     0.507
+    ],
+    [
+     "Knee_Drop_A",
+     0.337
+    ],
+    [
+     "Knee_Drop_B",
+     0.337
+    ],
+    [
+     "Knee_Phase_U",
+     0.032
+    ],
+    [
+     "Knee_Phase_V",
+     0.452
+    ],
+    [
+     "Knee_Phase_W",
+     0.392
+    ],
+    [
+     "Shin_Harness_VM",
+     0.504
+    ],
+    [
+     "Shin_Harness_GND",
+     0.504
+    ],
+    [
+     "Shin_Harness_A",
+     0.344
+    ],
+    [
+     "Shin_Harness_B",
+     0.344
+    ],
+    [
+     "Wheel_Power_U",
+     0.323
+    ],
+    [
+     "Wheel_Power_V",
+     0.323
+    ],
+    [
+     "Wheel_Power_W",
+     0.323
+    ]
+   ],
+   "phase_feedthrough_mm": {
+    "U": {
+     "bore_diameter": 0.654,
+     "annular_min": 0.5549999999999999,
+     "other_net": 0.15066179759960613,
+     "projected": 0.032
+    },
+    "V": {
+     "bore_diameter": 0.654,
+     "annular_min": 0.4279999999999999,
+     "other_net": 0.15066179759960613,
+     "projected": 0.452
+    },
+    "W": {
+     "bore_diameter": 0.654,
+     "annular_min": 0.3679999999999998,
+     "other_net": 0.15066179759960596,
+     "projected": 0.392
+    }
+   },
+   "former_tap": [
+    "swapped via A",
+    "L6 tap A"
+   ]
+  }
+ },
+ "limits": [
+  "Terminal order of the designed harness. Pin numbering and hidden joints not evidenced by factory schematics.",
+  "BMI270 FSYNC reserved at harness landing only. Sensor sync signal VSYNC belongs to the two optical modules.",
+  "Power and signal integrity, contact pressure, part tolerances, electromagnetic compatibility and OEM firmware are unmeasured."
+ ]
+}

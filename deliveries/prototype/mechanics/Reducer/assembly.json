@@ -1,0 +1,671 @@
+{
+  "name": "Reducer",
+  "label": "双联行星减速器",
+  "version": [
+    "1",
+    "1",
+    "3"
+  ],
+  "source": "0b3aff466891c4a40ced5411cfcacd0ea3e565ace9fc34809110b8be509c8ce4",
+  "parts": [
+    {
+      "id": "RevSun",
+      "title": "保留 · 二十齿太阳轮",
+      "material_key": "STEEL_BEARING",
+      "cmf": {
+        "hex": "c2a170"
+      },
+      "display_default": true,
+      "geometry": "Part::Feature",
+      "role": "knee_motor",
+      "basis": "Knee_Sun_Left",
+      "change": "datum",
+      "replaces": [
+        "Knee_Sun_Left"
+      ],
+      "box": [
+        [
+          -3.85,
+          34.51,
+          -3.85
+        ],
+        [
+          3.85,
+          41.41,
+          3.85
+        ]
+      ],
+      "centroid_mm": [
+        -4.588923059539661e-08,
+        37.95999999999997,
+        1.9566697606478703e-18
+      ],
+      "volume_mm3": 127.94508246696313,
+      "solids": 1,
+      "faces": 123
+    },
+    {
+      "id": "RevAnnulus",
+      "title": "一百齿内齿圈 · 四处键槽",
+      "material_key": "STEEL_BEARING",
+      "cmf": {
+        "hex": "84929f"
+      },
+      "display_default": true,
+      "geometry": "Part::Cut",
+      "role": "thigh",
+      "basis": "Knee_Annulus_Left",
+      "change": "candidate",
+      "replaces": [
+        "Knee_Annulus_Left"
+      ],
+      "box": [
+        [
+          -15.362,
+          33.62,
+          -15.362
+        ],
+        [
+          15.362,
+          43.72,
+          15.362
+        ]
+      ],
+      "centroid_mm": [
+        3.1913796779864983e-10,
+        39.66896669634905,
+        -7.036338624133809e-10
+      ],
+      "volume_mm3": 1902.992953772822,
+      "solids": 1,
+      "faces": 412
+    },
+    {
+      "id": "RevPlanet1",
+      "title": "双联行星轮 1",
+      "material_key": "STEEL_BEARING",
+      "cmf": {
+        "hex": "abb5bd"
+      },
+      "display_default": true,
+      "geometry": "Part::Cut",
+      "role": "planet1",
+      "basis": "Knee_Planet1_Left",
+      "change": "candidate",
+      "replaces": [
+        "Knee_Planet1_Left"
+      ],
+      "box": [
+        [
+          3.169526,
+          34.51,
+          -5.6
+        ],
+        [
+          14.330474,
+          41.41,
+          5.6
+        ]
+      ],
+      "centroid_mm": [
+        8.749999998314784,
+        37.27709541294015,
+        -1.6033747437444718e-08
+      ],
+      "volume_mm3": 323.87833842018296,
+      "solids": 1,
+      "faces": 366
+    },
+    {
+      "id": "RevPlanet2",
+      "title": "双联行星轮 2",
+      "material_key": "STEEL_BEARING",
+      "cmf": {
+        "hex": "abb5bd"
+      },
+      "display_default": true,
+      "geometry": "Part::Cut",
+      "role": "planet2",
+      "basis": "Knee_Planet2_Left",
+      "change": "candidate",
+      "replaces": [
+        "Knee_Planet2_Left"
+      ],
+      "box": [
+        [
+          -5.6,
+          34.51,
+          3.169526
+        ],
+        [
+          5.6,
+          41.41,
+          14.330474
+        ]
+      ],
+      "centroid_mm": [
+        9.476313836935754e-09,
+        37.277095412940156,
+        8.750000013043024
+      ],
+      "volume_mm3": 323.8783384201831,
+      "solids": 1,
+      "faces": 366
+    },
+    {
+      "id": "RevPlanet3",
+      "title": "双联行星轮 3",
+      "material_key": "STEEL_BEARING",
+      "cmf": {
+        "hex": "abb5bd"
+      },
+      "display_default": true,
+      "geometry": "Part::Cut",
+      "role": "planet3",
+      "basis": "Knee_Planet3_Left",
+      "change": "candidate",
+      "replaces": [
+        "Knee_Planet3_Left"
+      ],
+      "box": [
+        [
+          -14.330474,
+          34.51,
+          -5.6
+        ],
+        [
+          -3.169526,
+          41.41,
+          5.6
+        ]
+      ],
+      "centroid_mm": [
+        -8.75000001472824,
+        37.27709541294021,
+        -6.557432627582854e-09
+      ],
+      "volume_mm3": 323.878338420183,
+      "solids": 1,
+      "faces": 366
+    },
+    {
+      "id": "RevPlanet4",
+      "title": "双联行星轮 4",
+      "material_key": "STEEL_BEARING",
+      "cmf": {
+        "hex": "abb5bd"
+      },
+      "display_default": true,
+      "geometry": "Part::Cut",
+      "role": "planet4",
+      "basis": "Knee_Planet4_Left",
+      "change": "candidate",
+      "replaces": [
+        "Knee_Planet4_Left"
+      ],
+      "box": [
+        [
+          -5.6,
+          34.51,
+          -14.330474
+        ],
+        [
+          5.6,
+          41.41,
+          -3.169526
+        ]
+      ],
+      "centroid_mm": [
+        1.6033745636890702e-08,
+        37.27709541294015,
+        -8.750000001685216
+      ],
+      "volume_mm3": 323.8783384201829,
+      "solids": 1,
+      "faces": 366
+    }
+  ],
+  "variables_mm": {
+    "RingRadius": 15.362,
+    "InletRadius": 14.47,
+    "ToothSpaceDepth": 6.670000200000004,
+    "RingKeysDepth": 10.299999999999997,
+    "InputWheelDepth": 2.400000200000001,
+    "ReliefRadius": 3.16,
+    "OutputWheelDepth": 4.100000199999997,
+    "BearingRadius": 1.796
+  },
+  "layout": {
+    "layout": {
+      "hip_rad": 0.0,
+      "carrier_rad": 0.0,
+      "gear": {
+        "sun": 20,
+        "planet": 30,
+        "step": 30,
+        "annulus": 100,
+        "m_in": 0.35,
+        "m_out": 0.25,
+        "ratio": 6.0,
+        "radius_mm": [
+          3.5,
+          5.25,
+          3.75,
+          12.5
+        ],
+        "centre_mm": 8.75,
+        "planet_count": 4,
+        "shaft_bore_mm": 4.88,
+        "pressure_deg": 20.0,
+        "backlash_target_mm": 0.039,
+        "phase_remainder": 0,
+        "reserve_mm": {
+          "shaft": 0.6225,
+          "journal": 1.6415,
+          "between": 1.1743686707645828,
+          "key_relief": 0.2110000000000003,
+          "key_tooth": 1.8684999999999992,
+          "output_plate": 0.7200000000000006,
+          "sun_to_step": 0.9000000000000004
+        }
+      },
+      "dimensions": {
+        "input_mm": 2.4,
+        "output_mm": 4.1,
+        "transition_mm": 0.4,
+        "states": 110,
+        "at_1Nm": {
+          "tangential_N": [
+            13.06779572421724,
+            18.294914013904133
+          ],
+          "factor": [
+            0.30769,
+            0.3551
+          ],
+          "lewis_MPa": [
+            50.560303135256866,
+            50.26385975480391
+          ],
+          "peak_MPa": 50.560303135256866
+        },
+        "equal_width_at_1Nm": {
+          "tangential_N": [
+            13.06779572421724,
+            18.294914013904133
+          ],
+          "factor": [
+            0.30769,
+            0.3551
+          ],
+          "lewis_MPa": [
+            37.33683923834356,
+            63.40979230606031
+          ],
+          "peak_MPa": 63.40979230606031
+        },
+        "y0": 34.51,
+        "y1": 36.91,
+        "shoulder": 37.11,
+        "y2": 37.309999999999995,
+        "y3": 41.41,
+        "inner_relief": 14.469999999999999,
+        "sleeve_bore": 1.796,
+        "break_radius": 3.16,
+        "land_mm": 0.008
+      },
+      "left_to_right": "mirror y",
+      "key_radius": 15.417,
+      "annulus_end_y": [
+        33.62,
+        43.72
+      ],
+      "original_sun": "Knee_Sun_Left",
+      "motion_source": "infer from fixed ring and stepped planets"
+    },
+    "inertia": {
+      "Knee_Sun": {
+        "legacy": {
+          "volume_mm3": 127.94508246696313,
+          "mass_g": 1.0043688973656604,
+          "local_com_mm": [
+            -4.588923059539661e-08,
+            37.95999999999997,
+            1.9566697606478703e-18
+          ],
+          "rad2_mm2": 9.353359046194331,
+          "I_kgm2": 9.394222911891325e-09
+        },
+        "trial": {
+          "volume_mm3": 127.94508246696313,
+          "mass_g": 1.0043688973656604,
+          "local_com_mm": [
+            -4.588923059539661e-08,
+            37.95999999999997,
+            1.9566697606478703e-18
+          ],
+          "rad2_mm2": 9.353359046194331,
+          "I_kgm2": 9.394222911891325e-09
+        }
+      },
+      "Knee_Annulus": {
+        "legacy": {
+          "volume_mm3": 1210.4925919094728,
+          "mass_g": 9.50236684648936,
+          "local_com_mm": [
+            -2.0659258902503775e-09,
+            38.67000000000053,
+            5.496016456847748e-09
+          ],
+          "rad2_mm2": 215.12255380392483,
+          "I_kgm2": 2.044173423198539e-06
+        },
+        "trial": {
+          "volume_mm3": 1902.992953772822,
+          "mass_g": 14.93849468711665,
+          "local_com_mm": [
+            3.1913796779864983e-10,
+            39.66896669634905,
+            -7.036338624133809e-10
+          ],
+          "rad2_mm2": 199.80272121187315,
+          "I_kgm2": 2.9847518892950166e-06
+        }
+      },
+      "Knee_Planet1": {
+        "legacy": {
+          "volume_mm3": 438.3828205678626,
+          "mass_g": 3.4413051414577214,
+          "local_com_mm": [
+            8.75000001464169,
+            37.95999999999987,
+            2.6461361526830883e-08
+          ],
+          "rad2_mm2": 16.03805089046098,
+          "I_kgm2": 5.5191826988303954e-08
+        },
+        "trial": {
+          "volume_mm3": 323.87833842018296,
+          "mass_g": 2.542444956598436,
+          "local_com_mm": [
+            8.749999998314784,
+            37.27709541294015,
+            -1.6033747437444718e-08
+          ],
+          "rad2_mm2": 12.324736034944547,
+          "I_kgm2": 3.133496297345177e-08
+        }
+      },
+      "Knee_Planet2": {
+        "legacy": {
+          "volume_mm3": 438.3828205678617,
+          "mass_g": 3.4413051414577143,
+          "local_com_mm": [
+            -2.5910755448308566e-08,
+            37.95999999999988,
+            8.749999984404633
+          ],
+          "rad2_mm2": 16.038050890460962,
+          "I_kgm2": 5.5191826988303775e-08
+        },
+        "trial": {
+          "volume_mm3": 323.8783384201831,
+          "mass_g": 2.5424449565984375,
+          "local_com_mm": [
+            9.476313836935754e-09,
+            37.277095412940156,
+            8.750000013043024
+          ],
+          "rad2_mm2": 12.324736034944543,
+          "I_kgm2": 3.133496297345178e-08
+        }
+      },
+      "Knee_Planet3": {
+        "legacy": {
+          "volume_mm3": 438.38282056786164,
+          "mass_g": 3.441305141457714,
+          "local_com_mm": [
+            -8.749999969762944,
+            37.9599999999999,
+            5.506053998010424e-10
+          ],
+          "rad2_mm2": 16.038050890460976,
+          "I_kgm2": 5.519182698830382e-08
+        },
+        "trial": {
+          "volume_mm3": 323.878338420183,
+          "mass_g": 2.5424449565984366,
+          "local_com_mm": [
+            -8.75000001472824,
+            37.27709541294021,
+            -6.557432627582854e-09
+          ],
+          "rad2_mm2": 12.324736034944543,
+          "I_kgm2": 3.1334962973451764e-08
+        }
+      },
+      "Knee_Planet4": {
+        "legacy": {
+          "volume_mm3": 438.38282056786176,
+          "mass_g": 3.4413051414577147,
+          "local_com_mm": [
+            -2.646136346604992e-08,
+            37.959999999999866,
+            -8.74999998535831
+          ],
+          "rad2_mm2": 16.03805089046096,
+          "I_kgm2": 5.519182698830377e-08
+        },
+        "trial": {
+          "volume_mm3": 323.8783384201829,
+          "mass_g": 2.5424449565984357,
+          "local_com_mm": [
+            1.6033745636890702e-08,
+            37.27709541294015,
+            -8.750000001685216
+          ],
+          "rad2_mm2": 12.324736034944543,
+          "I_kgm2": 3.133496297345175e-08
+        }
+      }
+    }
+  },
+  "cad_camera": {
+    "position": "140.46630230 491.78710418 212.96503896",
+    "orientation": "0.08200999 0.54151670 0.83668036 2.88951394",
+    "height": 37.84825
+  },
+  "release": false,
+  "files": {
+    "Reducer.FCStd": "8f1e5517f13a13bdb920385a508fefdd35eff538beb4a5df635d880d0e4d5bba",
+    "Reducer.step": "3bac15b59dd13298af5f7397f3aa9f29d36285e32364c99e46892e01dc779945"
+  },
+  "checks": {
+    "native": {
+      "start": {
+        "RevSun": {
+          "volume_delta_mm3": 0.0,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 0.0
+        },
+        "RevAnnulus": {
+          "volume_delta_mm3": 2.9558577807620168e-12,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 2.0049829293574633e-09
+        },
+        "RevPlanet1": {
+          "volume_delta_mm3": 2.152515349962414e-05,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.328938717298922e-08
+        },
+        "RevPlanet2": {
+          "volume_delta_mm3": 2.1525152760659694e-05,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.328936648058055e-08
+        },
+        "RevPlanet3": {
+          "volume_delta_mm3": 2.152515344278072e-05,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.328925188935865e-08
+        },
+        "RevPlanet4": {
+          "volume_delta_mm3": 2.152515293118995e-05,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.32893264392581e-08
+        }
+      },
+      "edit": {
+        "field": "BearingRadius",
+        "default_mm": 1.796,
+        "delta_mm": -0.002,
+        "delta_volumes_mm3": {
+          "RevSun": 0.0,
+          "RevAnnulus": -4.774847184307873e-12,
+          "RevPlanet1": 0.15566231290853239,
+          "RevPlanet2": 0.15566231290858923,
+          "RevPlanet3": 0.15566231290853239,
+          "RevPlanet4": 0.15566231290853239
+        },
+        "max_restore_volume_error_mm3": 2.1525153215407045e-05
+      },
+      "checks": {
+        "contacts": {
+          "RevSun/RevPlanet1": {
+            "clearance_mm": 0.0183042,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                3.23163,
+                34.51,
+                -0.73672
+              ],
+              [
+                3.23789,
+                34.51,
+                -0.71952
+              ]
+            ]
+          },
+          "RevAnnulus/RevPlanet1": {
+            "clearance_mm": 0.018324,
+            "overlap_mm3": 0,
+            "closest": [
+              [
+                12.44002,
+                41.41,
+                -0.16477
+              ],
+              [
+                12.43375,
+                41.41,
+                -0.18199
+              ]
+            ]
+          },
+          "RevAnnulus/Knee_Key_Pins": {
+            "clearance_mm": 0.007,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                -14.24345,
+                43.72,
+                -5.16383
+              ],
+              [
+                -14.24345,
+                43.72,
+                -5.17083
+              ]
+            ]
+          },
+          "RevAnnulus/Knee_Follower_Plate": {
+            "clearance_mm": 0.72,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                11.42654,
+                43.72,
+                4.4155
+              ],
+              [
+                10.75494,
+                43.72,
+                4.15597
+              ]
+            ]
+          },
+          "RevPlanet1/Knee_Thrust_Washers": {
+            "clearance_mm": 0.0139998,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                6.96384,
+                41.41,
+                0.18773
+              ],
+              [
+                6.96384,
+                41.424,
+                0.18773
+              ]
+            ]
+          },
+          "RevPlanet1/Knee_Gear_Bearings": {
+            "clearance_mm": 0.008,
+            "overlap_mm3": 0.0,
+            "closest": [
+              [
+                6.96384,
+                34.51,
+                0.18773
+              ],
+              [
+                6.97179,
+                34.51,
+                0.1869
+              ]
+            ]
+          }
+        },
+        "local_close_pairs": {},
+        "assembly_fault": null
+      }
+    },
+    "step": {
+      "components": {
+        "RevSun": {
+          "volume_delta_mm3": 1.0288658813806251e-10,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 1.0066711651540746e-13
+        },
+        "RevAnnulus": {
+          "volume_delta_mm3": 5.489255272550508e-09,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 2.0063021293557832e-09
+        },
+        "RevPlanet1": {
+          "volume_delta_mm3": 2.1525297540847532e-05,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.329028387386822e-08
+        },
+        "RevPlanet2": {
+          "volume_delta_mm3": 2.1525297370317276e-05,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.329029084342841e-08
+        },
+        "RevPlanet3": {
+          "volume_delta_mm3": 2.1525297825064627e-05,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.329010787225613e-08
+        },
+        "RevPlanet4": {
+          "volume_delta_mm3": 2.1525297938751464e-05,
+          "bound_delta_mm": 0.0,
+          "centre_delta_mm": 7.329014880310231e-08
+        }
+      },
+      "solids": 6,
+      "volume_mm3": 3326.451476027402
+    }
+  }
+}
